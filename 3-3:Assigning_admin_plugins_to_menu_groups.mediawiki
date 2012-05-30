@@ -1,4 +1,0 @@
-When you write plugins for the Railo Administrators up until version 3.3 all the added plugins appeared in a separate section called ''Plugins'' at the end of the main menu. Sometimes you might have written an extension which also contains a plugin that belongs in one of the existing menu groups. Like for instance the ''Log Analyzer'' should belong into either the ''Server'' group or the ''Development'' group. 
-The definition of the location for the menu entry has to be made in the file called: ''language.xml'' In there just define the tag:
-<source lang="coldfusion"><languages action="services"></source>
-which then determines in which group the menu entry should appear. It will appear at the end of the group and for the moment the position is not changeable.
