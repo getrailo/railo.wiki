@@ -1,5 +1,5 @@
-= Welcome to the Railo Server Documentation Wiki =
-Welcome to the official Railo Documentation. You can sign up for membership, but to minimize spam edit privilege must be requested on the [http://groups.google.com/group/railo Railo mailing list] or sent via email to the [http://www.getrailo.com/index.cfm/contact-us/ Railo contact form].  The current release is 3.3 - see [http://wiki.getrailo.org/wiki/What's_New what's new] and [http://wiki.getrailo.org/wiki/What's_Fixed what's fixed].
+= Welcome to the Railo Server Wiki =
+Welcome to the official Railo Documentation. This wiki is designed to help you get the most of Railo Server. If you spot errors please let the team know via the [http://groups.google.com/group/railo/ Railo Open Source Community Mailing List] 
 == Installation Guides ==
 * [[Railo_Installation|Railo Installation]]
 
