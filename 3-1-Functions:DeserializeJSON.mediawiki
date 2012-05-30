@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= DeserializeJSON =
+
+== Description ==
+<nowiki>Converts a JSON (JavaScript Object Notation) string data representation into CFML data, such as a CFML structure or array.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+DeserializeJSON(JSONVar[,strictMapping])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| any
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| JSONVar
+| String
+| Yes
+| 1
+| 
+| <nowiki>A string that contains a valid JSON construct, or variable that represents one.</nowiki>
+
+|-
+| strictMapping
+| Boolean
+| No
+| 2
+| 
+| <nowiki>A Boolean value that specifies whether to convert the JSON strictly</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

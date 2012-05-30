@@ -1,0 +1,51 @@
+<div style="float:right">__TOC__</div>
+= imageBlur =
+
+== Description ==
+Smooths image.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageBlur(any name,[number blurRadius]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| blurRadius
+| number
+| No
+|  The size of the blur radius.<br/>
+Value must be greater than or equal to 3 and less than or equal to 10. The default value is 3.
+
+|}
+

@@ -1,0 +1,203 @@
+
+<div style="float:right">__TOC__</div>
+= cfquery =
+
+== Description ==
+<nowiki>Passes SQL statements to a data source. Not limited to queries.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfquery  
+	[name="String"]
+	[result="String"]
+	[dataSource="String"]
+	[dbType="String"]
+	[dbServer="String"]
+	[dbName="String"]
+	[connectString="String"]
+	[username="String"]
+	[password="String"]
+	[maxRows="number"]
+	[blockFactor="number"]
+	[timeout="number"]
+	[cachedAfter="datetime"]
+	[cachedWithin="timespan"]
+	[provider="String"]
+	[providerDSN="String"]
+	[debug="Boolean"]
+	[cachename="String"]
+	[psq="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>The name query. Must begin with a letter and may consist of letters, numbers, and the underscore 
+		character, spaces are not allowed. The query name is used later in the page to reference the query's 
+		record set.</nowiki>
+
+|-
+| result
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| dataSource
+| String
+| No
+| 
+| <nowiki>The name of the data source from which this query should retrieve data.</nowiki>
+
+|-
+| dbType
+| String
+| No
+| 
+| <nowiki>The database driver type.</nowiki>
+
+|-
+| dbServer
+| String
+| No
+| 
+| <nowiki>For native database drivers and the SQLOLEDB provider, specifies the name of the database server 
+		computer. If specified, dbServer overrides the server specified in the data source.</nowiki>
+
+|-
+| dbName
+| String
+| No
+| 
+| <nowiki>The database name, Sybase System 11 driver and SQLOLEDB provider only. If specified, dbName 
+		overrides the default database specified in the data source.</nowiki>
+
+|-
+| connectString
+| String
+| No
+| 
+| <nowiki>The contents of a connection string to send to the ODBC server. When connecting to a data source 
+		defined in the ColdFusion Administrator, you can use this attribute to specify additional connection 
+		details or to override connection information specified in the Administrator. If you are dynamically 
+		connecting to a datasource by specifying dbType = "dynamic", the connection string must specify all 
+		required ODBC connection attributes.</nowiki>
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki>If specified, username overrides the username value specified in the data source setup.</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>If specified, password overrides the password value specified in the data source setup.</nowiki>
+
+|-
+| maxRows
+| number
+| No
+| 
+| <nowiki>Specifies the maximum number of rows to return in the record set.</nowiki>
+
+|-
+| blockFactor
+| number
+| No
+| 
+| <nowiki>Specifies the maximum number of rows to fetch at a time from the server. The range is 1, 
+		default to 100. This parameter applies to ORACLE native database drivers and to ODBC drivers. 
+		Certain ODBC drivers may dynamically reduce the block factor at runtime.</nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki>The maximum number of milliseconds for the query to execute before returning an error 
+		indicating that the query has timed-out. This attribute is not supported by most ODBC drivers. 
+		timeout is supported by the SQL Server 6.x or above driver. The minimum and maximum allowable values 
+		vary, depending on the driver.</nowiki>
+
+|-
+| cachedAfter
+| datetime
+| No
+| 
+| <nowiki>This is the age of which the query data can be</nowiki>
+
+|-
+| cachedWithin
+| timespan
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| provider
+| String
+| No
+| 
+| <nowiki>COM provider, OLE-DB only.</nowiki>
+
+|-
+| providerDSN
+| String
+| No
+| 
+| <nowiki>Data source name for the COM provider, OLE-DB only.</nowiki>
+
+|-
+| debug
+| Boolean
+| No
+| 
+| <nowiki>Used for debugging queries. Specifying this attribute causes the SQL statement submitted to the 
+		data source and the number of records returned from the query to be returned.</nowiki>
+
+|-
+| cachename
+| String
+| No
+| 
+| <nowiki>This is specific to JTags, and allows you to give the cache a specific name</nowiki>
+
+|-
+| psq
+| Boolean
+| No
+| 
+| <nowiki>preserve single quote or not</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

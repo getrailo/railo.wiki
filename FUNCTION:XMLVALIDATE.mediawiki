@@ -1,0 +1,53 @@
+<div style="float:right">__TOC__</div>
+= xmlValidate =
+
+== Description ==
+Uses a Document Type Definition (DTD) or XML Schema to validate an XML text document or an XML document object.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+xmlValidate(string xml,[string validator]): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| xml
+| string
+| Yes
+|  The XML to validate
+
+|-
+| validator
+| string
+| No
+|  Any of the following:<br/>
+- A string containing a DTD or Schema.<br/>
+- The name of a DTD or Schema file.<br/>
+- The URL of a DTD or Schema file; valid protocol identifiers include http, https, ftp, and file.
+
+|}
+

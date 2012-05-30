@@ -1,0 +1,54 @@
+<div style="float:right">__TOC__</div>
+= threadJoin =
+
+== Description ==
+Makes the current thread wait until the thread or threads specified in the name attribute complete processing, <br/>
+or until the period specified in the timeout argument passes, before continuing processing. If you don't specify a timeout and thread you are joining<br/>
+to doesn't finish, the current thread also cannot finish processing.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+threadJoin(string name,[numeric timeout]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| string
+| Yes
+|  The name of the thread or threads to join to the current thread. To specify multiple threads, use a comma-delimited list.
+
+|-
+| timeout
+| numeric
+| No
+|  The number of milliseconds that the current thread waits for the thread or threads being joined to finish. <br/>
+If any thread does not finish by the specified time, the current thread proceeds. If the attribute value is 0, the default, the current thread continues waiting until all joining threads finish. <br/>
+If the current thread is thepage thread, the page continues waiting until the threads are joined, even if you specify a page timeout. (optional, default=0)
+
+|}
+

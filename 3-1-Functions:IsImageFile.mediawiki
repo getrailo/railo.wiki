@@ -1,0 +1,53 @@
+
+<div style="float:right">__TOC__</div>
+= IsImageFile =
+
+== Description ==
+<nowiki>Verifies whether an image file is valid.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+IsImageFile(path)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| path
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= QuerySlice =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+QuerySlice(query,offset[,length])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| query
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| query
+| Query
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| offset
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| length
+| number
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

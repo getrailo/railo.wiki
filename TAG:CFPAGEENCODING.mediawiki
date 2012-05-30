@@ -1,0 +1,39 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfpageencoding =
+== Syntax ==
+<source lang="coldfusion">
+<cfpageencoding
+	charset="string">
+[</cfpageencoding>]
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  pageencoding string expression {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+A string literal; the character encoding to use to read the page. The value may be enclosed in single or double quotation marks, or none.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| charset
+| string
+| Yes
+| A string literal; the character encoding to use to read the page. The value may be enclosed in single or double quotation marks, or none.
+|}

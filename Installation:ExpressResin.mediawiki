@@ -1,0 +1,5 @@
+== Railo Express powered by Resin ==
+
+=== Background Information ===
+
+Railo 3.1 Express is a live version which means that it does not need to be installed. Just copy it onto your computer and without further installation you can start. This is especially interesting if you e.g. would like to get to know Railo better first, or test your applications under Railo or simply use it as development background.

@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= Decrypt =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Decrypt(encrypted_string,key[,algorithm][,encoding])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| encrypted_string
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| key
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| algorithm
+| String
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| encoding
+| String
+| No
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

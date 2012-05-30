@@ -1,0 +1,87 @@
+
+<div style="float:right">__TOC__</div>
+= cfparam =
+
+== Description ==
+<nowiki>Tests for a parameter's existence, tests its data type, and provides a default value if one 
+  is not assigned.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfparam  
+	name="String"
+	[type="String"]
+	[default="Any"]
+	[min="number"]
+	[max="number"]
+	[pattern="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>The name of the parameter to test, such as Client.Email or Cookie.BackgroundColor. If 
+		you omit the DEFAULT attribute, an error occurs if the specified parameter does not exist</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>The type of parameter that is required. The default is 'any'.</nowiki>
+
+|-
+| default
+| Any
+| No
+| 
+| <nowiki>Default value to set the parameter to if it does not exist.</nowiki>
+
+|-
+| min
+| number
+| No
+| 
+| <nowiki>define the smallest size of a numeric value, used for type range</nowiki>
+
+|-
+| max
+| number
+| No
+| 
+| <nowiki>define the biggest size of a numeric value, used for type range</nowiki>
+
+|-
+| pattern
+| String
+| No
+| 
+| <nowiki>define a regular expression pattern, to check value against</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

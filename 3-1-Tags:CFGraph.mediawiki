@@ -1,0 +1,302 @@
+
+<div style="float:right">__TOC__</div>
+= cfgraph =
+
+== Description ==
+<nowiki>Displays a graphical representation of data.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfgraph  
+	type="String"
+	[query="String"]
+	[valueColumn="String"]
+	[itemColumn="String"]
+	[URL="String"]
+	[URLColumn="String"]
+	[showValueLabel="Boolean"]
+	[valueLabelFont="String"]
+	[valueLabelSize="number"]
+	[valueLocation="String"]
+	[scaleTo="number"]
+	[scaleFrom="number"]
+	[showItemLabel="Boolean"]
+	[itemLabelFont="String"]
+	[itemLabelSize="number"]
+	[itemLabelOrientation="String"]
+	[title="String"]
+	[titleFont="String"]
+	[barSpacing="number"]
+	[showLegend="String"]
+	[legendFont="String"]
+	[fileFormat="String"]
+	[graphHeight="number"]
+	[graphWidth="number"]
+	[backgroundColor="String"]
+	[borderColor="String"]
+	[borderWidth="String"]
+	[depth="number"]
+	[gridlines="number"]
+	[lineColor="String"]
+	[lineWidth="number"]
+	[fill="number"]
+	[colorList="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| type
+| String
+| Yes
+| 
+| <nowiki>Type of chart to display.</nowiki>
+
+|-
+| query
+| String
+| No
+| 
+| <nowiki>Name of the query containing the data to graph. Required if you do not use cfgraphdata tags in the cfgraph tag body to specify the data values.</nowiki>
+
+|-
+| valueColumn
+| String
+| No
+| 
+| <nowiki>Query column that contains the data values.
+      Required if you do not use cfgraphdata tags in the cfgraph tag body to specify the data values.</nowiki>
+
+|-
+| itemColumn
+| String
+| No
+| 
+| <nowiki>Query column that contains the item label for the corresponding data point. The item labels appear in the chart legend.</nowiki>
+
+|-
+| URL
+| String
+| No
+| 
+| <nowiki>A URL to load when the user clicks any data point on the chart.</nowiki>
+
+|-
+| URLColumn
+| String
+| No
+| 
+| <nowiki>Query column containing URL information to load when the user clicks the corresponding data point.</nowiki>
+
+|-
+| showValueLabel
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether values are displayed for the data points.</nowiki>
+
+|-
+| valueLabelFont
+| String
+| No
+| 
+| <nowiki>The font used to display data values.</nowiki>
+
+|-
+| valueLabelSize
+| number
+| No
+| 
+| <nowiki>The size the value text, in points.</nowiki>
+
+|-
+| valueLocation
+| String
+| No
+| 
+| <nowiki>Where value labels are placed.</nowiki>
+
+|-
+| scaleTo
+| number
+| No
+| 
+| <nowiki>The maximum value of the graph value axis.</nowiki>
+
+|-
+| scaleFrom
+| number
+| No
+| 
+| <nowiki>The minimum value of the graph value axis (the vertical axis for Bar charts, the horizontal axis for HorizontalBar charts).</nowiki>
+
+|-
+| showItemLabel
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether to put item labels on the horizontal axis of bar charts and the vertical axis of HorizontalBar charts.</nowiki>
+
+|-
+| itemLabelFont
+| String
+| No
+| 
+| <nowiki>The font used for the item labels.</nowiki>
+
+|-
+| itemLabelSize
+| number
+| No
+| 
+| <nowiki>The size of the item labels, in points.</nowiki>
+
+|-
+| itemLabelOrientation
+| String
+| No
+| 
+| <nowiki>Orientation of item labels.</nowiki>
+
+|-
+| title
+| String
+| No
+| 
+| <nowiki>Title to display centered above the chart, or below the chart if the legend is above the chart.</nowiki>
+
+|-
+| titleFont
+| String
+| No
+| 
+| <nowiki>The font used to display the title.</nowiki>
+
+|-
+| barSpacing
+| number
+| No
+| 
+| <nowiki>Spacing between bars in the chart, in pixels.</nowiki>
+
+|-
+| showLegend
+| String
+| No
+| 
+| <nowiki>The placement of the legend that identifies colors with the data labels.</nowiki>
+
+|-
+| legendFont
+| String
+| No
+| 
+| <nowiki>The font used to display the legend.</nowiki>
+
+|-
+| fileFormat
+| String
+| No
+| 
+| <nowiki>File type to be used for the output displayed in the browser.</nowiki>
+
+|-
+| graphHeight
+| number
+| No
+| 
+| <nowiki>Height of the graph, in pixels. Default is 240.</nowiki>
+
+|-
+| graphWidth
+| number
+| No
+| 
+| <nowiki>Width of the graph, in pixels. Default is 320.</nowiki>
+
+|-
+| backgroundColor
+| String
+| No
+| 
+| <nowiki>Color of the chart background.</nowiki>
+
+|-
+| borderColor
+| String
+| No
+| 
+| <nowiki>Border color.</nowiki>
+
+|-
+| borderWidth
+| String
+| No
+| 
+| <nowiki>Border thickness, in pixels.</nowiki>
+
+|-
+| depth
+| number
+| No
+| 
+| <nowiki>Depth of 3D chart appearance, in pixels.</nowiki>
+
+|-
+| gridlines
+| number
+| No
+| 
+| <nowiki>An integer that specifies the number of grid lines to display on the chart between the top and bottom lines.</nowiki>
+
+|-
+| lineColor
+| String
+| No
+| 
+| <nowiki>The color used to draw the data line.</nowiki>
+
+|-
+| lineWidth
+| number
+| No
+| 
+| <nowiki>Specifies whether to fill the area below the line with the line color to create an area graph.</nowiki>
+
+|-
+| fill
+| number
+| No
+| 
+| <nowiki>Width of the graph line, in pixels.</nowiki>
+
+|-
+| colorList
+| String
+| No
+| 
+| <nowiki>Comma delimited list of colors to use for each data point.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

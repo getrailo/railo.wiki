@@ -1,0 +1,20 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cffinally =
+== Syntax ==
+<source lang="coldfusion">
+<cffinally>
+&</cffinally>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Used inside a cftry tag. <br/>
+Code in the cffinally block is processed after the main cftry code and, if an exception occurs, the cfcatch code. <br/>
+The cffinally block code always executes, whether or not there is an exception.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+	This tag has no attributes

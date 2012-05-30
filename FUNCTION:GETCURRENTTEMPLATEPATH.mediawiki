@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getCurrentTemplatePath =
+
+== Description ==
+Gets the absolute path of the page that calls this function.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getCurrentTemplatePath(): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

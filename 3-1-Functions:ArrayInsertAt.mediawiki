@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= ArrayInsertAt =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ArrayInsertAt(array,position,arg3)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| array
+| Array
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| position
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| arg3
+| Any
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

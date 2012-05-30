@@ -1,0 +1,51 @@
+<div style="float:right">__TOC__</div>
+= getTempFile =
+
+== Description ==
+Creates a temporary file in a directory whose name starts with<br/>
+(at most) the first three characters of prefix.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getTempFile(string dir,string prefix): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| dir
+| string
+| Yes
+|  Directory name
+
+|-
+| prefix
+| string
+| Yes
+|  Prefix of a temporary file to create in the dir directory
+
+|}
+

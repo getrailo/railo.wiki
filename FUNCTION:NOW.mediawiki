@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= now =
+
+== Description ==
+Returns the current date and time
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+now(): datetime
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| datetime
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

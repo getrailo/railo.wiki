@@ -1,0 +1,57 @@
+<div style="float:right">__TOC__</div>
+= imageTranslateDrawingAxis =
+
+== Description ==
+Translates the origin of the image context to the point (x,y) in the current coordinate system. <br/>
+Modifies the image context so that its new origin corresponds to the point (x,y) in the image's original coordinate system.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageTranslateDrawingAxis(any name,number x,number y): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| x
+| number
+| Yes
+|  x coordinate
+
+|-
+| y
+| number
+| Yes
+|  y coordinate
+
+|}
+

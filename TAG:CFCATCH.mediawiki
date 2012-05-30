@@ -1,0 +1,23 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfcatch =
+== Syntax ==
+<source lang="coldfusion">
+<cfcatch
+	[name="string"]
+	[type="string"] ... >
+&</cfcatch>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Defines table column header, width, alignment, and text. Used only inside a cftable.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+There is no restriction for attributes for this tag.
+	
+		
+	

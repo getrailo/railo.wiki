@@ -1,0 +1,53 @@
+
+<div style="float:right">__TOC__</div>
+= ContractPath =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ContractPath(absolute_path)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| absolute_path
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

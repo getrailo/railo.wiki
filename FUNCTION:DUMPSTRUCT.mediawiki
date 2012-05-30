@@ -1,0 +1,86 @@
+<div style="float:right">__TOC__</div>
+= dumpStruct =
+
+== Description ==
+creates out of given object dump infomration as struct
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+dumpStruct(any value,[number top,[string show,[string hide,[number keys,[boolean metainfo,[boolean showUDFs,[string label]]]]]]]): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| value
+| any
+| Yes
+|  
+
+|-
+| top
+| number
+| No
+|  
+
+|-
+| show
+| string
+| No
+|  
+
+|-
+| hide
+| string
+| No
+|  
+
+|-
+| keys
+| number
+| No
+|  
+
+|-
+| metainfo
+| boolean
+| No
+|  
+
+|-
+| showUDFs
+| boolean
+| No
+|  
+
+|-
+| label
+| string
+| No
+|  
+
+|}
+

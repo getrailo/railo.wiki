@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= imageFormats =
+
+== Description ==
+return all available readers and writers
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageFormats(): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

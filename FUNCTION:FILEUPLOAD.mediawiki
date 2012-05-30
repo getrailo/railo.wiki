@@ -1,0 +1,83 @@
+<div style="float:right">__TOC__</div>
+= fileUpload =
+
+== Description ==
+Uploads file to a directory on the server.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+fileUpload(string destination,[string fileField,[string accept,[string nameConflict,[string mode,[string attributes,[string acl]]]]]]): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| destination
+| string
+| Yes
+|  Absolute pathname of directory or file on web server.
+
+|-
+| fileField
+| string
+| No
+|  Name of form field used to select the file.
+
+|-
+| accept
+| string
+| No
+|  Limits the MIME types to accept. Comma-delimited list. For example, to permit JPG and Microsoft Word file uploads:<br/>
+accept = &quot;image/jpg, application/msword&quot;<br/>
+The browser uses file extension to determine file type.
+
+|-
+| nameConflict
+| string
+| No
+|  Action to take if filename is the same as that of a file in the directory.
+
+|-
+| mode
+| string
+| No
+|  Applies only to Solaris and HP-UX. Permissions. Octal values of UNIX chmod command. Assigned to owner, group, and other, respectively.
+
+|-
+| attributes
+| string
+| No
+|  One attribute (Windows) or a comma-delimited list of attributes (other platforms) to set on the file. <br/>
+If omitted, the file's attributes are maintained.
+
+|-
+| acl
+| string
+| No
+|  only used for S3 Resources
+
+|}
+

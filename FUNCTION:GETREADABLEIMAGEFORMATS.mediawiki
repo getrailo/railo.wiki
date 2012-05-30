@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getReadableImageFormats =
+
+== Description ==
+Returns a list of image formats that Railo can read on the operating system where Railo is deployed.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getReadableImageFormats(): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

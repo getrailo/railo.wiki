@@ -1,0 +1,239 @@
+
+<div style="float:right">__TOC__</div>
+= cfftp =
+
+== Description ==
+<nowiki>Lets users implement File Transfer Protocol (FTP) operations.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfftp  
+	action="String"
+	[username="String"]
+	[password="String"]
+	[server="String"]
+	[timeout="number"]
+	[port="number"]
+	[connection="String"]
+	[proxyServer="String"]
+	[proxyPort="number"]
+	[proxyUser="String"]
+	[proxyPassword="String"]
+	[retrycount="number"]
+	[stoponerror="Boolean"]
+	[passive="Boolean"]
+	[name="String"]
+	[directory="String"]
+	[ASCIIExtensionList="String"]
+	[transferMode="String"]
+	[remoteFile="String"]
+	[localFile="String"]
+	[failIfExists="Boolean"]
+	[existing="String"]
+	[new="String"]
+	[item="String"]
+	[result="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| action
+| String
+| Yes
+| 
+| <nowiki>the action that should be execute</nowiki>
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki>The Username for the connection</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>The Password for the connection</nowiki>
+
+|-
+| server
+| String
+| No
+| 
+| <nowiki>The Server to connect</nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki>timeout for the connection</nowiki>
+
+|-
+| port
+| number
+| No
+| 
+| <nowiki>server port of the connection</nowiki>
+
+|-
+| connection
+| String
+| No
+| 
+| <nowiki>the name for the connection, used to cache the connection</nowiki>
+
+|-
+| proxyServer
+| String
+| No
+| 
+| <nowiki>Host name or IP address of a proxy server.</nowiki>
+
+|-
+| proxyPort
+| number
+| No
+| 
+| <nowiki>The port number on the proxy server from which the object is requested. Default is 80. When 
+	used with resolveURL, the URLs of retrieved documents that specify a port number are automatically 
+	resolved to preserve links in the retrieved document.</nowiki>
+
+|-
+| proxyUser
+| String
+| No
+| 
+| <nowiki>When required by a proxy server, a valid username.</nowiki>
+
+|-
+| proxyPassword
+| String
+| No
+| 
+| <nowiki>When required by a proxy server, a valid password.</nowiki>
+
+|-
+| retrycount
+| number
+| No
+| 
+| <nowiki>retry count</nowiki>
+
+|-
+| stoponerror
+| Boolean
+| No
+| 
+| <nowiki>define if execution halt on error or not</nowiki>
+
+|-
+| passive
+| Boolean
+| No
+| 
+| <nowiki>enable passive mode</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>name of the query for list directory</nowiki>
+
+|-
+| directory
+| String
+| No
+| 
+| <nowiki>remote directory to list</nowiki>
+
+|-
+| ASCIIExtensionList
+| String
+| No
+| 
+| <nowiki>Delimited list of file extensions that force ASCII transfer mode, if transferMode = "auto".</nowiki>
+
+|-
+| transferMode
+| String
+| No
+| 
+| <nowiki>ascci, binary or auto mode</nowiki>
+
+|-
+| remoteFile
+| String
+| No
+| 
+| <nowiki>File on the Server</nowiki>
+
+|-
+| localFile
+| String
+| No
+| 
+| <nowiki>File on the current machine</nowiki>
+
+|-
+| failIfExists
+| Boolean
+| No
+| 
+| <nowiki>throw a error if local file already exist or overwrite it</nowiki>
+
+|-
+| existing
+| String
+| No
+| 
+| <nowiki>source or existing file or directory to rename</nowiki>
+
+|-
+| new
+| String
+| No
+| 
+| <nowiki>new name for file or directory</nowiki>
+
+|-
+| item
+| String
+| No
+| 
+| <nowiki>item on the server</nowiki>
+
+|-
+| result
+| String
+| No
+| 
+| <nowiki>Name of the result value (default:cfftp)</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

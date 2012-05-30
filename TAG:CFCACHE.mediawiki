@@ -1,0 +1,181 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfcache =
+== Syntax ==
+<source lang="coldfusion">
+<cfcache
+	[action="string"]
+	[cachedirectory="string"]
+	[cachename="string"]
+	[directory="string"]
+	[expireurl="string"]
+	[id="any"]
+	[idletime="timespan"]
+	[key="string"]
+	[metadata="string"]
+	[name="string"]
+	[password="string"]
+	[port="number"]
+	[protocol="string"]
+	[throwonerror="boolean"]
+	[timeout="any"]
+	[timespan="timespan"]
+	[username="string"]
+	[value="any"]>
+[</cfcache>]
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  cache
+	[action="string"]
+	[cachedirectory="string"]
+	[cachename="string"]
+	[directory="string"]
+	[expireurl="string"]
+	[id="any"]
+	[idletime="timespan"]
+	[key="string"]
+	[metadata="string"]
+	[name="string"]
+	[password="string"]
+	[port="number"]
+	[protocol="string"]
+	[throwonerror="boolean"]
+	[timeout="any"]
+	[timespan="timespan"]
+	[username="string"]
+	[value="any"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Speeds up page rendering when dynamic content does not have to be retrieved each time a user accesses<br/>
+the page. To accomplish this, cfcache creates temporary files that contain the static HTML returned from<br/>
+a page. You can use cfcache for simple URLs and URLs that contain URL parameters.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| No
+| - cache: server-side and client-side template caching.<br/>
+- flush: refresh cached pages (template caching).<br/>
+- clientcache: browser-side caching only. To cache a personalized page, use this option.<br/>
+- servercache: server-side caching only. Not recommended.<br/>
+- optimal: same as &quot;cache&quot;.<br/>
+- content: same as cache, but cache only the body of the tag, not the complete template (template caching).<br/>
+- put: adds a key value pair to object cache (see function cachePut for more details)<br/>
+- get: gets value matching given key from object cache (see function cacheGet for more details)
+|-
+| cachedirectory
+| string
+| No
+| Absolute path of cache directory (alias for directory).
+|-
+| cachename
+| string
+| No
+| definition of the cache used by name, when not set the &quot;default Object Cache&quot; defined in Railo Administrator is used instead.
+|-
+| directory
+| string
+| No
+| Absolute path of cache directory.
+|-
+| expireurl
+| string
+| No
+| A URL reference. Can include wildcards, for example: &quot;*/view.cfm?id=*&quot;. Railo flushes, from the cache, pages that match the specified URL or pattern.
+|-
+| id
+| any
+| No
+| Id of the cached object
+|-
+| idletime
+| timespan
+| No
+| Flushes the cached item if it is not accessed for the specified time span:<br/>
+A decimal number of days, for example: &quot;.25&quot;, for one-fourth day (6 hours); &quot;1&quot;, for one day; &quot;1.5&quot;, for one and one half days<br/>
+A return value from the CreateTimeSpan function, for example, &quot;#CreateTimeSpan(0,6,0,0)#&quot;.
+|-
+| key
+| string
+| No
+| key to access cache
+|-
+| metadata
+| string
+| No
+| Name of the struct variable
+|-
+| name
+| string
+| No
+| name of return variable, valid with action=&quot;get&quot;
+|-
+| password
+| string
+| No
+| When required for basic authentication, a valid password.
+|-
+| port
+| number
+| No
+| Port number of the web server from which the URL for the cached page is requested. <br/>
+In the internal call from cfcache to cfhttp, Railo resolves each URL variable in the page; this ensures that links in the page remain functional.
+|-
+| protocol
+| string
+| No
+| Specifies the protocol used to create pages from cache. Either http:// or https://. The default<br/>
+is http://.
+|-
+| throwonerror
+| boolean
+| No
+| A Boolean value specifying whether t throw an error if the<br/>
+flush<br/>
+action encounters an error. Otherwise the action does not generate an error if it fails. If this attribute is<br/>
+true<br/>
+you can handle the error in a<br/>
+cfcatch<br/>
+block, for example, if a specified id value is invalid
+|-
+| timeout
+| any
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| timespan
+| timespan
+| No
+| The interval until the item is flushed from the cache.<br/>
+A decimal number of days, for example: &quot;.25&quot;, for one-fourth day (6 hours); &quot;1&quot;, for one day; &quot;1.5&quot;, for one and one half days<br/>
+A return value from the CreateTimeSpan function, for example, &quot;#CreateTimeSpan(0,6,0,0)#&quot;.<br/>
+The default action is to flush the item when it is idle for the time specified by the idleTime attribute, or cfcache action=&quot;flush&quot; executes.
+|-
+| username
+| string
+| No
+| When required for basic authentication, a valid username.
+|-
+| value
+| any
+| No
+| For action=&quot;set&quot;, object which needs to be stored
+|}

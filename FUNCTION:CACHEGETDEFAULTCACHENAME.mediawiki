@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= cacheGetDefaultCacheName =
+
+== Description ==
+return the default cache name for a specific type
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+cacheGetDefaultCacheName(string type): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| type
+| string
+| Yes
+|  cache type, valid values are [object,resource,template,query]
+
+|}
+

@@ -1,0 +1,63 @@
+<div style="float:right">__TOC__</div>
+= ArrayContainsNoCase =
+
+== Description ==
+Determines the index of the first array element that contains a specified substring regardless of case. 
+
+== Category ==
+Array functions
+
+== Implemented ==
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ArrayContains(array,substring)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| Index of the first array element that contains substring, regardless of case. If not found, returns zero.
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+| 1
+|
+| <nowiki>Name of an array.</nowiki>
+
+|-
+| substring
+| string
+| Yes
+| 2
+|
+| <nowiki>A string or a variable that contains one. The search is not case-sensitive.</nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion">
+<cfset fruit = Array("apples","PeachEs","oranges","bananas")>  
+<cfif ArrayContainsNoCase(fruit,"PEACHES") NEQ 0>
+	<cfoutput>#fruit[ArrayContainsNoCase(fruit,"PeACHes")]#</cfoutput>
+</cfif>
+</source>

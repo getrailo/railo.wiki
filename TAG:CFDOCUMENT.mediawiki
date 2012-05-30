@@ -1,0 +1,291 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfdocument =
+== Syntax ==
+<source lang="coldfusion">
+<cfdocument
+	[authpassword="string"]
+	[authuser="string"]
+	[backgroundvisible="boolean"]
+	[bookmark="boolean"]
+	[encryption="String"]
+	[filename="String"]
+	[fontembed="string"]
+	[format="string"]
+	[htmlbookmark="boolean"]
+	[localurl="boolean"]
+	[marginbottom="number"]
+	[marginleft="number"]
+	[marginright="number"]
+	[margintop="number"]
+	[mimetype="string"]
+	[name="string"]
+	[orientation="string"]
+	[overwrite="boolean"]
+	[ownerpassword="string"]
+	[pageheight="number"]
+	[pagetype="string"]
+	[pagewidth="number"]
+	[permissions="string"]
+	[proxyhost="string"]
+	[proxypassword="string"]
+	[proxyport="number"]
+	[proxyserver="string"]
+	[proxyuser="string"]
+	[saveasname="string"]
+	[scale="number"]
+	[src="string"]
+	[srcfile="string"]
+	[unit="string"]
+	[useragent="string"]
+	[userpassword="string"]>
+[</cfdocument>]
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  document
+	[authpassword="string"]
+	[authuser="string"]
+	[backgroundvisible="boolean"]
+	[bookmark="boolean"]
+	[encryption="String"]
+	[filename="String"]
+	[fontembed="string"]
+	[format="string"]
+	[htmlbookmark="boolean"]
+	[localurl="boolean"]
+	[marginbottom="number"]
+	[marginleft="number"]
+	[marginright="number"]
+	[margintop="number"]
+	[mimetype="string"]
+	[name="string"]
+	[orientation="string"]
+	[overwrite="boolean"]
+	[ownerpassword="string"]
+	[pageheight="number"]
+	[pagetype="string"]
+	[pagewidth="number"]
+	[permissions="string"]
+	[proxyhost="string"]
+	[proxypassword="string"]
+	[proxyport="number"]
+	[proxyserver="string"]
+	[proxyuser="string"]
+	[saveasname="string"]
+	[scale="number"]
+	[src="string"]
+	[srcfile="string"]
+	[unit="string"]
+	[useragent="string"]
+	[userpassword="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Creates a PDF document from a text block containing CFML and HTML.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| authpassword
+| string
+| No
+| Password sent to the target URL for Basic Authentication. Combined with username to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerebos authentication.
+|-
+| authuser
+| string
+| No
+| User name sent to the target URL for Basic Authentication. Combined with password to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerebos authentication.
+|-
+| backgroundvisible
+| boolean
+| No
+| Specifies whether the background prints when the user prints the document
+|-
+| bookmark
+| boolean
+| No
+| Specifies whether bookmarks are created in the document
+|-
+| encryption
+| String
+| No
+| define if the outputshould be encrypted and how deep
+|-
+| filename
+| String
+| No
+| name for output file, if not defined outputt will be written to response stream
+|-
+| fontembed
+| string
+| No
+| define if fonts will embeded with the file
+|-
+| format
+| string
+| No
+| format of the created file
+|-
+| htmlbookmark
+| boolean
+| No
+| if true it is possible to convert to outlines a list of named anchors (&lt;a name=&quot;anchor_id&quot;&gt;label&lt;/a&gt;) <br/>
+or a headings structure (&lt;h1&gt;...&lt;h6&gt;).<br/>
+Transforming of HTML hyperlinks to PDF hyperlinks (if not explicitely disabled). <br/>
+Hyperlink jumps within the same document are supported as well
+|-
+| localurl
+| boolean
+| No
+| Specifies whether to retrieve image files directly from the local drive
+|-
+| marginbottom
+| number
+| No
+| Specifies the bottom margin in inches (default) or<br/>
+centimeters. To specify bottom margin in<br/>
+centimeters, include the unit=cm attribute.
+|-
+| marginleft
+| number
+| No
+| Specifies the left margin in inches (default) or<br/>
+centimeters. To specify left margin in centimeters,<br/>
+include the unit=cm attribute.
+|-
+| marginright
+| number
+| No
+| Specifies the right margin in inches (default) or<br/>
+centimeters. To specify right margin in centimeters,<br/>
+include the unit=cm attribute.
+|-
+| margintop
+| number
+| No
+| Specifies the top margin in inches (default) or<br/>
+centimeters. To specify top margin in centimeters,<br/>
+include the unit=cm attribute.
+|-
+| mimetype
+| string
+| No
+| mimetype of the source (when attribute src or srcfile are defined)
+|-
+| name
+| string
+| No
+| name of a variable to store the ouptut in it
+|-
+| orientation
+| string
+| No
+| is the orientation landscape or portrait
+|-
+| overwrite
+| boolean
+| No
+| define if a existing file will be overwritten or not
+|-
+| ownerpassword
+| string
+| No
+| Specifies an owner password (format=&quot;PDF&quot; only).
+|-
+| pageheight
+| number
+| No
+| used when pagetype is custom
+|-
+| pagetype
+| string
+| No
+| defined the used format for the page (,legal,letter,A4,A5,B4,B5,B4-JIS,B5-JIS and custom)
+|-
+| pagewidth
+| number
+| No
+| used when pagetyp is custom
+|-
+| permissions
+| string
+| No
+| define permissions for the file (AllowPrinting,AllowModifyContents,AllowCopy,AllowModifyAnnotations,AllowFillIn,AllowScreenReaders,AllowAssembly,AllowDegradedPrinting)
+|-
+| proxyhost
+| string
+| No
+| Host name or IP address of a proxy server.
+|-
+| proxypassword
+| string
+| No
+| When required by a proxy server, a valid password.
+|-
+| proxyport
+| number
+| No
+| The port number on the proxy server from which the object is requested. Default is 80. When <br/>
+used with resolveURL, the URLs of retrieved documents that specify a port number are automatically <br/>
+resolved to preserve links in the retrieved document.
+|-
+| proxyserver
+| string
+| No
+| alias for proxyHost
+|-
+| proxyuser
+| string
+| No
+| When required by a proxy server, a valid username.
+|-
+| saveasname
+| string
+| No
+| (format=&quot;PDF&quot; only) The filename that appears in the SaveAs dialog when a user saves a PDF file written to the browser.
+|-
+| scale
+| number
+| No
+| define a scale factor as a percentage. this option is used to reduce the size of the HTML output so that it fits on that paper. define a number less than 100.
+|-
+| src
+| string
+| No
+| define a url or or a relative path on the local system to a file that should be transfered to a pdf
+|-
+| srcfile
+| string
+| No
+| define a absolute path to a file that should be transfered to a pdf
+|-
+| unit
+| string
+| No
+| set the unit for pageheight, pagewidth, and margin...
+|-
+| useragent
+| string
+| No
+| Text to put in the HTTP User-Agent request header field. Used to identify the request client software.
+|-
+| userpassword
+| string
+| No
+| Specifies a user password (format=&quot;PDF&quot; only).
+|}

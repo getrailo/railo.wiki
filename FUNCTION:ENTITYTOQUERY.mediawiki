@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= entityToQuery =
+
+== Description ==
+Converts the input entity object or the input array of entity objects to a query object.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+entityToQuery(object entity,[string name]): query
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| query
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| entity
+| object
+| Yes
+|  entity or array of entities
+
+|-
+| name
+| string
+| No
+|  name of the entities
+
+|}
+

@@ -1,0 +1,6 @@
+
+== Category: FAQ ==
+
+All pages under the Category ''FAQ'':<br/>
+<feed url="/feed/page/listByCategory?category=FAQ" display="numbered" />
+		

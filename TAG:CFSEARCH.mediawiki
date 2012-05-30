@@ -1,0 +1,179 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfsearch =
+== Syntax ==
+<source lang="coldfusion">
+<cfsearch
+	[category="string"]
+	[categorytree="string"]
+	collection="string"
+	[contextbytes="number"]
+	[contexthighlightbegin="string"]
+	[contexthighlightend="string"]
+	[contextpassages="number"]
+	[criteria="string"]
+	[external="boolean"]
+	[language="string"]
+	[maxrows="number"]
+	name="string"
+	[previouscriteria="string"]
+	[startrow="number"]
+	[status="string"]
+	[suggestions="string"]
+	[type="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  search
+	[category="string"]
+	[categorytree="string"]
+	collection="string"
+	[contextbytes="number"]
+	[contexthighlightbegin="string"]
+	[contexthighlightend="string"]
+	[contextpassages="number"]
+	[criteria="string"]
+	[external="boolean"]
+	[language="string"]
+	[maxrows="number"]
+	name="string"
+	[previouscriteria="string"]
+	[startrow="number"]
+	[status="string"]
+	[suggestions="string"]
+	[type="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Executes searches against data indexed
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| category
+| string
+| No
+| A list of categories, separated by commas, to which<br/>
+the search is limited. If specified, and the collection<br/>
+does not have categories enabled, Railo<br/>
+throws an exception.
+|-
+| categorytree
+| string
+| No
+| The location in a hierarchical category tree at which<br/>
+to start the search. Railo searches at and<br/>
+below this level. If specified, and the collection does<br/>
+not have categories enabled, Railo throws an<br/>
+exception. Can be used in addition to category<br/>
+attribute.
+|-
+| collection
+| string
+| Yes
+| The logical collection name that is the target of the search operation or an external collection <br/>
+with fully qualified path.
+|-
+| contextbytes
+| number
+| No
+| The maximum number of bytes Verity returns in the<br/>
+context summary.<br/>
+Default: 300
+|-
+| contexthighlightbegin
+| string
+| No
+| The HTML to prepend to search terms in the context<br/>
+summary. Use this attribute in conjunction with<br/>
+contextHighlightEnd to highlight search terms in the<br/>
+context summary.<br/>
+Default: &lt;b&gt;
+|-
+| contexthighlightend
+| string
+| No
+| The HTML to prepend to search terms in the context<br/>
+summary. Use this attribute in conjunction with<br/>
+contextHighlightEnd to highlight search terms in the<br/>
+context summary.<br/>
+Default: &lt;/b&gt;
+|-
+| contextpassages
+| number
+| No
+| The number of passages/sentences Verity returns in<br/>
+the context summary (that is, the context column of<br/>
+the results).<br/>
+Default: 3
+|-
+| criteria
+| string
+| No
+| Specifies the criteria for the search following the syntactic rules specified by type.
+|-
+| external
+| boolean
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| language
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| maxrows
+| number
+| No
+| Specifies the maximum number of entries for index queries. If omitted, all rows are returned.
+|-
+| name
+| string
+| Yes
+| A name for the search query.
+|-
+| previouscriteria
+| string
+| No
+| The name of a result set from an existing set of search<br/>
+results. Verity searches the result set for criteria<br/>
+without regard to the previous search score or rank.<br/>
+Use this attribute to implement searching within result<br/>
+sets.
+|-
+| startrow
+| number
+| No
+| Specifies the first row number to be retrieved. Default is 1.
+|-
+| status
+| string
+| No
+| Specifies the name of the structure variable into<br/>
+which Railo places search information, including<br/>
+alternative criteria suggestions (spelling corrections).
+|-
+| suggestions
+| string
+| No
+| Specifies whether Verity/SOLR returns spelling suggestions<br/>
+for possibly misspelled words.
+|-
+| type
+| string
+| No
+| Specifies the criteria type for the search.
+|}

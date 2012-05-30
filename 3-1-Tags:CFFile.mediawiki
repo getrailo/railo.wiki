@@ -1,0 +1,178 @@
+
+<div style="float:right">__TOC__</div>
+= cffile =
+
+== Description ==
+<nowiki>Handles all interactions with files. The attributes you use with cffile depend on the value of the action attribute. 
+ For example, if the action = "write", use the attributes associated with writing a text file.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cffile  
+	[acl="String"]
+	action="String"
+	[serverpassword="String"]
+	[source="String"]
+	[attributes="String"]
+	[destination="String"]
+	[mode="String"]
+	[filefield="String"]
+	[charset="String"]
+	[nameconflict="String"]
+	[accept="String"]
+	[file="String"]
+	[variable="String"]
+	[output="Any"]
+	[addNewLine="Boolean"]
+	[fixnewline="Boolean"]
+	[result="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| acl
+| String
+| No
+| 
+| <nowiki>only used for S3 Resources</nowiki>
+
+|-
+| action
+| String
+| Yes
+| 
+| <nowiki>Type of file manipulation that the tag performs.</nowiki>
+
+|-
+| serverpassword
+| String
+| No
+| 
+| <nowiki>allow you to access filesystem, also when access is denied for your context</nowiki>
+
+|-
+| source
+| String
+| No
+| 
+| <nowiki>Absolute pathname of file on web server. 
+On Windows, use backward slashes; on UNIX, use forward slashes.</nowiki>
+
+|-
+| attributes
+| String
+| No
+| 
+| <nowiki>One attribute (Windows) or a comma-delimited list of attributes (other platforms) to set on the file. 
+If omitted, the file's attributes are maintained.</nowiki>
+
+|-
+| destination
+| String
+| No
+| 
+| <nowiki>Absolute pathname of directory or file on web server.</nowiki>
+
+|-
+| mode
+| String
+| No
+| 
+| <nowiki>Applies only to Solaris and HP-UX. Permissions. Octal values of UNIX chmod command. Assigned to owner, group, and other, respectively.</nowiki>
+
+|-
+| filefield
+| String
+| No
+| 
+| <nowiki>Name of form field used to select the file.</nowiki>
+
+|-
+| charset
+| String
+| No
+| 
+| <nowiki>Character set name for the file contents.</nowiki>
+
+|-
+| nameconflict
+| String
+| No
+| 
+| <nowiki>Action to take if filename is the same as that of a file in the directory.</nowiki>
+
+|-
+| accept
+| String
+| No
+| 
+| <nowiki>Limits the MIME types to accept. Comma-delimited list. For example, to permit JPG and Microsoft Word file uploads:
+accept = "image/jpg, application/msword"
+The browser uses file extension to determine file type.</nowiki>
+
+|-
+| file
+| String
+| No
+| 
+| <nowiki>Absolute pathname of file on web server.</nowiki>
+
+|-
+| variable
+| String
+| No
+| 
+| <nowiki>Name of variable to contain contents of text file.</nowiki>
+
+|-
+| output
+| Any
+| No
+| 
+| <nowiki>Content of the file to be created.</nowiki>
+
+|-
+| addNewLine
+| Boolean
+| No
+| 
+| <nowiki>Yes: appends newline character to text written to file</nowiki>
+
+|-
+| fixnewline
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| result
+| String
+| No
+| 
+| <nowiki>Name of the result value (default:cffile)</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,70 @@
+<div style="float:right">__TOC__</div>
+= createTimespan =
+
+== Description ==
+Creates a date/time object that defines a time period. You<br/>
+can add or subtract it from other date/time objects and use<br/>
+it with the cachedWithin attribute of cfquery.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+createTimespan(number days,number hours,number minutes,number seconds,[number milliseconds]): timespan
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| timespan
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| days
+| number
+| Yes
+|  number of days in time period
+
+|-
+| hours
+| number
+| Yes
+|  number of hours in time period
+
+|-
+| minutes
+| number
+| Yes
+|  number of minutes in time period
+
+|-
+| seconds
+| number
+| Yes
+|  number of seconds in time period
+
+|-
+| milliseconds
+| number
+| No
+|  number of milliseconds in time period
+
+|}
+

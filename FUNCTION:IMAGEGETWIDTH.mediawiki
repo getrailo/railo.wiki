@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= imageGetWidth =
+
+== Description ==
+Retrieves the width of the specified image.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageGetWidth(any name): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|}
+

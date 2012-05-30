@@ -1,0 +1,49 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfservletparam =
+== Syntax ==
+<source lang="coldfusion">
+<cfservletparam
+	name="string"
+	[type="string"]
+	[value="string"]
+	[variable="string"]>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+This tag has been deprecated and is non-functional.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| name
+| string
+| Yes
+| <b class="error">This Attribute is deprecated</b>
+|-
+| type
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| value
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| variable
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|}

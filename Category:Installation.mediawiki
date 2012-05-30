@@ -1,0 +1,6 @@
+
+== Category: Installation ==
+
+All pages under the Category ''Installation'':<br/>
+<feed url="/feed/page/listByCategory?category=Installation" display="numbered" />
+		

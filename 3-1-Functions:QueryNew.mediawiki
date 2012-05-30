@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= QueryNew =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+QueryNew(columnlist[,columntypelist])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| query
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| columnlist
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| columntypelist
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

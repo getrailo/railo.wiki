@@ -1,0 +1,18 @@
+== What engine does CFSEARCH use? ==
+Railo uses Apache Lucene v2.3.2 as the default search engine. You are free to use your preferred search engine or write your own search and register in the railo-(web|server).xml(.cfm) with the following lines:
+
+<source lang="xml">
+<!--
+define path to search directory
+directory: path
+engine-class: class that implement the Search Engine. Class must be subclass of railo.runtime.search.SearchEngine
+-->
+<search directory="{railo-web}/search/" engine-class="railo.runtime.search.lucene2.LuceneSearchEngine"/>
+</source>
+
+Our [http://getrailo.org/javadoc/railo/runtime/search/SearchEngine.html javadoc of interface SearchEngine]. We have different implementation for SearchEngines
+* railo.runtime.search.lucene.LuceneSearchEngine alias for railo.runtime.search.lucene2.LuceneSearchEngine
+* DummySearchEngine -> throws only exception that search is disabled.
+* railo.runtime.search.lucene1.LuceneSearchEngine implementation for lucene 1.4.3 (railo 2.0)
+
+Return to [[FAQS|FAQs]] or [[Tips_And_Tricks|Tips And Tricks]]

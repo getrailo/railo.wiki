@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= structKeyList =
+
+== Description ==
+Extracts keys from a struct.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+structKeyList(struct structure,[string delimiter]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| structure
+| struct
+| Yes
+|  Structure from which to extract a list of keys.
+
+|-
+| delimiter
+| string
+| No
+|  Character that separates keys in list. Default: comma.
+
+|}
+

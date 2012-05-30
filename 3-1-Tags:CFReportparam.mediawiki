@@ -1,0 +1,54 @@
+
+<div style="float:right">__TOC__</div>
+= cfreportparam =
+
+== Description ==
+<nowiki>Runs a predefined Crystal Reports report.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfreportparam  
+	name="String"
+	value="Any"
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>Variable name for data that is passed. 
+				The ColdFusion Report Builder report definition must include an input parameter that matches this name.</nowiki>
+
+|-
+| value
+| Any
+| Yes
+| 
+| <nowiki>Value of the data that is sent.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= preserveSingleQuotes =
+
+== Description ==
+Returns back string without letting the engine escape the single quotes. Used within CFQUERY blocks usually
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+preserveSingleQuotes(string string): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  Variable that contains a string in which to preserve single-quotation marks.
+
+|}
+

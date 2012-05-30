@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= DatePart =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Date and time
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+DatePart(datepart,date)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| datepart
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| date
+| datetime
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

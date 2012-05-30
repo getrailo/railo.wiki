@@ -1,0 +1,23 @@
+=== Unsupported functions ===
+The following functions are currently not supported under Railo:
+* applicationStop
+* isDDX
+* isPDFFile
+* precisionEvaluate
+* getPrinterInfo
+* queryConvertForGrid
+* verifyClient
+* dotNetToCFType
+* spreadsheet* (only as extension)
+
+=== Supported with limitations ===
+These functions are supported by Railo, but differ in their function from the CFML standards.
+
+* createObject
+** no support for type corba and .NET
+* decrypt/encrypt
+** no support for arguments IVorSalt and iterations
+* rand
+** no support for "IBMSecureRandom" algorithm
+* xmlTransform
+** no support for argument parameters

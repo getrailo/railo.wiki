@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= imageFonts =
+
+== Description ==
+return all available
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageFonts(): array
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| array
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

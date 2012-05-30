@@ -1,0 +1,64 @@
+
+<div style="float:right">__TOC__</div>
+= cflocation =
+
+== Description ==
+<nowiki>Opens a ColdFusion page or HTML file. For example, you might use cflocation to specify a standard 
+  message or response that you use in several ColdFusion applications. Use the addToken attribute to verify 
+  client requests.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cflocation  
+	url="String"
+	[statuscode="number"]
+	[addToken="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| url
+| String
+| Yes
+| 
+| <nowiki>The URL of the HTML file or CFML page to open.</nowiki>
+
+|-
+| statuscode
+| number
+| No
+| 
+| <nowiki>statuscode used for the redirect (301 or 302)</nowiki>
+
+|-
+| addToken
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. clientManagement must be enabled, see cfapplication. Yes appends client variable 
+		information to the URL you specify in the url.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

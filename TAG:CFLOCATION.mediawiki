@@ -1,0 +1,55 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cflocation =
+== Syntax ==
+<source lang="coldfusion">
+<cflocation
+	[addtoken="boolean"]
+	[statuscode="number"]
+	url="string">
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  location
+	[addtoken="boolean"]
+	[statuscode="number"]
+	url="string";
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Opens a CFML page or HTML file. For example, you might use cflocation to specify a standard <br/>
+message or response that you use in several applications. Use the addToken attribute to verify <br/>
+client requests.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| addtoken
+| boolean
+| No
+| Yes or No. clientManagement must be enabled, see cfapplication. Yes appends client variable <br/>
+information to the URL you specify in the url.
+|-
+| statuscode
+| number
+| No
+| statuscode used for the redirect (301 or 302)
+|-
+| url
+| string
+| Yes
+| The URL of the HTML file or CFML page to open.
+|}

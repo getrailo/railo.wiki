@@ -1,0 +1,102 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfzipparam =
+== Syntax ==
+<source lang="coldfusion">
+<cfzipparam
+	[charset="string"]
+	[content="any"]
+	[entrypath="string"]
+	[filter="string"]
+	[prefix="string"]
+	[recurse="boolean"]
+	[source="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  zipparam
+	[charset="string"]
+	[content="any"]
+	[entrypath="string"]
+	[filter="string"]
+	[prefix="string"]
+	[recurse="boolean"]
+	[source="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+The cfzipparam tag is always a child tag of the cfzip tag. see tag zip for more details.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| charset
+| string
+| No
+| Converts string content into binary data before putting<br/>
+it into a ZIP or JAR file. Used only when cfzip<br/>
+action=&quot;zip&quot; and the cfzipparam content is a string.<br/>
+Examples of character sets are:<br/>
+JIS<br/>
+RFC1345<br/>
+UTF-16 (optional, default=encoding of the host machine)
+|-
+| content
+| any
+| No
+| Content written to the ZIP or JAR entry. Used only when cfzip action=&quot;zip&quot;.<br/>
+Valid content data types are binary and string. If you specify the content<br/>
+attribute, you must specify the entrypath attribute.
+|-
+| entrypath
+| string
+| No
+| Pathanme used:<br/>
+For cfzip action=&quot;zip&quot;, it is the entrypath used. This is valid only<br/>
+when the source is a file. The entrypath creates a subdirectory within<br/>
+the ZIP or JAR file.<br/>
+For cfzip action=&quot;unzip&quot;, it is the pathname to unzip.<br/>
+For cfzip action=&quot;delete&quot;, it is the pathname to delete from the<br/>
+ZIP or JAR file.
+|-
+| filter
+| string
+| No
+| File filter applied to the action. For example, for the zip action,<br/>
+all the files in the source directory matching the filter are zipped.
+|-
+| prefix
+| string
+| No
+| String added as a prefix to the ZIP or JAR entry. Used only<br/>
+when cfzip action=&quot;zip&quot;.
+|-
+| recurse
+| boolean
+| No
+| Recurse the directory to be zipped, unzipped, or deleted,<br/>
+as specified by the cfzip parent tag. (optional, default=yes)
+|-
+| source
+| string
+| No
+| Source directory or file. Used only when cfzip action=&quot;zip&quot;.<br/>
+Specified file(s) are added to the ZIP or JAR file:<br/>
+If you specify source attribute for the cfzip tag, the<br/>
+cfzipparam source is relative to it.<br/>
+If you do not specify a source attribute for the cfzip<br/>
+tag, the cfzipparam source must be an absolute path.
+|}

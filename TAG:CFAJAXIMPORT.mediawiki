@@ -1,0 +1,56 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfAjaxImport =
+== Syntax ==
+<source lang="coldfusion">
+<cfAjaxImport
+	[adapter="string"]
+	[csssrc="string"]
+	[params="struct"]
+	[scriptsrc="string"]
+	[tags="string"]>
+[</cfAjaxImport>]
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Controls the JavaScript files that are imported for use on pages that use Railox AJAX tags and features.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| adapter
+| string
+| No
+| 
+|-
+| csssrc
+| string
+| No
+| Specifies the URL, relative to the web root, of the directory that contains the CSS files used by AJAX features
+|-
+| params
+| struct
+| No
+| 
+|-
+| scriptsrc
+| string
+| No
+| Specifies the URL, relative to the web root, of the directory that contains the JavaScript files used used by Railo.
+|-
+| tags
+| string
+| No
+| A comma-delimited list of tags or tag-attribute combinations for which to import the supporting JavaScript files on this page.
+|}

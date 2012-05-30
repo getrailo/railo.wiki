@@ -1,0 +1,65 @@
+<div style="float:right">__TOC__</div>
+= reReplacenoCase =
+
+== Description ==
+Uses a regular expression to search a string for a string<br/>
+pattern and replace it with another. The search is<br/>
+case-insensitive.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+reReplacenoCase(string string,string reg_expression,string substring,[string scope]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string or a variable that contains one.
+
+|-
+| reg_expression
+| string
+| Yes
+|  Regular expression to replace.
+
+|-
+| substring
+| string
+| Yes
+|  replacement
+
+|-
+| scope
+| string
+| No
+|  - one (default): Replace the first occurrence of the regular expression.<br/>
+- all: Replace all occurrences of the regular expression.
+
+|}
+

@@ -1,0 +1,101 @@
+
+<div style="float:right">__TOC__</div>
+= cfthread =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfthread  
+	[action="String"]
+	[type="String"]
+	[retryInterval="Any"]
+	[retryIntervall="Any"]
+	[duration="number"]
+	[name="String"]
+	[priority="String"]
+	[timeout="number"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| action
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| retryInterval
+| Any
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| retryIntervall
+| Any
+| No
+| 
+| <nowiki>deprecated, alias for retryInterval</nowiki>
+
+|-
+| duration
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| priority
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

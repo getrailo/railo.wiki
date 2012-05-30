@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= getApplicationSettings =
+
+== Description ==
+return all data from this scope, when using a application.cfc or all setting defined in tag cfapplication
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getApplicationSettings([boolean suppressFunction]): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| suppressFunction
+| boolean
+| No
+|  if true only data members from this sope are returned (no functions), default is false
+
+|}
+

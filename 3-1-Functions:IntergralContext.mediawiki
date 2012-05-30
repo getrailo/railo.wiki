@@ -1,0 +1,36 @@
+
+<div style="float:right">__TOC__</div>
+= IntergralContext =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+IntergralContext()
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| struct
+| 
+|}
+
+== Arguments ==
+
+''No Arguments''
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,65 @@
+
+<div style="float:right">__TOC__</div>
+= Abs =
+
+== Description ==
+<nowiki>Provides the <b>abs</b>olute value (Modulus) of the supplied Real number - i.e. removes the sign if number is negative.</nowiki>
+
+== Category ==
+Mathematical
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Abs(number[,test])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| Returns the absolute value of the supplied number.
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| number
+| number
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| test
+| number
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion">
+#Abs(5)# -> 5
+#Abs(-5)# -> 5
+#Abs(-3.14)# -> 3.14
+</source>
+

@@ -1,0 +1,53 @@
+
+<div style="float:right">__TOC__</div>
+= IsDefined =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+IsDefined(variable)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| variable
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

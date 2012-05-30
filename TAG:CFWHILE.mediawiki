@@ -1,0 +1,19 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfwhile =
+== Syntax ==
+<source lang="coldfusion">
+<cfwhile#boolean expression#>
+&</cfwhile>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Simplification of the tag cfloop-condition, analog to the cfscript &quot;while&quot; loop.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+This tag only allows one attribute value (no name).
+	

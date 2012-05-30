@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= stripCr =
+
+== Description ==
+Deletes return characters from a string.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+stripCr(string string): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string or a variable that contains one
+
+|}
+

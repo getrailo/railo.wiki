@@ -1,0 +1,53 @@
+
+<div style="float:right">__TOC__</div>
+= ImageGetBufferedImage =
+
+== Description ==
+<nowiki>Returns the java.awt.BufferedImage object underlying the current image.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageGetBufferedImage(name)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| any
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

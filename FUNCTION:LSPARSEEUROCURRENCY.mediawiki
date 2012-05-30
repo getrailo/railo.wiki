@@ -1,0 +1,53 @@
+<div style="float:right">__TOC__</div>
+= lsParseeuroCurrency =
+
+== Description ==
+Formats a locale-specific currency string as a number.<br/>
+Attempts conversion through each of the default currency<br/>
+formats (none, local, international). Ensures correct<br/>
+handling of euro currency for Euro zone countries.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+lsParseeuroCurrency(string currency_string,[string locale]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| currency_string
+| string
+| Yes
+|  Locale-specific string
+
+|-
+| locale
+| string
+| No
+|  Locale to use instead of the locale of the page when processing the function
+
+|}
+

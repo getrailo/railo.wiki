@@ -1,0 +1,61 @@
+<div style="float:right">__TOC__</div>
+= arraySort =
+
+== Description ==
+Sorts array elements numerically or alphanumerically.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+arraySort(array array,string sort_type,[string sort_order]): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+|  Name of an array
+
+|-
+| sort_type
+| string
+| Yes
+|  define one of the following:<br/>
+- numeric: sorts numbers<br/>
+- text: sorts text alphabetically, taking case into account (case sensitive)<br/>
+- textnocase: sorts text alphabetically, without regard to case (case insensitive)
+
+|-
+| sort_order
+| string
+| No
+|  sort direction:		<br/>
+- asc(default): ascending sort order<br/>
+- desc: descending sort order.
+
+|}
+

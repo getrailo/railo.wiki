@@ -1,0 +1,75 @@
+<div style="float:right">__TOC__</div>
+= reFindnoCase =
+
+== Description ==
+Uses a regular expression (RE) to search a string for a pattern,<br/>
+starting from a specified position. The search is<br/>
+case-insensitive.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+reFindnoCase(string reg_expression,string string,[number start,[boolean returnsubexpressions]]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| reg_expression
+| string
+| Yes
+|  Regular expression for which to search. Case-insensitive.
+
+|-
+| string
+| string
+| Yes
+|  String in which<br/>
+to search.
+
+|-
+| start
+| number
+| No
+|  
+
+|-
+| returnsubexpressions
+| boolean
+| No
+|  True: if the regular expression is found, the first array<br/>
+element contains the length and position, respectively,<br/>
+of the first match.<br/>
+If the regular expression contains parentheses that<br/>
+group subexpressions, each subsequent array element<br/>
+contains the length and position, respectively, of<br/>
+the first occurrence of each group.<br/>
+If the regular expression is not found, the arrays each<br/>
+contain one element with the value 0.<br/>
+False: the function returns the position in the string<br/>
+where the match begins. Default.
+
+|}
+

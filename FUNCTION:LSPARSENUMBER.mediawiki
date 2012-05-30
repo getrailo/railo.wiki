@@ -1,0 +1,51 @@
+<div style="float:right">__TOC__</div>
+= lsParseNumber =
+
+== Description ==
+Converts a string that is a valid numeric representation in<br/>
+the current locale into a formatted number.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+lsParseNumber(string string,[string locale]): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string or a variable that contains one
+
+|-
+| locale
+| string
+| No
+|  Locale to use instead of the locale of the page when processing the function
+
+|}
+

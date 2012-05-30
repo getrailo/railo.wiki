@@ -1,0 +1,109 @@
+
+<div style="float:right">__TOC__</div>
+= ImageDrawRoundRect =
+
+== Description ==
+<nowiki>Draws a rectangle.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageDrawRoundRect(name,x,y,width,height,arcWidth,arcHeight[,filled])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| x
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| y
+| number
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| width
+| number
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|-
+| height
+| number
+| Yes
+| 5
+| 
+| <nowiki></nowiki>
+
+|-
+| arcWidth
+| number
+| Yes
+| 6
+| 
+| <nowiki></nowiki>
+
+|-
+| arcHeight
+| number
+| Yes
+| 7
+| 
+| <nowiki></nowiki>
+
+|-
+| filled
+| Boolean
+| No
+| 8
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

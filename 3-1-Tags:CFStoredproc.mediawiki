@@ -1,0 +1,187 @@
+
+<div style="float:right">__TOC__</div>
+= cfstoredproc =
+
+== Description ==
+<nowiki>Executes stored procedures by an ODBC or native connection to a server database. It specifies database connection 
+  information and identifies the stored procedure.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfstoredproc  
+	procedure="String"
+	[timeout="number"]
+	dataSource="String"
+	[dbType="String"]
+	[username="String"]
+	[password="String"]
+	[dbServer="String"]
+	[connectString="String"]
+	[dbName="String"]
+	[blockFactor="number"]
+	[provider="String"]
+	[providerDSN="String"]
+	[debug="Boolean"]
+	[returnCode="Boolean"]
+	[result="String"]
+	[cachedAfter="datetime"]
+	[cachedWithin="timespan"]
+	[cachename="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| procedure
+| String
+| Yes
+| 
+| <nowiki>The name of the stored procedure on the database server.</nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki>timeout for the stored procedure.</nowiki>
+
+|-
+| dataSource
+| String
+| Yes
+| 
+| <nowiki>The name of an ODBC or native data source that points to the database that contains the stored 
+		procedure.</nowiki>
+
+|-
+| dbType
+| String
+| No
+| 
+| <nowiki>The database driver type.</nowiki>
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki>If specified, username overrides the username value specified in the data source setup.</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>If specified, password overrides the password value specified in the data source setup.</nowiki>
+
+|-
+| dbServer
+| String
+| No
+| 
+| <nowiki>For native database drivers, specifies the name of the database server computer. If specified, 
+		dbServer overrides the server specified in the data source.</nowiki>
+
+|-
+| connectString
+| String
+| No
+| 
+| <nowiki>The contents of a connection string to send to the ODBC server.</nowiki>
+
+|-
+| dbName
+| String
+| No
+| 
+| <nowiki>The database name 'Sybase System 11 driver onl'. If specified, dbName overrides the default 
+		database specified in the data source.</nowiki>
+
+|-
+| blockFactor
+| number
+| No
+| 
+| <nowiki>Specifies the maximum number of rows to fetch at a time from the server. The range is 1 
+		which is the default to 100. The ODBC driver may dynamically reduce the block factor at runtime.</nowiki>
+
+|-
+| provider
+| String
+| No
+| 
+| <nowiki>COM provider 'OLE-DB only'.</nowiki>
+
+|-
+| providerDSN
+| String
+| No
+| 
+| <nowiki>Data source name for the COM provider 'OLE-DB only'.</nowiki>
+
+|-
+| debug
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Specifies whether debug info will be listed on each statement. Default is No.</nowiki>
+
+|-
+| returnCode
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Specifies whether the tag populates cfstoredproc.statusCode with the status code 
+	returned by the stored procedure. Default is No.</nowiki>
+
+|-
+| result
+| String
+| No
+| 
+| <nowiki>Specifies a name for the structure in which cfstoredproc returns the statusCode and ExecutionTime variables.</nowiki>
+
+|-
+| cachedAfter
+| datetime
+| No
+| 
+| <nowiki>This is the age of which the query data can be</nowiki>
+
+|-
+| cachedWithin
+| timespan
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| cachename
+| String
+| No
+| 
+| <nowiki>This is specific to JTags, and allows you to give the cache a specific name</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,55 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfhtmlhead =
+== Syntax ==
+<source lang="coldfusion">
+<cfhtmlhead
+	[action="string"]
+	[text="string"]
+	[variable="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  htmlhead
+	[action="string"]
+	[text="string"]
+	[variable="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Writes the text specified in the text attribute to the 'head' section of a generated HTML page. <br/>
+The cfhtmlhead tag can be useful for embedding JavaScript code, or placing other HTML tags such, as <br/>
+META, LINK, TITLE, or BASE in an HTML page header.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| No
+| Type of file manipulation that the tag performs.
+|-
+| text
+| string
+| No
+| The text to add to the 'head' area of an HTML page. Everything inside the quotation marks is <br/>
+placed in the 'head' section
+|-
+| variable
+| string
+| No
+| Name of variable to contain the text for htmlhead.
+|}

@@ -1,0 +1,88 @@
+
+<div style="float:right">__TOC__</div>
+= cffinally =
+
+== Description ==
+<nowiki>Placed at the end of a cftry block to execute code regardless of the outcome of the code inside the try block. The code is executed if no error is thrown, an error is thrown but not caught, and an error is thrown but caught.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cffinally /> 
+
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+''No Attributes''
+
+
+== Example Usage ==
+<b>Example 1:</b>
+<source lang="coldfusion">
+<cftry>
+	<p>
+		No error is thrown. Code executes normally...
+	</p>
+	
+	<cfcatch type="any">
+		<p>
+			An error was throw but caught!
+		</p>
+	</cfcatch>
+	
+	<cffinally>
+		<p>
+			Just want to say that Railo is cool!
+		</p>
+	</cffinally>
+</cftry>
+</source>
+
+<b>Example 2:</b>
+<source lang="coldfusion">
+<cftry>
+	<cfthrow message="Testing a try block" type="uncatchable" />
+	
+	<cfcatch type="any">
+		<p>
+			An error was throw but caught!
+		</p>
+	</cfcatch>
+	
+	<cffinally>
+		<p>
+			Just want to say that Railo is cool!
+		</p>
+	</cffinally>
+</cftry>
+</source>
+
+<b>Example 3:</b>
+<source lang="coldfusion">
+<cftry>
+	<p>
+		No error is thrown. Code executes normally...
+	</p>
+	
+	<cfcatch type="any">
+		<p>
+			An error was throw but caught!
+		</p>
+	</cfcatch>
+	
+	<cffinally>
+		<p>
+			Just want to say that Railo is cool!
+		</p>
+	</cffinally>
+</cftry>
+</source>
+

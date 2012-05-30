@@ -1,0 +1,513 @@
+==== What's fixed in Railo 3.3 ====
+
+In this release over 240 bugs have been fixed or features introduced. Just check them out.
+
+{|
+|'''Version: 3.3.0.029''''
+|-
+| [https://issues.jboss.org/browse/RAILO-571 RAILO-571] - IsUserInAnyRole() compatibility error
+|-
+| [https://issues.jboss.org/browse/RAILO-639 RAILO-639] - Moving a file to a destination that already exists (ie overwriting) always f
+|-
+| [https://issues.jboss.org/browse/RAILO-893 RAILO-893] - CFCPOP fails with attached files that have special chars in the filename
+|-
+| [https://issues.jboss.org/browse/RAILO-1145 RAILO-1145] - named cflock with readonly ignores exclusive cflock with same name
+|-
+| [https://issues.jboss.org/browse/RAILO-1513 RAILO-1513] - cfhttp using post with cfhttpheader of type=file does not behave the same as
+|-
+| [https://issues.jboss.org/browse/RAILO-1514 RAILO-1514] - Component search not relative to the extending cfc in the extended component
+|-
+| [https://issues.jboss.org/browse/RAILO-1517 RAILO-1517] - Mura/ColdSpring timeout occurred on a exclusive lock with name [bean_*.bean_
+|-
+| [https://issues.jboss.org/browse/RAILO-1518 RAILO-1518] - cflock name is case-senstive
+|-
+| [https://issues.jboss.org/browse/RAILO-1519 RAILO-1519] - CFDIRECTORY StoreACL - Compatibility with ColdFusion
+|-
+|'''Version: 3.3.0.028''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1483 RAILO-1483] - cfcollection does not support engine attribute
+|-
+| [https://issues.jboss.org/browse/RAILO-1484 RAILO-1484] - convert literal defintion for "cfparam-default" with "cfparam-type" if possi
+|-
+| [https://issues.jboss.org/browse/RAILO-1485 RAILO-1485] - onMissingMethod() does not preserve the case of methodName
+|-
+| [https://issues.jboss.org/browse/RAILO-1486 RAILO-1486] - JSON serialization and deserialization produces a date format that doesn't p
+|-
+| [https://issues.jboss.org/browse/RAILO-1499 RAILO-1499] - UTF-8 path name
+|-
+| [https://issues.jboss.org/browse/RAILO-1501 RAILO-1501] - Miss Spelling in Debug
+|-
+| [https://issues.jboss.org/browse/RAILO-1502 RAILO-1502] - Various typos in Memory section of server admin
+|-
+|'''Version: 3.3.0.027''''
+|-
+| [https://issues.jboss.org/browse/RAILO-68 RAILO-68] - Admin setting "Whitespace Management" overrides local <cfprocessingdirective
+|-
+| [https://issues.jboss.org/browse/RAILO-510 RAILO-510] - cfImport doesn't like the prefix "cfw"
+|-
+| [https://issues.jboss.org/browse/RAILO-522 RAILO-522] - cfc ctag attributes. If default is complex type is skipped
+|-
+| [https://issues.jboss.org/browse/RAILO-555 RAILO-555] - cfindex action=delete purges entire collection when using a query
+|-
+| [https://issues.jboss.org/browse/RAILO-887 RAILO-887] - cfcontent reset=yes fails inside custom tags
+|-
+| [https://issues.jboss.org/browse/RAILO-1180 RAILO-1180] - Custom cfindex type with urlPath as a query column prepends column name
+|-
+| [https://issues.jboss.org/browse/RAILO-1450 RAILO-1450] - WasNull() Returns False
+|-
+| [https://issues.jboss.org/browse/RAILO-1465 RAILO-1465] - orm - transaction executes preUpdate function of previous transaction
+|-
+| [https://issues.jboss.org/browse/RAILO-1474 RAILO-1474] - cfscript if statement parse error outputs text of component
+|-
+| [https://issues.jboss.org/browse/RAILO-1476 RAILO-1476] - cfindex action="delete" requires attribute query to be provided but the inde
+|-
+| [https://issues.jboss.org/browse/RAILO-1478 RAILO-1478] - Attribute [name] for tag [thread] is required if attribute action has the va
+|-
+| [https://issues.jboss.org/browse/RAILO-1481 RAILO-1481] - make key attribute optional for cfindex-delete-custom
+|-
+|'''Version: 3.3.0.026''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1471 RAILO-1471] - function isDate(timespan)
+|-
+| [https://issues.jboss.org/browse/RAILO-1472 RAILO-1472] - Exception details discarded, exception object not available
+|-
+| [https://issues.jboss.org/browse/RAILO-1479 RAILO-1479] - convert literal defintion for "cfargument-default" with "cfargument-type" if
+|-
+|'''Version: 3.3.0.025''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1446 RAILO-1446] - StructAppend With a null value in the appending struct
+|-
+| [https://issues.jboss.org/browse/RAILO-1449 RAILO-1449] - FileInfo fails for favicon.ico from latest Mura
+|-
+| [https://issues.jboss.org/browse/RAILO-1455 RAILO-1455] - Search mappings: Yes (cooming soon)
+|-
+| [https://issues.jboss.org/browse/RAILO-1459 RAILO-1459] - cfinput-onerror
+|-
+| [https://issues.jboss.org/browse/RAILO-1466 RAILO-1466] - ORM: deleting a persistent cfc make the entity not disapear
+|-
+| [https://issues.jboss.org/browse/RAILO-1456 RAILO-1456] - Orm setttings update for MySQL5 dialect
+|-
+|'''Version: 3.3.0.024''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1280 RAILO-1280] - error when a cfqueryparam name in CFScript contains a number
+|-
+| [https://issues.jboss.org/browse/RAILO-1379 RAILO-1379] - SQL containing a colon breaks CFScript Query
+|-
+| [https://issues.jboss.org/browse/RAILO-1440 RAILO-1440] - CFScipt Query of Queries dbType is inconsistent with CF9
+|-
+| [https://issues.jboss.org/browse/RAILO-1441 RAILO-1441] - <cfoutput> with group + maxrows inconsistent with ACF
+|-
+| [https://issues.jboss.org/browse/RAILO-1445 RAILO-1445] - In cfmail "to" attribute. If you end an email address with ; but nothing els
+|-
+|'''Version: 3.3.0.023''''
+|-
+| [https://issues.jboss.org/browse/RAILO-994 RAILO-994] - orm - entityNew() instance metadata name and fullname incorrect with mapping
+|-
+|'''Version: 3.3.0.022''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1413 RAILO-1413] - ORM Hibernate unsavedValue attribute not working
+|-
+| [https://issues.jboss.org/browse/RAILO-1425 RAILO-1425] - orm - fkcolumn gets generated twice if just one property of the relation has
+|-
+| [https://issues.jboss.org/browse/RAILO-1427 RAILO-1427] - http script not obeying 302 redirects when setResolveURL(true).
+|-
+| [https://issues.jboss.org/browse/RAILO-1430 RAILO-1430] - StructKeyExists / ColumnKeyExists throws java.lang.StringIndexOutOfBoundsExc
+|-
+| [https://issues.jboss.org/browse/RAILO-1432 RAILO-1432] - cflock does not unlock
+|-
+| [https://issues.jboss.org/browse/RAILO-1434 RAILO-1434] - fileWrite() to S3 fails
+|-
+| [https://issues.jboss.org/browse/RAILO-1437 RAILO-1437] - XML Elements ArrayDeleteAt does not work when using the struct notation
+|-
+| [https://issues.jboss.org/browse/RAILO-1438 RAILO-1438] - QoQ cannot handle column type nvarchar
+|-
+|'''Version: 3.3.0.021''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1316 RAILO-1316] - CFLDAP - is not using the separator argument
+|-
+| [https://issues.jboss.org/browse/RAILO-1368 RAILO-1368] - <cfimage> can't convert tif/tiff files
+|-
+| [https://issues.jboss.org/browse/RAILO-1403 RAILO-1403] - Issue with component mappings within CFTHREAD
+|-
+| [https://issues.jboss.org/browse/RAILO-1406 RAILO-1406] - ORM - Many-to-One relationships can't have a lazy attribute
+|-
+| [https://issues.jboss.org/browse/RAILO-1410 RAILO-1410] - Railo memory leak - LockManagerImpl
+|-
+| [https://issues.jboss.org/browse/RAILO-1416 RAILO-1416] - cfdbinfo type="version"
+|-
+| [https://issues.jboss.org/browse/RAILO-1419 RAILO-1419] - GetMetaData(component).name and fullname include some kind of mapping index
+|-
+| [https://issues.jboss.org/browse/RAILO-1422 RAILO-1422] - ormsettings.sqlscript file will not be executed if the path is relative.
+|-
+| [https://issues.jboss.org/browse/RAILO-1423 RAILO-1423] - orm - Can't change ormsettings after initial definition
+|-
+| [https://issues.jboss.org/browse/RAILO-1424 RAILO-1424] - orm altering the model.cfc and do a ormReload() doesnt alter DB or entity
+|-
+|'''Version: 3.3.0.020''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1402 RAILO-1402] - Only first two queries in a batch can return a resultset
+|-
+| [https://issues.jboss.org/browse/RAILO-1407 RAILO-1407] - cfhttp throws NPE when method="head"
+|-
+| [https://issues.jboss.org/browse/RAILO-1409 RAILO-1409] - ReturnFormat="json" doesn't work if jsonSecurePrefix is set
+|-
+| [https://issues.jboss.org/browse/RAILO-1404 RAILO-1404] - add Function objectSave
+|-
+| [https://issues.jboss.org/browse/RAILO-1405 RAILO-1405] - add Function objectLoad
+|-
+|'''Version: 3.3.0.019''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1394 RAILO-1394] - cfqueryparam clob defintion set varchar with Oracle
+|-
+| [https://issues.jboss.org/browse/RAILO-1401 RAILO-1401] - Big amount of different keys increase memory
+|-
+| [https://issues.jboss.org/browse/RAILO-1399 RAILO-1399] - Flag "use timeserver" in admin
+|-
+|'''Version: 3.3.0.018''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1395 RAILO-1395] - ACF compatibility - CGI.PATH_INFO on default document
+|-
+| [https://issues.jboss.org/browse/RAILO-1397 RAILO-1397] - Exception appears in console for type casting but code still executes
+|-
+| [https://issues.jboss.org/browse/RAILO-1396 RAILO-1396] - single TagPool for every Web Context
+|-
+|'''Version: 3.3.0.017''''
+|-
+| [https://issues.jboss.org/browse/RAILO-652 RAILO-652] - A plugin page will create an error if the "Remember me" functionality is act
+|-
+| [https://issues.jboss.org/browse/RAILO-1386 RAILO-1386] - Dump.cfc throws on uppercase attribute values
+|-
+| [https://issues.jboss.org/browse/RAILO-1391 RAILO-1391] - Plugins do not show in the admin navigation right after login
+|-
+| [https://issues.jboss.org/browse/RAILO-1393 RAILO-1393] - Can't cast String [can't decode input] to a value of type [binary]
+|-
+|'''Version: 3.3.0.016''''
+|-
+| [https://issues.jboss.org/browse/RAILO-218 RAILO-218] - structKeyExists on a query searching for a column does not work
+|-
+| [https://issues.jboss.org/browse/RAILO-1385 RAILO-1385] - <cfobjectcache action="clear"> with filter attribute doesn't clear matching
+|-
+|'''Version: 3.3.0.015''''
+|-
+| [https://issues.jboss.org/browse/RAILO-948 RAILO-948] - DirectoryWatcher Listener components should be able to be created outside of
+|-
+| [https://issues.jboss.org/browse/RAILO-992 RAILO-992] - cfadmin type=removeGatewayEntry does not delete running gatewayentry
+|-
+| [https://issues.jboss.org/browse/RAILO-1203 RAILO-1203] - Server scope is empty when accessed from event gateway cfc
+|-
+| [https://issues.jboss.org/browse/RAILO-1333 RAILO-1333] - ORM: Can't call commit when autocommit=true
+|-
+| [https://issues.jboss.org/browse/RAILO-1343 RAILO-1343] - Event Gateway has no access to the application scope
+|-
+| [https://issues.jboss.org/browse/RAILO-1344 RAILO-1344] - Mappings don't work for Event Gateway Listeners
+|-
+| [https://issues.jboss.org/browse/RAILO-1365 RAILO-1365] - ORM - Table Per Class Hierarchy - entityName different than component
+|-
+| [https://issues.jboss.org/browse/RAILO-1367 RAILO-1367] - DateAdd doesn't add weekdays correctly
+|-
+| [https://issues.jboss.org/browse/RAILO-1369 RAILO-1369] - AdminExtensions: handling different Providers
+|-
+| [https://issues.jboss.org/browse/RAILO-1374 RAILO-1374] - org.hibernate.AssertionFailure when ormSettings.eventhandling
+|-
+| [https://issues.jboss.org/browse/RAILO-1376 RAILO-1376] - cfzip - incorrect error message when trying to create a zip file in a direct
+|-
+|'''Version: 3.3.0.014''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1311 RAILO-1311] - javacast and serializejson
+|-
+| [https://issues.jboss.org/browse/RAILO-1321 RAILO-1321] - ORM-entityLoad sortOrder should be case insensitive
+|-
+| [https://issues.jboss.org/browse/RAILO-1326 RAILO-1326] - add more detailed architecture information to server scope
+|-
+| [https://issues.jboss.org/browse/RAILO-1328 RAILO-1328] - Isvalid("email") incorrectly fails to recognize apostrophe email address as
+|-
+| [https://issues.jboss.org/browse/RAILO-1330 RAILO-1330] - Session disapear (Tomcat issue)
+|-
+| [https://issues.jboss.org/browse/RAILO-1334 RAILO-1334] - ORM: datetime fields are not recognized as such
+|-
+| [https://issues.jboss.org/browse/RAILO-1345 RAILO-1345] - Exponent Notation Causes Exception in deserializeJSON
+|-
+| [https://issues.jboss.org/browse/RAILO-1346 RAILO-1346] - Session.SessionId - ACF Compatibility
+|-
+| [https://issues.jboss.org/browse/RAILO-1349 RAILO-1349] - function dump no longer works
+|-
+| [https://issues.jboss.org/browse/RAILO-1350 RAILO-1350] - Error when using OpenIDConsumer cfc
+|-
+| [https://issues.jboss.org/browse/RAILO-1356 RAILO-1356] - Railo query cache cause memory leaks[RAILO-1353] - add Timezone to serialize
+|-
+| [https://issues.jboss.org/browse/RAILO-1360 RAILO-1360] - line number is NOT shown in 'Compile' error message.
+|-
+|'''Version: 3.3.0.013''''
+|-
+| [https://issues.jboss.org/browse/RAILO-306 RAILO-306] - cfdbinfo is not picking up foreign key constraints in MySQL
+|-
+| [https://issues.jboss.org/browse/RAILO-426 RAILO-426] - When you lock the "settings" editing in the server administrator the new "pe
+|-
+| [https://issues.jboss.org/browse/RAILO-1234 RAILO-1234] - cfscript version of http
+|-
+| [https://issues.jboss.org/browse/RAILO-1264 RAILO-1264] - Problem fetching ORM entities with Remoting
+|-
+| [https://issues.jboss.org/browse/RAILO-1271 RAILO-1271] - Error when returning #DecimalFormat from a field that has a null value
+|-
+| [https://issues.jboss.org/browse/RAILO-1304 RAILO-1304] - function SystemCacheClear("tag") does not clear the tag cache
+|-
+| [https://issues.jboss.org/browse/RAILO-1305 RAILO-1305] - getComponentMetadata() does not return a singleton
+|-
+| [https://issues.jboss.org/browse/RAILO-1306 RAILO-1306] - java.lang.NullPointerException when calling cfdump
+|-
+| [https://issues.jboss.org/browse/RAILO-1308 RAILO-1308] - duplicate fails with CFC produced by "java.io.ObjectInputStream"
+|-
+| [https://issues.jboss.org/browse/RAILO-1309 RAILO-1309] - Cfdump data colors are not showing in outlook: invalid html used
+|-
+| [https://issues.jboss.org/browse/RAILO-1310 RAILO-1310] - cfqueryparams force Unicode on Microsoft SQLServer
+|-
+| [https://issues.jboss.org/browse/RAILO-1312 RAILO-1312] - ORM - sqltype char properties truncated on read
+|-
+| [https://issues.jboss.org/browse/RAILO-1318 RAILO-1318] - ArraySlice Error Message Wording
+|-
+| [https://issues.jboss.org/browse/RAILO-1319 RAILO-1319] - Cfdump broken: NPE at railo.runtime.exp.PageExceptionImpl.hasCFMLinStacktrac
+|-
+| [https://issues.jboss.org/browse/RAILO-1320 RAILO-1320] - Amazon S3 Mapping Issue
+|-
+| [https://issues.jboss.org/browse/RAILO-1314 RAILO-1314] - orm: access restriction
+|-
+| [https://issues.jboss.org/browse/RAILO-1322 RAILO-1322] - add S3 ACL Functions
+|-
+| [https://issues.jboss.org/browse/RAILO-1315 RAILO-1315] - CFScript's cookie directive does not recognize "expires" attribute
+|-
+|'''Version: 3.3.0.012''''
+|-
+| [https://issues.jboss.org/browse/RAILO-276 RAILO-276] - CFHTTP doesnt support gzip compressed data
+|-
+| [https://issues.jboss.org/browse/RAILO-1289 RAILO-1289] - Incorrect Line numbers in exceptions
+|-
+| [https://issues.jboss.org/browse/RAILO-1300 RAILO-1300] - GZip compression for the Response Stream
+|-
+| [https://issues.jboss.org/browse/RAILO-1301 RAILO-1301] - remove Railo version info from Response Stream
+|-
+| [https://issues.jboss.org/browse/RAILO-1302 RAILO-1302] - add function CreateUniqueId
+|-
+|'''Version: 3.3.0.011''''
+|-
+| [https://issues.jboss.org/browse/RAILO-953 RAILO-953] - orm: composite-id definition ignore input
+|-
+| [https://issues.jboss.org/browse/RAILO-1257 RAILO-1257] - High CPU and IO due to client scope file checking
+|-
+| [https://issues.jboss.org/browse/RAILO-1267 RAILO-1267] - Adobe generic sql types not available for cfqueryparam (and possibly cfprocp
+|-
+| [https://issues.jboss.org/browse/RAILO-1284 RAILO-1284] - ORM - hasRelationship() returning False
+|-
+| [https://issues.jboss.org/browse/RAILO-1285 RAILO-1285] - setVariable change name case
+|-
+| [https://issues.jboss.org/browse/RAILO-1286 RAILO-1286] - SerializeJSON doesn't Serialize ORM Entities
+|-
+| [https://issues.jboss.org/browse/RAILO-1289 RAILO-1289] - Incorrect Line numbers in exceptions
+|-
+| [https://issues.jboss.org/browse/RAILO-1290 RAILO-1290] - cfstoredproc requires dataSource
+|-
+| [https://issues.jboss.org/browse/RAILO-1291 RAILO-1291] - Collection.shuffle does not work properly with arrays
+|-
+| [https://issues.jboss.org/browse/RAILO-1293 RAILO-1293] - dateparse("28 Mar 2011 06:29:35 -0700") returns {ts '2011-04-26 13:29:35'}
+|-
+| [https://issues.jboss.org/browse/RAILO-1296 RAILO-1296] - spelling issue in the administrator
+|-
+| [https://issues.jboss.org/browse/RAILO-1294 RAILO-1294] - Datepart function does not use the 3rd argument timezone
+|-
+| [https://issues.jboss.org/browse/RAILO-1295 RAILO-1295] - Valid HTML5 Attribute autocomplete is not allowed as a parameter for cfinput
+|-
+| [https://issues.jboss.org/browse/RAILO-959 RAILO-959] - orm - add support for Naming strategy
+|-
+| [https://issues.jboss.org/browse/RAILO-1297 RAILO-1297] - add support for additional tags in cfscript
+|-
+|'''Version: 3.3.0.010''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1016 RAILO-1016] - ORM transactions with dialect MySQLwithInnoDB hangs or holds lock across req
+|-
+| [https://issues.jboss.org/browse/RAILO-1262 RAILO-1262] - cfdump javascrip duplication
+|-
+| [https://issues.jboss.org/browse/RAILO-1263 RAILO-1263] - ORM: Unknown entity
+|-
+| [https://issues.jboss.org/browse/RAILO-1270 RAILO-1270] - query.cfc not keeping the end of the query when normal text comes after the
+|-
+| [https://issues.jboss.org/browse/RAILO-1273 RAILO-1273] - orm: "discriminator" relation fails
+|-
+| [https://issues.jboss.org/browse/RAILO-1274 RAILO-1274] - reuse PreparedStatements
+|-
+| [https://issues.jboss.org/browse/RAILO-1275 RAILO-1275] - dot notation ORM when defining relationships
+|-
+|'''Version: 3.3.0.009''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1178 RAILO-1178] - http error 411 - POST requests require a Content-length header when doing a
+|-
+| [https://issues.jboss.org/browse/RAILO-1249 RAILO-1249] - Railo ORM - entityToQuery throws an exception when table has zero records
+|-
+| [https://issues.jboss.org/browse/RAILO-1250 RAILO-1250] - cfthrow does not maintain extendedInfo content when there is no message cont
+|-
+| [https://issues.jboss.org/browse/RAILO-1251 RAILO-1251] - LSTimeFormat use System Timezone to parse given time String
+|-
+| [https://issues.jboss.org/browse/RAILO-1254 RAILO-1254] - carriage returns inserted when using cfsavecontent
+|-
+| [https://issues.jboss.org/browse/RAILO-1255 RAILO-1255] - Spelling issue in sidebar
+|-
+| [https://issues.jboss.org/browse/RAILO-1256 RAILO-1256] - Admin Txt "Merge URL and Form"
+|-
+|'''Version: 3.3.0.008''''
+|-
+| [https://issues.jboss.org/browse/RAILO-951 RAILO-951] - ormSettings.autoManageSession
+|-
+| [https://issues.jboss.org/browse/RAILO-954 RAILO-954] - orm: add config attr skipCFCWithError
+|-
+| [https://issues.jboss.org/browse/RAILO-1148 RAILO-1148] - orm - EntityNew( name, [ memento ]) is not supported
+|-
+| [https://issues.jboss.org/browse/RAILO-1152 RAILO-1152] - orm - dropCreate Not Working
+|-
+| [https://issues.jboss.org/browse/RAILO-1162 RAILO-1162] - orm - Could not execute JDBC batch update
+|-
+| [https://issues.jboss.org/browse/RAILO-1229 RAILO-1229] - CFScript ACF incompatibility with switch statements
+|-
+| [https://issues.jboss.org/browse/RAILO-1230 RAILO-1230] - Entity Error in 3.3 with HTMLEditFormat + XmlParse
+|-
+| [https://issues.jboss.org/browse/RAILO-1231 RAILO-1231] - GetMetaData name case problem
+|-
+| [https://issues.jboss.org/browse/RAILO-1232 RAILO-1232] - Author details on Atom Feed
+|-
+| [https://issues.jboss.org/browse/RAILO-1236 RAILO-1236] - Purging of session/client data with external cache causes very large amount
+|-
+| [https://issues.jboss.org/browse/RAILO-1239 RAILO-1239] - Scheduled tasks list ordering (admin)
+|-
+| [https://issues.jboss.org/browse/RAILO-1242 RAILO-1242] - Server Context runs Scheduled Tasks
+|-
+| [https://issues.jboss.org/browse/RAILO-1243 RAILO-1243] - use java Map as attributeCollection/argumentCollection
+|-
+| [https://issues.jboss.org/browse/RAILO-1245 RAILO-1245] - accessing local scope via caller scope
+|-
+| [https://issues.jboss.org/browse/RAILO-1246 RAILO-1246] - cflocation causes onRequestEnd to not execute Options
+|-
+| [https://issues.jboss.org/browse/RAILO-1248 RAILO-1248] - cfdump colors
+|-
+|'''Version: 3.3.0.007''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1223 RAILO-1223] - CFZIP unzip entryPath only works on files not folders
+|-
+| [https://issues.jboss.org/browse/RAILO-1224 RAILO-1224] - Error listing tasks in Webadmin - variable [STARTROW] doesn't exist
+|-
+| [https://issues.jboss.org/browse/RAILO-1226 RAILO-1226] - Error when sending binary data with <cfhttp>
+|-
+| [https://issues.jboss.org/browse/RAILO-1227 RAILO-1227] - cftrace object trace
+|-
+| [https://issues.jboss.org/browse/RAILO-1228 RAILO-1228] - Assigning a method to the variables scope that has been passed in as an argu
+|-
+|'''Version: 3.3.0.006''''
+|-
+| [https://issues.jboss.org/browse/RAILO-989 RAILO-989] - orm - Error using mixed type inheritance
+|-
+| [https://issues.jboss.org/browse/RAILO-1138 RAILO-1138] - CFAPPLICATION support for ORM
+|-
+| [https://issues.jboss.org/browse/RAILO-1177 RAILO-1177] - cachePut fails with cacheName
+|-
+| [https://issues.jboss.org/browse/RAILO-1190 RAILO-1190] - Version 3.2 renders pdf cfdocuments differently from 3.1 (no scaling)
+|-
+| [https://issues.jboss.org/browse/RAILO-1201 RAILO-1201] - update-custom not very flexible
+|-
+| [https://issues.jboss.org/browse/RAILO-1204 RAILO-1204] - Query Cache appears to be flushed every 60 seconds
+|-
+| [https://issues.jboss.org/browse/RAILO-1205 RAILO-1205] - ++ increment operator returns different value than ACF
+|-
+| [https://issues.jboss.org/browse/RAILO-1211 RAILO-1211] - multiple cfadmin-updateJar with zip resource fails
+|-
+| [https://issues.jboss.org/browse/RAILO-1212 RAILO-1212] - orm: EntityLoad with empty filtercriteria and particular sortorder results i
+|-
+| [https://issues.jboss.org/browse/RAILO-1216 RAILO-1216] - Admin Exception when configuring cache
+|-
+| [https://issues.jboss.org/browse/RAILO-952 RAILO-952] - CFPROPERTY: Add support for validate / validateparams attributes
+|-
+| [https://issues.jboss.org/browse/RAILO-1200 RAILO-1200] - add support for range check for strings to isValid
+|-
+| [https://issues.jboss.org/browse/RAILO-1213 RAILO-1213] - use session/client storage in a cluster enviroment
+|-
+|'''Version: 3.3.0.005''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1189 RAILO-1189] - URLEncodedFormat Converts Spaces Differently Than ACF
+|-
+| [https://issues.jboss.org/browse/RAILO-1192 RAILO-1192] - restarting Railo while Railo is still is restarting can break Railo
+|-
+| [https://issues.jboss.org/browse/RAILO-1188 RAILO-1188] - cfmap addEvent function is not supported
+|-
+|'''Version: 3.3.0.004''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1175 RAILO-1175] - function trace does not display inline
+|-
+| [https://issues.jboss.org/browse/RAILO-1182 RAILO-1182] - invalid password throws a exception
+|-
+| [https://issues.jboss.org/browse/RAILO-1183 RAILO-1183] - trace refers to data about it's own arguments scope when var parameter is as
+|-
+| [https://issues.jboss.org/browse/RAILO-1184 RAILO-1184] - Mail Session Pool throws NPE
+|-
+| [https://issues.jboss.org/browse/RAILO-907 RAILO-907] - ENHANCEMENT: Update ParseDatetime() to handle HTTP time strings
+|-
+| [https://issues.jboss.org/browse/RAILO-1173 RAILO-1173] - Function to reindex the custom tag and custom function library
+|-
+| [https://issues.jboss.org/browse/RAILO-1176 RAILO-1176] - make attribute cfmail-to optional
+|-
+| [https://issues.jboss.org/browse/RAILO-1181 RAILO-1181] - add support for "z" to lsTimeFormat pattern
+|-
+| [https://issues.jboss.org/browse/RAILO-1186 RAILO-1186] - function SystemCacheClear
+|-
+| [https://issues.jboss.org/browse/RAILO-1174 RAILO-1174] - add support for ImageGetEXIF functions
+|-
+|'''Version: 3.3.0.003''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1133 RAILO-1133] - zip resource problems - uuid directories & broken relative path
+|-
+| [https://issues.jboss.org/browse/RAILO-1139 RAILO-1139] - CFHTTP adds an equals sign for query parameters without value
+|-
+| [https://issues.jboss.org/browse/RAILO-1158 RAILO-1158] - restrict file access breaks server admin
+|-
+| [https://issues.jboss.org/browse/RAILO-1169 RAILO-1169] - Component Inheritance Has Multiple Variables Scope
+|-
+|'''Version: 3.3.0.002''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1151 RAILO-1151] - generateSecretKey() won't accept second argument
+|-
+| [https://issues.jboss.org/browse/RAILO-1153 RAILO-1153] - xmlParent not supported
+|-
+| [https://issues.jboss.org/browse/RAILO-1160 RAILO-1160] - Unable to create new datasource
+|-
+| [https://issues.jboss.org/browse/RAILO-1164 RAILO-1164] - J2EE Session not working properly
+|-
+| [https://issues.jboss.org/browse/RAILO-1163 RAILO-1163] - add support for property/attributes sessiontype to appliation.cfc/cfapplicat
+|-
+|'''Version: 3.3.0.001''''
+|-
+| [https://issues.jboss.org/browse/RAILO-1124 RAILO-1124] - Missing comma in argument collection causes null pointer exception
+|-
+| [https://issues.jboss.org/browse/RAILO-1125 RAILO-1125] - Error using isolation in cfscript transaction
+|-
+| [https://issues.jboss.org/browse/RAILO-1144 RAILO-1144] - SendGatewayMessage is not supported
+|-
+| [https://issues.jboss.org/browse/RAILO-1122 RAILO-1122] - getTickCount('nano')
+|-
+| [https://issues.jboss.org/browse/RAILO-1135 RAILO-1135] - add support for placeholder {web-context-label}
+|-
+| [https://issues.jboss.org/browse/RAILO-1140 RAILO-1140] - Datasource validation checkbox
+|-
+| [https://issues.jboss.org/browse/RAILO-1156 RAILO-1156] - add function ImageFilter
+|-
+| [https://issues.jboss.org/browse/RAILO-1157 RAILO-1157] - Support storage for the session scope
+|-
+|'''Version: 3.3.0.000''''
+|-
+| [https://issues.jboss.org/browse/RAILO-938 RAILO-938] - The current implementation always creates a folder named WEB-INF/flex inside
+|-
+| [https://issues.jboss.org/browse/RAILO-1087 RAILO-1087] - make argument count for function mid optional
+|-
+| [https://issues.jboss.org/browse/RAILO-1094 RAILO-1094] - Support named arguments in built-in functions
+|-
+| [https://issues.jboss.org/browse/RAILO-1114 RAILO-1114] - allow localmode to be sett in application.cfc/cfapplication tag
+|-
+| [https://issues.jboss.org/browse/RAILO-1115 RAILO-1115] - add possibility to assign admin plugins to every Menu group
+|-
+| [https://issues.jboss.org/browse/RAILO-1075 RAILO-1075] - add support for function PrecisionEvaluate
+|-
+| [https://issues.jboss.org/browse/RAILO-1121 RAILO-1121] - add support for upload functions and tag
+|}

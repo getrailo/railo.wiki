@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getContextRoot =
+
+== Description ==
+Returns path to the J2EE server context root for the current request.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getContextRoot(): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

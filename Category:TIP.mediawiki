@@ -1,0 +1,6 @@
+
+== Category: TIP ==
+
+All pages under the Category ''TIP'':<br/>
+<feed url="/feed/page/listByCategory?category=TIP" display="numbered" />
+		

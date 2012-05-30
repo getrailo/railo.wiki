@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= cfxml =
+
+== Description ==
+<nowiki>Creates a ColdFusion XML document object that contains the markup in the tag body. This tag can include XML and CFML tags. ColdFusion processes the CFML code in the tag body, then assigns the resulting text to an XML document object variable.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfxml  
+	variable="String"
+	[caseSensitive="Boolean"]
+	[validator="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| variable
+| String
+| Yes
+| 
+| <nowiki>name of an xml variable</nowiki>
+
+|-
+| caseSensitive
+| Boolean
+| No
+| 
+| <nowiki>yes: maintains the case of document elements and attributes</nowiki>
+
+|-
+| validator
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

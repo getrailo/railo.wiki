@@ -1,0 +1,165 @@
+
+<div style="float:right">__TOC__</div>
+= cfdump =
+
+== Description ==
+<nowiki>Outputs variables for debugging purposes in a structured HTML format. Using CFDUMP, you can display the contents of simple variables, queries, arrays, structures, xml, and WDDX variables created with CFWDDX.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfdump  
+	[var="Any"]
+	[eval="Any"]
+	[expand="Boolean"]
+	[label="String"]
+	[maxlevel="number"]
+	[type="String"]
+	[top="number"]
+	[showUDFs="Boolean"]
+	[show="String"]
+	[output="String"]
+	[metainfo="Boolean"]
+	[keys="number"]
+	[hide="String"]
+	[format="String"]
+	[abort="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| var
+| Any
+| No
+| 
+| <nowiki>Variable to display. Enclose a variable name in pound signs</nowiki>
+
+|-
+| eval
+| Any
+| No
+| 
+| <nowiki>Name of Variable to display.</nowiki>
+
+|-
+| expand
+| Boolean
+| No
+| 
+| <nowiki>not supported at the moment</nowiki>
+
+|-
+| label
+| String
+| No
+| 
+| <nowiki>string; header for the dump output.</nowiki>
+
+|-
+| maxlevel
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>type of the dump (alias for format)</nowiki>
+
+|-
+| top
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| showUDFs
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| show
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| output
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| metainfo
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| keys
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| hide
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| format
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| abort
+| Boolean
+| No
+| 
+| <nowiki>abort execution of page after execution of dump tag</nowiki>
+
+|}
+
+
+== Example Usage ==
+<b>Example 1:</b>
+<source lang="coldfusion">
+<cfset variables.foo = 2>
+<cfdump var="#variables.foo#">
+<cfset variables.mystruct = { foo = 1, bar = 2 }>
+<cfdump var="#variables.mystruct#">
+<cfset variables.myarray = [1,2,3,4,5,6,7,8]>
+<cfdump var="#variables.myarray#">
+</source>
+

@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= Hour =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Hour(Date[,timezone])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| Date
+| datetime
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| timezone
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

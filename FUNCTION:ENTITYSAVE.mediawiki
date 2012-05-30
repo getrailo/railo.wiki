@@ -1,0 +1,51 @@
+<div style="float:right">__TOC__</div>
+= entitySave =
+
+== Description ==
+Saves or updates data of the entity and all related entities to the database.<br/>
+EntitySave(entity, [forceinsert])
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+entitySave(object entity,[boolean forceInsert]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| entity
+| object
+| Yes
+|  Name of the entity that must be saved in the database.
+
+|-
+| forceInsert
+| boolean
+| No
+|  If true, then Railo always tries to insert the entity as a new record.
+
+|}
+

@@ -1,0 +1,9 @@
+== Where do I put my custom jar files so that Railo can see them? ==
+'''Local to a specific web context:'''
+* {local web context}/WEB-INF/railo/lib/ folder
+'''Global:'''
+* {Railo Installation Folder}/railo-server/context/lib/ folder.
+
+or alternatively, using the [http://www.getrailo.org/index.cfm/documentation/cfadmin-doc/ <cfadmin> tag] to add them to your context.
+
+Return to [[FAQS|FAQs]] or [[Tips_And_Tricks|Tips And Tricks]]

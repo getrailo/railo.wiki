@@ -1,0 +1,101 @@
+
+<div style="float:right">__TOC__</div>
+= ImageCopy =
+
+== Description ==
+<nowiki>Copies a rectangular area of an image.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageCopy(name,x,y,width,height[,dx][,dy])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| any
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| x
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| y
+| number
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| width
+| number
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|-
+| height
+| number
+| Yes
+| 5
+| 
+| <nowiki></nowiki>
+
+|-
+| dx
+| number
+| No
+| 6
+| 
+| <nowiki></nowiki>
+
+|-
+| dy
+| number
+| No
+| 7
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

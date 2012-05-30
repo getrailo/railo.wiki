@@ -1,0 +1,8 @@
+= Getting Start with Railo Open Source =
+Initial page creation. Content coming soon.
+
+=== Must have ===
+* Links to Installation wikis.
+
+=== Explanations / Ideas ===
+* Railo Local vs. Server Context

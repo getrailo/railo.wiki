@@ -1,0 +1,322 @@
+
+<div style="float:right">__TOC__</div>
+= cfdocument =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfdocument  
+	[backgroundvisible="Boolean"]
+	[encryption="String"]
+	[filename="String"]
+	[fontembed="String"]
+	[format="String"]
+	[marginbottom="number"]
+	[marginleft="number"]
+	[marginright="number"]
+	[margintop="number"]
+	[mimetype="String"]
+	[name="String"]
+	[orientation="String"]
+	[overwrite="Boolean"]
+	[ownerpassword="String"]
+	[pageheight="number"]
+	[pagewidth="number"]
+	[pagetype="String"]
+	[permissions="String"]
+	[scale="number"]
+	[src="String"]
+	[srcfile="String"]
+	[unit="String"]
+	[userpassword="String"]
+	[proxyServer="String"]
+	[proxyHost="String"]
+	[proxyPort="number"]
+	[proxyUser="String"]
+	[proxyPassword="String"]
+	[bookmark="Boolean"]
+	[htmlbookmark="Boolean"]
+	[localUrl="Boolean"]
+	[authUser="String"]
+	[authPassword="String"]
+	[userAgent="String"]
+	[saveAsName="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| backgroundvisible
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether the background prints when the user prints the document</nowiki>
+
+|-
+| encryption
+| String
+| No
+| 
+| <nowiki>define if the outputshould be encrypted and how deep</nowiki>
+
+|-
+| filename
+| String
+| No
+| 
+| <nowiki>name for output file, if not defined outputt will be written to response stream</nowiki>
+
+|-
+| fontembed
+| String
+| No
+| 
+| <nowiki>define if fonts will embeded with the file</nowiki>
+
+|-
+| format
+| String
+| No
+| 
+| <nowiki>format of the created file</nowiki>
+
+|-
+| marginbottom
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| marginleft
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| marginright
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| margintop
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| mimetype
+| String
+| No
+| 
+| <nowiki>mimetype of the source (when attribute src or srcfile are defined)</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>name of a variable to store the ouptut in it</nowiki>
+
+|-
+| orientation
+| String
+| No
+| 
+| <nowiki>is the orientation landscape or portrait</nowiki>
+
+|-
+| overwrite
+| Boolean
+| No
+| 
+| <nowiki>define if a existing file will be overwritten or not</nowiki>
+
+|-
+| ownerpassword
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| pageheight
+| number
+| No
+| 
+| <nowiki>used when pagetype is custom</nowiki>
+
+|-
+| pagewidth
+| number
+| No
+| 
+| <nowiki>used when pagetyp is custom</nowiki>
+
+|-
+| pagetype
+| String
+| No
+| 
+| <nowiki>defined the used format for the page (,legal,letter,A4,A5,B4,B5,B4-JIS,B5-JIS and custom)</nowiki>
+
+|-
+| permissions
+| String
+| No
+| 
+| <nowiki>define permissions for the file (AllowPrinting,AllowModifyContents,AllowCopy,AllowModifyAnnotations,AllowFillIn,AllowScreenReaders,AllowAssembly,AllowDegradedPrinting)</nowiki>
+
+|-
+| scale
+| number
+| No
+| 
+| <nowiki>define a scale factor as a percentage. this option is used to reduce the size of the HTML output so that it fits on that paper. define a number less than 100.</nowiki>
+
+|-
+| src
+| String
+| No
+| 
+| <nowiki>define a url or or a relative path on the local system to a file that should be transfered to a pdf</nowiki>
+
+|-
+| srcfile
+| String
+| No
+| 
+| <nowiki>define a absolute path to a file that should be transfered to a pdf</nowiki>
+
+|-
+| unit
+| String
+| No
+| 
+| <nowiki>set the unit for pageheight, pagewidth, and margin...</nowiki>
+
+|-
+| userpassword
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| proxyServer
+| String
+| No
+| 
+| <nowiki>alias for proxyHost</nowiki>
+
+|-
+| proxyHost
+| String
+| No
+| 
+| <nowiki>Host name or IP address of a proxy server.</nowiki>
+
+|-
+| proxyPort
+| number
+| No
+| 
+| <nowiki>The port number on the proxy server from which the object is requested. Default is 80. When 
+	used with resolveURL, the URLs of retrieved documents that specify a port number are automatically 
+	resolved to preserve links in the retrieved document.</nowiki>
+
+|-
+| proxyUser
+| String
+| No
+| 
+| <nowiki>When required by a proxy server, a valid username.</nowiki>
+
+|-
+| proxyPassword
+| String
+| No
+| 
+| <nowiki>When required by a proxy server, a valid password.</nowiki>
+
+|-
+| bookmark
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether bookmarks are created in the document</nowiki>
+
+|-
+| htmlbookmark
+| Boolean
+| No
+| 
+| <nowiki>if true it is possible to convert to outlines a list of named anchors (<a name="anchor_id">label</a>) 
+				or a headings structure (<h1>...<h6>).
+				Transforming of HTML hyperlinks to PDF hyperlinks (if not explicitely disabled). 
+				Hyperlink jumps within the same document are supported as well</nowiki>
+
+|-
+| localUrl
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether to retrieve image files directly from the local drive</nowiki>
+
+|-
+| authUser
+| String
+| No
+| 
+| <nowiki>User name sent to the target URL for Basic Authentication. Combined with password to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerebos authentication.</nowiki>
+
+|-
+| authPassword
+| String
+| No
+| 
+| <nowiki>Password sent to the target URL for Basic Authentication. Combined with username to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerebos authentication.</nowiki>
+
+|-
+| userAgent
+| String
+| No
+| 
+| <nowiki>Text to put in the HTTP User-Agent request header field. Used to identify the request client software.</nowiki>
+
+|-
+| saveAsName
+| String
+| No
+| 
+| <nowiki>(format="PDF" only) The filename that appears in the SaveAs dialog when a user saves a PDF file written to the browser.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

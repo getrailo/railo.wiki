@@ -1,0 +1,62 @@
+
+<div style="float:right">__TOC__</div>
+= cfinterface =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfinterface  
+	[displayName="String"]
+	[extends="String"]
+	[hint="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| displayName
+| String
+| No
+| 
+| <nowiki>A value to be displayed when using introspection to show a descriptive name for the interface.</nowiki>
+
+|-
+| extends
+| String
+| No
+| 
+| <nowiki>A comma-delimited list of one or more interfaces that this interface extends. Any CFC that implements an interface must also implement all the functions in the interfaces specified by this property.
+If an interface extends another interface, and the child interface specifies a function with the same name as one in the parent interface, both functions must have the same attributes; otherwise ColdFusion generates an error.</nowiki>
+
+|-
+| hint
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

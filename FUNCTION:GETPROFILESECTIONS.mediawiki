@@ -1,0 +1,49 @@
+<div style="float:right">__TOC__</div>
+= getProfileSections =
+
+== Description ==
+Gets all the sections of an initialization file.<br/>
+An initialization file, as a struct whose format is as follows:<br/>
+- Each initialization file section name is a key in the<br/>
+struct<br/>
+- Each list of entries in a section of an initialization<br/>
+file is a value in the struct
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getProfileSections(string iniFile): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| iniFile
+| string
+| Yes
+|  path to a ini file.
+
+|}
+

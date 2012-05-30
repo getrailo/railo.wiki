@@ -1,0 +1,275 @@
+
+<div style="float:right">__TOC__</div>
+= cfgridcolumn =
+
+== Description ==
+<nowiki>Used with cfgrid in a cfform, you use cfgridcolumn to specify column data in a cfgrid control. Font and alignment 
+  attributes used in cfgridcolumn override any global font or alignment settings defined in cfgrid.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfgridcolumn  
+	name="String"
+	[mask="String"]
+	[header="String"]
+	[width="number"]
+	[font="String"]
+	[fontSize="number"]
+	[italic="Boolean"]
+	[bold="Boolean"]
+	[textColor="String"]
+	[bgColor="String"]
+	[href="String"]
+	[hrefKey="String"]
+	[target="String"]
+	[select="Boolean"]
+	[display="Boolean"]
+	[type="String"]
+	[headerFont="String"]
+	[headerFontSize="number"]
+	[headerItalic="Boolean"]
+	[headerBold="Boolean"]
+	[headerTextColor="String"]
+	[dataAlign="String"]
+	[headerAlign="String"]
+	[numberFormat="String"]
+	[values="String"]
+	[valuesDisplay="String"]
+	[valuesDelimiter="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>A name for the grid column element. If the grid uses a query, the column name must specify the 
+		name of a query column.</nowiki>
+
+|-
+| mask
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| header
+| String
+| No
+| 
+| <nowiki>Text for the column header. The value of header is used only when the cfgrid colHeaders 
+		attribute is Yes (or omitted, since it defaults to Yes).</nowiki>
+
+|-
+| width
+| number
+| No
+| 
+| <nowiki>The width of the column, in pixels. Default is the width of the column head text.</nowiki>
+
+|-
+| font
+| String
+| No
+| 
+| <nowiki>Font name to use for data in the column. Defaults is the font specified by cfgrid.</nowiki>
+
+|-
+| fontSize
+| number
+| No
+| 
+| <nowiki>Font size for text in the column. Default is the font specified by cfgrid.</nowiki>
+
+|-
+| italic
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays all grid control text in italic. Default is as specified by the 
+		corresponding attribute of cfgrid.</nowiki>
+
+|-
+| bold
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays all grid control text in boldface. Default is as specified by the 
+		corresponding attribute of cfgrid.</nowiki>
+
+|-
+| textColor
+| String
+| No
+| 
+| <nowiki>Color value for grid element text in the grid column, or an expression you can use to manipulate text 
+		color in grid column elements. Valid color entries are: black (default), magenta, cyan, orange, 
+		arkgray, pink, gray, white, lightgray, yellow</nowiki>
+
+|-
+| bgColor
+| String
+| No
+| 
+| <nowiki>Color value for the background of the grid column, or an expression you can use to manipulate grid 
+		column background color. Valid color entries are: black, magenta, cyan, orange, darkgray, pink, gray, 
+		white (default), lightgray, yellow.</nowiki>
+
+|-
+| href
+| String
+| No
+| 
+| <nowiki>URL to associate with the grid item. You can specify a URL that is relative to the current page</nowiki>
+
+|-
+| hrefKey
+| String
+| No
+| 
+| <nowiki>The name of a query column when the grid uses a query. The column specified becomes the Key 
+		regardless of the select mode for the grid.</nowiki>
+
+|-
+| target
+| String
+| No
+| 
+| <nowiki>The name of the frame in which to open the link specified in href.</nowiki>
+
+|-
+| select
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes lets end users select a column in a grid control. When No, the column cannot 
+		be edited, even if the cfgrid insert or delete attributes are enabled. The value of the select 
+		attribute is ignored if the cfgrid selectMode attribute is set to Row or Browse.</nowiki>
+
+|-
+| display
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Use to hide columns. Default is Yes to display the column.</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| headerFont
+| String
+| No
+| 
+| <nowiki>Font to use for the column header. Default is as specified by the corresponding attribute of 
+		cfgrid.</nowiki>
+
+|-
+| headerFontSize
+| number
+| No
+| 
+| <nowiki>Font size to use for the column header, in pixels. Default is as specified by the 
+		orresponding attribute of cfgrid.</nowiki>
+
+|-
+| headerItalic
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays column header text in italic. Default is as specified by the 
+		corresponding attribute of cfgrid.</nowiki>
+
+|-
+| headerBold
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays header text in boldface. Default is as specified by the 
+		corresponding attribute of cfgrid.</nowiki>
+
+|-
+| headerTextColor
+| String
+| No
+| 
+| <nowiki>Color value for the grid control column header text. Entries are: black (default), magenta, 
+		cyan, orange, darkgray, pink, gray, white, lightgray, yellow.</nowiki>
+
+|-
+| dataAlign
+| String
+| No
+| 
+| <nowiki>Alignment for column data. Entries are: left, center, or right. Default is as specified 
+		by cfgrid.</nowiki>
+
+|-
+| headerAlign
+| String
+| No
+| 
+| <nowiki>Alignment for the column header text. Default is as specified by cfgrid.</nowiki>
+
+|-
+| numberFormat
+| String
+| No
+| 
+| <nowiki>The format for displaying numeric data in the grid. For information about mask characters, 
+		see "numberFormat mask characters".</nowiki>
+
+|-
+| values
+| String
+| No
+| 
+| <nowiki>Formats cells in the column as drop down list boxes. lets end users select an item in a drop 
+		down list. Use the values attribute to specify the items you want to appear in the drop down list.</nowiki>
+
+|-
+| valuesDisplay
+| String
+| No
+| 
+| <nowiki>Used to map elements specified in the values attribute to a string of your choice to display 
+		in the drop down list. Enter comma separated strings and/or numeric range(s).</nowiki>
+
+|-
+| valuesDelimiter
+| String
+| No
+| 
+| <nowiki>Character to use as a delimiter in the values and valuesDisplay attributes. Default 
+		is "," (comma).</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

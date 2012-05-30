@@ -1,0 +1,53 @@
+<div style="float:right">__TOC__</div>
+= setEncoding =
+
+== Description ==
+Sets the character encoding (character set) of Form and URL<br/>
+scope variable values; used when the character encoding of<br/>
+the input to a form, or the character encoding of a URL, is<br/>
+not in UTF-8 encoding.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+setEncoding(string scope,string encoding): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| scope
+| string
+| Yes
+|  
+
+|-
+| encoding
+| string
+| Yes
+|  
+
+|}
+

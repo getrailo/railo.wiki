@@ -1,0 +1,333 @@
+
+<div style="float:right">__TOC__</div>
+= cfchart =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfchart  
+	[backgroundColor="String"]
+	[Legendmultiline="Boolean"]
+	[chartHeight="number"]
+	[chartWidth="number"]
+	[dataBackgroundColor="String"]
+	[font="String"]
+	[fontBold="Boolean"]
+	[fontItalic="Boolean"]
+	[fontSize="number"]
+	[foregroundColor="String"]
+	[format="String"]
+	[gridlines="number"]
+	[labelFormat="String"]
+	[markerSize="number"]
+	[name="String"]
+	[pieSliceStyle="String"]
+	[scaleFrom="number"]
+	[scaleTo="number"]
+	[seriesPlacement="String"]
+	[show3D="Boolean"]
+	[showBorder="Boolean"]
+	[showLegend="Boolean"]
+	[showMarkers="Boolean"]
+	[showXGridlines="Boolean"]
+	[showYGridlines="Boolean"]
+	[sortXAxis="Boolean"]
+	[style="String"]
+	[title="String"]
+	[tipbgcolor="String"]
+	[tipStyle="String"]
+	[url="String"]
+	[xAxisTitle="String"]
+	[xAxisType="String"]
+	[xOffset="number"]
+	[yAxisTitle="String"]
+	[yAxisType="String"]
+	[yOffset="number"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| backgroundColor
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| Legendmultiline
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| chartHeight
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| chartWidth
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| dataBackgroundColor
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| font
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| fontBold
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| fontItalic
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| fontSize
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| foregroundColor
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| format
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| gridlines
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| labelFormat
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| markerSize
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| pieSliceStyle
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| scaleFrom
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| scaleTo
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| seriesPlacement
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| show3D
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| showBorder
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| showLegend
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| showMarkers
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| showXGridlines
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| showYGridlines
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| sortXAxis
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| style
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| title
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tipbgcolor
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tipStyle
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| url
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| xAxisTitle
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| xAxisType
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| xOffset
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| yAxisTitle
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| yAxisType
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| yOffset
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

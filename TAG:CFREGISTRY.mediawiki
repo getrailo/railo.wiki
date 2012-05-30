@@ -1,0 +1,82 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfregistry =
+== Syntax ==
+<source lang="coldfusion">
+<cfregistry
+	action="string"
+	branch="string"
+	[entry="string"]
+	[name="string"]
+	[sort="string"]
+	[type="string"]
+	[value="string"]
+	[variable="string"]>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Reads, writes, and deletes keys and values in the system registry. The cfregistry tag is supported <br/>
+on all platforms, including Linux, Solaris, and HP-UX.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| Yes
+| action to the registry
+|-
+| branch
+| string
+| Yes
+| Name of a registry branch.
+|-
+| entry
+| string
+| No
+| Registry value to access.
+|-
+| name
+| string
+| No
+| Name of record set to contain returned keys and values.
+|-
+| sort
+| string
+| No
+| Sorts query column data (case-insensitive). Sorts on Entry, Type, and Value columns as text. Specify a combination of columns from query output, in a comma-delimited list. For example: <br/>
+sort = &quot;value desc, entry asc&quot;<br/>
+asc: ascending (a to z) sort order <br/>
+desc: descending (z to a) sort order
+|-
+| type
+| string
+| No
+| string: return string values <br/>
+dWord: return DWord values <br/>
+key: return keys <br/>
+any: return keys and values
+|-
+| value
+| string
+| No
+| Value data to set. If you omit this attribute, cfregistry creates default value, as follows:<br/>
+string: creates an empty string: &quot;&quot; <br/>
+dWord: creates a value of 0 (zero)
+|-
+| variable
+| string
+| No
+| Variable into which to put value.
+|}

@@ -1,0 +1,35 @@
+<div style="float:right">__TOC__</div>
+= evaluate =
+
+== Description ==
+Evaluates one or more string expressions, dynamically, from<br/>
+left to right. (The results of an evaluation on the left can<br/>
+have meaning in an expression to the right.) Returns the<br/>
+result of evaluating the rightmost expression.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+evaluate(): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+There is no restriction for this function regarding its arguments.
+	
+		
+It must have at least 1 arguments.
+		
+	
+
+

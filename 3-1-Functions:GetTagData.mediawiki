@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= GetTagData =
+
+== Description ==
+<nowiki>return information to a Tag as Struct</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+GetTagData(nameSpaceWithSeperator,tagName)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| struct
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| nameSpaceWithSeperator
+| String
+| Yes
+| 1
+| 
+| <nowiki>The namesapce of the tag with the seperator Example: cf, rc: aso.</nowiki>
+
+|-
+| tagName
+| String
+| Yes
+| 2
+| 
+| <nowiki>The tag name without namespace Example: login,mail aso.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

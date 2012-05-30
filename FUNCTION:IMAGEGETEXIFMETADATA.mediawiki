@@ -1,0 +1,52 @@
+<div style="float:right">__TOC__</div>
+= imageGetExifMetadata =
+
+== Description ==
+Retrieves the Exchangeable Image File Format (EXIF) headers in an image as a CFML structure.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageGetExifMetadata(any name): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|}
+
+<source lang="coldfusion"><cfset oImg = ImageRead(“img.jpg”)>
+<cfdump eval=imageGetEXIFMetadata(oImg)>
+<cfdump var=”#imageGetEXIFTag(oImg, “width”)>
+</source>
+The tags defined inside a picture are not limited. The function simply returns the key & values stored as EXIF data inside a picture.
+
+==== History ====
+'''Railo 3.3''': Introduced this function

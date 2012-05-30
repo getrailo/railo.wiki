@@ -1,0 +1,74 @@
+== Magic Functions - Getters / Setters ==
+
+=== Enabling Magic Functions via Admin ===
+You can enable magic functions in the web / server context by going to:
+<source>
+http://{your host name}/railo-context/admin/web.cfm?action=resources.component - Local web context
+http://{your host name}/railo-context/admin/server.cfm?action=resources.component - Global web context
+</source>
+
+Enable the settings:
+
+[[Image:http://railo.ch/blog/enclosures/mgs_settings.png|Settings]]
+
+=== The Code ===
+Once, you've checked and enabled it, we're ready to start with some code. I created <em>person.cfc</em> with the following code:
+
+''person.cfc''
+<source lang="coldfusion">
+<cfcomponent>
+<cffunction name="init" access="public" output="no" hint="initalization">
+<cfreturn this>
+</cffunction>
+<cffunction name="setage" access="public" output="no" hint="This sets the age">
+<cfargument name="value" required="yes" type="numeric">
+<cfif arguments.value LT 30>
+<cfthrow message="Blah! You're just a young pup!">
+<cfelse>
+<cfset variables.age = arguments.value>
+</cfif>
+</cffunction>
+<cffunction name="getage" access="public" returntype="string" output="no" hint="This gets the age">
+<cfreturn "My age is #variables.age#">
+</cffunction>
+<cffunction name="dump" access="public" output="no" hint="I'm just here for debugging purposes">
+<cfreturn variables>
+</cffunction>
+</cfcomponent>
+</source>
+
+So, this is a person object, but I didn't declare age or name anywhere. I did create two age specific functions ( ''getage()'' / ''setage'' ). Now, I'm going to call my Person component via my ''index.cfm'':
+<source lang="coldfusion">
+<cfset oPerson = createObject('component','person').init()>
+<!--- In Railo 3.1.2.015, you can write this as: <cfset oPerson = new person()> --->
+<cfdump var="#oPerson#">
+</source>
+
+My dump:
+
+[[Image:http://railo.ch/blog/enclosures/mgs_dump.png|Object Dump]]
+
+Now, let's play around a little bit by setting some properties and cfoutput'ing it:
+<source lang="coldfusion">
+<cfset oPerson.name = "Todd Rafferty">
+<cfset oPerson.age = 37>
+<cfoutput>#oPerson.name#</cfoutput><!--- Result: "Todd Rafferty" --->
+<cfoutput>#oPerson.age#</cfoutput><!--- Result: Guess? Check below to find out if you're right! --->
+</source>
+
+[[Image:http://railo.ch/blog/enclosures/mgs_result.png|Result]]
+
+So, you can see here that oPerson.age didn't output to just "37", it actually returned "My age is 37" as found in the '''getage()''' function. Now, what happens if I try to lie and I say that I'm 29?
+
+<source lang="coldfusion">
+<cfset oPerson.age = 29>
+</source>
+
+The result?
+
+[[Image:http://railo.ch/blog/enclosures/mgs_error.png|Error:]]
+
+You could further expand on this so that ''setName()'' validates that the user actually exists and throws an error if it doesn't.
+
+== External Resource ==
+* Mark Drew's blog post on [http://www.markdrew.co.uk/blog/post.cfm/railo-orm-and-magic-functions Railo ORM and Magic Functions]

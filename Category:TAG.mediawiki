@@ -1,0 +1,6 @@
+
+== Category: TAG ==
+
+All pages under the Category ''TAG'':<br/>
+<feed url="/feed/page/listByCategory?category=TAG" display="numbered" />
+		

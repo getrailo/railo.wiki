@@ -1,0 +1,293 @@
+
+<div style="float:right">__TOC__</div>
+= cfvideo =
+
+== Description ==
+<nowiki>play a video</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfvideo  
+	[execution="String"]
+	action="String"
+	[source="String"]
+	[source1="String"]
+	[source2="String"]
+	[destination="String"]
+	[name="String"]
+	[nameconflict="String"]
+	[width="String"]
+	[height="String"]
+	[debug="String"]
+	[buffersize="number"]
+	[profile="String"]
+	[quality="String"]
+	[audiobitrate="String"]
+	[audiosamplerate="String"]
+	[aspectRatio="String"]
+	[fps="number"]
+	[framerate="number"]
+	[videoBitrate="String"]
+	[videoBitrateMin="String"]
+	[videoBitrateMax="String"]
+	[videoBitrateTolerance="String"]
+	[author="String"]
+	[title="String"]
+	[comment="String"]
+	[copyright="String"]
+	[max="String"]
+	[start="String"]
+	[result="String"]
+	[videocodec="String"]
+	[audiocodec="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| execution
+| String
+| No
+| 
+| <nowiki>values can be "quality" or "performance"</nowiki>
+
+|-
+| action
+| String
+| Yes
+| 
+| <nowiki>Type of video manipulation that the tag performs. provided actions are [info,convert,cutimage,concat]</nowiki>
+
+|-
+| source
+| String
+| No
+| 
+| <nowiki>source video to read in</nowiki>
+
+|-
+| source1
+| String
+| No
+| 
+| <nowiki>"left" source video to read in for concatination</nowiki>
+
+|-
+| source2
+| String
+| No
+| 
+| <nowiki>"right" source video to read in for concatination</nowiki>
+
+|-
+| destination
+| String
+| No
+| 
+| <nowiki>directory of the destination video to create</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>name of the destination video</nowiki>
+
+|-
+| nameconflict
+| String
+| No
+| 
+| <nowiki>Action to take if filename is the same as that of a file in the directory. (error,skip,overwrite,makeunique)</nowiki>
+
+|-
+| width
+| String
+| No
+| 
+| <nowiki>width of destination video</nowiki>
+
+|-
+| height
+| String
+| No
+| 
+| <nowiki>height of destination video</nowiki>
+
+|-
+| debug
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| buffersize
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| profile
+| String
+| No
+| 
+| <nowiki>standart profile definition (declared in video.xml)</nowiki>
+
+|-
+| quality
+| String
+| No
+| 
+| <nowiki>alias for profile</nowiki>
+
+|-
+| audiobitrate
+| String
+| No
+| 
+| <nowiki>audio bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
+
+|-
+| audiosamplerate
+| String
+| No
+| 
+| <nowiki>audio sampling rate, default same as input or part of defined quality</nowiki>
+
+|-
+| aspectRatio
+| String
+| No
+| 
+| <nowiki>aspect ratio (16:9,4:3)</nowiki>
+
+|-
+| fps
+| number
+| No
+| 
+| <nowiki>how many frames are used per second</nowiki>
+
+|-
+| framerate
+| number
+| No
+| 
+| <nowiki>how many frames are used per second (alias for fps)</nowiki>
+
+|-
+| videoBitrate
+| String
+| No
+| 
+| <nowiki>video bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
+
+|-
+| videoBitrateMin
+| String
+| No
+| 
+| <nowiki>minimal video bitrate of variable bitrate, default same as input or part of defined quality  (example: 10kbps, 10mbps, 10bps)</nowiki>
+
+|-
+| videoBitrateMax
+| String
+| No
+| 
+| <nowiki>maximal video bitrate of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
+
+|-
+| videoBitrateTolerance
+| String
+| No
+| 
+| <nowiki>video bitrate tolerance of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
+
+|-
+| author
+| String
+| No
+| 
+| <nowiki>author meta data of the destinatin video</nowiki>
+
+|-
+| title
+| String
+| No
+| 
+| <nowiki>title meta data of the destinatin video</nowiki>
+
+|-
+| comment
+| String
+| No
+| 
+| <nowiki>comment meta data of the destinatin video</nowiki>
+
+|-
+| copyright
+| String
+| No
+| 
+| <nowiki>copyright meta data of the destinatin video</nowiki>
+
+|-
+| max
+| String
+| No
+| 
+| <nowiki>maximal length of destination video, you can defines max frame (10f) or max time (1145ms,3.123s)</nowiki>
+
+|-
+| start
+| String
+| No
+| 
+| <nowiki>offset of destination video based on source, you can defines frames (10f) or time (1145ms,3.123s)</nowiki>
+
+|-
+| result
+| String
+| No
+| 
+| <nowiki>name of struct that hold action info (default:cfvideo)</nowiki>
+
+|-
+| videocodec
+| String
+| No
+| 
+| <nowiki>force video codec</nowiki>
+
+|-
+| audiocodec
+| String
+| No
+| 
+| <nowiki>force audio codec</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

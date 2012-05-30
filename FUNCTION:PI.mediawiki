@@ -1,0 +1,28 @@
+<div style="float:right">__TOC__</div>
+= pi =
+
+== Description ==
+Gets the mathematical constant p, accurate to 15 digits.<br/>
+The number 3.14159265358979.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+pi(): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

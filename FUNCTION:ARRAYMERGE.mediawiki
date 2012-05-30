@@ -1,0 +1,56 @@
+<div style="float:right">__TOC__</div>
+= arrayMerge =
+
+== Description ==
+This function merges two arrays to a single one.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+arrayMerge(array array1,array array2,[boolean leaveIndex]): array
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| array
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| array1
+| array
+| Yes
+|  first array
+
+|-
+| array2
+| array
+| Yes
+|  second array
+
+|-
+| leaveIndex
+| boolean
+| No
+|  defines whether the merged arrays will maintain their index values or if the second array will simply append to the first one. If both arrays contain the same index and you specified the parameter leaveIndex to true, the corresponding index in the resulting array will always contain the value of the index of the first array.
+
+|}
+

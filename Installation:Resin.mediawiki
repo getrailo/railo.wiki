@@ -1,0 +1,19 @@
+== Railo & Resin Installation ==
+
+=== OS X ===
+* [http://www.cjboco.com/blog.cfm/post/installing-railo-3-1-on-mac-os-x-10-6-snow-leopard Installing Railo 3.1 with Resin On Mac OS X 10.6 (Snow Leopard)]
+* [http://www.cjboco.com/blog.cfm/post/installing-railo-3-1-on-mac-os-x-10-5-leopard Installing Railo 3.1 with REsin On Mac OS X 10.5 (Leopard)]
+
+=== Virtual Host Tip ===
+Tip by Matthew Williams of geodesicgrafx.com
+# Create a folder called "hosts" in the main railo directory.
+# Create a folder that exactly matches the domain name you're using eg "www.mystuff.com".  This means you'll also have to create a "mystuff.com" to capture those that leave off the "www" part.
+# Create a host.xml file in the domain folder format it as:
+<source lang="xml">
+<host root-directory="c:/myfolder" xmlns="http://caucho.com/ns/resin">
+	<host-alias>www.mystuff.com</host-alias>
+	<web-app id="/" root-directory="." />
+</host>
+</source>
+
+[[Railo_Installation|Return to Installation]]

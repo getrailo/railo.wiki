@@ -1,0 +1,215 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfldap =
+== Syntax ==
+<source lang="coldfusion">
+<cfldap
+	[action="string"]
+	[attributes="string"]
+	[delimiter="string"]
+	[dn="string"]
+	[filter="string"]
+	[filterfile="string"]
+	[maxrows="number"]
+	[modifytype="string"]
+	[name="string"]
+	[password="string"]
+	[port="number"]
+	[rebind="boolean"]
+	[referral="numeric"]
+	[returnasbinary="string"]
+	[scope="string"]
+	[secure="string"]
+	[separator="string"]
+	server="string"
+	[sort="string"]
+	[sortcontrol="string"]
+	[start="string"]
+	[startrow="number"]
+	[timeout="number"]
+	[username="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  ldap
+	[action="string"]
+	[attributes="string"]
+	[delimiter="string"]
+	[dn="string"]
+	[filter="string"]
+	[filterfile="string"]
+	[maxrows="number"]
+	[modifytype="string"]
+	[name="string"]
+	[password="string"]
+	[port="number"]
+	[rebind="boolean"]
+	[referral="numeric"]
+	[returnasbinary="string"]
+	[scope="string"]
+	[secure="string"]
+	[separator="string"]
+	server="string"
+	[sort="string"]
+	[sortcontrol="string"]
+	[start="string"]
+	[startrow="number"]
+	[timeout="number"]
+	[username="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Provides an interface to LDAP Lightweight Directory Access Protocol <br/>
+directory servers like the Netscape Directory Server.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| No
+| Specifies the LDAP action.
+|-
+| attributes
+| string
+| No
+| Required if action = &quot;Query&quot;, &quot;Add&quot;, &quot;ModifyDN&quot;, or &quot;Modify&quot;<br/>
+For queries: comma-delimited list of attributes to return. For<br/>
+queries, to get all attributes, specify &quot;*&quot;.<br/>
+If action = &quot;add&quot; or &quot;modify&quot;, you can specify a list of update<br/>
+columns. Separate attributes with a semicolon.<br/>
+If action = &quot;ModifyDN&quot;, CFML passes attributes to the<br/>
+LDAP server without syntax checking.
+|-
+| delimiter
+| string
+| No
+| Specifies the character that cfldap uses to separate multiple attribute name/value pairs when more than one attribute is specified in the attribute attribute or the attribute that you want to use has the default delimiter character, which is the semicolon (;), such as mgrpmsgrejecttext;lang-en. The delimiter character is used by the query, add, and <br/>
+modify action attributes, and is used by cfldap to output multi-value attributes
+|-
+| dn
+| string
+| No
+| Specifies the distinguished name for update actions.
+|-
+| filter
+| string
+| No
+| Search criteria for action = &quot;Query&quot;.<br/>
+List attributes in the form:<br/>
+&quot;(attribute operator value)&quot; Example: &quot;(sn = Smith)&quot;
+|-
+| filterfile
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| maxrows
+| number
+| No
+| Specifies the maximum number of entries for LDAP queries.
+|-
+| modifytype
+| string
+| No
+| Indicates whether to add, delete, or replace an attribute in a multi-value list of attributes.
+|-
+| name
+| string
+| No
+| The name you assign to the LDAP query.
+|-
+| password
+| string
+| No
+| used when username is defined
+|-
+| port
+| number
+| No
+| Port defaults to the standard LDAP port, 389.
+|-
+| rebind
+| boolean
+| No
+| If you set rebind to Yes, cfldap attempts to rebind the referral callback and reissue the query <br/>
+by the referred address using the original credentials. The default is No, which means referred <br/>
+connections are anonymous.
+|-
+| referral
+| numeric
+| No
+| Number of hops allowed in a referral. A value of 0 disables referred addresses for LDAP; no data is returned.
+|-
+| returnasbinary
+| string
+| No
+| A comma-delimited list of columns that are to be returned as binary values.
+|-
+| scope
+| string
+| No
+| Specifies the scope of the search from the entry specified in the Start attribute <br/>
+for action = &quot;Query&quot;.
+|-
+| secure
+| string
+| No
+| The type of security to use
+|-
+| separator
+| string
+| No
+| Specifies the character that cfldap uses to separate attribute values in multi-value attributes. This character is used by the query, add, and modify action attributes, and <br/>
+by cfldap to output multi-value attributes. The default character is the comma (,).
+|-
+| server
+| string
+| Yes
+| Host name &quot;biff.upperlip.com&quot; or IP address &quot;192.1.2.225&quot; of the LDAP server.
+|-
+| sort
+| string
+| No
+| Indicates the attribute or attributes by which to sort query results. Use a comma to separate attributes.
+|-
+| sortcontrol
+| string
+| No
+| Specifies how to sort query results.
+|-
+| start
+| string
+| No
+| Specifies the distinguished name of the entry to be used to start the search.
+|-
+| startrow
+| number
+| No
+| Used in conjunction with action = &quot;Query&quot;. Specifies the first row of the LDAP query to insert <br/>
+into the query. The default is 1.
+|-
+| timeout
+| number
+| No
+| Specifies the maximum amount of time, in seconds, to wait for LDAP processing. Defaults to <br/>
+* 60 seconds.
+|-
+| username
+| string
+| No
+| If no user name is specified, the LDAP connection is anonymous.
+|}

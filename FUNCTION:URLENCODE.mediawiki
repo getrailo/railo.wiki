@@ -1,0 +1,56 @@
+<div style="float:right">__TOC__</div>
+= urlEncode =
+
+== Description ==
+encode a url
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+urlEncode(string string,[string charset,[boolean force]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  
+
+|-
+| charset
+| string
+| No
+|  
+
+|-
+| force
+| boolean
+| No
+|  
+
+|}
+

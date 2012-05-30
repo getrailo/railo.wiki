@@ -1,0 +1,26 @@
+Here follows a description of all Railo functions that do not exist in or differ from the CFML standard (ACF 8).
+
+== Unsupported functions ==
+The following functions are currently not supported under Railo:
+* isDDX
+* isPDFFile
+* precisionEvaluate
+* getSOAP*
+* getGatewayHelper
+* sendGatewayMessage
+* getPrinterInfo
+* queryConvertForGrid
+* verifyClient
+* ajax*
+* dotNetToCFType
+
+== Supported with limitations ==
+These functions are supported by Railo, but differ in their function from the CFML standards.
+* createObject
+** no support for type corba and .NET
+* decrypt/encrypt
+** no support for arguments IVorSalt and iterations
+* rand
+** no support for "IBMSecureRandom" algorithm
+* xmlTransform
+** no support for argument parameters

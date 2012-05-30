@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= QuerySetCell =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+QuerySetCell(query,column_name,value[,row_number])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| query
+| Query
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| column_name
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| value
+| Any
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| row_number
+| number
+| No
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

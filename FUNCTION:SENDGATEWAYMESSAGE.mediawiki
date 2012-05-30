@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= sendGatewayMessage =
+
+== Description ==
+Sends an outgoing message through a event gateway.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+sendGatewayMessage(string gatewayID,struct data): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| gatewayID
+| string
+| Yes
+|  Identifier of the gateway to send the message.
+
+|-
+| data
+| struct
+| Yes
+|  A structure.
+
+|}
+

@@ -1,0 +1,142 @@
+
+<div style="float:right">__TOC__</div>
+= cfinvoke =
+
+== Description ==
+<nowiki>Invokes component methods from within a ColdFusion page or component. 
+			You use this tag to reference a WSDL file and consume a web service from within a block of CFML code.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfinvoke  
+	[component="Any"]
+	[method="String"]
+	[returnvariable="String"]
+	[argumentcollection="Struct"]
+	[username="String"]
+	[password="String"]
+	[webservice="String"]
+	[timeout="number"]
+	[proxyserver="String"]
+	[proxyport="number"]
+	[proxyuser="String"]
+	[proxypassword="String"]
+	[serviceport="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| component
+| Any
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| method
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| returnvariable
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| argumentcollection
+| Struct
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| webservice
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| proxyserver
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| proxyport
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| proxyuser
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| proxypassword
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| serviceport
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= ucFirst =
+
+== Description ==
+does the first character of the given string upper case.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+ucFirst(string string): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  
+
+|}
+

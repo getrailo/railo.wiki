@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getCurrentContext =
+
+== Description ==
+return the context (stacktrace) of the current position.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getCurrentContext(): array
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| array
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

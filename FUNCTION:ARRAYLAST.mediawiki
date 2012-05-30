@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= arrayLast =
+
+== Description ==
+Returns the last element of an array
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+arrayLast(array array): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+|  a array
+
+|}
+

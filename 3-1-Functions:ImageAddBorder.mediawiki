@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= ImageAddBorder =
+
+== Description ==
+<nowiki>Adds a rectangular border around the outside edge of a image.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageAddBorder(name[,thickness][,color][,borderType])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| thickness
+| number
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| color
+| String
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| borderType
+| String
+| No
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

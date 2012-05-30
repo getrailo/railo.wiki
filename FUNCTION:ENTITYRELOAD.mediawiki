@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= entityReload =
+
+== Description ==
+Reloads data for an entity that is already loaded.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+entityReload(object entity): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| entity
+| object
+| Yes
+|  name of the entity
+
+|}
+

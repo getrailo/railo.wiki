@@ -1,0 +1,65 @@
+<div style="float:right">__TOC__</div>
+= imageTranslate =
+
+== Description ==
+Copies an image to a new location on the plane.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageTranslate(any name,number xTrans,number yTrans,[string interpolation]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| xTrans
+| number
+| Yes
+|  Displacement in the x direction.
+
+|-
+| yTrans
+| number
+| Yes
+|  Displacement in the y direction.
+
+|-
+| interpolation
+| string
+| No
+|  Type of interpolation:<br/>
+- nearest (default): Applies the nearest neighbor method of interpolation. Image quality is lower than the other interpolation methods, but processing is fastest.<br/>
+- bilinear: Applies the bilinear method of interpolation. The quality of the image is less pixelated than the default, but processing is slower.<br/>
+- bicubic: Applies the bicubic method of interpolation. Generally, the quality of image is highest with this method and processing is slowest.
+
+|}
+

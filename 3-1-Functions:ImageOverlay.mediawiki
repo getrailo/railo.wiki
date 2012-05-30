@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= ImageOverlay =
+
+== Description ==
+<nowiki>Reads two source images and overlays the second source image on the first source image.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageOverlay(source1,source2)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| source1
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| source2
+| Any
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

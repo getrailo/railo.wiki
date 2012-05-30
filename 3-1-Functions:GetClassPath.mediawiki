@@ -1,0 +1,36 @@
+
+<div style="float:right">__TOC__</div>
+= GetClassPath =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+GetClassPath()
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| array
+| 
+|}
+
+== Arguments ==
+
+''No Arguments''
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= fileSetLastModified =
+
+== Description ==
+For the given file, set the last modification date
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+fileSetLastModified(any source,date date): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| source
+| any
+| Yes
+|  file path
+
+|-
+| date
+| date
+| Yes
+|  last modified date
+
+|}
+

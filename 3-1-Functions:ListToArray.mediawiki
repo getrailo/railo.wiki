@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= ListToArray =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ListToArray(list[,delimiter][,includeEmptyFields])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| array
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| list
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| delimiter
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| includeEmptyFields
+| Boolean
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,6 @@
+Railo 3.3 introduced a set of smaller enhancments.
+
+* The Railo Administrator now allows you to easily turn on GZIP response compression by checking a checkbox under Settings/Output.
+* Check datasource checkbox that allows you to define whether Railo should check a datasource. Prior to Railo 3.3 this check was always performed which made it impossible to define a datasource that might be defined with a non-existing user.
+* It is now possible to define whether Railo should use a time server or not. This can be done in the administrator under: Settings/Regional
+* small layout changes

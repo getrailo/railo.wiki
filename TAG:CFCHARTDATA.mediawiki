@@ -1,0 +1,37 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfchartdata =
+== Syntax ==
+<source lang="coldfusion">
+<cfchartdata
+	item="string"
+	value="number">
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Used with the cfchart and cfchartseries tags. This tag defines chart data points. Its data is submitted to the cfchartseries tag.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| item
+| string
+| Yes
+| string; data point name
+|-
+| value
+| number
+| Yes
+| number or expression; data point value
+|}

@@ -1,0 +1,59 @@
+<div style="float:right">__TOC__</div>
+= structFindKey =
+
+== Description ==
+Searches recursively through a substructure of nested arrays,<br/>
+structures, and other elements, for structures whose values<br/>
+match the search key in the value parameter.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+structFindKey(struct Top,string Key,[string Scope]): array
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| array
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| Top
+| struct
+| Yes
+|  object from which to start search. This parameter requires an object, not a name of an object.
+
+|-
+| Key
+| string
+| Yes
+|  
+
+|-
+| Scope
+| string
+| No
+|  - one (default): returns one matching key.<br/>
+- all: returns all matching keys
+
+|}
+

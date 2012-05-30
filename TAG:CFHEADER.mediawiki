@@ -1,0 +1,69 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfheader =
+== Syntax ==
+<source lang="coldfusion">
+<cfheader
+	[charset="string"]
+	[name="string"]
+	[statuscode="number"]
+	[statustext="string"]
+	[value="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  header
+	[charset="string"]
+	[name="string"]
+	[statuscode="number"]
+	[statustext="string"]
+	[value="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Generates custom HTTP response headers to return to the client.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| charset
+| string
+| No
+| The character encoding in which to encode the header value.<br/>
+For more information on character encodings, see:<br/>
+www.w3.org/International/O-charset.html.
+|-
+| name
+| string
+| No
+| A name for the header.
+|-
+| statuscode
+| number
+| No
+| A number that sets the HTTP status code.
+|-
+| statustext
+| string
+| No
+| Text that explains the status code. This attribute is used in conjunction with the <br/>
+statusCode attribute.
+|-
+| value
+| string
+| No
+| A value for the HTTP header. This attribute is used in conjunction with the name attribute.
+|}

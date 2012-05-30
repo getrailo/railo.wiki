@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= imageSetDrawingalpha =
+
+== Description ==
+Sets the current drawing alpha for images. All subsequent graphics operations use the specified alpha.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageSetDrawingalpha(any name,number alpha): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| alpha
+| number
+| Yes
+|  a floating point number in range 0-1
+
+|}
+

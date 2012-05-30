@@ -1,0 +1,182 @@
+
+<div style="float:right">__TOC__</div>
+= cfloop =
+
+== Description ==
+<nowiki>Looping is a very powerful programming technique that lets you repeat a set of instructions or 
+  display output repeatedly until one or more conditions are met. cfloop supports five types of loops.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfloop  
+	[index="String"]
+	[from="number"]
+	[to="number"]
+	[step="number"]
+	[condition="String"]
+	[query="String"]
+	[startRow="number"]
+	[endRow="number"]
+	[list="String"]
+	[array="Array"]
+	[delimiters="String"]
+	[collection="Any"]
+	[item="String"]
+	[file="String"]
+	[characters="number"]
+	[startline="number"]
+	[endline="number"]
+	[charset="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| index
+| String
+| No
+| 
+| <nowiki>Index value. ColdFusion sets it to from value and increments or decrements by step value, until it equals to value.</nowiki>
+
+|-
+| from
+| number
+| No
+| 
+| <nowiki>Beginning value of index.</nowiki>
+
+|-
+| to
+| number
+| No
+| 
+| <nowiki>Ending value of index.</nowiki>
+
+|-
+| step
+| number
+| No
+| 
+| <nowiki>Step by which to increment or decrement the index value.</nowiki>
+
+|-
+| condition
+| String
+| No
+| 
+| <nowiki>Condition that controls the loop.</nowiki>
+
+|-
+| query
+| String
+| No
+| 
+| <nowiki>Query that controls the loop.</nowiki>
+
+|-
+| startRow
+| number
+| No
+| 
+| <nowiki>First row of query that is included in the loop.</nowiki>
+
+|-
+| endRow
+| number
+| No
+| 
+| <nowiki>Last row of query that is included in the loop.</nowiki>
+
+|-
+| list
+| String
+| No
+| 
+| <nowiki>A list, variable, or file name; contains a list</nowiki>
+
+|-
+| array
+| Array
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| delimiters
+| String
+| No
+| 
+| <nowiki>Character(s) that separates items in list</nowiki>
+
+|-
+| collection
+| Any
+| No
+| 
+| <nowiki>Collection to loop over</nowiki>
+
+|-
+| item
+| String
+| No
+| 
+| <nowiki>Key for the collection</nowiki>
+
+|-
+| file
+| String
+| No
+| 
+| <nowiki>file path</nowiki>
+
+|-
+| characters
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| startline
+| number
+| No
+| 
+| <nowiki>start line</nowiki>
+
+|-
+| endline
+| number
+| No
+| 
+| <nowiki>end line</nowiki>
+
+|-
+| charset
+| String
+| No
+| 
+| <nowiki>charset for read the file</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

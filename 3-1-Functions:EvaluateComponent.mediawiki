@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= EvaluateComponent =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+EvaluateComponent(name,md5,members)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| any
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| md5
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| members
+| Struct
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

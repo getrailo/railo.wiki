@@ -1,0 +1,72 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfinsert =
+== Syntax ==
+<source lang="coldfusion">
+<cfinsert
+	[datasource="string"]
+	[formfields="string"]
+	[password="string"]
+	tablename="string"
+	[tableowner="string"]
+	[tablequalifier="string"]
+	[username="string"]>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Inserts records in data sources.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| datasource
+| string
+| No
+| Name of the data source that contains your table.
+|-
+| formfields
+| string
+| No
+| A comma-separated list of form fields to insert. If this attribute is not specified, all <br/>
+fields in the form are included in the operation.
+|-
+| password
+| string
+| No
+| If specified, password overrides the password value specified in the ODBC setup.
+|-
+| tablename
+| string
+| Yes
+| Name of the table you want the form fields inserted in.
+|-
+| tableowner
+| string
+| No
+| For data sources that support table ownership such as SQL Server, Oracle, and Sybase SQL <br/>
+Anywhere, use this field to specify the owner of the table.
+|-
+| tablequalifier
+| string
+| No
+| For data sources that support table qualifiers, use this field to specify the qualifier for the <br/>
+table. The purpose of table qualifiers varies across drivers. For SQL Server and Oracle, the qualifier <br/>
+refers to the name of the database that contains the table. For the Intersolv dBase driver, the <br/>
+qualifier refers to the directory where the DBF files are located.
+|-
+| username
+| string
+| No
+| If specified, username overrides the username value specified in the ODBC setup.
+|}

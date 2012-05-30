@@ -1,0 +1,67 @@
+<div style="float:right">__TOC__</div>
+= javaCast =
+
+== Description ==
+Converts the data type of a CFML variable to pass as an<br/>
+argument to an overloaded method of a Java object. Use only<br/>
+for scalar and string arguments.<br/>
+[type - quicky]<br/>
+boolean,int,long,float,double,string
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+javaCast(string type,any variable): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| type
+| string
+| Yes
+|  Data type to which to convert variable:<br/>
+bigdecimal (converts to java.math.BigDecimal)<br/>
+- boolean<br/>
+- byte<br/>
+- char<br/>
+- int<br/>
+- long<br/>
+- float<br/>
+- double<br/>
+- short<br/>
+- string<br/>
+- null<br/>
+- xxx[] where xxx is one of the following: any of the preceding types, except for null<br/>
+- a Java class name
+
+|-
+| variable
+| any
+| Yes
+|  the object to cast
+
+|}
+

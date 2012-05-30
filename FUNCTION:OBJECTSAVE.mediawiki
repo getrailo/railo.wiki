@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= objectSave =
+
+== Description ==
+serialize a (Serialiable) object to a binary repersentation of th object
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+objectSave(any input,[string filepath]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| input
+| any
+| Yes
+|  object to serialize
+
+|-
+| filepath
+| string
+| No
+|  path where railo should save the object
+
+|}
+

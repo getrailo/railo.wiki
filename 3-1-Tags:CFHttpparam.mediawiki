@@ -1,0 +1,86 @@
+
+<div style="float:right">__TOC__</div>
+= cfhttpparam =
+
+== Description ==
+<nowiki>Required for cfhttp POST operations, cfhttpparam is used to specify the parameters necessary to 
+	 build a cfhttp POST.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfhttpparam  
+	[name="String"]
+	type="String"
+	[value="Any"]
+	[file="String"]
+	[encoded="Boolean"]
+	[mimetype="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>A variable name for the data being passed.</nowiki>
+
+|-
+| type
+| String
+| Yes
+| 
+| <nowiki>The transaction type.</nowiki>
+
+|-
+| value
+| Any
+| No
+| 
+| <nowiki>Specifies the value of the URL, FormField, Cookie, File, or CGI variable being passed.</nowiki>
+
+|-
+| file
+| String
+| No
+| 
+| <nowiki>Required for type = "File".</nowiki>
+
+|-
+| encoded
+| Boolean
+| No
+| 
+| <nowiki>Applies to FormField and CGI types; ignored for all other types. Specifies whether to URLEncode the form field or header.</nowiki>
+
+|-
+| mimetype
+| String
+| No
+| 
+| <nowiki>Applies to File type; invalid for all other types. Specifies the MIME media type of the file contents. The content type can include an identifier for the character encoding of the file; for example, text/html; charset=ISO-8859-1 indicates that the file is HTML text in the ISO Latin-1 character encoding.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

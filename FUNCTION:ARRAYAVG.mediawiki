@@ -1,0 +1,56 @@
+<div style="float:right">__TOC__</div>
+= ArrayAvg =
+
+== Description ==
+Calculates the average of the values in an array.
+
+== Category ==
+Array functions
+
+== Implemented ==
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ArrayAvg(array)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| array
+| Number. If the array parameter value is an empty array, returns zero.
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+| 1
+|
+| <nowiki>Name of an array </nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion">
+<cfset sample = arrayNew(1) />  
+<cfset sample[1] = 5 />  
+<cfset sample[2] = 12 />  
+<cfset sample[3] = 6 />  
+<cfdump var="#ArrayAvg(sample)#" />  
+</source>

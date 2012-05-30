@@ -1,0 +1,63 @@
+
+<div style="float:right">__TOC__</div>
+= ImageSetBackgroundColor =
+
+== Description ==
+<nowiki>Sets the background color for the image. 
+			The background color is used for clearing a region. 
+			Setting the background color only affects the subsequent ImageClearRect calls.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageSetBackgroundColor(name,color)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| color
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

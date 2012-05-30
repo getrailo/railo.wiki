@@ -1,0 +1,36 @@
+
+<div style="float:right">__TOC__</div>
+= GetContextRoot =
+
+== Description ==
+<nowiki>returns the root of this actuell Page Context</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+GetContextRoot()
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+''No Arguments''
+
+
+== Example Usage ==
+
+

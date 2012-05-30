@@ -1,0 +1,198 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cffeed =
+== Syntax ==
+<source lang="coldfusion">
+<cffeed
+	[action="string"]
+	[columnmap="struct"]
+	[enclosuredir="string"]
+	[ignoreenclosureerror="boolean"]
+	[name="any"]
+	[outputfile="string"]
+	[overwrite="boolean"]
+	[overwriteenclosure="boolean"]
+	[properties="any"]
+	[proxypassword="string"]
+	[proxyport="number"]
+	[proxyserver="string"]
+	[proxyuser="string"]
+	[query="any"]
+	[source="string"]
+	[timeout="number"]
+	[useragent="string"]
+	[xmlvar="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  feed
+	[action="string"]
+	[columnmap="struct"]
+	[enclosuredir="string"]
+	[ignoreenclosureerror="boolean"]
+	[name="any"]
+	[outputfile="string"]
+	[overwrite="boolean"]
+	[overwriteenclosure="boolean"]
+	[properties="any"]
+	[proxypassword="string"]
+	[proxyport="number"]
+	[proxyserver="string"]
+	[proxyuser="string"]
+	[query="any"]
+	[source="string"]
+	[timeout="number"]
+	[useragent="string"]
+	[xmlvar="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Reads or creates an RSS or Atom syndication feed. <br/>
+This tag can read various RSS and Atom 0.3 versions. It can create RSS 2.0 or Atom 1.0 feeds.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| No
+| The name to use for the JavaScript proxy class.<br/>
+The action to take, one of the following values:<br/>
+&quot;create&quot; Creates an RSS 2.0 or Atom 1.0 feed XML document and saves it in a variable, writes it to a file, or both.<br/>
+&quot;read&quot; Parses an RSS or Atom feed from a URL or an XML file and saves it in a structure or query.<br/>
+You can also get query metadata in a separate structure. (optional, default= read)
+|-
+| columnmap
+| struct
+| No
+| Used only for the create action with a query attribute.<br/>
+A structure specifying a mapping between the names of the columns in the object specified by the query attribute<br/>
+and the columns of the feed format, as described in the Query attribute section.<br/>
+The key for each field must be a column name listed in the Query columns section. The value of the field must be<br/>
+the name of the corresponding column in the query object used as input to the create action.
+|-
+| enclosuredir
+| string
+| No
+| Used only for the read action.<br/>
+Path to the directory in which to save any enclosures that are available in the feed being read.<br/>
+The path can be absolute or relative to the CFML file.<br/>
+If the directory does not exist, Railo generates an error.<br/>
+If you omit this attribute, Railo does not save enclosures.<br/>
+To specify the directory that contains the current page, set this attribute to .(period).
+|-
+| ignoreenclosureerror
+| boolean
+| No
+| If this attribute is true, Railo attempts to save all enclosures.<br/>
+If it encounters an error downloading one enclosure, it continues downloading other enclosures and writes the<br/>
+error information in the server log.<br/>
+If this attribute is false, Railo stops downloading all enclosures and generates an error when it encounters<br/>
+an error downloading an enclosure.<br/>
+Note: Enclosure errors can occur if the specified enclosure is of a type that the web server does not allow to be<br/>
+downloaded. (optional, default=false)
+|-
+| name
+| any
+| No
+| A structure that contains complete feed data:<br/>
+The output of a read action.<br/>
+The input definition of the feed to create.<br/>
+This structure contains complete feed information.<br/>
+When you specify the name attribute for a create action, you must put it in pound signs (#).
+|-
+| outputfile
+| string
+| No
+| Path of the file in which to write the feed as XML text.<br/>
+The path can be absolute, or relative to the CFML file.
+|-
+| overwrite
+| boolean
+| No
+| Whether to overwrite the XML feed file if it already exists.<br/>
+If you do not set this attribute to true and the cffeed tag tries to write to a file that exists, Railo<br/>
+generates an error. (optional, default=false)
+|-
+| overwriteenclosure
+| boolean
+| No
+| Used only for the read action.<br/>
+Whether to overwrite files in the enclosure directory if they already exist.<br/>
+If you do not set this attribute to true and the cffeed tag tries to write to a file that exists, Railo<br/>
+generates an error. (optional, default=false)
+|-
+| properties
+| any
+| No
+| A structure containing the feed metadata, the information about the entire feed.<br/>
+Can contain either of the following:<br/>
+The output of a read action.<br/>
+Input to a create action.<br/>
+The properties and query attributes combined provide complete feed information.<br/>
+When you specify the properties attribute for a create action, you must put it in pound signs (#)
+|-
+| proxypassword
+| string
+| No
+| Password required by the proxy server.
+|-
+| proxyport
+| number
+| No
+| The port to connect to on the proxy server.
+|-
+| proxyserver
+| string
+| No
+| Host name or IP address of a proxy server to which to send the request.
+|-
+| proxyuser
+| string
+| No
+| User name to provide to the proxy server.
+|-
+| query
+| any
+| No
+| A query object containing the Atom entries or RSS items in the feed. Can contain either of the following:<br/>
+The output of a read action.<br/>
+Input to a create action.<br/>
+The properties and query attributes combined provide complete feed information.<br/>
+When you specify the query attribute for a create action, you must put it in pound signs (#)
+|-
+| source
+| string
+| No
+| Used only for the read action.<br/>
+The URL of the feed or the path to the XML file that contains the feed contents.<br/>
+A path can be absolute, or relative to the CFML file.
+|-
+| timeout
+| number
+| No
+| The number of seconds to wait for a response from the feed source. A value of 0 specifies that the request does not time out.
+|-
+| useragent
+| string
+| No
+| Text to put in the HTTP User-Agent request header field. Used to identify the request client software.
+|-
+| xmlvar
+| string
+| No
+| A variable in which to save the read or created feed as XML text.
+|}

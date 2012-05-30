@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= getVariable =
+
+== Description ==
+Gets the variable referenced by the given parameter; may be fully qualified
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getVariable(string name): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| string
+| Yes
+|  name of the variable to return
+
+|}
+

@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= ormGetSession =
+
+== Description ==
+Returns the current ORM session
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+ormGetSession(): object
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| object
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

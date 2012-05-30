@@ -1,0 +1,8 @@
+== How do I compile my CFM/CFCs? ==
+
+# Create a mapping that is called "/" and that points to "/".
+# Then edit the mapping and click on the compile button (untick the stop on errors box).
+# Then you’ll find the compiled classes in the folder:
+	/WEB-INF/railo/cfclasses/yourappropiatemappingname/
+
+Return to [[FAQS|FAQs]] or [[Tips_And_Tricks|Tips And Tricks]]

@@ -1,0 +1,67 @@
+<div style="float:right">__TOC__</div>
+= fileOpen =
+
+== Description ==
+Opens an file to read, write, or append.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+fileOpen(string path,[string mode,[string charset,[boolean seekable]]]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| path
+| string
+| Yes
+|  a file path
+
+|-
+| mode
+| string
+| No
+|  Action to perform on the file, including the following:<br/>
+- read<br/>
+- readBinary<br/>
+- write<br/>
+- append<br/>
+If you do not specify the mode, Railo opens the file in read mode.
+
+|-
+| charset
+| string
+| No
+|  The character set of the file.
+
+|-
+| seekable
+| boolean
+| No
+|  can be used for function fileseek
+
+|}
+

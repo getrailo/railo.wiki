@@ -1,0 +1,51 @@
+<div style="float:right">__TOC__</div>
+= ormEvictEntity =
+
+== Description ==
+This will remove all the entries for the specified component name from the entity cache.<br/>
+ormEvictEntity(componentName,[id])
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+ormEvictEntity(String entityName,[String primaryKey]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| entityName
+| String
+| Yes
+|  
+
+|-
+| primaryKey
+| String
+| No
+|  
+
+|}
+

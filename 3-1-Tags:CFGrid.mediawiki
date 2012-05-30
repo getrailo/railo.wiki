@@ -1,0 +1,538 @@
+
+<div style="float:right">__TOC__</div>
+= cfgrid =
+
+== Description ==
+<nowiki>Used inside cfform, cfgrid lets you place a grid control in a ColdFusion form. A grid control is 
+  	a table of data divided into rows and columns. The cfgrid tag column data is specified with cfgridcolumn tags.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfgrid  
+	name="String"
+	[format="String"]
+	[height="number"]
+	[width="number"]
+	[autoWidth="Boolean"]
+	[vSpace="number"]
+	[hSpace="number"]
+	[align="String"]
+	[query="String"]
+	[insert="Boolean"]
+	[delete="Boolean"]
+	[sort="Boolean"]
+	[font="String"]
+	[fontSize="number"]
+	[italic="Boolean"]
+	[bold="Boolean"]
+	[textColor="String"]
+	[href="String"]
+	[hrefKey="String"]
+	[target="String"]
+	[appendKey="Boolean"]
+	[highlightHref="Boolean"]
+	[onValidate="String"]
+	[onError="String"]
+	[gridDataAlign="String"]
+	[gridLines="Boolean"]
+	[rowHeight="number"]
+	[rowHeaders="Boolean"]
+	[rowHeaderAlign="String"]
+	[rowHeaderFont="String"]
+	[rowHeaderFontSize="number"]
+	[rowHeaderItalic="Boolean"]
+	[rowHeaderBold="Boolean"]
+	[rowHeaderTextColor="String"]
+	[rowHeaderWidth="number"]
+	[colHeaders="Boolean"]
+	[colHeaderAlign="String"]
+	[colHeaderFont="String"]
+	[colHeaderFontSize="number"]
+	[colHeaderItalic="Boolean"]
+	[colHeaderBold="Boolean"]
+	[colHeaderTextColor="String"]
+	[bgColor="String"]
+	[selectColor="String"]
+	[selectMode="String"]
+	[maxRows="String"]
+	[notSupported="String"]
+	[pictureBar="Boolean"]
+	[insertButton="String"]
+	[deleteButton="String"]
+	[sortAscendingButton="String"]
+	[sortDescendingButton="String"]
+	[enabled="Boolean"]
+	[onChange="String"]
+	[style="String"]
+	[tooltip="String"]
+	[visible="Boolean"]
+	[onBlur="String"]
+	[onFocus="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>A name for the grid element.</nowiki>
+
+|-
+| format
+| String
+| No
+| 
+| <nowiki>Height value of the grid control, in pixels.</nowiki>
+
+|-
+| height
+| number
+| No
+| 
+| <nowiki>Height value of the grid control, in pixels.</nowiki>
+
+|-
+| width
+| number
+| No
+| 
+| <nowiki>Width value of the grid control, in pixels.</nowiki>
+
+|-
+| autoWidth
+| Boolean
+| No
+| 
+| <nowiki>Optional. Yes or No. Default is No.
+	If Yes, automatically sets the width of each column so that all the columns are visible within the 
+	grid's specified width. All columns are initially set to equal widths. Users can resize any column. 
+	No horizontal scroll bars are available since all columns are visible. 
+	note that if you explicitly specify the width of a column and set autoWidth to Yes, ColdFusion will 
+	set the column to the explicit width, if possible.</nowiki>
+
+|-
+| vSpace
+| number
+| No
+| 
+| <nowiki>Vertical margin spacing above and below the grid control, in pixels.</nowiki>
+
+|-
+| hSpace
+| number
+| No
+| 
+| <nowiki>Horizontal margin spacing to the left and right of the grid control, in pixels.</nowiki>
+
+|-
+| align
+| String
+| No
+| 
+| <nowiki>Alignment value. Options are: Top, Left, Bottom, Baseline, Texttop, Absbottom, Middle, 
+	Absmiddle, Right.</nowiki>
+
+|-
+| query
+| String
+| No
+| 
+| <nowiki>Name of the query associated with the grid control.</nowiki>
+
+|-
+| insert
+| Boolean
+| No
+| 
+| <nowiki>Yes lets end users insert row data into the grid. Default is No.</nowiki>
+
+|-
+| delete
+| Boolean
+| No
+| 
+| <nowiki>Yes lets end users delete row data from the grid. Default is No.</nowiki>
+
+|-
+| sort
+| Boolean
+| No
+| 
+| <nowiki>If Yes, sort buttons are added to the grid control. When clicked, sort buttons perform a simple 
+	text sort on the selected column. Default is No.
+	Note that columns are sortable by clicking the column head, even if no sort button is displayed.</nowiki>
+
+|-
+| font
+| String
+| No
+| 
+| <nowiki>Font to use for column data in the grid control.</nowiki>
+
+|-
+| fontSize
+| number
+| No
+| 
+| <nowiki>Font size for text in the grid control, in points.</nowiki>
+
+|-
+| italic
+| Boolean
+| No
+| 
+| <nowiki>Yes displays grid control text in italic. Default is No.</nowiki>
+
+|-
+| bold
+| Boolean
+| No
+| 
+| <nowiki>Yes displays grid control text in boldface. Default is No.</nowiki>
+
+|-
+| textColor
+| String
+| No
+| 
+| <nowiki>Color value for text in the grid control. Options are: black (default), magenta, cyan, orange, darkgray, 
+		pink, gray, white, lightgray, yellow. A hex value can be entered in the form: textColor = "##xxxxxx" where x is 0-9 or A-F. Use two 
+		pound signs or no pound signs.</nowiki>
+
+|-
+| href
+| String
+| No
+| 
+| <nowiki>URL to associate with the grid item or a query column for a grid that is populated from a query.
+		If href is a query column, the href value is populated by the query. If href is not recognized as a 
+		query column, it is assumed that the href text is an actual HTML href.</nowiki>
+
+|-
+| hrefKey
+| String
+| No
+| 
+| <nowiki>The name of a query column when the grid uses a query. The column specified becomes the Key 
+		regardless of the select mode for the grid.</nowiki>
+
+|-
+| target
+| String
+| No
+| 
+| <nowiki>Target attribute for href URL.</nowiki>
+
+|-
+| appendKey
+| Boolean
+| No
+| 
+| <nowiki>When used with href, Yes passes query string value of the selected tree item in the URL to the
+		application page specified in the cfform action attribute. Default is Yes.</nowiki>
+
+|-
+| highlightHref
+| Boolean
+| No
+| 
+| <nowiki>Yes highlights links associated with a cfgrid with an href attribute value. No disables
+		highlight. Default is Yes.</nowiki>
+
+|-
+| onValidate
+| String
+| No
+| 
+| <nowiki>The name of a JavaScript function used to validate user input. The form object, input object, 
+		and input object value are passed to the routine, which should return True if validation succeeds and 
+		False otherwise.</nowiki>
+
+|-
+| onError
+| String
+| No
+| 
+| <nowiki>The name of a JavaScript function to execute in the event of a failed validation.</nowiki>
+
+|-
+| gridDataAlign
+| String
+| No
+| 
+| <nowiki>Enter Left, Right, or Center to position data in the grid within a column. Default is Left.</nowiki>
+
+|-
+| gridLines
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes enables row and column rules (lines) in the grid control. No suppresses rules. 
+		Default is Yes.</nowiki>
+
+|-
+| rowHeight
+| number
+| No
+| 
+| <nowiki>Number of pixels for the minimum row height of the grid control. Used with cfgridcolumn 
+		type = "Image", you can use rowHeight to define enough space for graphics to display in the row.</nowiki>
+
+|-
+| rowHeaders
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays a column of numeric row labels in the grid control. 
+		Defaults to Yes.</nowiki>
+
+|-
+| rowHeaderAlign
+| String
+| No
+| 
+| <nowiki>Enter Left, Right, or Center to position data within a row header. Default is Left.</nowiki>
+
+|-
+| rowHeaderFont
+| String
+| No
+| 
+| <nowiki>Font to use for the row label.</nowiki>
+
+|-
+| rowHeaderFontSize
+| number
+| No
+| 
+| <nowiki>Size for row label text in the grid control, in points.</nowiki>
+
+|-
+| rowHeaderItalic
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays row label text in italic. Default is No.</nowiki>
+
+|-
+| rowHeaderBold
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays row label text in boldface. Default is No.</nowiki>
+
+|-
+| rowHeaderTextColor
+| String
+| No
+| 
+| <nowiki>Text color value for the grid control row headers. Entries are: black (default), magenta, cyan, 
+		orange, darkgray, pink, gray, white, lightgray, yellow. A hex value can be entered in the form: rowHeaderTextColor = "##xxxxxx" 
+		Where x is 0-9 or A-F. Use two pound signs or no pound signs.</nowiki>
+
+|-
+| rowHeaderWidth
+| number
+| No
+| 
+| <nowiki>The width, in pixels, of the row header column.</nowiki>
+
+|-
+| colHeaders
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays column headers in the grid control. Default is Yes.</nowiki>
+
+|-
+| colHeaderAlign
+| String
+| No
+| 
+| <nowiki>Enter Left, Right, or Center to position data within a column header. Default is Left.</nowiki>
+
+|-
+| colHeaderFont
+| String
+| No
+| 
+| <nowiki>Font for the column header in the grid control.</nowiki>
+
+|-
+| colHeaderFontSize
+| number
+| No
+| 
+| <nowiki>Size for column header text in the grid control, in points.</nowiki>
+
+|-
+| colHeaderItalic
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays column header text in italic. Default is No.</nowiki>
+
+|-
+| colHeaderBold
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes displays column header text in boldface. Default is No.</nowiki>
+
+|-
+| colHeaderTextColor
+| String
+| No
+| 
+| <nowiki>Color value for the grid control column headers. Valid entries are: black (default), magenta, 
+		cyan, orange, darkgray, pink, gray, white, lightgray, yellow.A hex value can be entered in the form: 
+		colHeaderTextColor = "##xxxxxx" 
+		where x is 0-9 or A-F. Use either two pound signs or no pound signs.</nowiki>
+
+|-
+| bgColor
+| String
+| No
+| 
+| <nowiki>Background color value for the grid control. Entries are: black, magenta, cyan, 
+		orange, darkgray, pink, gray, white, lightgray, yellow. A hex value can be entered in the form: bgColor = "##xxxxxx"
+		where x is 0-9 or A-F. Use either two pound signs or no pound signs.</nowiki>
+
+|-
+| selectColor
+| String
+| No
+| 
+| <nowiki>Background color for a selected item. See bgColor for color options.</nowiki>
+
+|-
+| selectMode
+| String
+| No
+| 
+| <nowiki>Selection mode for items in the grid control.</nowiki>
+
+|-
+| maxRows
+| String
+| No
+| 
+| <nowiki>Specifies the maximum number of rows to display in the grid.</nowiki>
+
+|-
+| notSupported
+| String
+| No
+| 
+| <nowiki>Selection mode for items in the grid control.</nowiki>
+
+|-
+| pictureBar
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. If Yes, images are used for the Insert, delete, and Sort buttons rather than text. 
+		Default is No.</nowiki>
+
+|-
+| insertButton
+| String
+| No
+| 
+| <nowiki>Text to use for the Insert action button. The default is Insert.</nowiki>
+
+|-
+| deleteButton
+| String
+| No
+| 
+| <nowiki>Text to use for the delete action button. The default is delete.</nowiki>
+
+|-
+| sortAscendingButton
+| String
+| No
+| 
+| <nowiki>Text to use for the Sort button. Default is "A - Z".</nowiki>
+
+|-
+| sortDescendingButton
+| String
+| No
+| 
+| <nowiki>Text to use for the Sort button. Default is "Z - A".</nowiki>
+
+|-
+| enabled
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onChange
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| style
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tooltip
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| visible
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onBlur
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onFocus
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

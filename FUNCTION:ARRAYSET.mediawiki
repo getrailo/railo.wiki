@@ -1,0 +1,64 @@
+<div style="float:right">__TOC__</div>
+= arraySet =
+
+== Description ==
+In a one-dimensional array, sets the elements in a specified<br/>
+index range to a value. Useful for initializing an array after<br/>
+a call to ArrayNew.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+arraySet(array array,number start_pos,number end_pos,any value): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+|  Name of an array.
+
+|-
+| start_pos
+| number
+| Yes
+|  Starting index position of range to set.
+
+|-
+| end_pos
+| number
+| Yes
+|  Ending index position of range to set. If this value is greater than array length, Railo adds elements to array.
+
+|-
+| value
+| any
+| Yes
+|  Value to which to set each element in the range.
+
+|}
+

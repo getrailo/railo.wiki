@@ -1,0 +1,52 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cftransaction =
+== Syntax ==
+<source lang="coldfusion">
+<cftransaction
+	[action="string"]
+	[isolation="string"]>
+&</cftransaction>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  transaction
+	[action="string"]
+	[isolation="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Groups multiple queries into a single unit. The cftransaction <br/>
+tag provides commit and rollback processing.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| No
+| &lt;ul&gt;<br/>
+&lt;li&gt;begin: the start of the block of code to execute&lt;/li&gt;<br/>
+&lt;li&gt;commit: commits a pending transaction&lt;/li&gt;<br/>
+&lt;li&gt;rollback: rolls back a pending transaction&lt;/li&gt;<br/>
+&lt;/ul&gt;
+|-
+| isolation
+| string
+| No
+| ODBC lock type.
+|}

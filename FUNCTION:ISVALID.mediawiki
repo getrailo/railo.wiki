@@ -1,0 +1,87 @@
+<div style="float:right">__TOC__</div>
+= isValId =
+
+== Description ==
+Tests whether a value meets a validation or data type rule.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isValId(string type,any value,[any min_or_pattern,[any max]]): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| type
+| string
+| Yes
+|  The valid format for the data; one of the following:<br/>
+- any: any simple value. Returns false for complex values, such as query objects; equivalent to the IsSimpleValue function.<br/>
+- array: an array; equivalent to the IsArray function.<br/>
+- binary: a binary value; equivalent to the IsBinary function.<br/>
+- boolean: a Boolean value; equivalent to the IsBoolean function.<br/>
+- component: a component (CFC).<br/>
+- creditcard: a 13-16 digit number conforming to the mod10 algorithm.<br/>
+- date or time: any date-time value, including dates or times; equivalent to the IsDate function.<br/>
+- email: a string containig a valid email address.<br/>
+- eurodate: this functionality is only supported for compatibility reasion, we do not suggest to use this functionality. Use instead function isDate or lsIsDate. A date in the form d/m/y, d-m-y, or d.m.y. The m and d format can be 1 or 2 digits; y can be 2 or 4 digits. <br/>
+- float or numeric: a numeric value; equivalent to the IsNumeric function.<br/>
+- guid: a Universally Unique Identifier of the form &quot;XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX&quot; where Ô XÕ is a hexadecimal number.<br/>
+- integer: an integer.<br/>
+- query: a query object; equivalent to the IsQuery function.<br/>
+- range: a numeric range, specified by the min and max attributes.<br/>
+- regex or regular_expression: matches input against pattern attribute.<br/>
+- ssn or social_security_number: A U.S. social security number.<br/>
+- string: a string value, including single characters and numbers<br/>
+- struct: a structure; equivalent to the IsStruct function.<br/>
+- telephone: a standard US telephone number.<br/>
+- URL: an http, https, ftp, file, mailto, or news URL,<br/>
+- UUID: a ColdFusion Universally Unique Identifier, formatted Ô XXXXXXXX-XXXX-XXXX-XXXXXXXXXXXXXXXÕ, where Ô XÕ is a hexadecimal number. See CreateUUID.<br/>
+- USdate: this functionality is only supported for compatibility reasion, we do not suggest to use this functionality. Use instead function isDate or lsIsDate. A U.S. date of the format mm/dd/yy, with 1-2 digit days and months, 1-4 digit years.<br/>
+- variableName: a string formatted according to ColdFusion variable naming conventions.<br/>
+- zipcode: U.S., 5- or 9-digit format ZIP codes.
+
+|-
+| value
+| any
+| Yes
+|  The value to test.
+
+|-
+| min_or_pattern
+| any
+| No
+|  The minimum valid value; used only for range validation or <br/>
+a JavaScript regular expression that the parameter must match; used only for regex or regular_expression validation.
+
+|-
+| max
+| any
+| No
+|  The maximum valid value; used only for range validation.
+
+|}
+

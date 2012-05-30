@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= sleep =
+
+== Description ==
+Causes the current thread to stop processing for a specified period of time.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+sleep(number duration): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| duration
+| number
+| Yes
+|  Time, in milliseconds, to stop processing the thread.
+
+|}
+

@@ -1,0 +1,85 @@
+
+<div style="float:right">__TOC__</div>
+= cfntauthenticate =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfntauthenticate  
+	[username="String"]
+	[password="String"]
+	[domain="String"]
+	[result="String"]
+	[listGroups="Boolean"]
+	[throwOnError="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| domain
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| result
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| listGroups
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| throwOnError
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

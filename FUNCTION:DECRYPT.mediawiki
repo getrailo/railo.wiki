@@ -1,0 +1,72 @@
+<div style="float:right">__TOC__</div>
+= decrypt =
+
+== Description ==
+Decrypts a string that is encrypted with the Encrypt function.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+decrypt(string encrypted_string,string key,[string algorithm,[string encoding]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| encrypted_string
+| string
+| Yes
+|  String to decrypt.
+
+|-
+| key
+| string
+| Yes
+|  Key or seed used to encrypt the string.<br/>
+- For the CFMX_COMPAT algorithm, any combination of any number of characters; used as a seed used to generate a 32-bit encryption key.<br/>
+- For all other algorithms, a key in the format used by the algorithm. For these algorithms, use the GenerateSecretKey function to generate the key.
+
+|-
+| algorithm
+| string
+| No
+|  The algorithm to use to decrypt the string. Must be the same as the algorithm used to encrypt the string.<br/>
+- CFMX_COMPAT(default): the CFML specific algorithm. This algorithm is the least secure option<br/>
+- AES: the Advanced Encryption Standard specified by the National Institute of Standards and Technology (NIST) FIPS-197<br/>
+- BLOWFISH: the Blowfish algorithm defined by Bruce Schneier<br/>
+- DES: the Data Encryption Standard algorithm defined by NIST FIPS-46-3<br/>
+- DESEDE: the &quot;Triple DES&quot; algorithm defined by NIST FIPS-46-3
+
+|-
+| encoding
+| string
+| No
+|  The binary encoding used to represent the data as a string. Must be the same as the algorithm used to encrypt the string.<br/>
+- Base64: the Base64 algorithm, as specified by IETF RFC 2045<br/>
+- Hex: the characters A-F and 0-9 represent the hexadecimal byte values<br/>
+- UU(default): the UNIX standard UUEncode algorithm
+
+|}
+

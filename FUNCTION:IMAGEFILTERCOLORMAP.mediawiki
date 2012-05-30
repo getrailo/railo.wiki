@@ -1,0 +1,59 @@
+<div style="float:right">__TOC__</div>
+= imageFilterColorMap =
+
+== Description ==
+These are passed to the function ImageFilters (see ImageFilter documentation) which convert gray values to colors.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageFilterColorMap(string type,[string lineColor1,[string lineColor2]]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| type
+| string
+| Yes
+|  type of the color map, possible values are:<br/>
+- spectrum: A colormap with the colors of the spectrum<br/>
+- linear: A colormap which interpolates linearly between two colors<br/>
+- grayscale: A grayscale colormap. Black is 0, white is 1
+
+|-
+| lineColor1
+| string
+| No
+|  used only for type &quot;linear&quot;, the color corresponding to value 0 in the colormap.
+
+|-
+| lineColor2
+| string
+| No
+|  used only for type &quot;linear&quot;, the color corresponding to value 1 in the colormap.
+
+|}
+

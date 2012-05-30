@@ -1,0 +1,57 @@
+<div style="float:right">__TOC__</div>
+= arraySwap =
+
+== Description ==
+Swaps array values of an array at specified positions. This<br/>
+function is more efficient than multiple cfset tags
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+arraySwap(array array,number position1,number position2): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+|  Array to Swap
+
+|-
+| position1
+| number
+| Yes
+|  Position of first element to swap
+
+|-
+| position2
+| number
+| Yes
+|  Position of second element to swap
+
+|}
+

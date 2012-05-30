@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= Duplicate =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Duplicate(variable_name[,deepcopy])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| any
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| variable_name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| deepcopy
+| Boolean
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

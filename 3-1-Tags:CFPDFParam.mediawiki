@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= cfpdfparam =
+
+== Description ==
+<nowiki>Provides additional information for the cfpdf tag. The cfpdfparam tag applies only to the merge action of the cfpdf tag and is always a child tag of the cfpdf tag.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfpdfparam  
+	[pages="String"]
+	[password="String"]
+	source="Any"
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| pages
+| String
+| No
+| 
+| <nowiki>age or pages of the PDF source file to merge. You can specify a range of pages, for example, "1-5 ", or a comma-separated list of pages, for example, "1-5,9-10,18".</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>User or owner password, if the source PDF file is password-protected.</nowiki>
+
+|-
+| source
+| Any
+| Yes
+| 
+| <nowiki>Source PDF file to merge. You can specify a PDF variable, a cfdocument variable, or the pathname to a file.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

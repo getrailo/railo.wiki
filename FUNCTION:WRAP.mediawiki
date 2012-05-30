@@ -1,0 +1,56 @@
+<div style="float:right">__TOC__</div>
+= wrap =
+
+== Description ==
+Wraps text so that each line has a specified maximum number of characters.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+wrap(string string,number limit,[boolean strip]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  The text to wrap.
+
+|-
+| limit
+| number
+| Yes
+|  Positive integer maximum number of characters to allow on a line.
+
+|-
+| strip
+| boolean
+| No
+|  Whether to remove all existing newline and carriage return characters in the input string with spaces before wrapping the text.
+
+|}
+

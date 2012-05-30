@@ -1,0 +1,20 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfx_CustomName =
+== Syntax ==
+<source lang="coldfusion">
+<cfx_CustomName ... >
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Creates a CFX Tag
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+There is no restriction for attributes for this tag.
+	
+		
+	

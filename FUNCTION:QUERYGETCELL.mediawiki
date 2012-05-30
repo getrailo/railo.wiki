@@ -1,0 +1,56 @@
+<div style="float:right">__TOC__</div>
+= queryGetCell =
+
+== Description ==
+return the value of a specific query cell
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+queryGetCell(query query,string column_name,[number row_number]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| query
+| query
+| Yes
+|  query to get cell value from
+
+|-
+| column_name
+| string
+| Yes
+|  name of the column
+
+|-
+| row_number
+| number
+| No
+|  row number (1-n)
+
+|}
+

@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= entityNew =
+
+== Description ==
+Creates a new instance of the persistent CFC with the entity name that you provide.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+entityNew(string entityName,[struct properties]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| entityName
+| string
+| Yes
+|  Name of the instance being created.
+
+|-
+| properties
+| struct
+| No
+|  a struct containing data to populate the entity properties.
+
+|}
+

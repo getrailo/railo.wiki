@@ -1,0 +1,127 @@
+
+<div style="float:right">__TOC__</div>
+= cftreeitem =
+
+== Description ==
+<nowiki>Populates a tree control, created with cftree, with elements. You can use the img values 
+  supplied with ColdFusion or reference your own icons.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cftreeitem  
+	value="String"
+	[display="String"]
+	[parent="String"]
+	[img="String"]
+	[imgopen="String"]
+	[href="String"]
+	[target="String"]
+	[query="String"]
+	[queryAsRoot="String"]
+	[expand="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| value
+| String
+| Yes
+| 
+| <nowiki>Value passed when the cfform is submitted. When populating a cftree with data from a 
+	cfquery, columns are specified in a comma-separated list.</nowiki>
+
+|-
+| display
+| String
+| No
+| 
+| <nowiki>The label for the tree item. Default is value. When populating a cftree with data from a 
+	cfquery, display names are specified in a comma-separated list.</nowiki>
+
+|-
+| parent
+| String
+| No
+| 
+| <nowiki>Value for tree item parent.</nowiki>
+
+|-
+| img
+| String
+| No
+| 
+| <nowiki>Image name or filename for the tree item. When populating a cftree with data from a cfquery, 
+	images or filenames for each level of the tree are specified in a comma-separated list.</nowiki>
+
+|-
+| imgopen
+| String
+| No
+| 
+| <nowiki>Icon displayed with open tree item. You can specify the icon filename using a relative path.</nowiki>
+
+|-
+| href
+| String
+| No
+| 
+| <nowiki>URL to associate with the tree item or a query column for a tree that is populated from a query. 
+	If href is a query column, the href value is the value populated by the query. If href is not 
+	recognized as a query column, it is assumed that the href text is an actual HTML href.</nowiki>
+
+|-
+| target
+| String
+| No
+| 
+| <nowiki>Target attribute for href URL. When populating a cftree with data from a cfquery, targets are specified in a 
+	comma-separated list.</nowiki>
+
+|-
+| query
+| String
+| No
+| 
+| <nowiki>Query name used to generate data for the treeitem.</nowiki>
+
+|-
+| queryAsRoot
+| String
+| No
+| 
+| <nowiki>Yes or No. Defines specified query as the root level. As in Example 1, this option avoids 
+	having to create an additional parent cftreeitem. If you specify a text string other than Yes or 
+	No, the tag uses the text as the root text.</nowiki>
+
+|-
+| expand
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes expands tree to show tree item children. No keeps tree item collapsed. 
+	Default is Yes</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

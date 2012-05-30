@@ -1,0 +1,56 @@
+<div style="float:right">__TOC__</div>
+= structUpdate =
+
+== Description ==
+Updates a key with a value.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+structUpdate(struct structure,string key,any value): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| structure
+| struct
+| Yes
+|  Structure to update
+
+|-
+| key
+| string
+| Yes
+|  Key, the value of which to update
+
+|-
+| value
+| any
+| Yes
+|  New value
+
+|}
+

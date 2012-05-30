@@ -1,0 +1,83 @@
+<div style="float:right">__TOC__</div>
+= createObject =
+
+== Description ==
+The CreateObject function takes different arguments depending on the value of the first argument:<br/>
+CreateObject('com', class, context, serverName)<br/>
+CreateObject('component', component-name)<br/>
+CreateObject('corba', context, class, locale)<br/>
+CreateObject('java', class)<br/>
+CreateObject('webservice', urltowsdl, [, portname])
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+createObject(string type,[string classname,[object context,[object arg4]]]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| type
+| string
+| Yes
+|  one of the following:<br/>
+- com: for loading a com Object<br/>
+- java: for loading a java object<br/>
+- webservice: for loading a remote webservice <br/>
+- component: for loading a Component
+
+|-
+| classname
+| string
+| No
+|  the usage of this argument depend on type defined with argument &quot;type&quot;:<br/>
+- com: Component ProgID for the object to invoke.<br/>
+- java: java class to load<br/>
+- webservice: WSDL url to call<br/>
+- component: The CFC name; corresponds to the name of the file that defines the component
+
+|-
+| context
+| object
+| No
+|  the usage of this argument depend on type defined with argument &quot;type&quot;:<br/>
+- com: not used (ignored)<br/>
+- java: classpath used to load the defined class, this can be a list of multiple pathes (directory containg class files or jar files)<br/>
+- webservice: a struct containing the following optional keys (username,password,proxyServer,proxyPort,proxyUser,proxyPassword) <br/>
+- component: not used (ignored)
+
+|-
+| arg4
+| object
+| No
+|  the usage of this argument depend on type defined with argument &quot;type&quot;:<br/>
+- com: not used (ignored)<br/>
+- java: delimter used for the classpath (default comma)<br/>
+- webservice: not used (ignored)<br/>
+- component: not used (ignored)
+
+|}
+

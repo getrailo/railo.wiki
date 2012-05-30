@@ -1,0 +1,84 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfexecute =
+== Syntax ==
+<source lang="coldfusion">
+<cfexecute
+	[arguments="any"]
+	[name="string"]
+	[outputfile="string"]
+	[terminateontimeout="boolean"]
+	[timeout="number"]
+	[variable="string"]>
+&</cfexecute>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  execute
+	[arguments="any"]
+	[name="string"]
+	[outputfile="string"]
+	[terminateontimeout="boolean"]
+	[timeout="number"]
+	[variable="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Enables developers to execute a process on a server computer.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| arguments
+| any
+| No
+| Command-line arguments passed to the application.
+|-
+| name
+| string
+| No
+| The full pathname of the application to execute.<br/>
+Note: On Windows, you must specify the extension as part of the application's name. For example, <br/>
+myapp.exe,
+|-
+| outputfile
+| string
+| No
+| The file to which to direct the output of the program. If not specified, the output is <br/>
+displayed on the page from which it was called.
+|-
+| terminateontimeout
+| boolean
+| No
+| terminate execution of proccess when timeout occur
+|-
+| timeout
+| number
+| No
+| Indicates how long, in seconds, the executing thread waits for the spawned process. <br/>
+A timeout of 0 is equivalent to the non-blocking mode of executing. A very high timeout value is <br/>
+equivalent to a blocking mode of execution. The default is 0; therefore, the thread spawns <br/>
+a process and returns without waiting for the process to terminate.If no output file is specified, <br/>
+and the timeout value is 0, the program output is discarded.
+|-
+| variable
+| string
+| No
+| Variable in which to put program output. <br/>
+If no outputfile or variable attribute is specified, <br/>
+output is displayed on page from which it was called.
+|}

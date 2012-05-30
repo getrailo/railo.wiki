@@ -1,0 +1,62 @@
+<div style="float:right">__TOC__</div>
+= randRange =
+
+== Description ==
+Generates a random integer between two specified numbers.<br/>
+Requests for random integers that are greater than 100,000,000<br/>
+result in non-random numbers, to prevent overflow during<br/>
+internal computations.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+randRange(number number1,number number2,[string algorithm]): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| number1
+| number
+| Yes
+|  smaller number
+
+|-
+| number2
+| number
+| Yes
+|  bigger number
+
+|-
+| algorithm
+| string
+| No
+|  The algorithm to use to generate the random number.<br/>
+- CFMX_COMPAT (very simple and not very secure algorithm (default)).<br/>
+- SHA1PRNG (generates a number using the Sun Java SHA1PRNG algorithm. This algorithm provides greater randomness than the default algorithm)<br/>
+- IBMSecureRandom (IBM JVM does not support the SHA1PRNG algorithm)
+
+|}
+

@@ -1,0 +1,53 @@
+
+<div style="float:right">__TOC__</div>
+= YesNoFormat =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+YesNoFormat(value)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| value
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

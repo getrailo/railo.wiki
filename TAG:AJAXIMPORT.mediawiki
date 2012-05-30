@@ -1,0 +1,85 @@
+<div style="float:right">__TOC__</div>
+= cfajaximport =
+
+== Description ==
+<nowiki>The cfajaximport tag allows to import the javascript resources to be used into pages that use the Ajax Railo library.</nowiki>
+== Category ==
+Ajax
+== Implemented ==
+Railo 3.2
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfdiv
+[scriptSrc="String"]
+[tags="Boolean"]
+[cssSrc="String"]
+[params="String"]
+/>
+</source>
+<small>''[] = Optional attribute''</small>
+== Attributes ==
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+|-
+| scriptSrc
+| String
+| No
+|
+| <nowiki>Let you customize the position of the js files that Ajax tags needs.</nowiki>
+|-
+| cssSrc
+| Boolean
+| No
+|
+| Customize the position of the css resources that Railo need for rendering the UI tags ( cfwindow, cflayout tabs ).
+|-
+| tags
+| String
+| No
+|
+| A comma delimited list of the javascript modules that you want to import.
+|-
+| params
+| String
+| No
+| 
+| Pass parameters to the Railo Javascript library. Actually used to import the googlemapkey for [[TAG:CFMAP|cfmap]]
+|}
+
+Is considered a general best practice to always include cfajaximport before of any other ajax tags on the template.
+
+==== CSS SRC ====
+You can include your own css for customize the UI tags ( example window ).
+
+* Note that your css location must reproduce the original Railo css folder structure. UI tags are based on jquery UI so you can create your skin using the [http://jqueryui.com/themeroller/ jquery ui themeroller].
+* The css file must be named RailoSkin.css.cfm. In this way Railo allows you to use a mapping and you are not forced to place the resources in your webroot. Naming the file as .cfm will require you place a cfcontent at the top of your css file.
+<source lang="coldfusion">
+#RailoSkin.css.cfm
+<cfcontent type="text/css">
+.... css rules ...
+</source>
+
+Point to your custom css like :
+<source lang="coldfusion">
+<cfajaximport csssrc="/my/css/path/"/>
+</source>
+
+==== IMPORTING TAG ====
+The required javascript module for a specific tag can be imported like this:
+<source lang="coldfusion">
+<cfajaximport tag="CFWINDOW"/>
+</source>
+This will expose the necessary javascript API to open and manage windows directly from javascript. This is handy for example if some code pulled into the page via ajax need to open a window.
+==== TIP ====
+<source lang="coldfusion">
+<cfajaximport/>
+</source>
+This import the basis Railo javascript library. This include any js needed to run the functionalities of cfajaxproxy and cfdiv.
+
+
+

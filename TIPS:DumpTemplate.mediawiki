@@ -1,0 +1,16 @@
+== How can I change the default template of CFDump? ==
+
+Open this file:
+{Railo installation home}/railo-server/context/railo-server.xml
+
+Change where you want default="browser" to be instead:
+<source lang="xml">
+<dump-writers>
+        <dump-writer name="html" class="railo.runtime.dump.HTMLDumpWriter" />
+        <dump-writer name="text" class="railo.runtime.dump.TextDumpWriter" default="console" />
+	<dump-writer name="classic" class="railo.runtime.dump.ClassicHTMLDumpWriter" default="browser" />
+        <dump-writer name="simple" class="railo.runtime.dump.SimpleHTMLDumpWriter" />
+</dump-writers>
+</source>
+
+Return to [[FAQS|FAQs]] or [[Tips_And_Tricks|Tips And Tricks]]

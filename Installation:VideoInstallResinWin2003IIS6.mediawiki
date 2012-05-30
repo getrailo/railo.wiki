@@ -1,0 +1,62 @@
+== Installing Railo  - Resin on Windows 2003 with IIS6 ==
+Here's a guideline on how to install Railo on Win2K3 with IIS6.
+
+<ol>
+<li>Select Windows version of the Railo Server and download it from http://www.getrailo.org/index.cfm/download/</li>
+<li>Unizp or execute the file (depending if you selected .zip or .exe) and install it to c:\Railo</li>
+<li>Check if Railo runs correctly by calling http://localhost:8600/index.cfm
+you should see the following:<br>
+<img src="http://www.railo.ch/blog/images/RailoStarted.gif">
+<br><br></li>
+<li>If Railo runs correctly IIS has to be configured. Go to Step 4.<br>
+If Railo does not start, or you don't see the above screen, please try the following:<br>
+<ul>
+<li>Check whether the service Railo 2.0 runs</li>
+<li>If the service runs, please check whether the firewall is blocking the server to run</li>
+<li>If the service does not run, please execute the following command in the {railo installation directory}
+<div class="code"><span style="color:#000000"><br>C:\Railo></span>httpd.exe -Xms512M -Xmx512M -conf conf/resin.conf -java_home jre -java_exe jre\bin\java<br></div>
+Then the reason for Railo failing to start should be displayed</li>
+<li>If Railo still does not run function properly, it is time to write an email in the [[http://groups.google.com/|Railo User Group]]</li></ul><br><br></li>
+<li>IIS and Resin need to mirror their configuration. So every host entry in the IIS (website) needs to reflect in the resin.conf found in the directory C:\Program Files\Railo\conf
+You might need to enter following lines inside the <cluster> tag of the file:
+<div class="code"><span style="color:#000000"><br><span style="color:#000099"><host id=<span style="color:#0000CC">"myweb.com"</span>></span> <span style="color:#000099"><root-directory></span>d:/webroots/myweb.com<span style="color:#000099"></root-directory></span> <span style="color:#000099"><web-app id=<span style="color:#0000CC">"/"</span> document-directory=<span style="color:#0000CC">"d:/webroots/myweb.com"</span>/></span> <span style="color:#000099"></host></span><br></span></div><br>
+or to make it much more comfortable:
+<div class="code"><span style="color:#000000"><br><span style="color:#000099"><host regexp=<span style="color:#0000CC">"(.+)"</span>></span><br><span style="color:#000099"><host-name></span>$<span style="color:#000099">{</span>host.regexp[1]<span style="color:#000099">}</span><span style="color:#000099"></host-name></span><br><span style="color:#000099"><root-directory></span>d:/webroots/$<span style="color:#000099">{</span>host.regexp[1]<span style="color:#000099">}</span><span style="color:#000099"></root-directory></span><br><span style="color:#000099"><web-app id=<span style="color:#0000CC">"/"</span> document-directory=<span style="color:#0000CC">"d:/webroots/$<span style="color:#000099">{</span>host.regexp[1]<span style="color:#000099">}</span>"</span>/></span><br><span style="color:#000099"></host></span><br></span></div><br>
+In the second case resin determines with the help of a regular expression where to locate a certain webroot. So you only need to create a directory named d:\webroots\hostname and the setting is valid without having to restart the application server service. But I wouldn't recommend this kind of definition, because it can grant access to webroots without manually allowing it.<br><br></cluster></li>
+<li>Set up a new website according to your needs by using the according wizard.<br><br></li>
+<li>If not already existent, create a folder named scripts inside a common directory (eg. D:\webroots\).<br><br></li>
+<li>Copy the file C:\Program Files\Railo\Wind32\isapi_srun.dll into the created directory<br><br></li>
+<li>Inside the IIS management console navigate to the Web Service Extensions<br>
+<img src="http://www.railo.ch/blog/images/Extensions.gif">
+<br><br></li>
+<li>Click on Add new Web service extension<br>
+<img src="http://www.railo.ch/blog/images/AddExtension.gif"><br><br></li>
+<li>Add the dll as a named extension and set it's status to Allowed<br>
+Now your dll is a allowed extension you can use within the web site.<br><br></li>
+<li>If you want to use Railo globally with every website you create, right click on websites and follow the instructions below.
+<ul>
+<li>Click on "Web Sites" Properties<br>
+<img src="http://www.railo.ch/blog/images/WebSites.gif">
+</li>
+<li>Click on Home Directory/Configuration<br>
+<img src="http://www.railo.ch/blog/images/ApplicationMapping.gif">
+</li>
+<li>Add two Application Extension Mappings for .cfm and .cfc pointing to D:\webroots\scripts\isapi_srun.dll
+Please uncheck the Verify that file exists checkbox.<br>
+<img src="http://www.railo.ch/blog/images/ExtensionMapping.gif"></li></ul><br></li>
+<li>If you only want a certain webhost to act on .cfm and .cfc files with Railo, you need to execute the above actions for the respective Website.<br><br></li>
+<li>Save the configuration of the IIS to disk, by selection All tasks/Save Configuration to disk in the context menu of the IIS server<br><br></li>
+<li>restart the IIS service All tasks/Restart IIS...
+Now the website should run with Railo.<br><br></li>
+<li>If you experience any issues with Railo, please follow the instructions on the following documentation page:
+http://www.caucho.com/resin-3.1/doc/install-iis.xtp</li>
+</ol>
+
+== Installation Video Part 1 ==
+{{{VideoPlayer video="http://www.getrailo.com/help/wiki/video/Railo_Win2003_IIS6_1.flv"}}}
+
+== Installation Video Part 2 ==
+{{{VideoPlayer video="http://www.getrailo.com/help/wiki/video/Railo_Win2003_IIS6_2.flv"}}}
+
+== Installation Video Part 3 - Multitple Hosts==
+{{{VideoPlayer video="http://www.getrailo.com/help/wiki/video/Railo_Win2003_IIS6_MultipleHosts.flv"}}}

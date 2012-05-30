@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= pagePoolClear =
+
+== Description ==
+clear pages in pools
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+pagePoolClear(): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

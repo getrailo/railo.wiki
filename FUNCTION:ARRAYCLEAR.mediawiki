@@ -1,0 +1,58 @@
+<div style="float:right">__TOC__</div>
+= ArrayClear =
+
+== Description ==
+Deletes the data in an array. 
+
+== Category ==
+Array functions
+
+== Implemented ==
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ArrayClear(array)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| True, on successful completion.
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| array
+| array
+| Yes
+| 1
+|
+| <nowiki>Name of an array </nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion">
+<cfset sample = arrayNew(1) />  
+<cfset sample[1] = 5 />  
+<cfset sample[2] = 12 />  
+<cfset sample[3] = 6 />  
+<cfdump var="#sample#" /> 
+<cfoutput>#ArrayClear(sample)#</cfoutput>
+<cfdump var="#sample#" /> 
+</source>

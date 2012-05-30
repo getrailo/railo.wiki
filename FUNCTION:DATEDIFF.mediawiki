@@ -1,0 +1,66 @@
+<div style="float:right">__TOC__</div>
+= dateDiff =
+
+== Description ==
+Determines the number of given date parts between two different dates
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+dateDiff(string datepart,datetime date1,datetime date2): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| datepart
+| string
+| Yes
+|  String that specifies the units in which to count:<br/>
+- yyyy: Years<br/>
+- q: Quarters<br/>
+- m: Months<br/>
+- y: Days of year (same as d)<br/>
+- d: Days<br/>
+- w: Weekdays (same as ww)<br/>
+- ww: Weeks<br/>
+- h: Hours<br/>
+- n: Minutes<br/>
+- s: Seconds
+
+|-
+| date1
+| datetime
+| Yes
+|  date time object to compare
+
+|-
+| date2
+| datetime
+| Yes
+|  date time object to compare
+
+|}
+

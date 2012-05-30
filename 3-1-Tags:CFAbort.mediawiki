@@ -1,0 +1,70 @@
+
+<div style="float:right">__TOC__</div>
+= cfabort =
+
+== Description ==
+<nowiki>Stops processing of a page at the tag location. Railo returns everything that was processed before the cfabort tag. The cfabort tag is often used with conditional logic to stop processing a page when a condition occurs.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfabort  
+	[showError="String"]
+	[type="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| showError
+| String
+| No
+| 
+| <nowiki>The error to display when cfabort executes. 
+				The error message displays in the standard CFML error page.</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>Define if only current page execution will aborted or the whole request. Values are "page" for the current page or "request" for all.</nowiki>
+
+|}
+
+
+== Example Usage ==
+<b>Example 1:</b>
+<source lang="coldfusion">
+<cfset variables.foo = "2">
+<cfoutput>#variables.foo#</cfoutput>
+<cfabort>
+<!--- This will never run as we have halted processing --->
+<cfset variables.foo = incrementValue(variables.foo)>
+<cfoutput>#variables.foo#</cfoutput>
+</source>
+
+<b>Example 2:</b>
+<source lang="coldfusion">
+<cfset variables.foo = "2">
+<cfset variables.msg = "This is an custom error that I can write. This will display as a message to the user and all processing is halted.">
+<cfabort showError="#variables.msg#">
+<cfoutput>#variables.foo#</cfoutput>
+</source>
+

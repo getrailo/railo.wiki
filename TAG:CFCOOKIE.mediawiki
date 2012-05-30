@@ -1,0 +1,87 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfcookie =
+== Syntax ==
+<source lang="coldfusion">
+<cfcookie
+	[domain="string"]
+	[expires="object"]
+	name="string"
+	[path="string"]
+	[secure="boolean"]
+	[value="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  cookie
+	[domain="string"]
+	[expires="object"]
+	name="string"
+	[path="string"]
+	[secure="boolean"]
+	[value="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Defines cookie variables, including expiration and security options.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| domain
+| string
+| No
+| Domain in which cookie is valid and to which cookie content<br/>
+can be sent from the user's system. By default, the cookie<br/>
+is only available to the server that set it. Use this<br/>
+attribute to make the cookie available to other servers.<br/>
+Must start with a period. If the value is a subdomain, the<br/>
+valid domain is all domain names that end with this string.<br/>
+This attribute sets the available subdomains on the site<br/>
+upon which the cookie can be used.
+|-
+| expires
+| any
+| No
+| Schedules the expiration of a cookie variable. Can be specified as a date (as in, 10/09/97), <br/>
+number of days (as in, 10, 100), &quot;Now&quot;, or &quot;Never&quot;. Using Now effectively deletes the cookie from<br/>
+the client browser.
+|-
+| name
+| string
+| Yes
+| The name of the cookie variable.
+|-
+| path
+| string
+| No
+| URL, within a domain, to which the cookie applies;<br/>
+typically a directory. Only pages in this path can use the<br/>
+cookie. By default, all pages on the server that set the<br/>
+cookie can access the cookie.<br/>
+path = &quot;/services/login&quot;
+|-
+| secure
+| boolean
+| No
+| Yes or No. Specifies that the variable must transmit securely. If the browser does not support<br/>
+Secure Socket Layer (SSL) security, the cookie is not sent.
+|-
+| value
+| string
+| No
+| The value assigned to the cookie variable.
+|}

@@ -1,0 +1,61 @@
+<div style="float:right">__TOC__</div>
+= xmlParse =
+
+== Description ==
+Converts an XML document that is represented as a string<br/>
+variable into an XML document object.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+xmlParse(string xmlString,[boolean caseSensitive,[string validator]]): node
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| node
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| xmlString
+| string
+| Yes
+|  Any of the following:
+
+|-
+| caseSensitive
+| boolean
+| No
+|  Maintains the case of document elements and attributes.<br/>
+Default: false
+
+|-
+| validator
+| string
+| No
+|  Any of the following:<br/>
+- A string containing a DTD or Schema<br/>
+- The name of a DTD or Schema file<br/>
+- The URL of a DTD or Schema file; valid protocol identifiers include http, https, ftp, and file
+
+|}
+

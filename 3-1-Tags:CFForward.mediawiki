@@ -1,0 +1,44 @@
+
+<div style="float:right">__TOC__</div>
+= cfforward =
+
+== Description ==
+<nowiki>forward the request to a other path.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfforward  template="String"/>
+
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| template
+| String
+| Yes
+| 
+| <nowiki>template path to forward to</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

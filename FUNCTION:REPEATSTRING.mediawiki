@@ -1,0 +1,51 @@
+<div style="float:right">__TOC__</div>
+= repeatString =
+
+== Description ==
+Creates a string that contains a specified number of<br/>
+repetitions of the specified string.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+repeatString(string string,number count): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string or a variable that contains one.
+
+|-
+| count
+| number
+| Yes
+|  
+
+|}
+

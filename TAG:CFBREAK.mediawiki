@@ -1,0 +1,23 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfbreak =
+== Syntax ==
+<source lang="coldfusion">
+<cfbreak>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  break;
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Used to break out of a cfloop,cfwhile or cfforeach.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+	This tag has no attributes

@@ -1,0 +1,12 @@
+=Why isn't the template cache clearing?=
+
+===Things you can check:===
+ * do you have the trusted checkbox on for a mapping (if you are using one in the first place)?
+ * you have the setting set to always (which is ok for tests)
+ * are your files touched on update?
+ * if this is on a remote server, is the remote server time in sync with your machine?
+ * are the files parsed in the correct location on disk?
+ 
+Basic troubleshooting:
+  * create a new file and check whether it gets picked up
+  * change that file directly on the server

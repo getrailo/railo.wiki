@@ -1,0 +1,65 @@
+
+<div style="float:right">__TOC__</div>
+= Len =
+
+== Description ==
+<nowiki>Determines the length of the given string or binary object.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Len(string)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| Length of the given string or binary object.
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| string
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+<p>
+Len( <em>string</em> or <em>binary object</em> )
+</p>
+<p>
+&lt;cfset foo = Len("abcd")&gt;
+<br />
+&lt;cfdump var="#foo#"&gt;
+</p>
+<p>
+&lt;cfset foo = ToBase64("abcd")&gt;
+<br />
+&lt;cfdump var="#foo#"&gt;
+</p>
+

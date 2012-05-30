@@ -1,0 +1,62 @@
+<div style="float:right">__TOC__</div>
+= imagePaste =
+
+== Description ==
+Takes two images and an (x,y) coordinate and draws the second image over the first image with the upper-left corner at coordinate (x,y).
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imagePaste(any image1,any image2,[number x,[number y]]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| image1
+| any
+| Yes
+|  The bottom image.
+
+|-
+| image2
+| any
+| Yes
+|  The image that is pasted on top of image1.
+
+|-
+| x
+| number
+| No
+|  The x coordinate where the upper-left corner of image2 is pasted.
+
+|-
+| y
+| number
+| No
+|  The y coordinate where the upper-left corner of image2 is pasted.
+
+|}
+

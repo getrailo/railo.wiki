@@ -1,0 +1,59 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cftimer =
+== Syntax ==
+<source lang="coldfusion">
+<cftimer
+	[label="string"]
+	[type="string"]>
+&</cftimer>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  timer
+	[label="string"]
+	[type="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Displays execution time for a specified section of CFML code. <br/>
+Railo displays the timing information along with any output produced by the timed code.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| label
+| string
+| No
+| Label to display with timing information.<br/>
+Default: &quot; &quot;
+|-
+| type
+| string
+| No
+| - inline: displays timing information inline, following the<br/>
+resulting HTML.<br/>
+- outline: displays timing information and also displays a line<br/>
+around the output produced by the timed code. The browser<br/>
+must support the FIELDSET tag to display the outline.<br/>
+- comment: displays timing information in an HTML comment<br/>
+in the format &lt;!-- label: elapsed-time ms --&gt;. The default label<br/>
+is cftimer.<br/>
+- debug: displays timing information in the debug output<br/>
+under the heading CFTimer Times.<br/>
+Default: debug
+|}

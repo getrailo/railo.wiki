@@ -1,0 +1,70 @@
+<div style="float:right">__TOC__</div>
+= listQualify =
+
+== Description ==
+Inserts a string at the beginning and end of list elements.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+listQualify(string list,string qualifier,[string delimiters,[string elements,[boolean includeEmptyFields]]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| list
+| string
+| Yes
+|  a string list
+
+|-
+| qualifier
+| string
+| Yes
+|  string to insert before and after the list elements specified in the elements parameter.
+
+|-
+| delimiters
+| string
+| No
+|  Characters that separate list elements. The default value is comma.
+
+|-
+| elements
+| string
+| No
+|  which type of element are qualified<br/>
+- all (default): all elements<br/>
+- char: elements that are composed of alphabetic characters
+
+|-
+| includeEmptyFields
+| boolean
+| No
+|  if set to true, empty values are included as well
+
+|}
+

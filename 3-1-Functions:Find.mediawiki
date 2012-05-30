@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= Find =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Find(substring,string[,start])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| substring
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| string
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| start
+| number
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

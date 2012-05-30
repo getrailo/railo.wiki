@@ -1,0 +1,74 @@
+
+<div style="float:right">__TOC__</div>
+= cfservletparam =
+
+== Description ==
+<nowiki>A child of cfservlet. It passes data to the servlet. Each cfservletparam tag within the cfservlet 
+  block passes a separate piece of data to the servlet.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfservletparam  
+	name="String"
+	[value="String"]
+	[variable="String"]
+	[type="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>If used with the value attribute, it is the name of the servlet parameter. If used with the variable attribute, it is 
+		the name of the servlet attribute</nowiki>
+
+|-
+| value
+| String
+| No
+| 
+| <nowiki>Value of a name-value pair passed to the servlet as a parameter.</nowiki>
+
+|-
+| variable
+| String
+| No
+| 
+| <nowiki>The name of a ColdFusion variable. See the Usage section for details on passing parameters. The 
+		value appears in the servlet as an attribute</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>The data type of the ColdFusion variable being passed. By default, ColdFusion usually passes variables 
+		as strings; however, to ensure that the data is the correct type on the Java side, you can specify any 
+		of the following types: INT, DOUBLE, BOOL, DATE, or STRING.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

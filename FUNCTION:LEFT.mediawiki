@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= left =
+
+== Description ==
+Returns the leftmost count characters in a string.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+left(string string,number count): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string or a variable that contains one.
+
+|-
+| count
+| number
+| Yes
+|  A positive integer. Number of characters to return.
+
+|}
+

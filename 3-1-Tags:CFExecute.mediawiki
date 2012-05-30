@@ -1,0 +1,86 @@
+
+<div style="float:right">__TOC__</div>
+= cfexecute =
+
+== Description ==
+<nowiki>Enables ColdFusion developers to execute a process on a server computer.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfexecute  
+	[name="String"]
+	[arguments="Any"]
+	[outputFile="String"]
+	[timeout="number"]
+	[variable="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>The full pathname of the application to execute.
+		Note: On Windows, you must specify the extension as part of the application's name. For example, 
+		myapp.exe,</nowiki>
+
+|-
+| arguments
+| Any
+| No
+| 
+| <nowiki>Command-line arguments passed to the application.</nowiki>
+
+|-
+| outputFile
+| String
+| No
+| 
+| <nowiki>The file to which to direct the output of the program. If not specified, the output is 
+		displayed on the page from which it was called.</nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki>Indicates how long, in seconds, the ColdFusion executing thread waits for the spawned process. 
+		A timeout of 0 is equivalent to the non-blocking mode of executing. A very high timeout value is 
+		equivalent to a blocking mode of execution. The default is 0; therefore, the ColdFusion thread spawns 
+		a process and returns without waiting for the process to terminate.If no output file is specified, 
+		and the timeout value is 0, the program output is discarded.</nowiki>
+
+|-
+| variable
+| String
+| No
+| 
+| <nowiki>Variable in which to put program output. 
+				If no outputfile or variable attribute is specified, 
+				output is displayed on page from which it was called.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

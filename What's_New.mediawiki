@@ -1,0 +1,153 @@
+== What's new in Railo 3.3 ==
+
+{| class="tablelisting"
+|'''Title'''
+|'''Ticket'''
+|-
+|[[TAG:CFHTTP|CFHTTP support for gzip compressed data]]
+|[https://issues.jboss.org/browse/RAILO-276 RAILO-276]
+|-
+|[[TAG:CFTRANSACTION|new feature: nested transactions]]
+|[https://issues.jboss.org/browse/RAILO-689 RAILO-689]
+|-
+|[[FUNCTION:PARSEDATETIME|Update ParseDatetime() to handle HTTP time strings]]
+|[https://issues.jboss.org/browse/RAILO-907 RAILO-907]
+|-
+|[[Configuration:Flex_configuration|Easy Flex configuration]]
+|[https://issues.jboss.org/browse/RAILO-938 RAILO-938]
+|-
+|[[FUNCTION:LISTLEN|argument includeEmptyFields]]
+|[https://issues.jboss.org/browse/RAILO-1061 RAILO-1061]
+|-
+|[[TAG:CFADMIN|cfscript-admin]]
+|[https://issues.jboss.org/browse/RAILO-1074 RAILO-1074]
+|-
+|[[FUNCTION:PRECISIONEVALUATE|function PrecisionEvaluate]]
+|[https://issues.jboss.org/browse/RAILO-1075 RAILO-1075]
+|-
+|[[FUNCTION:MID|Argument count for function mid() is optional]]
+|[https://issues.jboss.org/browse/RAILO-1087 RAILO-1087]
+|-
+|[[3-3:Calling_functions_with_named_arguments|Support named arguments in built-in functions]]
+|[https://issues.jboss.org/browse/RAILO-1094 RAILO-1094]
+|-
+|[[3-3:Configuration_Options_inside_Application_CFC|allow localmode to be set in application.cfc/cfapplication tag]]
+|[https://issues.jboss.org/browse/RAILO-1114 RAILO-1114]
+|-
+|[[3-3:Assigning_admin_plugins_to_menu_groups|add possibility to assign admin plugins to every menu group]]
+|[https://issues.jboss.org/browse/RAILO-1115 RAILO-1115]
+|-
+|[[FUNCTION:FILEUPLOADALL|add support for upload functions and tag]]
+|[https://issues.jboss.org/browse/RAILO-1121 RAILO-1121]
+|-
+|[[FUNCTION:GETTICKCOUNT|getTickCount('nano')]]
+|[https://issues.jboss.org/browse/RAILO-1122 RAILO-1122]
+|-
+|[[Configuration:directory_placeholders|add support for placeholder {web-context-label}]]
+|[https://issues.jboss.org/browse/RAILO-1135 RAILO-1135]
+|-
+|[[3-3:admin enhancments|Datasource validation checkbox]]
+|[https://issues.jboss.org/browse/RAILO-1140 RAILO-1140]
+|-
+|added support for [[FUNCTION:SENDGATEWAYMESSAGE|SendGatewayMessage]]
+|[https://issues.jboss.org/browse/RAILO-1144 RAILO-1144]
+|-
+|added support for xmlParent
+|[https://issues.jboss.org/browse/RAILO-1153 RAILO-1153]
+|-
+|[[FUNCTION:IMAGEFILTER|add function ImageFilter]]
+|[https://issues.jboss.org/browse/RAILO-1156 RAILO-1156]
+|-
+|[[3-3:Session_storage|Support storage for the session scope]]
+|[https://issues.jboss.org/browse/RAILO-1157 RAILO-1157]
+|-
+|[[3-3:Configuration_Options_inside_Application_CFC|add support for property/attributes sessiontype to appliation.cfc/cfapplication]]
+|[https://issues.jboss.org/browse/RAILO-1163 RAILO-1163]
+|-
+|[[FUNCTION:SYSTEMCACHECLEAR|Function to reindex the custom tag and custom function library]]
+|[https://issues.jboss.org/browse/RAILO-1173 RAILO-1173]
+|-
+|[[FUNCTION:IMAGEGETEXIFMETADATA|add support for ImageGetEXIF functions]]
+|[https://issues.jboss.org/browse/RAILO-1174 RAILO-1174]
+|-
+|[[FUNCTION:LSTIMEFORMAT|add support for "z" to lsTimeFormat pattern]]
+|[https://issues.jboss.org/browse/RAILO-1181 RAILO-1181]
+|-
+|[[FUNCTION:SYSTEMCACHECLEAR|function SystemCacheClear]]
+|[https://issues.jboss.org/browse/RAILO-1186 RAILO-1186]
+|-
+|cfmap addEvent function
+|[https://issues.jboss.org/browse/RAILO-1188 RAILO-1188]
+|-
+|[[FUNCTION:ISVALID|add support for range check for strings to isValid]]
+|[https://issues.jboss.org/browse/RAILO-1200 RAILO-1200]
+|-
+|[[3-3:Session_storage|use session/client storage in a cluster environment]]
+|[https://issues.jboss.org/browse/RAILO-1213 RAILO-1213]
+|-
+|[[FUNCTION:TRACE|cftrace follow object]]
+|[https://issues.jboss.org/browse/RAILO-1227 RAILO-1227]
+|-
+|Author details on Atom Feed
+|[https://issues.jboss.org/browse/RAILO-1232 RAILO-1232]
+|-
+|[[TAG:CFHTTP|cfscript version of http]]
+|[https://issues.jboss.org/browse/RAILO-1234 RAILO-1234]
+|-
+|use java Map as attributeCollection/argumentCollection
+|[https://issues.jboss.org/browse/RAILO-1243 RAILO-1243]
+|-
+|[[3-3:reusing_prepared_statements|reuse PreparedStatements]]
+|[https://issues.jboss.org/browse/RAILO-1274 RAILO-1274]
+|-
+|dot notation ORM when defining relationships
+|[https://issues.jboss.org/browse/RAILO-1275 RAILO-1275]
+|-
+|add support for additional tags in cfscript
+|[https://issues.jboss.org/browse/RAILO-1297 RAILO-1297]
+|-
+|[[3-3:admin_enhancments|GZip compression for the Response Stream]]
+|[https://issues.jboss.org/browse/RAILO-1300 RAILO-1300]
+|-
+|[[FUNCTION:CREATEUNIQUEID|add function CreateUniqueId]]
+|[https://issues.jboss.org/browse/RAILO-1302 RAILO-1302]
+|-
+|add S3 ACL Functions
+|[https://issues.jboss.org/browse/RAILO-1322 RAILO-1322]
+|-
+|add more detailed architecture information to server scope
+|[https://issues.jboss.org/browse/RAILO-1326 RAILO-1326]
+|-
+|[[TAG:CFOBJECTCACHE|allow a udf as value for attribute "filter" of tag cfdirectory-filter,cfobjectcache-filter]]
+|[https://issues.jboss.org/browse/RAILO-1385 RAILO-1385]
+|-
+|[[3-3:improved memory handling|Memory enhancements]]
+|[https://issues.jboss.org/browse/RAILO-1396 RAILO-1396], [https://issues.jboss.org/browse/RAILO-1401 RAILO-1401]
+|-
+|[[3-3:admin_enhancments |Flag "use timeserver" in admin]]
+|[https://issues.jboss.org/browse/RAILO-1399 RAILO-1399]
+|-
+|[[FUNCTION:OBJECTSAVE|add Function objectSave]]
+|[https://issues.jboss.org/browse/RAILO-1404 RAILO-1404]
+|-
+|[[FUNCTION:OBJECTLOAD|add Function objectLoad]]
+|[https://issues.jboss.org/browse/RAILO-1405 RAILO-1405]
+|-
+|Search mappings: Yes (cooming soon)
+|[https://issues.jboss.org/browse/RAILO-1455 RAILO-1455]
+|-
+|cfinput-onerror
+|[https://issues.jboss.org/browse/RAILO-1459 RAILO-1459]
+|-
+|make key attribute optional for cfindex-delete-custom
+|[https://issues.jboss.org/browse/RAILO-1481 RAILO-1481]
+|-
+|[[3-3:Session_storage|client scope storage]]
+|[https://issues.jboss.org/browse/RAILO-1479 RAILO-1479]
+|-
+|attribute validateparams from tag property does also allow a struct as input
+|
+|-
+|[[TAG:CFDIRECTORY|support for attribute storeACL to cfdirectory/cffile and storeLocation to cfdirectory]]
+|[https://issues.jboss.org/browse/RAILO-1519 RAILO-1519]
+|}

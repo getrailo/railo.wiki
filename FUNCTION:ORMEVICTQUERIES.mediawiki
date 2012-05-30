@@ -1,0 +1,46 @@
+<div style="float:right">__TOC__</div>
+= ormEvictQueries =
+
+== Description ==
+This will remove all the queries from the named query cache. <br/>
+If name is not specified, all quiries from default cache will be removed.<br/>
+ormEvictQueries([cacheName])
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+ormEvictQueries([String cacheName]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| cacheName
+| String
+| No
+|  
+
+|}
+

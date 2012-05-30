@@ -1,0 +1,96 @@
+
+<div style="float:right">__TOC__</div>
+= cftrace =
+
+== Description ==
+<nowiki>Displays and logs debugging data about the state of an application at the time the cftrace tag executes. 
+			Tracks runtime logic flow, variable values, and execution time. Displays output at the end of the request 
+			or in the debugging section at the end of the request; or, in Dreamweaver MX and later, in the Server Debug 
+			tab of the Results window.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cftrace  
+	[abort="Boolean"]
+	[category="String"]
+	[inline="Boolean"]
+	[text="String"]
+	[type="String"]
+	[var="String"]
+	[variable="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| abort
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| category
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| inline
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| text
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| var
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| variable
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= SetProfileString =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+SetProfileString(iniPath,section,entry,value)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| iniPath
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| section
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| entry
+| String
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| value
+| String
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

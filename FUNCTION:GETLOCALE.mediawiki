@@ -1,0 +1,30 @@
+<div style="float:right">__TOC__</div>
+= getLocale =
+
+== Description ==
+Gets the current geographic/language locale value.<br/>
+To set the default display format of date, time, number, and<br/>
+currency values in a CFML application session, you use<br/>
+the SetLocale function.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getLocale(): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

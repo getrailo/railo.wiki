@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= lJustify =
+
+== Description ==
+Left justifies characters in a string of a specified length.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+lJustify(string string,number length): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string or a variable that contains one
+
+|-
+| length
+| number
+| Yes
+|  Length of field in which to justify string
+
+|}
+

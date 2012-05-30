@@ -1,0 +1,91 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfLayout =
+== Syntax ==
+<source lang="coldfusion">
+<cfLayout
+	[jslib="string"]
+	[name="string"]
+	[style="string"]
+	[tabheight="numeric"]
+	[tabsadd="string"]
+	[tabsdisable="string"]
+	[tabsenable="string"]
+	[tabsload="string"]
+	[tabsremove="string"]
+	[tabsselect="string"]
+	type="string">
+[</cfLayout>]
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| jslib
+| string
+| No
+| 
+|-
+| name
+| string
+| No
+| 
+|-
+| style
+| string
+| No
+| 
+|-
+| tabheight
+| numeric
+| No
+| 
+|-
+| tabsadd
+| string
+| No
+| 
+|-
+| tabsdisable
+| string
+| No
+| 
+|-
+| tabsenable
+| string
+| No
+| 
+|-
+| tabsload
+| string
+| No
+| 
+|-
+| tabsremove
+| string
+| No
+| 
+|-
+| tabsselect
+| string
+| No
+| 
+|-
+| type
+| string
+| Yes
+| 
+|}

@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= reMatch =
+
+== Description ==
+Uses a regular expression (RE) to search a string for a pattern, starting from a specified position.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+reMatch(string reg_expression,string string): array
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| array
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| reg_expression
+| string
+| Yes
+|  Regular expression for which to search. Case sensitive.
+
+|-
+| string
+| string
+| Yes
+|  String in which to search.
+
+|}
+

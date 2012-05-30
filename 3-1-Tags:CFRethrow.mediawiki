@@ -1,0 +1,47 @@
+
+<div style="float:right">__TOC__</div>
+= cfrethrow =
+
+== Description ==
+<nowiki>Rethrows the currently active exception. Preserves the exception's cfcatch.type and cfcatch.tagContext information.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfrethrow /> 
+
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+''No Attributes''
+
+
+== Example Usage ==
+<b>Example 1:</b>
+<source lang="coldfusion">
+<cftry>
+	<cfthrow message="Testing a try block" type="uncatchable" />
+	
+	<cfcatch type="uncatchable">
+		<p>
+			Caught, but don't want to catch!
+		</p>
+		<cfrethrow />
+	</cfcatch>
+	
+	<cfcatch type="any">
+		<p>
+			An error was throw but caught!
+		</p>
+	</cfcatch>
+</cftry>
+</source>
+

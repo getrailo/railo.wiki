@@ -1,0 +1,85 @@
+
+<div style="float:right">__TOC__</div>
+= CreateTimeSpan =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+CreateTimeSpan(days,hours,minutes,seconds[,milliseconds])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| timespan
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| days
+| number
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| hours
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| minutes
+| number
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| seconds
+| number
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|-
+| milliseconds
+| number
+| No
+| 5
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,58 @@
+<div style="float:right">__TOC__</div>
+= entityLoadByPk =
+
+== Description ==
+Loads and returns an array of objects for given primary key.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+entityLoadByPk(string name,string id,[boolean unique]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| string
+| Yes
+|  Name of the entity to be loaded.
+
+|-
+| id
+| string
+| Yes
+|  The primary key value of the entity that must be loaded
+
+|-
+| unique
+| boolean
+| No
+|  If unique is set to true, then the entity is returned.<br/>
+If you are sure that only one record exists that matches this filtercriteria, then you can specify unique=true, so that a single entity is returned instead of an array.<br/>
+If you set unique=true and multiple records are returned, then an exception occurs.
+
+|}
+

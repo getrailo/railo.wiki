@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= createOdbcTime =
+
+== Description ==
+Creates an ODBC time object.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+createOdbcTime(datetime date): datetime
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| datetime
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| date
+| datetime
+| Yes
+|  date object
+
+|}
+

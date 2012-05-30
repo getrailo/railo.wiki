@@ -1,0 +1,90 @@
+<div style="float:right">__TOC__</div>
+= Hash =
+
+== Description ==
+<nowiki></nowiki>
+Railo's implementation of the hash function supports the following algorithms:
+* MD2
+* MD5
+* SHA-1
+* SHA-256
+* SHA-384
+* SHA-512
+
+The functionality is provided by the "java.security.MessageDigest" class.
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Hash(string[,algorithm][,encoding])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| string
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| algorithm
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| encoding
+| String
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+	<cfscript>
+		/* CFScript Usage */
+		// Create a string to hash.
+		supriseMessage = 'Railo Rocks';
+		// The result of the hash function is 'A983BF669F4C2C012C51E4B0E2709303'.
+		hashValue = hash(supriseMessage, 'MD5');
+		// Print a message to the screen for the example.
+		writeOutput(supriseMessage & ' when hashed using the MD5 algorithm is "' & hashValue & '"');
+	</cfscript>
+
+	<!--- CFML Usage --->
+	<cfset supriseMessage = 'Railo Rocks';
+	<cfset hashValue = hash(supriseMessage, 'MD5');
+	<cfoutput>#supriseMessage# when hashed using the MD5 algorithm is "#hashValue#"</cfoutput>
+

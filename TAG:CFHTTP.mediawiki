@@ -1,0 +1,292 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfhttp =
+== Syntax ==
+<source lang="coldfusion">
+<cfhttp
+	[addtoken="boolean"]
+	[charset="string"]
+	[columns="string"]
+	[delimiter="string"]
+	[file="string"]
+	[firstrowasheaders="boolean"]
+	[getasbinary="string"]
+	[method="string"]
+	[multipart="boolean"]
+	[multiparttype="string"]
+	[name="string"]
+	[password="string"]
+	[path="string"]
+	[port="number"]
+	[proxypassword="string"]
+	[proxyport="number"]
+	[proxyserver="string"]
+	[proxyuser="string"]
+	[redirect="boolean"]
+	[resolveurl="boolean"]
+	[result="string"]
+	[textqualifier="string"]
+	[throwonerror="boolean"]
+	[timeout="number"]
+	url="string"
+	[useragent="string"]
+	[username="string"]>
+[</cfhttp>]
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  http
+	[addtoken="boolean"]
+	[charset="string"]
+	[columns="string"]
+	[delimiter="string"]
+	[file="string"]
+	[firstrowasheaders="boolean"]
+	[getasbinary="string"]
+	[method="string"]
+	[multipart="boolean"]
+	[multiparttype="string"]
+	[name="string"]method
+	[password="string"]
+	[path="string"]
+	[port="number"]
+	[proxypassword="string"]
+	[proxyport="number"]
+	[proxyserver="string"]
+	[proxyuser="string"]
+	[redirect="boolean"]
+	[resolveurl="boolean"]
+	[result="string"]
+	[textqualifier="string"]
+	[throwonerror="boolean"]
+	[timeout="number"]
+	url="string"
+	[useragent="string"]
+	[username="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Lets you execute HTTP POST and GET operations on files. Using cfhttp, you can execute standard <br/>
+
+GET operations and create a query object from a text file. POST operations lets you upload MIME file <br/>
+
+types to a server, or post cookie, formfield, URL, file, or CGI variables directly to a specified server.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| addtoken
+| boolean
+| No
+| if yes add urltoken as cookie
+|-
+| charset
+| string
+| No
+| set the charset for the call.
+|-
+| columns
+| string
+| No
+| Specifies the column names for a query when creating a query as a result of a cfhttp GET.
+|-
+| delimiter
+| string
+| No
+| Required for creating a query. Options are a tab or comma. Default is a comma.
+|-
+| file
+| string
+| No
+| The filename to be used for the file that is accessed. For GET operations, defaults to the name <br/>
+
+pecified in url. Enter path information in the path attribute.
+|-
+| firstrowasheaders
+| boolean
+| No
+| sets if first row of csv is file
+|-
+| getasbinary
+| string
+| No
+| - false: If CFML does not recognize the response body type as text, convert it to a CFML object.<br/>
+
+- auto: If CFML does not recognize the response body type as text, convert it to CFML Binary type data.<br/>
+
+- true: always convert the response body content into CFML Binary type data, even if CFML recognizes the response body type as text.
+|-
+| method
+| string
+| No
+| Any valid HTTP method. For example, GET or POST. Use GET to download a text or binary file or to create a query from the contents <br/>
+
+of a text file. Use POST to send information to a server page or a CGI program for processing. POST <br/>
+
+requires the use of a cfhttpparam tag.
+|-
+| multipart
+| boolean
+| No
+| Tells Railo to send all data specified by cfhttpparam type="formField" tags as multipart form data, with a Content-Type of multipart/form-data.
+|-
+| multiparttype
+| string
+| No
+| alias for multiparttype
+|-
+| name
+| string
+| No
+| The name to assign to a query if the a query is constructed from a file.
+|-
+| password
+| string
+| No
+| When required by a server, a valid password.
+|-
+| path
+| string
+| No
+| The path to the directory in which a file is to be stored. If a path is not specified in a POST <br/>
+
+or GET operation, a variable is created (cfhttp.fileContent) that you can use to display the results <br/>
+
+of the POST operation in a cfoutput.
+|-
+| port
+| number
+| No
+| The port number on the server from which the object is requested. Default is 80. When used with <br/>
+
+resolveURL, the URLs of retrieved documents that specify a port number are automatically resolved to <br/>
+
+preserve links in the retrieved document. If a port number is specified in the url attribute, the port<br/>
+
+value overrides the value of the port attribute.
+|-
+| proxypassword
+| string
+| No
+| When required by a proxy server, a valid password.
+|-
+| proxyport
+| number
+| No
+| The port number on the proxy server from which the object is requested. Default is 80. When <br/>
+
+used with resolveURL, the URLs of retrieved documents that specify a port number are automatically <br/>
+
+resolved to preserve links in the retrieved document.
+|-
+| proxyserver
+| string
+| No
+| Host name or IP address of a proxy server.
+|-
+| proxyuser
+| string
+| No
+| When required by a proxy server, a valid username.
+|-
+| redirect
+| boolean
+| No
+| Boolean indicating whether to redirect execution or stop execution. The default is Yes. If set <br/>
+
+to No and throwOnError = "yes", execution stops if cfhttp fails, and the status code and associated <br/>
+
+error message are returned in the variable cfhttp.statuscode. To see where execution would have been <br/>
+
+redirected, use the variable cfhttp.responseHeader[LOCATION]. The key LOCATION identifies the path of <br/>
+
+redirection. Railo will follow up to five redirections on a request. if this limit is exceeded, <br/>
+
+Railo behaves as if redirect = "no".
+|-
+| resolveurl
+| boolean
+| No
+| Yes or No. Default is No. For GET and POST operations, if Yes, page reference returned into the <br/>
+
+fileContent internal variable has its internal URLs fully resolved, including port number, so that <br/>
+
+links remain intact.
+|-
+| result
+| string
+| No
+| return variable name, default "cfhhtp"
+|-
+| textqualifier
+| string
+| No
+| Required for creating a query. Indicates the start and finish of a column. Should be <br/>
+
+appropriately escaped when embedded in a column. For example, if the qualifier is a double quotation <br/>
+
+mark, it should be escaped as """". If there is no text qualifier in the file, specify it as " ". <br/>
+
+Default is the double quotation mark (").
+|-
+| throwonerror
+| boolean
+| No
+| Boolean indicating whether to throw an exception that can be caught by using the cftry and <br/>
+
+cfcatch tags. The default is NO.
+|-
+| timeout
+| number
+| No
+| A value, in seconds. When a URL timeout is specified in the browser, the timeout attribute setting <br/>
+
+takes precedence over the Railo Administrator timeout. The server then uses the lesser <br/>
+
+of the URL timeout and the timeout passed in the timeout attribute, so that the request always times <br/>
+
+out before or at the same time as the page times out. If there is no URL timeout specified, Railo <br/>
+
+takes the lesser of the Railo Administrator timeout and the timeout passed in the timeout attribute.<br/>
+
+If there is no timeout set on the URL in the browser, no timeout set in the Railo Administrator, <br/>
+
+and no timeout set with the timeout attribute, Railo waits indefinitely for the cfhttp request to <br/>
+
+process.
+|-
+| url
+| string
+| Yes
+| Full URL of the host name or IP address of the server on which the file resides. The URL must be<br/>
+
+an absolute URL, including the protocol (http or https) and hostname. It may optionally contain a port<br/>
+
+number. Port numbers specified in the url attribute override the port attribute.
+|-
+| useragent
+| string
+| No
+| User agent request header.
+|-
+| username
+| string
+| No
+| When required by a server, a valid username.
+|}
+
+As of version Railo 3.3 the tag now supports gzip compressed data as the source as well. The content will automatically be unpacked when downloading.

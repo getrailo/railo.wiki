@@ -1,0 +1,68 @@
+<div style="float:right">__TOC__</div>
+= compress =
+
+== Description ==
+Compress given source to different formats.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+compress(string format,string source,string target,[boolean includeBaseFolder,[string mode]]): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| format
+| string
+| Yes
+|  Format to compress (bzip,gzip,tar,tbz (tar bzip),tgz (tar gzip) and zip)
+
+|-
+| source
+| string
+| Yes
+|  source file or directory to compress
+
+|-
+| target
+| string
+| Yes
+|  name of the target compressed file
+
+|-
+| includeBaseFolder
+| boolean
+| No
+|  take the folder or only content of folder
+
+|-
+| mode
+| string
+| No
+|  mode of the values
+
+|}
+

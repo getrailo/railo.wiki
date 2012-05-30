@@ -1,0 +1,20 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfif =
+== Syntax ==
+<source lang="coldfusion">
+<cfif#boolean expression#>
+&</cfif>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Used with cfelse and cfelseif, cfif lets you create simple and compound conditional statements <br/>
+in CFML. The value in the cfif tag can be any expression.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+This tag only allows one attribute value (no name).
+	

@@ -1,0 +1,80 @@
+<div style="float:right">__TOC__</div>
+= SetTimeZone =
+
+== Description ==
+Sets the timezone of the current request to the given timezone. All dates/times used in your application, will use this timezone in the calculations.
+If you for example try
+<source lang="coldfusion"><!--- wrong: --->
+<cfset localtime = now() />
+<cfset setTimeZone("Africa/Timbuktu") />
+<cfset timbuktuTime = now() />
+<cfoutput>
+	Local time: #localtime#<br />
+	Timbuktu time: #timbuktuTime#
+</cfoutput></source>
+You will find that both times are exactly the same. This is because outputting the date requires calculation, which takes the current timezone.
+The above code would display 2 different date/times, if you would output the localTime before setting a new timezone:
+<source lang="coldfusion"><!--- good: --->
+<cfset localtime = now() />
+<cfoutput>Local time: #localtime#</cfoutput>
+<cfset setTimeZone("Africa/Timbuktu") />
+</cfoutput>Timbuktu time: #localTime#</cfoutput></source>
+
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+SetTimeZone(timezone)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| Returns the previous timezone
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| timezone
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion"><cfset setTimeZone("CET") />
+setTimeZone("PST");
+setTimeZone("Europe/Zurich");
+setTimeZone("jvm"); // Timezone of the JVM
+setTimeZone("default"); // Timezone of the Server
+setTimeZone(""); // Timezone of the Server
+
+<cfset x = now() />
+<cfoutput>#x#<br></cfoutput>
+<cfset setTimeZone("Africa/Timbuktu") />
+<cfoutput>#x#<br></cfoutput></source>
+
+

@@ -1,0 +1,10 @@
+[[Installation:InstallerDocumentation| Documentation Home]]
+= Credits =
+* Railo Engine code developed and maintained by Railo Technologies GmbH, Switzerland
+* Railo Installer Software generously donated by [http://www.bitrock.com BitRock]
+* Installer development funded by [http://www.viviotech.net Vivio Technologies] and [http://www.getrailo.com Railo Technologies]
+* Installer developed by the [[Installation:InstallerDocumentation:MeetTheDevelopers| Installer Team]] 
+
+The Installer Team would also like to send a huge thank you to our beta-testers and users who provide feedback on how things could be improved. We really appreciate your input and support!
+
+[[Installation:InstallerDocumentation| Documentation Home]]

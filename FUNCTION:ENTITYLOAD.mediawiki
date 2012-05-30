@@ -1,0 +1,77 @@
+<div style="float:right">__TOC__</div>
+= entityLoad =
+
+== Description ==
+Loads and returns an array of entities of the specified entityname.<br/>
+EntityLoad (entityname, filtercriteria [,unique] <br/>
+EntityLoad(entityname, filtercriteria, sortorder [, options])
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+entityLoad(string name,[any idOrFilter,[any uniqueOrOrder,[any options]]]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| string
+| Yes
+|  Name of the entity to be loaded.
+
+|-
+| idOrFilter
+| any
+| No
+|  The primary key value of the entity that must be loaded or Key-value pair (Struct) of property names and values. <br/>
+If there are more than one key-value pair, then the AND operator is used.If specified, loads and returns an array of entities of the specified entity name that matches the filtercriteria.
+
+|-
+| uniqueOrOrder
+| any
+| No
+|  when the second argument is a id then this argument defines the boolean &quot;unique&quot; otherwise it defines the order.<br/>
+- unique:<br/>
+If unique is set to true, then the entity is returned.<br/>
+If you are sure that only one record exists that matches this filtercriteria, then you can specify unique=true, so that a single entity is returned instead of an array.<br/>
+If you set unique=true and multiple records are returned, then an exception occurs.<br/>
+- order:<br/>
+String used to specify the sortorder of the entities that are returned.If specified, loads and returns an array of entities that satisfy the filtercriteria sorted as specified by the sortorder.
+
+|-
+| options
+| any
+| No
+|  The following options to customize the output (only used when second argument is &quot;id&quot;):<br/>
+- ignorecase: Ignores the case of sort order when set to true. Use only if you specify the sortorder parameter.<br/>
+- offset: Specifies the position from which to retrieve the objects.<br/>
+- maxResults: Specifies the maximum number of objects to be retrieved.<br/>
+- cacheable: Whether the result has to be cached in the secondary cache. Default is false.<br/>
+- cachename: Name of the cache in secondary cache.<br/>
+- timeout: Specifies the timeout value (in seconds) for the query.
+
+|}
+

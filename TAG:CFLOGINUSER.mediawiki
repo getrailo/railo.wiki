@@ -1,0 +1,52 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfloginuser =
+== Syntax ==
+<source lang="coldfusion">
+<cfloginuser
+	name="string"
+	password="string"
+	roles="any">
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  loginuser
+	name="string"
+	password="string"
+	roles="any";
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Identifies an authenticated user to ColdFusion. Specifies the user ID and roles. Used within a cflogin tag.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| name
+| string
+| Yes
+| The Name of the User
+|-
+| password
+| string
+| Yes
+| The Password of the User
+|-
+| roles
+| any
+| Yes
+| The Roles of the User
+|}

@@ -1,0 +1,64 @@
+<div style="float:right">__TOC__</div>
+= imageWriteBase64 =
+
+== Description ==
+Writes Base64 images to the specified filename and destination.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageWriteBase64(any name,string destination,string format,[boolean inHTMLFormat]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| destination
+| string
+| Yes
+|  The path for the destination file.
+
+|-
+| format
+| string
+| Yes
+|  the image format
+
+|-
+| inHTMLFormat
+| boolean
+| No
+|  Specify whether Base64 output includes the headers used by the Base64 images in the HTML &quot;img&quot; tag (&quot;data:image/{format};base64,...&quot;) :<br/>
+- true<br/>
+- false (default)
+
+|}
+

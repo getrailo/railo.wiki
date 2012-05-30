@@ -1,0 +1,60 @@
+<div style="float:right">__TOC__</div>
+= getProfileString =
+
+== Description ==
+Gets an initialization file entry.<br/>
+An initialization file assigns values to configuration<br/>
+variables, also known as entries, that are set when the system<br/>
+boots, the operating system comes up, or an application starts.<br/>
+Returns the entry - if no value, returns an empty string.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getProfileString(string iniPath,string section,string entry): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| iniPath
+| string
+| Yes
+|  Absolute path (drive, directory, filename, extension) of initialization file; for example, C:\\boot.ini
+
+|-
+| section
+| string
+| Yes
+|  Section of initialization file from which to extract information
+
+|-
+| entry
+| string
+| Yes
+|  Name of value to get
+
+|}
+

@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getTagList =
+
+== Description ==
+returns information to a tag as struct
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getTagList(): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

@@ -1,0 +1,53 @@
+
+<div style="float:right">__TOC__</div>
+= cfassociate =
+
+== Description ==
+<nowiki>Allows subtag data to be saved with the base tag. Applies only to custom tags.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfassociate  
+	baseTag="String"
+	[dataCollection="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| baseTag
+| String
+| Yes
+| 
+| <nowiki>The name of the base tag.</nowiki>
+
+|-
+| dataCollection
+| String
+| No
+| 
+| <nowiki>The name of the structure in which the base tag stores subtag data.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

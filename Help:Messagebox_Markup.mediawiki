@@ -1,0 +1,19 @@
+== Messagebox Markup ==
+The <nowiki><messagebox></nowiki> tag is available to integrate the [http://www.coldboxframework.com ColdBox] Messagebox Plugin into your wiki pages.
+
+The following attributes are available to be used with the <nowiki><messagebox></nowiki> tag
+<br /><br />
+{|border=1 width="80%" cellpadding="5" cellspacing="0"
+!Attribute!!Required!!Values!!Description
+|-
+||
+'''type'''
+||
+No
+||
+info,warning,error
+||
+The type of messagebox to generate: info, warning or error.
+
+Example:
+<code><pre><messagebox type="error">My Message</messagebox></pre></code>

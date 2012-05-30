@@ -1,0 +1,62 @@
+<div style="float:right">__TOC__</div>
+= imageFilterWarpGrid =
+
+== Description ==
+A warp grid. These are passed to the function ImageFilters (see ImageFilter documentation).
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageFilterWarpGrid(number rows,number cols,number width,number height): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| rows
+| number
+| Yes
+|  rows of the warp grid
+
+|-
+| cols
+| number
+| Yes
+|  cols of the warp grid
+
+|-
+| width
+| number
+| Yes
+|  width of the warp grid
+
+|-
+| height
+| number
+| Yes
+|  height of the warp grid
+
+|}
+

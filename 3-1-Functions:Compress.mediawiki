@@ -1,0 +1,85 @@
+
+<div style="float:right">__TOC__</div>
+= Compress =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Compress(format,source,target[,includeBaseFolder][,mode])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| format
+| String
+| Yes
+| 1
+| 
+| <nowiki>Format to compress (bzip,gzip,tar,tbz (tar bzip),tgz (tar gzip) and zip)</nowiki>
+
+|-
+| source
+| String
+| Yes
+| 2
+| 
+| <nowiki>source file or directory to compress</nowiki>
+
+|-
+| target
+| String
+| Yes
+| 3
+| 
+| <nowiki>name of the target compressed file</nowiki>
+
+|-
+| includeBaseFolder
+| Boolean
+| No
+| 4
+| 
+| <nowiki>take the folder or only content of folder</nowiki>
+
+|-
+| mode
+| String
+| No
+| 5
+| 
+| <nowiki>mode of the values</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

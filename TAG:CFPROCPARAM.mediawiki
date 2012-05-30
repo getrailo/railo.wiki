@@ -1,0 +1,91 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfprocparam =
+== Syntax ==
+<source lang="coldfusion">
+<cfprocparam
+	[cfsqltype="string"]
+	[dbvarname="string"]
+	[maxlength="number"]
+	[null="boolean"]
+	[scale="number"]
+	[type="string"]
+	[value="any"]
+	[variable="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  procparam
+	[cfsqltype="string"]
+	[dbvarname="string"]
+	[maxlength="number"]
+	[null="boolean"]
+	[scale="number"]
+	[type="string"]
+	[value="any"]
+	[variable="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Specifies parameter information, including type, name, value, and length. The cfprocparam tag <br/>
+is nested within a cfstoredproc tag.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| cfsqltype
+| string
+| No
+| The SQL type that the parameter of any type is bound to.
+|-
+| dbvarname
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| maxlength
+| number
+| No
+| Maximum length of the parameter.
+|-
+| null
+| boolean
+| No
+| Indicates whether the parameter is passed as a null. If you specify Yes, the tag ignores <br/>
+the value attribute.
+|-
+| scale
+| number
+| No
+| Number of decimal places of the parameter.
+|-
+| type
+| string
+| No
+| Indicates whether the passed variable is an input, output or input/output variable. Default is IN.<br/>
+The value IN passes the parameter by value. Values OUT and INOUT pass parameters as bound variables.
+|-
+| value
+| any
+| No
+| Corresponds to the actual value that Railo passes to the stored procedure.
+|-
+| variable
+| string
+| No
+| The variable name that you use to reference the value that the output parameter <br/>
+represents after the call is made to the stored procedure.
+|}

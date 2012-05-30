@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= ImageWriteBase64 =
+
+== Description ==
+<nowiki>Writes Base64 images to the specified filename and destination.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageWriteBase64(name,destination,format[,inHTMLFormat])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| destination
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| format
+| String
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| inHTMLFormat
+| Boolean
+| No
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

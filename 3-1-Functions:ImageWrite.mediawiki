@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= ImageWrite =
+
+== Description ==
+<nowiki>Writes a image to the specified filename or destination.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageWrite(name[,destination][,quality])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| destination
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| quality
+| number
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

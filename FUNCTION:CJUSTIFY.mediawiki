@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= cJustify =
+
+== Description ==
+Returns the given string justified to the center, padding out the words with spaces accordingly
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+cJustify(string string,number length): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  May be empty. If it is a variable that is defined as a number, the function processes it as a string.
+
+|-
+| length
+| number
+| Yes
+|  A positive integer. Length of field.
+
+|}
+

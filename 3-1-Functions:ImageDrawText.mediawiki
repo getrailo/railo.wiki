@@ -1,0 +1,85 @@
+
+<div style="float:right">__TOC__</div>
+= ImageDrawText =
+
+== Description ==
+<nowiki>Draws a text string on a image with the baseline of the first character positioned at (x,y) in the image.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageDrawText(name,str,x,y[,attributeCollection])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| str
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| x
+| number
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| y
+| number
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|-
+| attributeCollection
+| Struct
+| No
+| 5
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

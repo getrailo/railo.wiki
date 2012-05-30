@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= datasourceFlushMetaCache =
+
+== Description ==
+Flush the meta data stored for a certain datasource used for stored procedures, this is only supported for Oracle datasources
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+datasourceFlushMetaCache([string datasourceName]): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| datasourceName
+| string
+| No
+|  name of the datasource to flush, when not defined all caches are flushed
+
+|}
+

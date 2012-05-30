@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= listCompact =
+
+== Description ==
+remove empty items at the and and at the start of the list
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+listCompact(string list,[string delimiters]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| list
+| string
+| Yes
+|  a string list
+
+|-
+| delimiters
+| string
+| No
+|  Characters that separate list elements. The default value is comma.
+
+|}
+

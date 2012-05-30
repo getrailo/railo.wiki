@@ -1,0 +1,154 @@
+
+<div style="float:right">__TOC__</div>
+= cffunction =
+
+== Description ==
+<nowiki>Defines table column header, width, alignment, and text. Used only inside a cftable.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cffunction  
+	name="String"
+	[returnType="String"]
+	[roles="String"]
+	[access="String"]
+	[output="Boolean"]
+	[displayname="String"]
+	[hint="String"]
+	[abstract="Boolean"]
+	[description="String"]
+	[throws="String"]
+	[returnFormat="String"]
+	[description="String"]
+	[secureJson="Boolean"]
+	[verifyClient="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>A string; a component method that is used within the cfcomponent tag.</nowiki>
+
+|-
+| returnType
+| String
+| No
+| 
+| <nowiki>String; a type name; data type of the function return value</nowiki>
+
+|-
+| roles
+| String
+| No
+| 
+| <nowiki>This attribute is used only for a component.
+A comma-delimited list of ColdFusion security roles that can invoke the method. If this attribute is omitted, all roles can invoke the method.</nowiki>
+
+|-
+| access
+| String
+| No
+| 
+| <nowiki>This attribute is used only for a component.
+The client security context from which the method can be invoked</nowiki>
+
+|-
+| output
+| Boolean
+| No
+| 
+| <nowiki>This attribute is used only for a component.
+
+yes: the function is processed as if it were within a cfoutput tag 
+no: the function is processed as if it were within a cfsilent tag</nowiki>
+
+|-
+| displayname
+| String
+| No
+| 
+| <nowiki>Display Name of the Function</nowiki>
+
+|-
+| hint
+| String
+| No
+| 
+| <nowiki>Hint of the Function</nowiki>
+
+|-
+| abstract
+| Boolean
+| No
+| 
+| <nowiki>is the function abstract or not, abstract functions are only allowed inside interface a component tags</nowiki>
+
+|-
+| description
+| String
+| No
+| 
+| <nowiki>description of the Function</nowiki>
+
+|-
+| throws
+| String
+| No
+| 
+| <nowiki>Exceptions throwd by the function</nowiki>
+
+|-
+| returnFormat
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| description
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| secureJson
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| verifyClient
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

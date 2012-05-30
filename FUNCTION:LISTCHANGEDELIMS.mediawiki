@@ -1,0 +1,64 @@
+<div style="float:right">__TOC__</div>
+= listChangeDelims =
+
+== Description ==
+Changes a list delimiter.<br/>
+Returns a copy of the list, with each delimiter character<br/>
+replaced by new_delimiter.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+listChangeDelims(string list,string new_delimiter,[string delimiters,[boolean includeEmptyFields]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| list
+| string
+| Yes
+|  a string list
+
+|-
+| new_delimiter
+| string
+| Yes
+|  new delimeter to set. a delimeter is a characters that separate list elements.
+
+|-
+| delimiters
+| string
+| No
+|  existing delimeter to replace. a delimeter is a characters that separate list elements. The default value is comma.
+
+|-
+| includeEmptyFields
+| boolean
+| No
+|  if set to true, empty values are included as well
+
+|}
+

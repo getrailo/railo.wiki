@@ -1,0 +1,45 @@
+<div style="float:right">__TOC__</div>
+= isXmlAttribute =
+
+== Description ==
+Determines whether the function parameter is an<br/>
+XML Document Object Model (DOM) attribute node.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isXmlAttribute(any value): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| value
+| any
+| Yes
+|  Name of an XML attribute
+
+|}
+

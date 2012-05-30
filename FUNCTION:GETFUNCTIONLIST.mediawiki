@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getFunctionList =
+
+== Description ==
+Returns all the currently registered functions
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getFunctionList(): struct
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| struct
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

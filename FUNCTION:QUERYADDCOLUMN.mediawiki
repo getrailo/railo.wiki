@@ -1,0 +1,65 @@
+<div style="float:right">__TOC__</div>
+= queryAddColumn =
+
+== Description ==
+Adds a column to a query and populates its rows with the<br/>
+contents of a one-dimensional array. Pads query columns,<br/>
+if necessary, to ensure that all columns have the same number<br/>
+of rows.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+queryAddColumn(query query,string column,[any datatype_or_array,[any array]]): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| query
+| query
+| Yes
+|  Name of a query object.
+
+|-
+| column
+| string
+| Yes
+|  
+
+|-
+| datatype_or_array
+| any
+| No
+|  
+
+|-
+| array
+| any
+| No
+|  
+
+|}
+

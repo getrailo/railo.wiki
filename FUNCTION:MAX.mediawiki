@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= max =
+
+== Description ==
+Determines the greater of two numbers.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+max(number number1,number number2): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| number1
+| number
+| Yes
+|  first number
+
+|-
+| number2
+| number
+| Yes
+|  second number
+
+|}
+

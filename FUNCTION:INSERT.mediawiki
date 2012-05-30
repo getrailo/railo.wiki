@@ -1,0 +1,58 @@
+<div style="float:right">__TOC__</div>
+= insert =
+
+== Description ==
+Inserts a substring in a string after a specified character<br/>
+position. If position = 0, prefixes the substring to the<br/>
+string.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+insert(string substring,string string,number position): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| substring
+| string
+| Yes
+|  String to insert.
+
+|-
+| string
+| string
+| Yes
+|  String into which to insert substring.
+
+|-
+| position
+| number
+| Yes
+|  position in string after which to insert substring.
+
+|}
+

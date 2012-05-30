@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= serializeJson =
+
+== Description ==
+Converts CFML data into a JSON (JavaScript Object Notation) representation of the data.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+serializeJson(any var,[boolean serializeQueryByColumns]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| var
+| any
+| Yes
+|  A CFML data value or variable that represents one.
+
+|-
+| serializeQueryByColumns
+| boolean
+| No
+|  A Boolean value that specifies how to serialize CFML queries.
+
+|}
+

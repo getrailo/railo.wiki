@@ -1,0 +1,62 @@
+<div style="float:right">__TOC__</div>
+= evaluateComponent =
+
+== Description ==
+literal representation of a component, used by the serialize method.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+evaluateComponent(string name,string md5,struct thisData,[struct variablesData]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| string
+| Yes
+|  
+
+|-
+| md5
+| string
+| Yes
+|  
+
+|-
+| thisData
+| struct
+| Yes
+|  
+
+|-
+| variablesData
+| struct
+| No
+|  
+
+|}
+

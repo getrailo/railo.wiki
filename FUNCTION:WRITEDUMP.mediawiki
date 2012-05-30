@@ -1,0 +1,122 @@
+<div style="float:right">__TOC__</div>
+= writeDump =
+
+== Description ==
+Outputs the elements, variables and values of most kinds of CFML objects. Useful for debugging. You can display the contents of simple and complex variables, objects, components, user-defined functions, and other elements.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+writeDump([object var,[boolean expand,[string format,[string hide,[numeric keys,[string label,[boolean metainfo,[string output,[string show,[boolean showUDFs,[numeric top,[boolean abort,[string eval]]]]]]]]]]]]]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| var
+| object
+| No
+|  Variable to display.
+
+|-
+| expand
+| boolean
+| No
+|  expands views
+
+|-
+| format
+| string
+| No
+|  specify the output format of the dump, the following formats are supported:<br/>
+- simple: - a simple html output (no javascript or css)<br/>
+- text (default output=&quot;console&quot;): plain text output (no html)<br/>
+- html (default output=&quot;browser&quot;): regular output with html/css/javascript<br/>
+- classic: classic view with html/css/javascript
+
+|-
+| hide
+| string
+| No
+|  hide column or keys.
+
+|-
+| keys
+| numeric
+| No
+|  For a structure, number of keys to display.
+
+|-
+| label
+| string
+| No
+|  header for the dump output.
+
+|-
+| metainfo
+| boolean
+| No
+|  Includes information about the query in the cfdump results.
+
+|-
+| output
+| string
+| No
+|  Where to send the results:<br/>
+- console: the result is written to the console (System.out).<br/>
+- browser (default): the result is written the the browser response stream.
+
+|-
+| show
+| string
+| No
+|  show column or keys.
+
+|-
+| showUDFs
+| boolean
+| No
+|  show UDFs in cfdump output.
+
+|-
+| top
+| numeric
+| No
+|  The number of rows to display.
+
+|-
+| abort
+| boolean
+| No
+|  stops further processing of the request.
+
+|-
+| eval
+| string
+| No
+|  name of the variable to display, also used as label, when no label defined.
+
+|}
+

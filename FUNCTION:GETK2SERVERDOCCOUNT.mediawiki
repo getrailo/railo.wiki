@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= getK2ServerdocCount =
+
+== Description ==
+This function is deprecated.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getK2ServerdocCount(): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

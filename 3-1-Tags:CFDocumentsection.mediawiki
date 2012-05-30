@@ -1,0 +1,125 @@
+
+<div style="float:right">__TOC__</div>
+= cfdocumentsection =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfdocumentsection  
+	[marginbottom="number"]
+	[marginleft="number"]
+	[marginright="number"]
+	[margintop="number"]
+	[src="String"]
+	[srcfile="String"]
+	[mimetype="String"]
+	[name="String"]
+	[authUser="String"]
+	[authPassword="String"]
+	[userAgent="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| marginbottom
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| marginleft
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| marginright
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| margintop
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| src
+| String
+| No
+| 
+| <nowiki>define a url or or a relative path on the local system to a file that should be transfered to a pdf</nowiki>
+
+|-
+| srcfile
+| String
+| No
+| 
+| <nowiki>define a absolute path to a file that should be transfered to a pdf</nowiki>
+
+|-
+| mimetype
+| String
+| No
+| 
+| <nowiki>mimetype of the source (when attribute src or srcfile are defined)</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>Bookmark name for the section</nowiki>
+
+|-
+| authUser
+| String
+| No
+| 
+| <nowiki>User name sent to the target URL for Basic Authentication. Combined with password to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerebos authentication.</nowiki>
+
+|-
+| authPassword
+| String
+| No
+| 
+| <nowiki>Password sent to the target URL for Basic Authentication. Combined with username to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerebos authentication.</nowiki>
+
+|-
+| userAgent
+| String
+| No
+| 
+| <nowiki>Text to put in the HTTP User-Agent request header field. Used to identify the request client software.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

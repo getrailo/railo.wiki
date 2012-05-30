@@ -1,0 +1,53 @@
+<div style="float:right">__TOC__</div>
+= binaryEncode =
+
+== Description ==
+Converts binary data to a string.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+binaryEncode(binary binary,string encoding): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| binary
+| binary
+| Yes
+|  A variable containing the binary data to encode.
+
+|-
+| encoding
+| string
+| Yes
+|  A string that specifies the encoding method to use to represent the data; one of the following:<br/>
+- Hex: use the characters 0-9 and A-F to represent the hexadecimal value of each byte.<br/>
+- UU: use the UNIX UUencode algorithm to convert the data<br/>
+- Base64: use the Base64 algorithm to convert the data, as specified by IETF RFC 2045, at www.ietf.org/rfc/rfc2045.txt.
+
+|}
+

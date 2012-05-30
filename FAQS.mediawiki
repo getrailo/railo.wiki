@@ -1,0 +1,23 @@
+== Frequently Asked Questions ==
+Frequently asked questions break down into two parts, technical and non-technical.
+=== Technical FAQs ===
+* [[Tutorial:Reporting_Bugs|How do I report a bug?]]
+* [[TIPS:CompileCode | How do I compile my CFM/CFCs?]]
+* [[TIPS:RailoArchiveFile | How to I create a Railo Archive File?]]
+* [[TIPS:BuiltInTag| How do I make my custom tag built-in (e.g.: cfwave instead of cf_wave)?]]
+* [[TIPS:BuiltInFunction | Q: How do I make my own built-in-function?]]
+* [[TIPS:CustomJARs | Q: Where do I put my custom jar files so that Railo can see them?]]
+* [[TIPS:DumpTemplate | Q: How can I change the default template of CFDump?]]
+* [[TIPS:SearchEngine | Q: What engine does CFSEARCH use?]]
+* [[TIPS:BuildRailoFromSource | Q: How can I build Railo from the source?]]
+* [[TIPS:TemplateCache | Q: Why isn't the template cache being cleared like it should?]]
+* Where are the Railo Javadocs? [http://getrailo.org/javadoc getrailo.org/javadoc]
+* What license does Railo use? [[RailoLicense|LGPL v.2.1]]
+
+=== Non-Technical FAQs ===
+* [[Tutorial:Reporting_Bugs|How do I report a bug?]]
+* [[NonTechnicalFAQs#Why_are_there_2_domains_for_Railo_(_getrailo.com_.26_getrailo.org_).3F_What_purpose_does_it_serve_other_than_to_confuse_us.3F|Why are there 2 domains for railo?]]
+* [[NonTechnicalFAQs#How_do_I_sponsor_an_extension.3F|How do I sponsor an extension?]]
+* [[NonTechnicalFAQs#How_do_I_sponsor_an_extension_to_be_freely_given_to_the_community.3F|How do I sponsor an extension to be given freely to the community?]]
+* [[NonTechnicalFAQs#Who_determines_the_cost_of_the_development_of_the_extension.3F|Who determines the cost of the development of the extension?]]
+* What license does Railo use? [[RailoLicense|LGPL v.2.1]]

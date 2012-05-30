@@ -1,0 +1,55 @@
+<div style="float:right">__TOC__</div>
+= cftransaction =
+
+== Description ==
+<nowiki>Groups multiple queries into a single unit. The cftransaction 
+  tag provides commit and rollback processing.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cftransaction  
+	[action="String"]
+	[isolation="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| action
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| isolation
+| String
+| No
+| 
+| <nowiki>ODBC lock type.</nowiki>
+
+|}
+
+==== Update in Version 3.2 - December 22, 2010 ====
+Railo 3.2 now supports nested transactions as well.
+
+== Example Usage ==
+
+

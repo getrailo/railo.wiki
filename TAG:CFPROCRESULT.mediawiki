@@ -1,0 +1,56 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfprocresult =
+== Syntax ==
+<source lang="coldfusion">
+<cfprocresult
+	[maxrows="number"]
+	name="string"
+	[resultset="number"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  procresult
+	[maxrows="number"]
+	name="string"
+	[resultset="number"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Specifies a result set name that other tags, such as cfoutput and cftable, use to access <br/>
+the result set. It also lets you optionally identify which of the stored procedure's result sets to <br/>
+return. The cfprocresult tag is nested within a cfstoredproc tag.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| maxrows
+| number
+| No
+| Specifies the maximum number of rows returned in the result set. The default is to return <br/>
+all rows in the result set.
+|-
+| name
+| string
+| Yes
+| Name for the query result set.
+|-
+| resultset
+| number
+| No
+| Identifies the desired result set if the stored procedure returns multiple result sets. <br/>
+Default is 1.
+|}

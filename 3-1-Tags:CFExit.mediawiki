@@ -1,0 +1,46 @@
+
+<div style="float:right">__TOC__</div>
+= cfexit =
+
+== Description ==
+<nowiki>Used to: Abort the processing of the currently executing CFML custom tag, exit the template 
+	within the currently executing CFML custom tag and reexecute a section of code within the currently
+	executing CFML custom tag</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfexit  [method="String"]/>
+
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| method
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

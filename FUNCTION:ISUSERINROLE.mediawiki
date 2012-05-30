@@ -1,0 +1,45 @@
+<div style="float:right">__TOC__</div>
+= isUserinRole =
+
+== Description ==
+Determines whether an authenticated user belongs to the<br/>
+specified Role.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isUserinRole(any role_name): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| role_name
+| any
+| Yes
+|  Name of a security role
+
+|}
+

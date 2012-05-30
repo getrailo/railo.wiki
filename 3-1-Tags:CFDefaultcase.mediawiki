@@ -1,0 +1,54 @@
+
+<div style="float:right">__TOC__</div>
+= cfdefaultcase =
+
+== Description ==
+<nowiki>Handles the default case when no other case matches the expression in a switch statement.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfdefaultcase /> 
+
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+''No Attributes''
+
+
+== Example Usage ==
+<b>Example 1:</b>
+<source lang="coldfusion">
+<cfloop list="bark,meow,moo,neigh,woof,ker-splat" index="sound">
+	<div>
+		<cfoutput>
+			<cfswitch expression="#sound#">
+				<cfcase value="bark,woof">
+					Found a dog!
+				</cfcase>
+				<cfcase value="meow">
+					Found a cat!
+				</cfcase>
+				<cfcase value="moo">
+					Found a cow!
+				</cfcase>
+				<cfcase value="neigh">
+					Found a horse!
+				</cfcase>
+				<cfdefaultcase>
+					What animal makes a "#sound#" sound!?!
+				</cfdefaultcase>
+			</cfswitch>
+		</cfoutput>
+	</div>
+</cfloop>
+</source>
+

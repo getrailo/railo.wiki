@@ -1,0 +1,105 @@
+
+<div style="float:right">__TOC__</div>
+= cfprocparam =
+
+== Description ==
+<nowiki>Specifies parameter information, including type, name, value, and length. The cfprocparam tag 
+  is nested within a cfstoredproc tag.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfprocparam  
+	[type="String"]
+	[variable="String"]
+	[dbVarName="String"]
+	[value="Any"]
+	[CFSQLType="String"]
+	[maxLength="number"]
+	[scale="number"]
+	[null="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>Indicates whether the passed variable is an input, output or input/output variable. Default is IN.
+	The value IN passes the parameter by value. Values OUT and INOUT pass parameters as bound variables.</nowiki>
+
+|-
+| variable
+| String
+| No
+| 
+| <nowiki>The ColdFusion variable name that you use to reference the value that the output parameter 
+	represents after the call is made to the stored procedure.</nowiki>
+
+|-
+| dbVarName
+| String
+| No
+| 
+| <nowiki>The parameter name corresponding to the name of the parameter in the stored procedure.</nowiki>
+
+|-
+| value
+| Any
+| No
+| 
+| <nowiki>Corresponds to the actual value that ColdFusion passes to the stored procedure.</nowiki>
+
+|-
+| CFSQLType
+| String
+| No
+| 
+| <nowiki>The SQL type that the parameter of any type is bound to.</nowiki>
+
+|-
+| maxLength
+| number
+| No
+| 
+| <nowiki>Maximum length of the parameter.</nowiki>
+
+|-
+| scale
+| number
+| No
+| 
+| <nowiki>Number of decimal places of the parameter.</nowiki>
+
+|-
+| null
+| Boolean
+| No
+| 
+| <nowiki>Indicates whether the parameter is passed as a null. If you specify Yes, the tag ignores 
+	the value attribute.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

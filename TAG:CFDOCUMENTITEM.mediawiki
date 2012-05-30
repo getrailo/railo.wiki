@@ -1,0 +1,51 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfdocumentitem =
+== Syntax ==
+<source lang="coldfusion">
+<cfdocumentitem
+	[name="string"]
+	type="string">
+[</cfdocumentitem>]
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  documentitem
+	[name="string"]
+	type="string" {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Specifies action items for a PDF document created by the cfdocument tag.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| name
+| string
+| No
+| used only for type bookmark, name of the bookmark to define.
+|-
+| type
+| string
+| Yes
+| Specifies the action:<br/>
+- pagebreak (starts a new page at the location of the tag)<br/>
+- header (uses the text between in the body of the tag as the running header)<br/>
+- footer (uses the text between the the body of the tag as the running footer)<br/>
+- bookmark (set a boomark, use the attribute name to define the name of the bookmark)
+|}

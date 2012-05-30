@@ -1,0 +1,258 @@
+= New Features in Railo 3.2 = 
+
+== AJAX Functions ==
+
+Thanks to the efforts of Andrea Campologni (URL), Railo 3.2 features a massive set of functions and tags that allow you to add AJAX functionality to your applications with ease.
+
+
+=== AjaxOnLoad function ===
+The AjaxOnLoad function allows you to programatically call a JavaScript function from Railo once the page has finished rendering. 
+
+If you would like to know more about this function checkout the [[FUNCTION:AJAXONLOAD|AjaxOnLoad documentation]].
+
+
+=== CfAjaxImport tag ===
+The cfajaximport tag allows to import the javascript resources to be used into pages that use the Ajax Railo library.
+<source lang="coldfusion">
+<cfajaximport tag="CFWINDOW"/>
+</source>
+More on cfajaximport [[TAG:CFAJAXIMPORT|here]].
+
+=== CfAjaxProxy tag ===
+Creates a JavaScript proxy for a ColdFusion component or create a proxy between a specific dom element and a cfc method a url or a javascript function.
+<source lang="coldfusion">
+<cfajaxproxy cfc="ajaxproxy.cfc.test" jsclassname="proxyObj" onSuccess="successCallback" onError="errorCallback"/>
+<script type="text/javascript">
+var myProxy = new proxyObj();
+myProxy.getData();
+/* call a amethod passing parameters */
+var myProxy = new proxyObj();
+myProxy.getData(200,'text');
+/* You can also pass parameters like a js literal object*/
+var myProxy = new proxyObj();
+var args = {arg:100,arg2:200};
+myProxy.getData(args);
+</script>
+</source>
+More on cfajaxproxy [[TAG:CFAJAXPROXY|here]].
+
+=== CfDiv tag ===
+Creates an HTML div tag or other HTML container tag and lets you use asynchronous form submission or a bind expression to dynamically control the tag contents.
+<source lang="coldfusion">
+<cfdiv bind="url:file.cfm?name={myForm:name}&age={myForm:age}" 
+onBindError="onError" bindonload="false" id="mydiv"/>
+</source>
+More on cfdiv [[TAG:CFDIV|here]].
+
+=== CfMap / CfMapitem tag ===
+Embed a geo map into the web page. Available support only for google maps. 
+<source lang="coldfusion">
+<cfmap name="myMap" 
+	centeraddress="345 Park Avenue, san jose, CA 95110-2704, USA"
+	zoomlevel="10"/>
+</source>
+More on cfmap [[TAG:CFMAP|here]].
+More on cfmapitem [[TAG:CFMAPITEM|here]].
+
+=== Bind Syntax ===
+Many ajax tags like cfdiv and cfajaxproxy make use of a particular binding syntax. Read more about [[Ajax:Bind_Syntax|the supported bind syntax]].
+
+
+
+
+== Application.cfc Enhancements ==
+Controlling your Railo Application has been enhanced with features added to the lifecycle of the Application.cfc component. 
+
+=== Application-wide Datasource ===
+In most applications, when you used a datasource, you had to repeatedly specify it in your cfquery tag, sometimes even adding it to the application scope as:
+
+<source lang="coldfusion">
+	<cfset application.dsn = "myDSN">
+		
+	...
+	
+	<cfquery name="getPosts" datasource="#application.dsn#">
+		Select ...
+	</cfquery
+</source>
+
+In Railo 3.2, you can now define this application wide in your Application.cfc:
+<source lang="coldfusion">
+	component {
+		this.name = "MyApplication";
+		this.datasource = "mdblog";
+	}
+</source>
+
+And in any query, you will use the default datasource without having to define it:
+
+<source lang="coldfusion">
+	<cfquery name="getPosts">
+		SELECT * FROM mng_entry
+	</cfquery>
+
+	<cfoutput query="getPosts">
+		...
+	</cfoutput>
+</source>
+
+=== Define DSN in Application.cfc ===
+TODO
+
+=== onCFCRequest() method in Application.cfc ===
+In Railo 3.2 we have added the onCFCRequest method to the Application.cfc. If you implement this method, any remote call to a CFC will be intercepted by this method. You can then implemnt your own processing of the Component (such as logging before it is called). 
+<source lang="coldfusion">
+	component {
+		this.name = "MyApplication";
+		this.datasource = "mdblog";
+
+		function onCFCRequest(String component,String method,Struct arguments){
+			//Do something
+
+			return true;
+		}
+	}
+</source>
+
+=== Auto Imported CFC's ===
+Railo now includes a number of components that are auto imported into your components and scripts. Each script has the "org.railo.cfml" pachage which gives you access to the following components in your scripts:
+
+* [[3.2:org.railo.cfml.Feed | Feed]]
+* [[3.2:org.railo.cfml.Ftp | FTP]]
+* [[3.2:org.railo.cfml.Http | HTTP]]
+* [[3.2:org.railo.cfml.Mail | Mail]]
+* [[3.2:org.railo.cfml.Query | Query]]
+
+
+An example use would be to get a JSON string:
+
+<source lang="coldfusion">
+	<cfscript>
+		getInfo = new HTTP(url="http://localhost/sample.json");
+		Results = getInfo.send();
+		myStructure = DeSerializeJSON(Results.getPrefix().filecontent);
+	</cfscript>
+</source>
+
+== Caching Features in Railo 3.2 ==
+In Railo 3.2 we have added a number of innovative caching features that allow you to build scalable applications. We have enhanced the cache* functions to allow you to name the cache you want to add information to. See the related documentation for:
+
+* [[Function:cacheclear | cacheclear]]
+* [[Function:cachecount | cachecount]]
+* [[Function:cachedelete | cachedelete]]
+* [[Function:cacheget | cacheget]]
+* [[Function:cachegetall | cachegetall]]
+* [[Function:cachegetallids | cachegetallids]]
+* [[Function:cachegetdefaultcachename | cachegetdefaultcachename]]
+* [[Function:cachegetmetadata | cachegetmetadata]]
+* [[Function:cachegetproperties | cachegetproperties]]
+* [[Function:cachekeyexists | cachekeyexists]]
+* [[Function:cacheput | cacheput]]
+* [[Function:cacheremove | cacheremove]]
+* [[Function:cachesetproperties | cachesetproperties]]
+
+=== New Cache Functions === 
+* [[Function:cachegetdefaultcachename | cachegetdefaultcachename]]
+
+Buy default all these functions use the built-in RAM cache. 
+
+=== Cache Extensions ===
+As part of Railo 3.2, we have added a number of server extensions that allow you to add different types of cache storage, rather than just relying on the built in RAM cache. This means that you can now use EHCache (lite), CouchDB and MongoDB as cache stores. 
+
+To install these, simply head to your server administrator (e.g. [http://localhost/railo-context/admin/server.cfm] ) click on the Extension/Applications section and you can install each of these caches. 
+
+=== Named Caches ===
+
+
+
+With the addition of a number of cache extensions you can now use named caches to store your data. You can set a cache to be the default for Objects, Queries, Templates or Resources as well as storing data into a specific cache.
+
+To store data to a specific named cache you can do:
+
+<source lang="coldfusion">
+	<cfset cachePut("myItem", "test", createTimeSpan(0,0,10,0), createTimeSpan(0,0,10,0),"myCache")>
+	<cfset cacheItem = cacheget("myItem", false, "myCache")>
+	<cfdump eval=cacheItem>
+
+</source>
+
+
+Which will put the value "test" into the cache called "myCache".
+
+=== Caches Per Object Type === 
+[[Image:contentimages/3_2_features_cache_namedcaches.png]]
+
+
+In Railo 3.2, apart from being able to name each cache connection, you can assign each cache connection to be the storage for different types of caches. For example you could set up a connection to CouchDB for your objects, a connection to ram for your templates and use a distributed EHCache connection to store your queries. 
+
+This allows for scaling and clustering of applications that can then share the objects from the cache repositories. 
+
+
+== New Functions ==
+In Railo 3.2 we have added a number of functions and CFScript language enhancements to help your productivity whilst coding in [[3-2-Tags:cfscript | CFSCRIPT]] blocks.
+
+
+=== Directory Access Functions ===
+Railo 3.2 has added the following Directory based functions:
+
+* [[Function:directorycreate|directorycreate]]
+* [[Function:directorydelete|directorydelete]]
+* [[Function:directorylist|directorylist]]
+* [[Function:directoryrename|directoryrename]]
+
+=== File Access Functions ===
+Railo 3.2 has added and enhanced the following File based functions:
+
+* [[Function:fileseek | fileseek]]
+* [[Function:fileskipbytes | fileskipbytes]]
+
+=== Other Functions === 
+Railo 3.2 has added a number of other helpful functions 
+
+
+
+=== ORM Related Functions ===
+
+* [[Function:entitydelete|entitydelete]]
+* [[Function:entityload|entityload]]
+* [[Function:entityloadbyexample|entityloadbyexample]]
+* [[Function:entityloadbypk|entityloadbypk]]
+* [[Function:entitymerge|entitymerge]]
+* [[Function:entitynamearray|entitynamearray]]
+* [[Function:entitynamelist|entitynamelist]]
+* [[Function:entitynew|entitynew]]
+* [[Function:entityreload|entityreload]]
+* [[Function:entitysave|entitysave]]
+* [[Function:entitytoquery | entitytoquery]]
+* [[Function:ormclearsession | ormclearsession]]
+* [[Function:ormclosesession | ormclosesession]]
+* [[Function:ormevictcollection | ormevictcollection]]
+* [[Function:ormevictentity | ormevictentity]]
+* [[Function:ormevictqueries | ormevictqueries]]
+* [[Function:ormexecutequery | ormexecutequery]]
+* [[Function:ormflush | ormflush]]
+* [[Function:ormgetsession | ormgetsession]]
+* [[Function:ormgetsessionfactory | ormgetsessionfactory]]
+* [[Function:ormreload | ormreload]]
+* [[Function:urlencode | urlencode]]
+
+
+=== Component Related Functions ===
+* [[Function:componentcacheclear | componentcacheclear]]
+* [[Function:componentcachelist | componentcachelist]]
+
+
+=== Misc Functions ===
+*[[Function:getvfsmetadata | getvfsmetadata]]
+*[[Function:isipv6 | isipv6]]
+
+=== Array Related Functions ===
+*[[Function:arraydelete | arraydelete]]
+
+=== List Related Functions ===
+*[[Function:listcompact | listcompact]]
+*[[Function:listitemtrim | listitemtrim]]
+
+=== Date Related Functions ===
+*[[Function:lsdayofweek | lsdayofweek]]
+*[[Function:lsweek | lsweek]]

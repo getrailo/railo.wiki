@@ -1,0 +1,414 @@
+<div style="float:right">__TOC__</div>
+= cfmail =
+
+== Description ==
+<nowiki>Uses an SMTP server to send e-mail message(s), optionally containing query output.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfmail  
+	to="String"
+	from="String"
+	[cc="String"]
+	[bcc="String"]
+	subject="String"
+	[type="String"]
+	[maxRows="number"]
+	[mimeattach="String"]
+	[query="String"]
+	[group="String"]
+	[groupCaseSensitive="Boolean"]
+	[startRow="number"]
+	[server="String"]
+	[port="number"]
+	[mailerID="String"]
+	[timeout="number"]
+	[replyto="String"]
+	[failto="String"]
+	[username="String"]
+	[password="String"]
+	[wraptext="number"]
+	[charset="String"]
+	[spoolenable="Boolean"]
+	[tls="Boolean"]
+	[usetls="Boolean"]
+	[priority="String"]
+	[starttls="Boolean"]
+	[ssl="Boolean"]
+	[usessl="Boolean"]
+	[secure="Boolean"]
+	[proxyServer="String"]
+	[proxyPort="number"]
+	[proxyUser="String"]
+	[proxyPassword="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+The tag cfmail also allows arrays and structs as input for the email defintion. Check out the following example:
+
+example:
+<source lang="coldfusion">
+<cfset email=' "aaa bbb , ccc "'' dddd " <mic@streit.ch>'> <-- please note the quotes and the commas -->
+<cfmail from="#{label:"abc",email:'mic@streit.ch'}#" to="#[{label:"Susi's Café",email:'michael@streit.ch'},email]#" subject="new (#server.ColdFusion.ProductName#)" spoolenable="no">
+  special from
+</cfmail>
+</source>
+
+This allows you to specify all different kind of sender addresses.
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| to
+| String / Array / Struct
+| Yes
+| 
+| The name of the e-mail message recipient.<br/>
+- string (to=' "aaa bbb , ccc "'' dddd " <mic@stre.it>')<br/>
+- array of structs with keys "label" and "email" or string (to="#[{label:"Susi's Café",email:'michael@streit.ch'},email]#")<br/>
+- structs with keys "label" and "email" (from="#{label:"abc",email:'mic@streit.ch'}#")
+
+|-
+| from
+| String / Array / Struct
+| Yes
+| 
+| The sender of the e-mail message.<br/>
+- string (to=' "aaa bbb , ccc "'' dddd " <mic@stre.it>')<br/>
+- array of structs with keys "label" and "email" or string (to="#[{label:"Susi's Café",email:'michael@streit.ch'},email]#")<br/>
+- structs with keys "label" and "email" (from="#{label:"abc",email:'mic@streit.ch'}#")
+
+|-
+| cc
+| String / Array / Struct
+| No
+| 
+| Indicates addresses to copy the e-mail message to; "cc" stands for "carbon copy."<br/>
+- string (to=' "aaa bbb , ccc "'' dddd " <mic@stre.it>')<br/>
+- array of structs with keys "label" and "email" or string (to="#[{label:"Susi's Café",email:'michael@streit.ch'},email]#")<br/>
+- structs with keys "label" and "email" (from="#{label:"abc",email:'mic@streit.ch'}#")
+
+|-
+| bcc
+| String / Array / Struct
+| No
+| 
+| Indicates addresses to copy the e-mail message to, without listing them in the message header.<br>
+"bcc" stands for "blind carbon copy."<br/>
+- string (to=' "aaa bbb , ccc "'' dddd " <mic@stre.it>')<br/>
+- array of structs with keys "label" and "email" or string (to="#[{label:"Susi's Café",email:'michael@streit.ch'},email]#")<br/>
+- structs with keys "label" and "email" (from="#{label:"abc",email:'mic@streit.ch'}#")
+
+|-
+| subject
+| String
+| Yes
+| 
+| <nowiki>The subject of the mail message. This field may be driven dynamically on 
+		a message-by-message basis</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>Specifies extended type attributes for the message.</nowiki>
+
+|-
+| maxRows
+| number
+| No
+| 
+| <nowiki>Specifies the maximum number of e-mail messages to send.</nowiki>
+
+|-
+| mimeattach
+| String
+| No
+| 
+| <nowiki>Specifies the path of the file to be attached to the e-mail message. An attached file 
+		is MIME-encoded.</nowiki>
+
+|-
+| query
+| String
+| No
+| 
+| <nowiki>The name of the cfquery from which to draw data for message(s) to send. Specify this 
+		attribute to send more than one mail message, or to send the results of a query within a message.</nowiki>
+
+|-
+| group
+| String
+| No
+| 
+| <nowiki>Specifies the query column to use when you group sets of records together to send as an e-mail 
+		message. For example, if you send a set of billing statements to customers, you might group on 
+		"Customer_ID." The group attribute, which is case sensitive, eliminates adjacent duplicates when the 
+		data is sorted by the specified field. See the Usage section for exceptions.</nowiki>
+
+|-
+| groupCaseSensitive
+| Boolean
+| No
+| 
+| <nowiki>Boolean indicating whether to group with regard to case or not. The default value is YES; 
+		case is considered while grouping. If the query attribute specifies a query object that was generated 
+		by a case-insensitive SQL query, set the groupCaseSensitive attribute to NO to keep the recordset 
+		intact.</nowiki>
+
+|-
+| startRow
+| number
+| No
+| 
+| <nowiki>Specifies the row in the query to start from.</nowiki>
+
+|-
+| server
+| String
+| No
+| 
+| <nowiki>The address of the SMTP server to use for sending messages. If no server is specified, the 
+		server name specified in the ColdFusion Administrator is used.</nowiki>
+
+|-
+| port
+| number
+| No
+| 
+| <nowiki>The TCP/IP port on which the SMTP server listens for requests. This is normally 25.</nowiki>
+
+|-
+| mailerID
+| String
+| No
+| 
+| <nowiki>Specifies a mailer ID to be passed in the X-Mailer SMTP header, which identifies the mailer 
+		application. The default is ColdFusion Application Server.</nowiki>
+
+|-
+| timeout
+| number
+| No
+| 
+| <nowiki>The number of seconds to wait before timing out the connection to the SMTP server.</nowiki>
+
+|-
+| replyto
+| String
+| No
+| 
+| <nowiki>Address(es) to which the recipient is directed to send replies.</nowiki>
+
+|-
+| failto
+| String
+| No
+| 
+| <nowiki>Address to which mailing systems should send delivery failure notifications. Sets the mail envelope reverse-path value.</nowiki>
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki>A user name to send to SMTP servers that require authentication. Requires a password attribute.</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>A password to send to SMTP servers that require authentication. Requires a username attribute.</nowiki>
+
+|-
+| wraptext
+| number
+| No
+| 
+| <nowiki>Specifies the maximum line length, in characters of the mail text. If a line has more than the specified number of characters, replaces the last white space character, such as a tab or space, preceding the specified position with a line break. If there are no white space characters, inserts a line break at the specified position. A common value for this attribute is 72.</nowiki>
+
+|-
+| charset
+| String
+| No
+| 
+| <nowiki>Character encoding of the mail message</nowiki>
+
+|-
+| spoolenable
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tls
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| usetls
+| Boolean
+| No
+| 
+| <nowiki>alias for tls</nowiki>
+
+|-
+| priority
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| starttls
+| Boolean
+| No
+| 
+| <nowiki>alias for tls</nowiki>
+
+|-
+| ssl
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| usessl
+| Boolean
+| No
+| 
+| <nowiki>alias for ssl</nowiki>
+
+|-
+| secure
+| Boolean
+| No
+| 
+| <nowiki>alias for ssl</nowiki>
+
+|-
+| proxyServer
+| String
+| No
+| 
+| <nowiki>Host name or IP address of a proxy server.</nowiki>
+
+|-
+| proxyPort
+| number
+| No
+| 
+| <nowiki>The port number on the proxy server from which the object is requested. Default is 80. When 
+	used with resolveURL, the URLs of retrieved documents that specify a port number are automatically 
+	resolved to preserve links in the retrieved document.</nowiki>
+
+|-
+| proxyUser
+| String
+| No
+| 
+| <nowiki>When required by a proxy server, a valid username.</nowiki>
+
+|-
+| proxyPassword
+| String
+| No
+| 
+| <nowiki>When required by a proxy server, a valid password.</nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion">
+<!--- Basic, plain text e-mail, with attachment: --->
+<cfmail from="sender@host"
+		to="recipient@host"
+		subject="Hello"
+		wraptext="72"
+		mimeattach="#expandPath('images/logo.gif')#"
+>This is the e-mail message body.</cfmail>
+
+<!--- HTML formatted e-mail: --->
+<cfmail from="sender@host"
+		to="recipient@host"
+		cc="recipient2@host"
+		bcc="recipient3@host"
+		subject="Hello"
+		type="html"
+		charset="utf-8"
+		priority="5"
+>
+	<h1>Hello!</h1>
+	<p>This is an HTML e-mail message body.</p>
+</cfmail>
+
+<!--- E-mails based on query output: --->
+<cfmail query="myContacts"
+		from="sender@host"
+		subject="New Site"
+		to="#myContacts.email# (#myContacts.firstName# #myContacts.lastName#)"
+		type="html"
+		group="companyName"
+		groupcasesensitive="false"
+		failto="bounces@host"
+		mailerid="Acme Mail Sender"
+		maxrows="500"
+		replyto="replies@host"
+		startrow="501"
+>
+	<p>Dear #myContacts.firstName#,</p>
+	<p>Please visit our new site at <a href="http://localhost/">localhost</a></p>
+</cfmail>
+
+<!--- No spooling, send immediately: --->
+<cfmail from="sender@host"
+		to="recipient@host"
+		subject="Hello"
+		type="html"
+		spoolenable="false"
+		timeout="25"
+>
+	<h1>Hello!</h1>
+	<p>This is an HTML e-mail message body.</p>
+</cfmail>
+
+<!--- Specify SMTP server: --->
+<cfmail from="sender@host"
+		to="recipient@host"
+		subject="Hello"
+		type="html"
+		server="smtp.gmail.com"
+		username="homer.simpson@gmail.com"
+		password="doh!doh!"
+		port="587"
+		usetls="true"
+>
+	<h1>Hello!</h1>
+	<p>This is an HTML e-mail message body.</p>
+</cfmail>
+</source>
+
+

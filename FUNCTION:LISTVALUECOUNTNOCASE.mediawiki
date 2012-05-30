@@ -1,0 +1,63 @@
+<div style="float:right">__TOC__</div>
+= listValueCountnoCase =
+
+== Description ==
+Counts instances of a specified value in a list. The search is<br/>
+case-insensitive.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+listValueCountnoCase(string list,string value,[string delimiter,[boolean includeEmptyFields]]): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| list
+| string
+| Yes
+|  a string list
+
+|-
+| value
+| string
+| Yes
+|  Item for which to search
+
+|-
+| delimiter
+| string
+| No
+|  Characters that separate list elements. The default value is comma.
+
+|-
+| includeEmptyFields
+| boolean
+| No
+|  if set to true, empty values are included as well
+
+|}
+

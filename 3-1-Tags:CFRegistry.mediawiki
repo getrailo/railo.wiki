@@ -1,0 +1,112 @@
+
+<div style="float:right">__TOC__</div>
+= cfregistry =
+
+== Description ==
+<nowiki>Reads, writes, and deletes keys and values in the system registry. The cfregistry tag is supported 
+  on all platforms, including Linux, Solaris, and HP-UX.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfregistry  
+	action="String"
+	branch="String"
+	[type="String"]
+	[name="String"]
+	[sort="String"]
+	[entry="String"]
+	[variable="String"]
+	[value="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| action
+| String
+| Yes
+| 
+| <nowiki>action to the registry</nowiki>
+
+|-
+| branch
+| String
+| Yes
+| 
+| <nowiki>Name of a registry branch.</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>string: return string values 
+dWord: return DWord values 
+key: return keys 
+any: return keys and values</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>Name of record set to contain returned keys and values.</nowiki>
+
+|-
+| sort
+| String
+| No
+| 
+| <nowiki>Sorts query column data (case-insensitive). Sorts on Entry, Type, and Value columns as text. Specify a combination of columns from query output, in a comma-delimited list. For example: 
+sort = "value desc, entry asc"
+
+asc: ascending (a to z) sort order 
+desc: descending (z to a) sort order</nowiki>
+
+|-
+| entry
+| String
+| No
+| 
+| <nowiki>Registry value to access.</nowiki>
+
+|-
+| variable
+| String
+| No
+| 
+| <nowiki>Variable into which to put value.</nowiki>
+
+|-
+| value
+| String
+| No
+| 
+| <nowiki>Value data to set. If you omit this attribute, cfregistry creates default value, as follows:
+
+string: creates an empty string: "" 
+dWord: creates a value of 0 (zero)</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,47 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfstopwatch =
+== Syntax ==
+<source lang="coldfusion">
+<cfstopwatch
+	[label="string"]
+	[variable="string"]>
+&</cfstopwatch>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  stopwatch
+	[label="string"]
+	[variable="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Stops the time from starttag to endtag
+=== Body ===
+This tag must have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| label
+| string
+| No
+| Label of the stopwatch
+|-
+| variable
+| string
+| No
+| Name of variable to write time to it
+|}

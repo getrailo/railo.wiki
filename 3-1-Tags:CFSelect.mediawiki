@@ -1,0 +1,411 @@
+
+<div style="float:right">__TOC__</div>
+= cfselect =
+
+== Description ==
+<nowiki>Used inside cfform, cfselect lets you construct a drop-down list box form control. You can 
+  populate the drop-down list box from a query, or using the option tag. Use option elements to populate 
+  lists. The syntax for the option tag is the same as for its HTML counterpart.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfselect  
+	[datafld="String"]
+	[caseSensitive="Boolean"]
+	[datasrc="String"]
+	[dataformatas="String"]
+	[disabled="String"]
+	[multiple="String"]
+	[title="String"]
+	[dir="String"]
+	[lang="String"]
+	[onmousedown="String"]
+	[onmouseup="String"]
+	[onmouseover="String"]
+	[onmousemove="String"]
+	[onmouseout="String"]
+	[onkeypress="String"]
+	[onkeyup="String"]
+	[onkeydown="String"]
+	name="String"
+	[size="number"]
+	[required="Boolean"]
+	[message="String"]
+	[onError="String"]
+	[multiple="String"]
+	[query="String"]
+	[selected="String"]
+	[value="String"]
+	[display="String"]
+	[passThrough="Any"]
+	[class="String"]
+	[id="String"]
+	[onBlur="String"]
+	[onChange="String"]
+	[onClick="String"]
+	[onDblclick="String"]
+	[onFocus="String"]
+	[style="String"]
+	[tabIndex="String"]
+	[label="String"]
+	[enabled="Boolean"]
+	[group="String"]
+	[height="number"]
+	[queryPosition="String"]
+	[tooltip="String"]
+	[visible="Boolean"]
+	[width="number"]
+	[editable="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| datafld
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| caseSensitive
+| Boolean
+| No
+| 
+| <nowiki>is compare for selected case sensitive or not</nowiki>
+
+|-
+| datasrc
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| dataformatas
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| disabled
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| multiple
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| title
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| dir
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| lang
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onmousedown
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onmouseup
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onmouseover
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onmousemove
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onmouseout
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onkeypress
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onkeyup
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onkeydown
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>Name of the form you are creating.</nowiki>
+
+|-
+| size
+| number
+| No
+| 
+| <nowiki>Number of entries in the drop-down list.</nowiki>
+
+|-
+| required
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. If Yes, a list element must be selected when the form is submitted, and the size of 
+		the drop-down list must be at least two. Default is No.</nowiki>
+
+|-
+| message
+| String
+| No
+| 
+| <nowiki>Message that displays if required = 'Yes' and no selection is made.</nowiki>
+
+|-
+| onError
+| String
+| No
+| 
+| <nowiki>The name of a valid JavaScript function to execute in the event of a failed validation.</nowiki>
+
+|-
+| multiple
+| String
+| No
+| 
+| <nowiki>Yes or No. Yes permits selection of multiple elements in the drop-down list box. The default 
+		is No.</nowiki>
+
+|-
+| query
+| String
+| No
+| 
+| <nowiki>Name of the query to be used to populate the drop-down list box.</nowiki>
+
+|-
+| selected
+| String
+| No
+| 
+| <nowiki>A value matching at least one entry in value to preselect the entry in the drop-down list box.</nowiki>
+
+|-
+| value
+| String
+| No
+| 
+| <nowiki>The query column value for the list element. Used with the query attribute.</nowiki>
+
+|-
+| display
+| String
+| No
+| 
+| <nowiki>The query column displayed. Defaults to the value of value. Used with the query attribute.</nowiki>
+
+|-
+| passThrough
+| Any
+| No
+| 
+| <nowiki>HTML attributes that are not explicitly supported by cfselect. If you specify an attribute and 
+		its value, the attribute and its value are passed to the HTML code that is generated for the cfselect 
+		tag.</nowiki>
+
+|-
+| class
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| id
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onBlur
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onChange
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onClick
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onDblclick
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| onFocus
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| style
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tabIndex
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| label
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| enabled
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| group
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| height
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| queryPosition
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tooltip
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| visible
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| width
+| number
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| editable
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

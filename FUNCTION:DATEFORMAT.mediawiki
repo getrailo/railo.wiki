@@ -1,0 +1,77 @@
+<div style="float:right">__TOC__</div>
+= dateFormat =
+
+== Description ==
+Formats a date string to a given output
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+dateFormat(any date,[string mask,[string timezone]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| date
+| any
+| Yes
+|  Date object
+
+|-
+| mask
+| string
+| No
+|  Characters that show how Railo displays a date:<br/>
+- d: Day of the month as digits; no leading zero for single-digit days.<br/>
+- dd: Day of the month as digits; leading zero for single-digit days.<br/>
+- ddd: Day of the week as a three-letter abbreviation.<br/>
+- dddd: Day of the week as its full name.<br/>
+- m: Month as digits; no leading zero for single-digit months.<br/>
+- mm: Month as digits; leading zero for single-digit months.<br/>
+- mmm: Month as a three-letter abbreviation.<br/>
+- mmmm: Month as its full name.<br/>
+- yy: Year as last two digits; leading zero for years less than 10.<br/>
+- yyyy: Year represented by four digits.<br/>
+- gg: Period/era string. Ignored. Reserved. The following masks tell how to format the full date and cannot be combined with other masks:<br/>
+- short: equivalent to m/d/y<br/>
+- medium: equivalent to mmm d, yyyy<br/>
+- long: equivalent to mmmm d, yyyy<br/>
+- full: equivalent to dddd, mmmm d, yyyy
+
+|-
+| timezone
+| string
+| No
+|  A datetime object is independent of a specific timezone, it is only a offset in milliseconds from 1970-1-1 00.00:00 UTC (Coordinated Universal Time).<br/>
+This means that the timezone only comes into play when you need specific information like hours in a day, minutes in a hour or which day it is since those calculations depend on the timezone.<br/>
+For these calculations, a timezone must be specified in order to translate the date object to something else. If you do not provide the timezone in the function call, it will default to the timezone specified in the Railo Administrator (Settings/Regional), or the timezone specified for the current request using the function setTimezone.<br/>
+You can find a list of all available timezones in the Railo administrator (Settings/Regional). Some examples of valid timezones:<br/>
+- AGT (for time in Argentina)<br/>
+- Europe/Zurich (for time in Zurich/Switzerland)<br/>
+- HST (Hawaiian Standard Time in the USA)
+
+|}
+

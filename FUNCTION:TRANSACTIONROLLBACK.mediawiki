@@ -1,0 +1,27 @@
+<div style="float:right">__TOC__</div>
+= transactionRollback =
+
+== Description ==
+rolls back a pending transaction
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+transactionRollback(): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+No arguments
+
+

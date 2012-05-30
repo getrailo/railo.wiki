@@ -1,0 +1,6 @@
+
+== Category: extensions ==
+
+All pages under the Category ''extensions'':<br/>
+<feed url="/feed/page/listByCategory?category=extensions" display="numbered" />
+		

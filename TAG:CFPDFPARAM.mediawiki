@@ -1,0 +1,52 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfpdfparam =
+== Syntax ==
+<source lang="coldfusion">
+<cfpdfparam
+	[pages="string"]
+	[password="string"]
+	source="any">
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  pdfparam
+	[pages="string"]
+	[password="string"]
+	source="any";
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Provides additional information for the cfpdf tag. The cfpdfparam tag applies only to the merge action of the cfpdf tag and is always a child tag of the cfpdf tag.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| pages
+| string
+| No
+| age or pages of the PDF source file to merge. You can specify a range of pages, for example, &quot;1-5 &quot;, or a comma-separated list of pages, for example, &quot;1-5,9-10,18&quot;.
+|-
+| password
+| string
+| No
+| User or owner password, if the source PDF file is password-protected.
+|-
+| source
+| any
+| Yes
+| Source PDF file to merge. You can specify a PDF variable, a cfdocument variable, or the pathname to a file.
+|}

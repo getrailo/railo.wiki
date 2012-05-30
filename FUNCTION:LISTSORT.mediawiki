@@ -1,0 +1,73 @@
+<div style="float:right">__TOC__</div>
+= listSort =
+
+== Description ==
+Sorts list elements according to a sort type and sort order.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+listSort(string list,string sort_type,[string sort_order,[string delimiters,[boolean includeEmptyFields]]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| list
+| string
+| Yes
+|  a string list
+
+|-
+| sort_type
+| string
+| Yes
+|  there are different sort types:<br/>
+- numeric (sort by number)<br/>
+- text (sorts text alphabetically and case sensitive)<br/>
+- textnocase (sorts text alphabetically and ignore case sensitivity)
+
+|-
+| sort_order
+| string
+| No
+|  sort direction:<br/>
+- asc(default): ascending sort order<br/>
+- desc: descending sort order
+
+|-
+| delimiters
+| string
+| No
+|  Characters that separate list elements. The default value is comma.
+
+|-
+| includeEmptyFields
+| boolean
+| No
+|  if set to true, empty values are included as well
+
+|}
+

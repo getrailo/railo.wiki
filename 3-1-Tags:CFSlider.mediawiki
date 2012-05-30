@@ -1,0 +1,261 @@
+
+<div style="float:right">__TOC__</div>
+= cfslider =
+
+== Description ==
+<nowiki>Used inside cfform, cfslider lets you place a slider control in a ColdFusion form. A slider 
+  control is like a sliding volume control. The slider groove is the area over which the slider moves.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfslider  
+	name="String"
+	[label="String"]
+	[refreshLabel="Boolean"]
+	[range="String"]
+	[scale="number"]
+	[value="number"]
+	[onValidate="String"]
+	[message="String"]
+	[onError="String"]
+	[height="number"]
+	[width="number"]
+	[vSpace="number"]
+	[hSpace="number"]
+	[align="String"]
+	[tickMarkMajor="Boolean"]
+	[tickMarkMinor="Boolean"]
+	[tickMarkImages="String"]
+	[tickMarkLabels="String"]
+	[lookAndFeel="String"]
+	[vertical="Boolean"]
+	[bgColor="String"]
+	[textColor="String"]
+	[font="String"]
+	[fontSize="number"]
+	[italic="Boolean"]
+	[bold="Boolean"]
+	[notSupported="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki>A name for the cfslider control.</nowiki>
+
+|-
+| label
+| String
+| No
+| 
+| <nowiki>A label that displays with the slider control.</nowiki>
+
+|-
+| refreshLabel
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. If Yes, the label is not refreshed when the slider is moved. Default is Yes.</nowiki>
+
+|-
+| range
+| String
+| No
+| 
+| <nowiki>The values of the left and right slider range. The slider value displays as the slider is moved. 
+    Separate values by a comma.</nowiki>
+
+|-
+| scale
+| number
+| No
+| 
+| <nowiki>Unsigned integer. Defines the slider scale within the value of range.</nowiki>
+
+|-
+| value
+| number
+| No
+| 
+| <nowiki>The starting slider setting. Must be within the values specified in range. Defaults to the 
+		minimum value specified in range.</nowiki>
+
+|-
+| onValidate
+| String
+| No
+| 
+| <nowiki>The name of a valid JavaScript function used to validate user input; in this case, 
+		a change to the default slider value.</nowiki>
+
+|-
+| message
+| String
+| No
+| 
+| <nowiki>Message text to appear if validation fails.</nowiki>
+
+|-
+| onError
+| String
+| No
+| 
+| <nowiki>The name of a valid JavaScript function to execute in the event of a failed validation.</nowiki>
+
+|-
+| height
+| number
+| No
+| 
+| <nowiki>Height of the slider control, in pixels.</nowiki>
+
+|-
+| width
+| number
+| No
+| 
+| <nowiki>Width of the slider control, in pixels.</nowiki>
+
+|-
+| vSpace
+| number
+| No
+| 
+| <nowiki>Vertical margin spacing above and below slider control, in pixels.</nowiki>
+
+|-
+| hSpace
+| number
+| No
+| 
+| <nowiki>Horizontal margin spacing to the left and right of slider control, in pixels.</nowiki>
+
+|-
+| align
+| String
+| No
+| 
+| <nowiki>Alignment value.</nowiki>
+
+|-
+| tickMarkMajor
+| Boolean
+| No
+| 
+| <nowiki>Yes to render major tickmarks in the slider scale. No for no major tickmarks. Default is No. 
+    Major tick marks are the marks that appear at the intervals specified by the Scale attribute.</nowiki>
+
+|-
+| tickMarkMinor
+| Boolean
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tickMarkImages
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| tickMarkLabels
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| lookAndFeel
+| String
+| No
+| 
+| <nowiki>A stylistic choice for the slider.</nowiki>
+
+|-
+| vertical
+| Boolean
+| No
+| 
+| <nowiki>Yes renders the slider in the browser vertically. No renders the slider horizontally.
+	This is the default.</nowiki>
+
+|-
+| bgColor
+| String
+| No
+| 
+| <nowiki>Background color of slider label. See textColor for color options.</nowiki>
+
+|-
+| textColor
+| String
+| No
+| 
+| <nowiki>Slider label text color. Valid entries are: black, magenta, 
+	cyan, orange, darkgray, pink, gray, white, lightgray, yellow.</nowiki>
+
+|-
+| font
+| String
+| No
+| 
+| <nowiki>Font name for label text.</nowiki>
+
+|-
+| fontSize
+| number
+| No
+| 
+| <nowiki>Font size for label text measured in points.</nowiki>
+
+|-
+| italic
+| Boolean
+| No
+| 
+| <nowiki>Yes for italicized label text, No for normal text. Default is No.</nowiki>
+
+|-
+| bold
+| Boolean
+| No
+| 
+| <nowiki>Enter Yes for bold label text, No for medium text. Default is No.</nowiki>
+
+|-
+| notSupported
+| String
+| No
+| 
+| <nowiki>The text to display if a page containing a Java applet-based cfform control is opened by a 
+		browser that does not support Java or has Java support disabled.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

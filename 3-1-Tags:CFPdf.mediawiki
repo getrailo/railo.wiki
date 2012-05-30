@@ -1,0 +1,333 @@
+
+<div style="float:right">__TOC__</div>
+= cfpdf =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfpdf  
+	[action="String"]
+	[ascending="Boolean"]
+	[copyFrom="Any"]
+	[ddxfile="String"]
+	[destination="String"]
+	[directory="String"]
+	[encrypt="String"]
+	[flatten="Boolean"]
+	[foreground="Boolean"]
+	[format="String"]
+	[image="Any"]
+	[imagePrefix="String"]
+	[filter="String"]
+	[info="Struct"]
+	[inputFiles="Struct"]
+	[isBase64="Boolean"]
+	[keepBookmark="Boolean"]
+	[name="String"]
+	[newOwnerPassword="String"]
+	[newUserPassword="String"]
+	[opacity="number"]
+	[order="String"]
+	[outputFiles="Struct"]
+	[overwrite="Boolean"]
+	[pages="String"]
+	[password="String"]
+	[permissions="String"]
+	[position="String"]
+	[resolution="String"]
+	[rotation="number"]
+	[saveOption="String"]
+	[scale="number"]
+	[showOnPrint="Boolean"]
+	[source="Any"]
+	[stopOnError="Boolean"]
+	[transparent="Boolean"]
+	[version="number"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| action
+| String
+| No
+| 
+| <nowiki>action to take</nowiki>
+
+|-
+| ascending
+| Boolean
+| No
+| 
+| <nowiki>Order in which the PDF files are sorted</nowiki>
+
+|-
+| copyFrom
+| Any
+| No
+| 
+| <nowiki>Pathname of the PDF document from which to use the first page as a watermark</nowiki>
+
+|-
+| ddxfile
+| String
+| No
+| 
+| <nowiki>Pathname of the DDX file, or a string with DDX instructions</nowiki>
+
+|-
+| destination
+| String
+| No
+| 
+| <nowiki>Pathname of the modified PDF document. If the destination file exists, you must set the overwrite attribute to yes. If the destination file does not exist, CFML creates the file, if the parent directory exists.</nowiki>
+
+|-
+| directory
+| String
+| No
+| 
+| <nowiki>Directory of the PDF documents to merge. You must specify either the directory attribute or the source attribute. If you specify the directory attribute, CFML orders the documents by filename in descending order, by default. To change the order of the files, use the order attribute.</nowiki>
+
+|-
+| encrypt
+| String
+| No
+| 
+| <nowiki>Encryption type for the PDF output file</nowiki>
+
+|-
+| flatten
+| Boolean
+| No
+| 
+| <nowiki>Applies to forms created in Acrobat only (not forms created in LiveCycle); specifies whether interactivity is turned off</nowiki>
+
+|-
+| foreground
+| Boolean
+| No
+| 
+| <nowiki>Placement of the watermark on the page</nowiki>
+
+|-
+| format
+| String
+| No
+| 
+| <nowiki>File type of thumbnail image output</nowiki>
+
+|-
+| image
+| Any
+| No
+| 
+| <nowiki>Image used as a watermark. You can specify a pathname, a variable that contains an image file, or a ColdFusion image variable</nowiki>
+
+|-
+| imagePrefix
+| String
+| No
+| 
+| <nowiki>prefix used for each image thumbnail file generated. The image filenames use the format: imagePrefix_page_n.format.</nowiki>
+
+|-
+| filter
+| String
+| No
+| 
+| <nowiki>file filter, used with attribute directory</nowiki>
+
+|-
+| info
+| Struct
+| No
+| 
+| <nowiki>Structure variable for relevant information</nowiki>
+
+|-
+| inputFiles
+| Struct
+| No
+| 
+| <nowiki>Structure that maps the PDF source files to the input variables in the DDX file, or a string of elements and their pathname.</nowiki>
+
+|-
+| isBase64
+| Boolean
+| No
+| 
+| <nowiki>Valid only when the image attribute is specified. Specifies whether the image used as a watermark is in Base64 format</nowiki>
+
+|-
+| keepBookmark
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether bookmarks from the source PDF documents are retained in the merged document</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>PDF document variable name</nowiki>
+
+|-
+| newOwnerPassword
+| String
+| No
+| 
+| <nowiki>Password used to set permissions on a PDF document</nowiki>
+
+|-
+| newUserPassword
+| String
+| No
+| 
+| <nowiki>Password used to open PDF document</nowiki>
+
+|-
+| opacity
+| number
+| No
+| 
+| <nowiki>Opacity of the watermark. Valid values are integers in the range 0 (transparent) through 10 (opaque).</nowiki>
+
+|-
+| order
+| String
+| No
+| 
+| <nowiki>Order in which the PDF documents in the directory are merged</nowiki>
+
+|-
+| outputFiles
+| Struct
+| No
+| 
+| <nowiki>Structure that contains the output files in the DDX file or string as keys and the pathname to the result file as the value.</nowiki>
+
+|-
+| overwrite
+| Boolean
+| No
+| 
+| <nowiki>Specifies whether PDF output overwrites the destination file</nowiki>
+
+|-
+| pages
+| String
+| No
+| 
+| <nowiki>Page or pages in the source PDF document on which to perform the action. You can specify multiple pages and page ranges as follows: "1,6-9,56-89,100, 110-120".</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>Owner or user password of the source PDF document, if the document is password-protected.</nowiki>
+
+|-
+| permissions
+| String
+| No
+| 
+| <nowiki>type of permissions on the PDF document</nowiki>
+
+|-
+| position
+| String
+| No
+| 
+| <nowiki>Position on the page where the watermark is placed. The position represents the top-left corner of the watermark. Specify the x and y coordinates; for example "50,30".</nowiki>
+
+|-
+| resolution
+| String
+| No
+| 
+| <nowiki>Image quality used to generate thumbnail images</nowiki>
+
+|-
+| rotation
+| number
+| No
+| 
+| <nowiki>Degree of rotation of the watermark image on the page.</nowiki>
+
+|-
+| saveOption
+| String
+| No
+| 
+| <nowiki>Save options for the PDF output</nowiki>
+
+|-
+| scale
+| number
+| No
+| 
+| <nowiki>Size of the thumbnail relative to the source page. The value represents a percentage from 1 through 100.</nowiki>
+
+|-
+| showOnPrint
+| Boolean
+| No
+| 
+| <nowiki>Specify whether to print the watermark with the PDF document</nowiki>
+
+|-
+| source
+| Any
+| No
+| 
+| <nowiki>PDF document used as the source.</nowiki>
+
+|-
+| stopOnError
+| Boolean
+| No
+| 
+| <nowiki>Valid only if the directory attribute is specified. If the specified directory contains files other then ColdFusion-readable PDF files, ColdFusion either stops merge process or continues.</nowiki>
+
+|-
+| transparent
+| Boolean
+| No
+| 
+| <nowiki>(format="png" only) Specifies whether the image background is transparent or opaque</nowiki>
+
+|-
+| version
+| number
+| No
+| 
+| <nowiki>Version of the PDF used to write the document</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

@@ -1,0 +1,69 @@
+
+<div style="float:right">__TOC__</div>
+= StructAppend =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+StructAppend(Struct1,Struct2[,OverwriteFlag])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| Struct1
+| Struct
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| Struct2
+| Struct
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| OverwriteFlag
+| Boolean
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

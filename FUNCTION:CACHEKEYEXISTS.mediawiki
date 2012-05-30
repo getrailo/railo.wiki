@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= cacheKeyExists =
+
+== Description ==
+Returns true/false whether the cache contains an element with the certain keyname.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+cacheKeyExists(string key,[string cacheName]): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| key
+| string
+| Yes
+|  key to check
+
+|-
+| cacheName
+| string
+| No
+|  definition of the cache used by name, when not set the &quot;default Object Cache&quot; defined in Railo Administrator is used instead.
+
+|}
+

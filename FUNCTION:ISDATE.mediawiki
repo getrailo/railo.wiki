@@ -1,0 +1,45 @@
+<div style="float:right">__TOC__</div>
+= isDate =
+
+== Description ==
+Determines whether a string or Java object can be converted<br/>
+to a date/time value.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isDate(any string): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| any
+| Yes
+|  A string or a variable that contains one.
+
+|}
+

@@ -1,0 +1,68 @@
+<div style="float:right">__TOC__</div>
+= imageAddBorder =
+
+== Description ==
+Adds a rectangular border around the outside edge of a image.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageAddBorder(any name,[number thickness,[string color,[string borderType]]]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| thickness
+| number
+| No
+|  Thickness of the border in pixels. The default value is 1. The border is added to the outside edge of the image; the image area is increased accordingly.
+
+|-
+| color
+| string
+| No
+|  Optional. Border color. The default border color is black. See Usage.<br/>
+Only valid if the borderType is not specified or if borderType = &quot;constant&quot;.
+
+|-
+| borderType
+| string
+| No
+|  The type of border:<br/>
+- zero: Sets the border color to black.<br/>
+- constant: Sets the border to the specified color (default).<br/>
+- copy: Sets sample values to copies of the nearest valid pixel. For example, pixels to the left of the valid rectangle assume the value of the valid edge pixel in the same row. Pixels both above and to the left of the valid rectangle assume the value of the upper-left pixel.<br/>
+- reflect: Mirrors the edges of the source image. For example, if the left edge of the valid rectangle is located at x = 10, pixel (9, y) is a copy of pixel (10, y) and pixel (6, y) is a copy of pixel (13, y).<br/>
+- wrap: Tiles the source image in the plane.
+
+|}
+

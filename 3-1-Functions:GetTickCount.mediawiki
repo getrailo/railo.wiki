@@ -1,0 +1,36 @@
+
+<div style="float:right">__TOC__</div>
+= GetTickCount =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+GetTickCount()
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| 
+|}
+
+== Arguments ==
+
+''No Arguments''
+
+
+== Example Usage ==
+
+

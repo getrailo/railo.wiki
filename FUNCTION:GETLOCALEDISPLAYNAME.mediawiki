@@ -1,0 +1,52 @@
+<div style="float:right">__TOC__</div>
+= getLocaleDisplayName =
+
+== Description ==
+Gets a locale value and displays the name in a manner<br/>
+that is appropriate to a specific locale. By default,<br/>
+gets the current locale in the current locale's language.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+getLocaleDisplayName([string locale,[string dspLocale]]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| locale
+| string
+| No
+|  Locale to use instead of the locale of the page when processing the function
+
+|-
+| dspLocale
+| string
+| No
+|  The locale in which to return the name. The default is the locale defined for the request.
+
+|}
+

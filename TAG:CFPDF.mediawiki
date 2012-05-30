@@ -1,0 +1,304 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfpdf =
+== Syntax ==
+<source lang="coldfusion">
+<cfpdf
+	[action="string"]
+	[ascending="boolean"]
+	[copyfrom="any"]
+	[ddxfile="string"]
+	[destination="string"]
+	[directory="string"]
+	[encrypt="string"]
+	[filter="string"]
+	[flatten="boolean"]
+	[foreground="boolean"]
+	[format="string"]
+	[image="any"]
+	[imageprefix="string"]
+	[info="struct"]
+	[inputfiles="struct"]
+	[isbase64="boolean"]
+	[keepbookmark="boolean"]
+	[name="string"]
+	[newownerpassword="string"]
+	[newuserpassword="string"]
+	[opacity="number"]
+	[order="string"]
+	[outputfiles="struct"]
+	[overwrite="boolean"]
+	[pages="string"]
+	[password="string"]
+	[permissions="string"]
+	[position="string"]
+	[resolution="string"]
+	[rotation="number"]
+	[saveoption="string"]
+	[scale="number"]
+	[showonprint="boolean"]
+	[source="any"]
+	[stoponerror="boolean"]
+	[transparent="boolean"]
+	[version="number"]>
+[</cfpdf>]
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  pdf
+	[action="string"]
+	[ascending="boolean"]
+	[copyfrom="any"]
+	[ddxfile="string"]
+	[destination="string"]
+	[directory="string"]
+	[encrypt="string"]
+	[filter="string"]
+	[flatten="boolean"]
+	[foreground="boolean"]
+	[format="string"]
+	[image="any"]
+	[imageprefix="string"]
+	[info="struct"]
+	[inputfiles="struct"]
+	[isbase64="boolean"]
+	[keepbookmark="boolean"]
+	[name="string"]
+	[newownerpassword="string"]
+	[newuserpassword="string"]
+	[opacity="number"]
+	[order="string"]
+	[outputfiles="struct"]
+	[overwrite="boolean"]
+	[pages="string"]
+	[password="string"]
+	[permissions="string"]
+	[position="string"]
+	[resolution="string"]
+	[rotation="number"]
+	[saveoption="string"]
+	[scale="number"]
+	[showonprint="boolean"]
+	[source="any"]
+	[stoponerror="boolean"]
+	[transparent="boolean"]
+	[version="number"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Manipulates existing PDF documents. The following list describes some of the tasks you can perform with the cfpdf tag:<br/>
+- Merge several PDF documents into one PDF document.<br/>
+- Delete pages from a PDF document.<br/>
+- Merge pages from one or more PDF documents and generate a new PDF document.<br/>
+- Linearize PDF documents for faster web display.<br/>
+- Remove interactivity from forms created in Acrobat(c) to generate flat PDF documents.<br/>
+- Encrypt and add password protection to PDF documents.<br/>
+- Generate thumbnail images from PDF documents or pages.<br/>
+- Add or remove watermarks from PDF documents or pages.<br/>
+- Retrieve information associated with a PDF document, such as the software used to generate the file or the author, and set information for a PDF document, such as the title, author and keywords.<br/>
+- Create PDF portfolios<br/>
+- Add and remove header/footer from PDF documents<br/>
+- Optimize PDF documents
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| action
+| string
+| No
+| action to take
+|-
+| ascending
+| boolean
+| No
+| Order in which the PDF files are sorted
+|-
+| copyfrom
+| any
+| No
+| Pathname of the PDF document from which to use the first page as a watermark
+|-
+| ddxfile
+| string
+| No
+| Pathname of the DDX file, or a string with DDX instructions
+|-
+| destination
+| string
+| No
+| Pathname of the modified PDF document. If the destination file exists, you must set the overwrite attribute to yes. If the destination file does not exist, CFML creates the file, if the parent directory exists.
+|-
+| directory
+| string
+| No
+| Directory of the PDF documents to merge. You must specify either the directory attribute or the source attribute. If you specify the directory attribute, CFML orders the documents by filename in descending order, by default. To change the order of the files, use the order attribute.
+|-
+| encrypt
+| string
+| No
+| Encryption type for the PDF output file
+|-
+| filter
+| string
+| No
+| file filter, used with attribute directory
+|-
+| flatten
+| boolean
+| No
+| Applies to forms created in Acrobat only (not forms created in LiveCycle); specifies whether interactivity is turned off
+|-
+| foreground
+| boolean
+| No
+| Placement of the watermark on the page
+|-
+| format
+| string
+| No
+| File type of thumbnail image output
+|-
+| image
+| any
+| No
+| Image used as a watermark. You can specify a pathname, a variable that contains an image file, or a image variable
+|-
+| imageprefix
+| string
+| No
+| prefix used for each image thumbnail file generated. The image filenames use the format: imagePrefix_page_n.format.
+|-
+| info
+| struct
+| No
+| Structure variable for relevant information
+|-
+| inputfiles
+| struct
+| No
+| Structure that maps the PDF source files to the input variables in the DDX file, or a string of elements and their pathname.
+|-
+| isbase64
+| boolean
+| No
+| Valid only when the image attribute is specified. Specifies whether the image used as a watermark is in Base64 format
+|-
+| keepbookmark
+| boolean
+| No
+| Specifies whether bookmarks from the source PDF documents are retained in the merged document
+|-
+| name
+| string
+| No
+| PDF document variable name
+|-
+| newownerpassword
+| string
+| No
+| Password used to set permissions on a PDF document
+|-
+| newuserpassword
+| string
+| No
+| Password used to open PDF document
+|-
+| opacity
+| number
+| No
+| Opacity of the watermark. Valid values are integers in the range 0 (transparent) through 10 (opaque).
+|-
+| order
+| string
+| No
+| Order in which the PDF documents in the directory are merged
+|-
+| outputfiles
+| struct
+| No
+| Structure that contains the output files in the DDX file or string as keys and the pathname to the result file as the value.
+|-
+| overwrite
+| boolean
+| No
+| Specifies whether PDF output overwrites the destination file
+|-
+| pages
+| string
+| No
+| Page or pages in the source PDF document on which to perform the action. You can specify multiple pages and page ranges as follows: &quot;1,6-9,56-89,100, 110-120&quot;.
+|-
+| password
+| string
+| No
+| Owner or user password of the source PDF document, if the document is password-protected.
+|-
+| permissions
+| string
+| No
+| type of permissions on the PDF document
+|-
+| position
+| string
+| No
+| Position on the page where the watermark is placed. The position represents the top-left corner of the watermark. Specify the x and y coordinates; for example &quot;50,30&quot;.
+|-
+| resolution
+| string
+| No
+| Image quality used to generate thumbnail images
+|-
+| rotation
+| number
+| No
+| Degree of rotation of the watermark image on the page.
+|-
+| saveoption
+| string
+| No
+| Save options for the PDF output
+|-
+| scale
+| number
+| No
+| Size of the thumbnail relative to the source page. The value represents a percentage from 1 through 100.
+|-
+| showonprint
+| boolean
+| No
+| Specify whether to print the watermark with the PDF document
+|-
+| source
+| any
+| No
+| PDF document used as the source.
+|-
+| stoponerror
+| boolean
+| No
+| Valid only if the directory attribute is specified. If the specified directory contains files other then readable PDF files, Railo either stops merge process or continues.
+|-
+| transparent
+| boolean
+| No
+| (format=&quot;png&quot; only) Specifies whether the image background is transparent or opaque
+|-
+| version
+| number
+| No
+| Version of the PDF used to write the document
+|}

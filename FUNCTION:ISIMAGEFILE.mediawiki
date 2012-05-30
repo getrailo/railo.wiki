@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= isImageFile =
+
+== Description ==
+Verifies whether an image file is valid.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isImageFile(string path): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| path
+| string
+| Yes
+|  The pathname of the file to be checked. The pathname can be absolute or relative to the CFM page and must be enclosed in quotation marks.
+
+|}
+

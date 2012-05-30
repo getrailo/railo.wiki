@@ -1,0 +1,72 @@
+<div style="float:right">__TOC__</div>
+= imageDrawLines =
+
+== Description ==
+Draws a sequence of connected lines defined by arrays of x and y coordinates.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageDrawLines(any name,array xcoords,array ycoords,[boolean isPolygon,[boolean filled]]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| xcoords
+| array
+| Yes
+|  A array of x coordinates.
+
+|-
+| ycoords
+| array
+| Yes
+|  A array of y coordinates.
+
+|-
+| isPolygon
+| boolean
+| No
+|  Specify whether the lines form a polygon:<br/>
+- true: The lines are connected to form a polygon.<br/>
+- false (default): The lines do not form a polygon.
+
+|-
+| filled
+| boolean
+| No
+|  Specify whether the polygon is filled:<br/>
+- true: The polygon is filled with the specified drawing color.<br/>
+- false (default): Only the outline of the polygon is drawn.
+
+|}
+

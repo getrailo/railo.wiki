@@ -1,0 +1,50 @@
+<div style="float:right">__TOC__</div>
+= duplicate =
+
+== Description ==
+Returns a new duplicated version of the given object, removing all references to the old one
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+duplicate(any variable_name,[boolean deepcopy]): any
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| any
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| variable_name
+| any
+| Yes
+|  Name of a variable to duplicate
+
+|-
+| deepcopy
+| boolean
+| No
+|  if set to true (default) also the child elements are cloned, otherwise the child elements are still the same as in the original object
+
+|}
+

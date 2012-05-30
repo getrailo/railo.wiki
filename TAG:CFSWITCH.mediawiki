@@ -1,0 +1,35 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfswitch =
+== Syntax ==
+<source lang="coldfusion">
+<cfswitch
+	expression="string">
+&</cfswitch>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Used with cfcase and cfdefaultcase. Evaluates a passed expression and passes control to the <br/>
+cfcase tag that matches the expression result. You can optionally code a cfdefaultcase tag, which <br/>
+receives control if there is no matching cfcase tag value.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| expression
+| string
+| Yes
+| Any CFML expression that yields a scalar value. CFML converts integers, real numbers, <br/>
+Booleans, and dates to numeric values.
+|}

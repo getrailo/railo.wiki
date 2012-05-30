@@ -1,0 +1,47 @@
+<div style="float:right">__TOC__</div>
+= beat =
+
+== Description ==
+Outputs the actuell swatch time.<br/>
+It is a new system of time developed by Swatch, the Swiss watch maker.  <br/>
+It involves setting the current day into 1000 &quot;beats&quot; instead of 24 hours.  <br/>
+Internet Time eliminates the need for geographical time zones, perfect for the internet.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+beat([any time]): number
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| number
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| time
+| any
+| No
+|  the local time to geat beat time from
+
+|}
+

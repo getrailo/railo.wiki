@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= LSDateFormat =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+LSDateFormat(date[,mask][,locale][,timezone])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| date
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| mask
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| locale
+| String
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| timezone
+| String
+| No
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

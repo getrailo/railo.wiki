@@ -1,0 +1,36 @@
+
+<div style="float:right">__TOC__</div>
+= NowServer =
+
+== Description ==
+<nowiki>returns the actuell time on the server independend on railo timezone definition</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+NowServer()
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| datetime
+| 
+|}
+
+== Arguments ==
+
+''No Arguments''
+
+
+== Example Usage ==
+
+

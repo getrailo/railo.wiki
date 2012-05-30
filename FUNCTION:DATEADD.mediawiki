@@ -1,0 +1,71 @@
+<div style="float:right">__TOC__</div>
+= dateAdd =
+
+== Description ==
+Adds units of time to a date.<br/>
+[datepart - quicky]<br/>
+yyyy: Year; q: Quarter; m: Month; y: Day of year; d: Day<br/>
+w: Weekday; ww: Week; h: Hour; n: Minute; s: Second;<br/>
+l: Millisecond
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+dateAdd(string datepart,number number,datetime date): datetime
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| datetime
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| datepart
+| string
+| Yes
+|  one of the following:<br/>
+- yyyy: Year<br/>
+- q: Quarter<br/>
+- m: Month<br/>
+- y: Day of year<br/>
+- d: Day<br/>
+- w: Weekday<br/>
+- ww: Week<br/>
+- h: Hour<br/>
+- n: Minute<br/>
+- s: Second<br/>
+- l: Millisecond
+
+|-
+| number
+| number
+| Yes
+|  Number of units of datepart to add to date (positive, to get dates in the future; negative, to get dates in the past). Number must be an integer.
+
+|-
+| date
+| datetime
+| Yes
+|  a datetime object
+
+|}
+

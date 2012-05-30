@@ -1,0 +1,30 @@
+<div style="float:right">__TOC__</div>
+= query =
+
+== Description ==
+create ans populates a query object in the form query(columnName1:[1,2,3],columnName2:[4,5,6])
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+query(): query
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| query
+|}
+
+== Arguments ==
+
+
+There is no restriction for this function regarding its arguments.
+	
+		
+	
+
+

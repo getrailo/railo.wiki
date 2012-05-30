@@ -1,0 +1,3 @@
+== Category Listing ==
+
+<feed url="/feed/category/list.cfm" display="numbered" />

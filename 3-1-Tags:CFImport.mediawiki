@@ -1,0 +1,55 @@
+
+<div style="float:right">__TOC__</div>
+= cfimport =
+
+== Description ==
+<nowiki>To import a JSP Taglibrary or a CFML Custom Tag Directory</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfimport  
+	taglib="String"
+	prefix="String"
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| taglib
+| String
+| Yes
+| 
+| <nowiki>Path to a custom tag libraray or a jsp tld</nowiki>
+
+|-
+| prefix
+| String
+| Yes
+| 
+| <nowiki>Prefix by which to access the imported custom CFML tags JSP tags. 
+
+If you import a CFML custom tag directory and specify an empty value, "", for this attribute, you can call the custom tags without using a prefix. You must specify and use a prefix for a JSP tag library.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

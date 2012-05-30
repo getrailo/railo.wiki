@@ -1,0 +1,47 @@
+<div style="float:right">__TOC__</div>
+= expandPath =
+
+== Description ==
+Creates an absolute, platform-appropriate path that is<br/>
+equivalent to the value of relative_path, appended to the base<br/>
+path. This function (despite its name) can accept an absolute<br/>
+or relative path in the relative_path attribute
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+expandPath(string relative_path): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| relative_path
+| string
+| Yes
+|  Relative or absolute directory reference or filename, within the current directory, (.\\ and ..\\) to convert to an absolute path. Can include forward or backward slashes.
+
+|}
+

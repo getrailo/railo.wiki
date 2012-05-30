@@ -1,0 +1,58 @@
+<div style="float:right">__TOC__</div>
+= replaceList =
+
+== Description ==
+Replaces occurrences of the elements from a delimited list<br/>
+in a string with corresponding elements from another delimited<br/>
+list. The search is case-sensitive.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+replaceList(string string,string list1,string list2): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| string
+| string
+| Yes
+|  A string
+
+|-
+| list1
+| string
+| Yes
+|  
+
+|-
+| list2
+| string
+| Yes
+|  
+
+|}
+

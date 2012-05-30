@@ -1,0 +1,2 @@
+== Codex RSS Feed Directory ==
+<feed url="/feed/directory/list.cfm" />

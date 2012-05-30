@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= ArrayIsDefined =
+
+== Description ==
+<nowiki>alias for arrayIndexExists</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ArrayIsDefined(array,index)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| boolean
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| array
+| Array
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| index
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

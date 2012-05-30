@@ -1,0 +1,117 @@
+
+<div style="float:right">__TOC__</div>
+= cfobject =
+
+== Description ==
+<nowiki>Lets you call methods in COM, CORBA, and JAVA objects.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfobject  
+	name="String"
+	[component="String"]
+	[type="String"]
+	[action="String"]
+	[class="String"]
+	[context="String"]
+	[delimiters="String"]
+	[server="String"]
+	[locale="String"]
+	[webservice="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| String
+| Yes
+| 
+| <nowiki></nowiki>
+
+|-
+| component
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| action
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| class
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| context
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| delimiters
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| server
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| locale
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|-
+| webservice
+| String
+| No
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

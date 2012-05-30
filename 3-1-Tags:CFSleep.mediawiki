@@ -1,0 +1,55 @@
+
+<div style="float:right">__TOC__</div>
+= cfsleep =
+
+== Description ==
+<nowiki>Pauses the execution of the page for a given interval.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfsleep  [time="number"]/>
+
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| time
+| number
+| No
+| 
+| <nowiki>Amount of time to sleep expressed in milliseconds.</nowiki>
+
+|}
+
+
+== Example Usage ==
+<b>Example 1:</b>
+<source lang="coldfusion">
+<cfflush interval="1">
+
+<cfloop from="1" to="20" index="i">
+	<div>
+		Pause for 1000 ms...
+	</div>
+	
+	<cfsleep time="1000">
+</cfloop>
+</source>
+

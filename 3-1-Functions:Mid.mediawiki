@@ -1,0 +1,81 @@
+<div style="float:right">__TOC__</div>
+= Mid =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Mid(string,start,count)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| string
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| string
+| String
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| start
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| count
+| number
+| No
+| 3
+| 
+| <nowiki>If the third parameter is not passed, Railo will return a string starting at ''start'' until the end of the string. (As of Railo 3.3.x)</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+<source lang="coldfusion">
+<cfset sText = "The capital of the United Kingdom is London">
+<cfoutput>#Mid(sText, 5, 7)#</cfoutput>
+</source>
+
+Outputs: "capital"
+
+<source lang="coldfusion">
+<cfset sText = "The capital of the United Kingdom is London">
+<cfoutput>#Mid(sText, 5)#</cfoutput>
+</source>
+
+Outputs: "capital of the United Kingdom is London"
+

@@ -1,0 +1,76 @@
+<div style="float:right">__TOC__</div>
+= StructSort =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+StructSort(base[,sortType][,sortOrder][,pathToSubElement])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| array
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| base
+| Struct
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| sortType
+| String
+| No
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| sortOrder
+| String
+| No
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| pathToSubElement
+| String
+| No
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

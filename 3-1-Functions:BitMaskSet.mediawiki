@@ -1,0 +1,77 @@
+
+<div style="float:right">__TOC__</div>
+= BitMaskSet =
+
+== Description ==
+<nowiki></nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+BitMaskSet(number,mask,start,length)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| number
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| number
+| number
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| mask
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| start
+| number
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| length
+| number
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

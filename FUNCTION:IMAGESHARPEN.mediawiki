@@ -1,0 +1,54 @@
+<div style="float:right">__TOC__</div>
+= imageSharpen =
+
+== Description ==
+Sharpens a image by using the unsharp mask filter.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+imageSharpen(any name,[number gain]): void
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| void
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| name
+| any
+| Yes
+|  The image on which this operation is performed.
+
+|-
+| gain
+| number
+| No
+|  Gain values can be integers or real numbers. The default value is 1.0.<br/>
+The value determines whether the image is blurred or sharpened:<br/>
+- if &gt; 0, the image is sharpened<br/>
+- if = 0, no effect<br/>
+- if &lt; 0, the image is blurred
+
+|}
+

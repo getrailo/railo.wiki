@@ -1,0 +1,69 @@
+<div style="float:right">__TOC__</div>
+= structSort =
+
+== Description ==
+Returns a sorted array of the top level keys in a structure.<br/>
+Sorts using alphabetic or numeric sorting, and can sort based<br/>
+on the values of any structure element.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+structSort(struct base,[string sortType,[string sortOrder,[string pathToSubElement]]]): array
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| array
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| base
+| struct
+| Yes
+|  A structure with one field (an associative array).
+
+|-
+| sortType
+| string
+| No
+|  define one of the following:<br/>
+- numeric: sorts numbers<br/>
+- text: sorts text alphabetically, taking case into account (case sensitive)<br/>
+- textnocase: sorts text alphabetically, without regard to case (case insensitive)
+
+|-
+| sortOrder
+| string
+| No
+|  sort direction:<br/>
+_- asc (default): ascending (a to z) sort order<br/>
+- desc: descending (z to a) sort order
+
+|-
+| pathToSubElement
+| string
+| No
+|  String or a variable that contains one
+
+|}
+

@@ -1,0 +1,45 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfassociate =
+== Syntax ==
+<source lang="coldfusion">
+<cfassociate
+	basetag="string"
+	[datacollection="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  associate
+	basetag="string"
+	[datacollection="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Allows subtag data to be saved with the base tag. Applies only to custom tags.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| basetag
+| string
+| Yes
+| The name of the base tag.
+|-
+| datacollection
+| string
+| No
+| The name of the structure in which the base tag stores subtag data.
+|}

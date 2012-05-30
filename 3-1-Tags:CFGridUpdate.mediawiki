@@ -1,0 +1,164 @@
+
+<div style="float:right">__TOC__</div>
+= cfgridupdate =
+
+== Description ==
+<nowiki>Used in a cfgrid, cfgridupdate allows you to perform updates to data sources directly from edited 
+  grid data. The cfgridupdate tag provides a direct interface with your data source. 
+  The cfgridupdate tag applies delete row actions first, then INSERT row actions, and then UPDATE row 
+  actions. If an error is encountered, row processing stops.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfgridupdate  
+	grid="String"
+	dataSource="String"
+	[dbType="String"]
+	[dbServer="String"]
+	[dbName="String"]
+	tableName="String"
+	connectString="String"
+	[username="String"]
+	[password="String"]
+	[tableOwner="String"]
+	[tableQualifier="String"]
+	[provider="String"]
+	[providerDSN="String"]
+	[keyOnly="Boolean"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| grid
+| String
+| Yes
+| 
+| <nowiki>The name of the cfgrid form element that is the source for the update action.</nowiki>
+
+|-
+| dataSource
+| String
+| Yes
+| 
+| <nowiki>The name of the data source for the update action.</nowiki>
+
+|-
+| dbType
+| String
+| No
+| 
+| <nowiki>The database driver type</nowiki>
+
+|-
+| dbServer
+| String
+| No
+| 
+| <nowiki>For native database drivers and the SQLOLEDB provider, specifies the name of the database 
+	server computer. If specified, dbServer overrides the server specified in the data source.</nowiki>
+
+|-
+| dbName
+| String
+| No
+| 
+| <nowiki>The database name (Sybase System 11 driver and SQLOLEDB provider only). If specified, 
+	dbName overrides the default database specified in the data source.</nowiki>
+
+|-
+| tableName
+| String
+| Yes
+| 
+| <nowiki>The name of the table to update.</nowiki>
+
+|-
+| connectString
+| String
+| Yes
+| 
+| <nowiki>The contents of a connection string to send to the ODBC server. When connecting to a data 
+	source defined in the ColdFusion Administrator, you can use this attribute to specify additional 
+	connection details or to override connection information specified in the Administrator. If you are 
+	dynamically connecting to a datasource by specifying dbType = "dynamic", the connection string must 
+	specify all required ODBC connection attributes.</nowiki>
+
+|-
+| username
+| String
+| No
+| 
+| <nowiki>If specified, username overrides the username value specified in the ODBC setup.</nowiki>
+
+|-
+| password
+| String
+| No
+| 
+| <nowiki>If specified, password overrides the password value specified in the ODBC setup.</nowiki>
+
+|-
+| tableOwner
+| String
+| No
+| 
+| <nowiki>For data sources that support table ownership (such as SQL Server, Oracle, and Sybase SQL 
+	Anywhere), use this field to specify the owner of the table.</nowiki>
+
+|-
+| tableQualifier
+| String
+| No
+| 
+| <nowiki>For data sources that support table qualifiers, use this field to specify the qualifier for the 
+	table. The purpose of table qualifiers varies across drivers. For SQL Server and Oracle, the qualifier
+	refers to the name of the database that contains the table. For the Intersolv dBase driver, the qualifier 
+	refers to the directory where the DBF files are located.</nowiki>
+
+|-
+| provider
+| String
+| No
+| 
+| <nowiki>COM provider (OLE-DB only).</nowiki>
+
+|-
+| providerDSN
+| String
+| No
+| 
+| <nowiki>Data source name for the COM provider (OLE-DB only).</nowiki>
+
+|-
+| keyOnly
+| Boolean
+| No
+| 
+| <nowiki>Yes or No. Yes specifies that in the update action, the WHERE criteria is confined to the key 
+	values. No specifies that in addition to the key values, the original values of any changed fields 
+	are included in the WHERE criteria. Default is Yes.</nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

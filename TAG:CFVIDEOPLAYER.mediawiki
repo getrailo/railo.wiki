@@ -1,0 +1,213 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfvideoplayer =
+== Syntax ==
+<source lang="coldfusion">
+<cfvideoplayer
+	[allowfullscreen="boolean"]
+	[autostart="boolean"]
+	[background="string"]
+	[backgroundcolor="string"]
+	[bgcolor="string"]
+	[debug="boolean"]
+	[download="boolean"]
+	[fgcolor="string"]
+	[foreground="string"]
+	[foregroundcolor="string"]
+	[group="boolean"]
+	[height="string"]
+	[id="string"]
+	[lightcolor="string"]
+	[linkfromdisplay="boolean"]
+	[linktarget="string"]
+	[overstretch="string"]
+	[passthrough="struct"]
+	[playlist="string"]
+	[playlistsize="number"]
+	[playlistthumbnails="boolean"]
+	[preview="string"]
+	[screencolor="string"]
+	[showpause="string"]
+	[showplay="string"]
+	[showtimeline="string"]
+	[target="string"]
+	[thumbnails="boolean"]
+	[thumbs="boolean"]
+	[video="string"]
+	[width="string"]>
+[</cfvideoplayer>]
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+The tag CFVIDEOPLAYER allows you to display a video in flash (flv) format. <br/>
+It includes the complete functionality to display the player with the necessary html code. Read more on the multimedia functionality.
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| allowfullscreen
+| boolean
+| No
+| 
+|-
+| autostart
+| boolean
+| No
+| Set this to true in the player to automatically start playing when the page loads
+|-
+| background
+| string
+| No
+| alias for bgcolor
+|-
+| backgroundcolor
+| string
+| No
+| alias for bgcolor
+|-
+| bgcolor
+| string
+| No
+| background color
+|-
+| debug
+| boolean
+| No
+| 
+|-
+| download
+| boolean
+| No
+| Set this to true to show a download button in the player controlbar
+|-
+| fgcolor
+| string
+| No
+| foreground color
+|-
+| foreground
+| string
+| No
+| alias for fgcolor
+|-
+| foregroundcolor
+| string
+| No
+| alias for fgcolor
+|-
+| group
+| boolean
+| No
+| if multiple video are defined, you have to define if this videos should be break a part or played as a single video
+|-
+| height
+| string
+| No
+| 
+|-
+| id
+| string
+| No
+| 
+|-
+| lightcolor
+| string
+| No
+| 
+|-
+| linkfromdisplay
+| boolean
+| No
+| 
+|-
+| linktarget
+| string
+| No
+| 
+|-
+| overstretch
+| string
+| No
+| Sets how to stretch images/movies to make them fit the display. Set this to true to stretch them proportionally to fill the display, fit to stretch them disproportionally and none to keep original dimensions
+|-
+| passthrough
+| struct
+| No
+| attribute to pass natively vales to player
+|-
+| playlist
+| string
+| No
+| define if and where the playlist will be displayed
+|-
+| playlistsize
+| number
+| No
+| size of the playlist, if playlist is right of display this is the width otherwise the height
+|-
+| playlistthumbnails
+| boolean
+| No
+| using Thumbnails in playlist or not
+|-
+| preview
+| string
+| No
+| set this to the path of a preview image.
+|-
+| screencolor
+| string
+| No
+| 
+|-
+| showpause
+| string
+| No
+| 
+|-
+| showplay
+| string
+| No
+| 
+|-
+| showtimeline
+| string
+| No
+| 
+|-
+| target
+| string
+| No
+| 
+|-
+| thumbnails
+| boolean
+| No
+| using Thumbnails in playlist or not (alias for playlistThumbnails)
+|-
+| thumbs
+| boolean
+| No
+| using Thumbnails in playlist or not (alias for playlistThumbnails)
+|-
+| video
+| string
+| No
+| path to Movie File (flv/mp4)
+|-
+| width
+| string
+| No
+| 
+|}

@@ -1,0 +1,113 @@
+
+<div style="float:right">__TOC__</div>
+= cfmailparam =
+
+== Description ==
+<nowiki>Sets a header or attach a file to an e-mail.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+<cfmailparam  
+	[file="String"]
+	[name="String"]
+	[value="String"]
+	[type="String"]
+	[disposition="String"]
+	[contentid="String"]
+ />
+</source>
+
+<small>''[] = Optional attribute''</small> 
+
+== Attributes ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Default'''
+| '''Description'''
+
+|-
+| file
+| String
+| No
+| 
+| <nowiki>Attaches the specified file to the message. This attribute is mutually exclusive with the 
+		name attribute.</nowiki>
+
+|-
+| name
+| String
+| No
+| 
+| <nowiki>Specifies the name of the header. Header names are case insensitive. This attribute is mutually 
+		exclusive with the file attribute.</nowiki>
+
+|-
+| value
+| String
+| No
+| 
+| <nowiki>Indicates the value of the header.</nowiki>
+
+|-
+| type
+| String
+| No
+| 
+| <nowiki>The MIME media type of the part.</nowiki>
+
+|-
+| disposition
+| String
+| No
+| 
+| <nowiki>How the attached file is to be handled. Can be one of the following:
+			attachment: presents the file as an attachment. 
+			inline: displays the file contents in the message.</nowiki>
+
+|-
+| contentid
+| String
+| No
+| 
+| <nowiki>The Identifier for the attached file. This ID should be globally unique and is used to identify the file in an IMG or other tag in the mail body that references the file content.</nowiki>
+
+|}
+
+
+== Example Usage ==
+<source lang="coldfusion">
+<!--- Adding some headers: --->
+<cfmail from="sender@host"
+		to="recipient@host"
+		subject="Urgent, please read!"
+		type="html"
+>
+	<cfmailparam name="MIME-Version" value="1.0" />
+	<cfmailparam name="X-Priority" value="1" />
+	<cfmailparam name="X-MSMail-Priority" value="High" />
+	<cfmailparam name="Reply-To" value="reply@host" />
+	<p>This message adds 4 headers by using cfmailparam tags.</p>
+</cfmail>
+
+<!--- Adding an attachment: --->
+<cfmail from="sender@host"
+		to="recipient@host"
+		subject="An attachment for you"
+		type="html"
+>
+	<cfmailparam file="#expandPath('images/logo.gif')#" type="image/gif" />
+	<p>This message adds an attachment by using a cfmailparam.</p>
+</cfmail>
+</source>
+
+

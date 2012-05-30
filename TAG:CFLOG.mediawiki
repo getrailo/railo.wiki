@@ -1,0 +1,100 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cflog =
+== Syntax ==
+<source lang="coldfusion">
+<cflog
+	[application="boolean"]
+	[charset="string"]
+	[date="datetime"]
+	[file="string"]
+	[log="string"]
+	text="string"
+	[thread="string"]
+	[time="string"]
+	[type="string"]>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  log
+	[application="boolean"]
+	[charset="string"]
+	[date="datetime"]
+	[file="string"]
+	[log="string"]
+	text="string"
+	[thread="string"]
+	[time="string"]
+	[type="string"];
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Writes a message to a log file.
+=== Body ===
+This tag can't have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| application
+| boolean
+| No
+| Specifies whether to log the application name if one has been specified in a cfapplication tag.
+|-
+| charset
+| string
+| No
+| Character set name for the file contents.
+|-
+| date
+| datetime
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| file
+| string
+| No
+| Message file. Specify only the main part of the filename.<br/>
+For example, to log to the Testing.log file, specify<br/>
+&quot;Testing&quot;.<br/>
+The file must be located in the default log directory. You<br/>
+cannot specify a directory path. If the file does not<br/>
+exist, it is created automatically, with the suffix .log.
+|-
+| log
+| string
+| No
+| If you omit the file attribute, specifies the standard log file in which to write the message. <br/>
+Ignored if you specify a file attribute
+|-
+| text
+| string
+| Yes
+| The message text to log.
+|-
+| thread
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| time
+| string
+| No
+| <b class="error">This Attribute is deprecated</b>
+|-
+| type
+| string
+| No
+| The type or severity of the message.
+|}

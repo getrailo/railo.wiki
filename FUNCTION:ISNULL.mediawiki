@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= isNull =
+
+== Description ==
+Determines whether given object is null or not
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isNull(any object): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| object
+| any
+| Yes
+|  Object for which you perform the null check.
+
+|}
+

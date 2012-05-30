@@ -1,0 +1,109 @@
+
+<div style="float:right">__TOC__</div>
+= ImageDrawArc =
+
+== Description ==
+<nowiki>Draws a circular or elliptical arc.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+ImageDrawArc(name,x,y,width,height,startAngle,arcAngle[,filled])
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| void
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| name
+| Any
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| x
+| number
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|-
+| y
+| number
+| Yes
+| 3
+| 
+| <nowiki></nowiki>
+
+|-
+| width
+| number
+| Yes
+| 4
+| 
+| <nowiki></nowiki>
+
+|-
+| height
+| number
+| Yes
+| 5
+| 
+| <nowiki></nowiki>
+
+|-
+| startAngle
+| number
+| Yes
+| 6
+| 
+| <nowiki></nowiki>
+
+|-
+| arcAngle
+| number
+| Yes
+| 7
+| 
+| <nowiki></nowiki>
+
+|-
+| filled
+| Boolean
+| No
+| 8
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+

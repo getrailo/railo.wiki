@@ -1,0 +1,60 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfinterface =
+== Syntax ==
+<source lang="coldfusion">
+<cfinterface
+	[displayname="string"]
+	[extends="string"]
+	[hint="string"]>
+&</cfinterface>
+</source>
+This tag is also supported within cfscript.<br />
+<source lang="coldfusion">
+<cfscript>
+  interface
+	[displayname="string"]
+	[extends="string"]
+	[hint="string"] {
+}
+</cfscript>
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+Defines an interface that consists of a set of signatures for functions. <br/>
+The interface does not include the full function definitions; instead, you implement the functions in a Component. The interfaces that you define by using this tag can make up the structure of a reusable application framework.
+=== Body ===
+This tag must have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| displayname
+| string
+| No
+| A value to be displayed when using introspection to show a descriptive name for the interface.
+|-
+| extends
+| string
+| No
+| A comma-delimited list of one or more interfaces that this interface extends. <br/>
+Any CFC that implements an interface must also implement all the functions in the interfaces specified by this property.<br/>
+If an interface extends another interface, and the child interface specifies a function with the same name as one in the parent interface, <br/>
+both functions must have the same attributes; otherwise <br/>
+generates an error.
+|-
+| hint
+| string
+| No
+| Text to be displayed when using introspection to show information about the interface.<br/>
+The hint attribute value follows the syntax line in the function description.
+|}

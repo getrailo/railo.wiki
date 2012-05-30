@@ -1,0 +1,79 @@
+{|align="right"
+|-
+| __TOC__
+|}
+Return to [[TAGS|Tags]] or [[FUNCTIONS|Functions]]
+= cfLayoutArea =
+== Syntax ==
+<source lang="coldfusion">
+<cfLayoutArea
+	[disabled="Boolean"]
+	[name="string"]
+	[onbinderror="string"]
+	[overflow="string"]
+	[refreshonactivate="Boolean"]
+	[selected="Boolean"]
+	[source="string"]
+	[style="string"]
+	[title="string"]>
+[</cfLayoutArea>]
+</source>
+<small>''[] = Optional attribute''</small>
+== Description ==
+=== Body ===
+This tag may have a body.
+== Attributes ==
+The attributes for this tag are fixed. Except for the following attributes no other attributes are allowed.
+	
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+|-
+| disabled
+| Boolean
+| No
+| 
+|-
+| name
+| string
+| No
+| 
+|-
+| onbinderror
+| string
+| No
+| 
+|-
+| overflow
+| string
+| No
+| 
+|-
+| refreshonactivate
+| Boolean
+| No
+| 
+|-
+| selected
+| Boolean
+| No
+| 
+|-
+| source
+| string
+| No
+| 
+|-
+| style
+| string
+| No
+| 
+|-
+| title
+| string
+| No
+| 
+|}

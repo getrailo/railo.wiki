@@ -1,0 +1,44 @@
+<div style="float:right">__TOC__</div>
+= isBinary =
+
+== Description ==
+Determines whether a value is stored as binary data.
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+isBinary(any value): boolean
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| boolean
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| value
+| any
+| Yes
+|  Number or string
+
+|}
+

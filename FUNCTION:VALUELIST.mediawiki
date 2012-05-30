@@ -1,0 +1,54 @@
+<div style="float:right">__TOC__</div>
+= valueList =
+
+== Description ==
+Inserts a delimiter between each value in an executed query.<br/>
+CFML does not evaluate the arguments.<br/>
+A delimited list of the values of each record returned from an<br/>
+executed query
+
+== Usage Syntax ==
+
+
+<source lang="coldfusion">
+valueList(variable_string query_column,[string delimiter]): string
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+|-
+| string
+|}
+
+== Arguments ==
+
+
+The arguments for this function are set. You can not use other arguments except the following ones.
+	
+
+
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+
+|-
+| query_column
+| variable_string
+| Yes
+|  Name of an executed query and column. Separate query name and column name with a period.
+
+|-
+| delimiter
+| string
+| No
+|  A delimiter character to separate column data items.<br/>
+Default: comma (,).
+
+|}
+

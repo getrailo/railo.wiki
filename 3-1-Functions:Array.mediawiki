@@ -1,0 +1,58 @@
+
+<div style="float:right">__TOC__</div>
+= Array =
+
+== Description ==
+<nowiki>Creates a new one-dimensional array. A comma-delimited list of values/variables/functions can be passed as arguments with which to populate the array.</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+Array()
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| array
+| A new one-dimensional array, either empty or populated with given arguments.
+|}
+
+== Arguments ==
+
+''No Arguments''
+
+
+== Example Usage ==
+<p>
+Array()
+<br />
+Array( <em>mixed</em> )
+</p>
+
+<p>
+&lt;cfset foo = Array()&gt;
+<br />
+&lt;cfdump var="#foo#"&gt;
+</p>
+
+<p>
+&lt;cfset foo = Array("a","b","c","d")&gt;
+<br />
+&lt;cfdump var="#foo#"&gt;
+</p>
+
+<p>
+&lt;cfset foo = Array(Array(1,2,3,4), Struct(name: "Joe", age: 30))&gt;
+<br />
+&lt;cfdump var="#foo#"&gt;
+</p>
+

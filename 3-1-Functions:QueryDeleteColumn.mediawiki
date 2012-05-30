@@ -1,0 +1,61 @@
+
+<div style="float:right">__TOC__</div>
+= QueryDeleteColumn =
+
+== Description ==
+<nowiki>removes a row from a query and return removed row as array</nowiki>
+
+== Category ==
+Other
+
+== Implemented ==
+
+
+== Usage Syntax ==
+<source lang="coldfusion">
+QueryDeleteColumn(query,column)
+</source>
+
+== Return Information ==
+{| class="tablelisting"
+|-
+| '''Return Type'''
+| '''Return Description'''
+|-
+| array
+| 
+|}
+
+== Arguments ==
+
+{| class="tablelisting"
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Position'''
+| '''Default'''
+| '''Description'''
+
+|-
+| query
+| Query
+| Yes
+| 1
+| 
+| <nowiki></nowiki>
+
+|-
+| column
+| String
+| Yes
+| 2
+| 
+| <nowiki></nowiki>
+
+|}
+
+
+== Example Usage ==
+
+
