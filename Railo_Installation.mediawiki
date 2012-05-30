@@ -1,13 +1,3 @@
-{|align="right"
-|-
-| __TOC__
-|}
-<!-- 
-     Date: Sept. 14, 2011 
-     Edited: JayB
-     Edit: Removed a couple of dead links, created category for external links and list-ified them, moved external links to bottom of page 
--->
-
 == Installation Guides ==
 The following are links to installation guides. Some are external resources that will eventually all be integrated into the wiki. 
 
