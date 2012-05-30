@@ -1,8 +1,3 @@
-{|align="right"
-|-
-| __TOC__
-|}
-{{{Messagebox message="Wiki is still in Beta -- Please feel free to help contribute!" type="info"}}}
 = Welcome to the Railo Server Documentation Wiki =
 Welcome to the official Railo Documentation. You can sign up for membership, but to minimize spam edit privilege must be requested on the [http://groups.google.com/group/railo Railo mailing list] or sent via email to the [http://www.getrailo.com/index.cfm/contact-us/ Railo contact form].  The current release is 3.3 - see [http://wiki.getrailo.org/wiki/What's_New what's new] and [http://wiki.getrailo.org/wiki/What's_Fixed what's fixed].
 == Installation Guides ==
