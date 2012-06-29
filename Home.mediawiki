@@ -58,5 +58,3 @@ Visit our language documentation viewers:
 == Contributing to / Developing / Debugging Railo ==
 * [[Contributing:BuildingRailo|Building Railo from Source]]
 * [[Contributing:DevelopingRailo|Developing / Debugging Railo]]
-
-And stuff.
