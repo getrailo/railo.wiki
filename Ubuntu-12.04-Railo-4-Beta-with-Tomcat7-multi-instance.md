@@ -225,16 +225,16 @@ Edit the file **/etc/libapache2-mod-jk/workers.properties** with:
 
 Add the following lines to  **/etc/apache2/mods-available/jk.conf** inside ifModule directive:
 
-  JkMount /*.cfm loadbalancer
-  JkMount /*.cfc loadbalancer
-  JkMount /*.do loadbalancer
-  JkMount /*.jsp loadbalancer
-  JkMount /*.cfchart loadbalancer
-  JkMount /*.cfm/* loadbalancer
-  JkMount /*.cfml/* loadbalancer
-  
-  JkMountCopy all
-  JkLogFile /var/log/apache2/mod_jk.log
+    JkMount /*.cfm loadbalancer
+    JkMount /*.cfc loadbalancer
+    JkMount /*.do loadbalancer
+    JkMount /*.jsp loadbalancer
+    JkMount /*.cfchart loadbalancer
+    JkMount /*.cfm/* loadbalancer
+    JkMount /*.cfml/* loadbalancer
+    
+    JkMountCopy all
+    JkLogFile /var/log/apache2/mod_jk.log
 
 Create a virtual host in /etc/apache2/sites-available/mysite.com
 
