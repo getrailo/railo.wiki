@@ -194,6 +194,10 @@ Disable the original tomcat7:
 
     update-rc.d tomcat7 disable
 
+Now you can access to each instance in the ports 8081, 8082 and 8083. Remember, each instance have a Railo server page and configuration: 
+
+    http://mysite.com:8081/railo-context/admin/server.cfm
+
 # APACHE
 Edit the file **/etc/libapache2-mod-jk/workers.properties** with:
 
@@ -234,20 +238,20 @@ Add the following lines to  **/etc/apache2/mods-available/jk.conf** inside ifMod
 
 Create a virtual host in /etc/apache2/sites-available/mysite.com
 
-   <VirtualHost *:80>
-     ServerAdmin admin@tc.net
-     DocumentRoot "/var/www/mysite/"
-     DirectoryIndex index.cfm index.html
-     ServerName mysite.com
-     ServerAlias www.mysite.com
-     ErrorLog ${APACHE_LOG_DIR}/mysite.error.log
-     CustomLog ${APACHE_LOG_DIR}/mysite.access.log Combined
-   </VirtualHost>
+    <VirtualHost *:80>
+      ServerAdmin admin@mysite.com
+      DocumentRoot "/var/www/mysite/"
+      DirectoryIndex index.cfm index.html
+      ServerName mysite.com
+      ServerAlias www.mysite.com
+      ErrorLog ${APACHE_LOG_DIR}/mysite.error.log
+      CustomLog ${APACHE_LOG_DIR}/mysite.access.log Combined
+    </VirtualHost>
 
 Enable the site and reload apache:
 
-   a2ensite mysite.com
-   service apache2 restart
+    a2ensite mysite.com
+    service apache2 restart
 
 Copy your application in /var/www/mysite/ and now we can go to http://www.mysite.com. Railo admin can be reached at http://www.mysite.com/railo-context/admin/server.cfm
 
