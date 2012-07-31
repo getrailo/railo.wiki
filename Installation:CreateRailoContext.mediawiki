@@ -59,7 +59,7 @@ We have seen this definition of hosts or web contexts further above so we will j
 </source>
 
 
-For each web app defined here Resin will create a web context. In general you will only define one single web app which is the one with the ID „/“ and assign a directory to it.
+For each web app defined here Resin will create a web context. In general you will only define one single web app which is the one with the ID ï¿½/ï¿½ and assign a directory to it.
 Here is an example for a new context definition:
 
 <source lang="xml">
@@ -72,7 +72,7 @@ This means that the web root for this host is found in the directory /var/www/cl
 
 '''Advantages'''
 
-* One advantage of this method is that you have all generated web contexts under „control“
+* One advantage of this method is that you have all generated web contexts under ï¿½controlï¿½
 * By explicitly defining them you can address any security problems
 
 '''Disadvantages'''
@@ -81,7 +81,7 @@ This means that the web root for this host is found in the directory /var/www/cl
 
 For environments that seldom change this is a recommended method. Please just keep in mind the necessary automatic or manual restart of Railo/Resin.
 ==== Implicit definition with regular expressions ====
-Next to the fix definition of host entries inside resin.conf you have the elegant possibility to define new web contexts automatically WITHOUT having to restart the application server. This is based on a feature that is provided by Resin. This feature allows you to use define host names and web contexts with the help of regular expressions. Here’s an example:
+Next to the fix definition of host entries inside resin.conf you have the elegant possibility to define new web contexts automatically WITHOUT having to restart the application server. This is based on a feature that is provided by Resin. This feature allows you to use define host names and web contexts with the help of regular expressions. Hereï¿½s an example:
 
 <source lang="xml">
 <host regexp="(.+)">
@@ -97,7 +97,7 @@ The above definition can be interpreted like this:
 * Assign the host name to the web context
 * Check the directory D:\projects for a directory that is named like the host name
 * Set this directory as the document root
-* Set the same directory as the document directory for the web-app with the ID „/“
+* Set the same directory as the document directory for the web-app with the ID ï¿½/ï¿½
 
 In this way you can easily define new web contexts by creating a subfolder in the directory D:\Projects and of course a host name that points to the local IP address. 
 
@@ -115,8 +115,8 @@ In this way you can easily define new web contexts by creating a subfolder in th
 
 By adding a web servers to the environment these disadvantages can be prevented.
 ==== Make use of the file hosts.xml in order to define new web contexts ====
-Since Resin 3.1.x there is a new possibility of defining virtual hosts (web contexts) by creating an XML file without having to restart the application server. In order to do so you just need to create a folder called hosts in the Resin root directory and add all necessary hostnames as directories (like www.example.com) and place a file called host.xml in each directory defining different attributes of the web context. The big advantage here is that you can easily integrate this solution with cPanel or other management applications. A restart of the application server isn’t necessary with this definition of hosts as well.
-Let’s have a look at an example. You can easily create a directory named www.example.com and create a host.xml file in there that has the following content:
+Since Resin 3.1.x there is a new possibility of defining virtual hosts (web contexts) by creating an XML file without having to restart the application server. In order to do so you just need to create a folder called hosts in the Resin root directory and add all necessary hostnames as directories (like www.example.com) and place a file called host.xml in each directory defining different attributes of the web context. The big advantage here is that you can easily integrate this solution with cPanel or other management applications. A restart of the application server isnï¿½t necessary with this definition of hosts as well.
+Letï¿½s have a look at an example. You can easily create a directory named www.example.com and create a host.xml file in there that has the following content:
 
 <source lang="xml">
 <host xmlns="http://caucho.com/ns/resin">
@@ -124,4 +124,4 @@ Let’s have a look at an example. You can easily create a directory named www.exa
 </host>
 </source>
 
-If you define a new web context, Railo creates all necessary files as soon as the application server invokes Railo for this web context for the first time. In this way you will have all that’s necessary in order to use the local Railo administrator for this web context. The created files do not have to lie within the web root directory. This can be configured differently.
+If you define a new web context, Railo creates all necessary files as soon as the application server invokes Railo for this web context for the first time. In this way you will have all thatï¿½s necessary in order to use the local Railo administrator for this web context. The created files do not have to lie within the web root directory. This can be configured differently.
