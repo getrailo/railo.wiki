@@ -52,10 +52,18 @@ railo -update
 Using $HOME/.railo allows users relying on the CLI to update their own configurations
 and libs when they are ready to, even after the system CLI executable has been
 updated, and avoids potential library conflicts which would occur if all users
-were sharing the same resource.  Which is good, but makes upgrading all users at once,
-if you prefer that route, more difficult.
+were sharing the same resource.
 
-Installing and updating will probably change, as the discussion/experimentation evolves. 
+Installing and updating will change, as the discussion/experimentation evolves. 
+
+## This is a test of a test -- Issues
+
+For now, as an option for tracking strong ideas and problems (not that the two 
+are related), and towards the impossible goal of being the best we can be:
+
+https://github.com/denuno/railo-build/issues
+
+These "issues" are one option for collaboration until we're settled, and the user group is a fine place for discussion as well.
 
 ## Usage
 
@@ -78,7 +86,7 @@ to the directory you executed the CLI in.
 
 #### *NIX
 
-*Ubuntu, CentOS6, FreeBSD and OS X have been tested*
+*Ubuntu, CentOS6, FreeBSD and OS X*
 
 If you install the RPM or DEB on linux (or copy the bin to /usr/bin/railo manually, 
 as you would for OS X), you can leverage /usr/bin/env to write scripts like this:
@@ -112,21 +120,70 @@ Eventually the CLI will have its own project space however.
 
 To run the shell
 ```
-./railo shell.cfm
+railo shell.cfm
 ```
 
 ### Server mode
 
-You can also run the CLI in "server" mode to keep it resident.
+You can run the CLI in "server" mode (embedded jetty), for traditional interaction.
 
 Start the server (webroot is current dir):
 ```
-./railo -server
+railo -server
+```
+
+Start the server with log level=DEBUG  mode (This is awesome!  Shows classloader hierarchies y todo. ):
+```
+railo -server -debug
+```
+
+Start the server and background it:
+```
+railo -server -background
 ```
 
 To stop it:
 ```
-./railo -server -stop
+railo -stop
 ```
 
-There is also a taskbar to control the server process if you are using a windowing system (top right for Linux/OS X, bottom right for Windows)
+There is also a taskbar item that controls the server process, if you are using a windowing system (default positions are top right for Linux/OS X, bottom right for Windows)
+
+#### Server mode options and defaults
+
+Default http port is 8088, and configurable with the --port argument:
+```
+railo -server -background --port=8888
+```
+
+Default stop-port (socket to listen on for shutdown request) is 8779, and configurable with the --stop-port argument:
+```
+railo -server -background --stop-port=9899
+```
+
+Default URL to open after starting is http://$host:$port, and configurable with the --open-url argument:
+```
+railo -server -background --open-url=http\:\/\/$host\:$port
+```
+
+open url with relative path:
+```
+railo -server --open-url=./foo/bar/index.cfm
+```
+
+Misc other options, some more experimental than others (-libs for exec): 
+```
+ -c,--context <context>                 context path.  (/)
+ -d,--dirs <path,path,...>              List of external directories to serve
+                                        from
+ -ajp,--ajp-port <ajp port>             AJP port.  Disabled if not set.
+ -enableajp,--enable-ajp <true|false>   Enable AJP.  Default is false
+ -level,--loglevel <level>              log level [DEBUG|INFO|WARN|ERROR]
+                                        (DEBUG)
+ -libs,--libdir <path,path,...>         List of directories to add contents of
+                                        to classloader
+ -logdir,--log-dir <path/to/log/dir>    Log directory.  (WEB-INF/logs)
+ -requestlog </path/to/log>             Log requests to specified file
+ -t,--timeout <seconds>                 Startup timout for background process.
+                                        (50)
+```
