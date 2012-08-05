@@ -25,13 +25,13 @@ I’m really not a Railo or Java expert, feel free to comment and revise the doc
 # Railo 4.0Beta
 I will first install the .war and let Tomcat to deploy it. After that, move the railo lib to a lib directory inside the tomcat7 system installation:
 
-    wget http://www.getrailo.org/down.cfm?item=/railo/remote/download/4.0.0.013/custom/all/railo-4.0.0.013.war -O railo-4.0.0.013.war`
-    cp  railo-4.0.0.013.war /var/lib/tomcat7/webapps/railo.war`
-    service tomcat start`
+    wget http://www.getrailo.org/down.cfm?item=/railo/remote/download/4.0.0.013/custom/all/railo-4.0.0.013.war -O railo-4.0.0.013.war
+    cp  railo-4.0.0.013.war /var/lib/tomcat7/webapps/railo.war
+    service tomcat7 start
     mkdir /usr/share/tomcat7/railo
     cp -R /var/lib/tomcat7/webapps/railo/WEB-INF/lib/* /usr/share/tomcat7/railo
     chown -R tomcat7.tomcat7 /usr/share/tomcat7/railo
-    service tomcat stop
+    service tomcat7 stop
     rm -rf /var/lib/tomcat7/webapps/railo/  /var/lib/tomcat7/webapps/railo.war
 
 # Tomcat
@@ -88,7 +88,7 @@ Add servlet for cfm inside the webapp section:
               <url-pattern>/openamf/gateway/*</url-pattern>
      </servlet-mapping>
 
-**/etc/tomcat/server.xml**
+**/etc/tomcat7/server.xml**
 
 Uncomment the line:
 
