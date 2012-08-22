@@ -8,7 +8,7 @@ I’m really not a Railo or Java expert, feel free to comment and revise the doc
 # Installing basic packages
 * Java 7 
 
-`apt-get install openjdk-7-jdk`
+`apt-get install openjdk-7-jdk-headless`
 
 * Tomcat7, Apache2
 
