@@ -39,7 +39,7 @@ Configure Tomcat to load the new railo lib directory. Edit the file **/etc/tomca
 
 `common.loader=${catalina.base}/lib,${catalina.base}/lib/*.jar,${catalina.home}/lib,${catalina.home}/lib/*.jar,/var/lib/tomcat7/common/classes,/var/lib/tomcat7/common/*.jar,${catalina.home}/railo,${catalina.home}/railo/*.jar`
 
-**/etc/tomcat7/web.xml**
+Edit **/etc/tomcat7/web.xml**
 
 Add servlet for cfm inside the webapp section:
 
