@@ -12,7 +12,7 @@ I’m really not a Railo or Java expert, feel free to comment and revise the doc
 
 * Tomcat7, Apache2
 
- `apt-get install tomcat7 tomcat7-admin apache2`
+ `apt-get install tomcat7 tomcat7-admin apache2 libapache2-mod-jk ` 
 
 * Remove Java6 if any:
 
