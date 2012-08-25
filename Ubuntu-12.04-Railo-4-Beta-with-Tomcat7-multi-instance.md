@@ -18,7 +18,7 @@ I’m really not a Railo or Java expert, feel free to comment and revise the doc
 
 `apt-get purge openjdk-6-jre-headless icedtea-6-jre-cacao openjdk-6-jre-lib icedtea-6-jre-jamvm`
 
-* Install fontconfig and some fonts (cfchart could not found the fonts in my code without it)
+* Install fontconfig and some fonts (cfchart could not find the fonts in my code without it)
 
  `apt-get install fontconfig ttf-mscorefonts-installer`
 
@@ -255,8 +255,8 @@ Enable the site and reload apache:
 
 Copy your application in /var/www/mysite/ and now we can go to http://www.mysite.com. Railo admin can be reached at http://www.mysite.com/railo-context/admin/server.cfm
 
-# If somethig goes wrong
-You can check the following  logs files:
+# If something goes wrong
+You can check the following logs files:
 
     /var/log/tomcat7/catalina.out -> Tomcat log
     /var/log/apache2/mod_jk.log -> Module JK log
