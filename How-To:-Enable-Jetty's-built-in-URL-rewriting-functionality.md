@@ -10,7 +10,7 @@ Although [Tuckey UrlRewriteFilter](http://tuckey.org/urlrewrite/) is a popular a
 
 5. Once you have configured your start.ini and jetty-rewrite.xml appropriately, restart jetty. <p>If you have any syntax errors in your XML file, it will stall immediately - if Jetty launches but your rewrite does not work, the issue is likely with your rule's pattern matching.</p>
 
-**Note:** There is a bug in previous versions of Jetty which prevented replacements containing query strings from working. If you wish to use query strings (such as in the example above), you should make sure you are on Jetty v8.1.5 or newer.
+**Note:** There is a bug in previous versions of Jetty which prevented replacements containing query strings from working. If you wish to use query strings (such as in the example below), you should make sure you are on Jetty v8.1.5 or newer.
 
 <br/>
 
