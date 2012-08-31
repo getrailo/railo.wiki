@@ -12,9 +12,39 @@ Although [Tuckey UrlRewriteFilter](http://tuckey.org/urlrewrite/) is a popular a
 
 **Note:** There is a bug in previous versions of Jetty which prevented replacements containing query strings from working. If you wish to use query strings (such as in the example below), you should make sure you are on Jetty v8.1.5 or newer.
 
+## Getting the Path Info
+
+When you rewrite the URL, as far as Railo is concerned, it is receiving the request as if made to the replacement URL, but sometimes there are times when you want to rewrite the URL but still obtain the original requested path.
+
+Fortunately, Jetty stores this value for you. In the sample file below, it is the line `<Set name="originalPathAttribute">requestedPath</Set>` that configured this.
+
+To obtain this value inside Railo, you can use the following:
+
+	<cfset PathInfo = getPageContext().getRequest().getAttribute('requestedPath') />
+
+And you now have the originally requested path, to work with as necessary.
+
+Unfortunately, it's not quite that simple - if the URL has _not_ been rewritten there will be no value for `requestedPath` which results in `getAttribute` returning a null value.
+
+Also, if the original URL was of the form `/index.cfm/path/info` the index.cfm segment will be included, but path info is only the part which comes _after_ the script name, so the script name should be removed.
+
+Here is a snippet to deal with these issues, as well as first checking whether the standard PATH_INFO variable is populated:
+
+	<cfif len(CGI.PATH_INFO)>
+		<cfset PathInfo = CGI.PATH_INFO />
+	<cfelse>
+		<cfset PathInfo = getPageContext().getRequest().getAttribute('requestedPath') />
+		
+		<cfif isNull(PathInfo)>
+			<cfset PathInfo = "" />
+		<cfelseif PathInfo.startsWith(CGI.SCRIPT_NAME)>
+			<cfset PathInfo = PathInfo.substring(len(CGI.SCRIPT_NAME)) />
+		</cfif>
+	</cfif>
+
 <br/>
 
-### Sample jetty-rewrite.xml ###
+### Sample jetty-rewrite.xml
 
 Here's a simple example file which can be used to convert `/section/item` into `/index.cfm?action=section.item`
 
