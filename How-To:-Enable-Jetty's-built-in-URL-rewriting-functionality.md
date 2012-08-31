@@ -1,5 +1,7 @@
 Although [Tuckey UrlRewriteFilter](http://tuckey.org/urlrewrite/) is a popular and flexible way to rewrite URLs, it is possible to do URL rewriting with a standard Jetty distribution - this article explains the steps required to get this going.
 
+## Configuring jetty-rewrite
+
 1. First, make sure you have the `jetty-rewrite-[version].jar` in your {jetty}/lib directory. This file should be present whether you have Railo Express or a standalone version of Jetty.
 
 2. Locate your `start.ini` (most likely in root Jetty directory) and open it with your preferred text editor. Then find the "Start classpath OPTIONS" section and add `rewrite` to the list. For example: `OPTIONS=Server,jsp,jmx,resources,websocket,ext,plus,rewrite`
@@ -42,9 +44,9 @@ Here is a snippet to deal with these issues, as well as first checking whether t
 		</cfif>
 	</cfif>
 
-<br/>
 
-### Sample jetty-rewrite.xml
+
+## Sample jetty-rewrite.xml
 
 Here's a simple example file which can be used to convert `/section/item` into `/index.cfm?action=section.item`
 
