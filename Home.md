@@ -56,6 +56,6 @@ Visit our language documentation viewers:
 * [[Configuration:directory_placeholders|Directory placeholders]]
 
 == Contributing to / Developing / Debugging Railo ==
-* [[Contributing:Contributors-Agreement: Contributor's Agreement]]
+* [[Contributing:ContributorsAgreement|Contributor's Agreement]]
 * [[Contributing:BuildingRailo|Building Railo from Source]]
 * [[Contributing:DevelopingRailo|Developing / Debugging Railo]]
