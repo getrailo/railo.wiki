@@ -1,6 +1,5 @@
-# Contributor's Agreement
-
-## What is it about?
+## Contrinutor's Agreement
+### What is it about?
 
 Following the lead of other open source projects, the Railo Server project requires contributors to jointly assign their copyright on contributed code. The [Contributor Agreement](http://www.getrailo.org/tasks/sites/railoorg/assets//File/RailoTechnologiesContributorAgreement.pdf) (CA) gives [Railo Technologies GmbH](http://www.getrailo.com) and the contributor joint copyright interests in the code: the contributor retains copyrights while also granting those rights to Railo Technologies GmbH as the open source project sponsor.
 
@@ -12,7 +11,7 @@ In order for the CA to be effective, the Railo Server Project must obtain an ass
 
 In order to track contributors, you understand that your full name and username may be posted on a web page listing authorized contributors that is accessible via a public URL.
 
-## Instructions for submitting the agreement
+### Instructions for submitting the agreement
 
 * Download and print out the [Contributor Agreement](http://www.getrailo.org/tasks/sites/railoorg/assets//File/RailoTechnologiesContributorAgreement.pdf)
 * If you hope to contribute via Railo's projects ([railo](https://github.com/getrailo/railo)), specify your GitHub username on the agreement.
@@ -25,7 +24,7 @@ _Roessligutstrasse 2 <br>_
 _5001 Aarau <br>_
 _Switzerland <br>_
 
-## Making a contribution
+### Making a contribution
 Before you invest time working on a change, discuss what you're trying to do with others on the [Railo Google Group](http://groups.google.com/group/railo/). They're likely to be able to offer comments and suggestions that will result in a higher-quality change and a smoother submission process.
 
 Announcing that you're working on a particular item can also help to avoid wasted effort in case someone else is already working on it.
