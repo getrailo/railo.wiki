@@ -1,4 +1,4 @@
-== Contributor's Agreement ==
+## Contributor's Agreement
 #What is it about?
 
 Following the lead of other open source projects, the Railo Server project requires contributors to jointly assign their copyright on contributed code. The [Contributor Agreement](http://www.getrailo.org/tasks/sites/railoorg/assets//File/RailoTechnologiesContributorAgreement.pdf) (CA) gives [Railo Technologies GmbH](http://www.getrailo.com) and the contributor joint copyright interests in the code: the contributor retains copyrights while also granting those rights to Railo Technologies GmbH as the open source project sponsor.
