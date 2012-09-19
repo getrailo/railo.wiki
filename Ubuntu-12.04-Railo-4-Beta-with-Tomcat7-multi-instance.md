@@ -94,7 +94,7 @@ Uncomment the line:
 
     <Connector port="8009" protocol="AJP/1.3" redirectPort="8443" />
 
-Inside the <Engine name="Catalina" defaultHost="localhost"> block add:
+Inside the "Engine Catalina" block add:
 
     <Host name="www.mysite.com" appBase="webapps">
       <Context path="" docBase="/var/www/mysite/" />
