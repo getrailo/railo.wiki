@@ -6,15 +6,21 @@ Provides access to the files on the local physical file system.
 ### Format 
 
 `[file://] absolute-path`
+
 Where absolute-path is a valid absolute file name for the local filesystem. 
 
 Examples
 
 `/home/someuser/somedir`
+
 `c:\program files\some dir`
+
 `c:/program files/some dir`
+
 `file://home/someuser/somedir`
+
 `file://C:/Documents and Settings`
+
 `file:////somehost/someshare/afile.txt`
 
 
@@ -24,14 +30,18 @@ Provides access to the contents of Zip, Tar and TGZ files.
 ### Format
 
 `zip:// arch-file-uri [! absolute-path ]`
+
 `tar:// arch-file-uri [! absolute-path ]`
+
 `tgz:// arch-file-uri [! absolute-path ]`
 
 Where arch-file-uri refers to a file of any supported type, including other zip files. 
 
 ### Examples
 `zip://c:/somedir/somefile.zip!/zipdir/file.txt`
+
 `tgz://file://Users/susi/somefile.tar.gz!/zipdir/file.txt`
+
 `tar:///Users/susi/somefile.tar!/zipdir/file.txt`
 
 ## HTTP
@@ -41,6 +51,7 @@ Provides readonly access to files on an HTTP server.
 
 ### Examples
 `http://somehost:8080/downloads/pic.gif`
+
 `http://myUserName:myPassword@myHost/index.html`
 
 ## FTP
