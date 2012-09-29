@@ -1,6 +1,8 @@
 == Dynamic content in the config.xml ==
 ==== dynamic ====
 When you use the attribute dynamic, you can define a method that is called in order to fill the value of this element. The value must be a valid method name of the component install.cfc.
+
+<pre>
 <source lang="xml">
 ...
 <item dynamic="fillRoot" label="Root" name="root" type="text"/>
@@ -46,6 +48,7 @@ install.cfc:
 	</cffunction>
 </cfcomponent>
 </source>
+</pre>
 
 [[extensions:extension-config-xml-matrix|Next step - The config.xml matrix]]
 

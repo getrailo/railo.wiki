@@ -48,7 +48,7 @@ A filesystem which stores all the data in memory.
 
 === S3 ===
 Provides access to the files on an S3 (Simple Storage Service) Internet Storage
-	s3://accessKey:secretAccessKey@amazonaws.com[ absolute-path ]
+	s3://accessKey:secretAccessKey@/Bucketname[ absolute-path ]
 
 '''Example:'''
-# s3://ddsfdsfer34ewe:ewdkwhekwrh3432@amazonaws.com/somebucket/dir/somefile.txt
+# s3://ddsfdsfer34ewe:ewdkwhekwrh3432@/somebucket/dir/somefile.txt

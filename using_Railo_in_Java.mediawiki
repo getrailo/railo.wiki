@@ -1,3 +1,4 @@
+
 == Using Railo in Java ==
 
 while Railo allows you to do almost everything your web application will need to do by using CFML code, there may be times when you will need to use Railo from Java applications.
@@ -23,7 +24,7 @@ the easiest way to use Railo from your Java code is when your Java code was load
 
 your interaction with Railo should start via an object that implements the railo.loader.engine.CFMLEngine interface (http://www.getrailo.org/javadoc/railo/loader/engine/CFMLEngine.html) and the railo.runtime.PageContext (http://www.getrailo.org/javadoc/railo/runtime/PageContext.html) object.  since Railo loaded your Java code, and it will be running in that very same JVM, you can get a reference to a CFMLEngine object by calling the getInstance() static method of the railo.loader.engine.CFMLEngineFactory object.
 
-<source lang="java">
+```java
 import	railo.loader.engine.*;
 ...
 
@@ -33,7 +34,7 @@ public class MyClass {
 	PageContext 	pc 	= engine.getThreadPageContext();
 	...
 }
-</source>
+```
 
 in the following examples in this document "engine" will refer to a railo.loader.engine.CFMLEngine object, and "pc" will refer to a railo.runtime.PageContext object.
 
@@ -52,7 +53,7 @@ https://github.com/getrailo/railo/blob/develop/railo-java/railo-core/src/railo/r
 
 once you have a reference to the CFMLEngine and the PageContext objects, you can easily interact with Railo from your code.  here is an example on how to get / set Railo values from within your Java code:
 
-<source lang="java">
+```java
 // get a reference to the Application Scope:
 Scope	appScope	=	pc.applicationScope();
 	
@@ -64,80 +65,80 @@ String	appName2	= 	pc.getVariable( "Application.ApplicationName" );
 
 if ( !appName1.equals( appName2 ) )
 	throw new ApplicationException( "WTF?!@#" );
-</source>
+```
 
 you can also set variables in a similar manner:
 
-<source lang="java">	
+```java
 // this is the Java equivalent of <cfset Application.javaTime = getTickCount()>
 pc.setVariable( "Application.javaTime", System.currentTimeMillis() );
-</source>
+```
 
 then in your CFML code, you can use this value like so:
 
-<source lang="coldfusion">
+```coldfusion
 <cfoutput>The Tick Count set from Java was: #Application.javaTime#</cfoutput>
-</source>
+```
 
 in the same way you can get a reference to other objects in the different scopes.  for example, if in onApplicationStart() (of  Application.cfc) your Railo code creates somewhere a component and sets a reference to it in Application.myCfc
 
-<source lang="coldfusion">
+```coldfusion
 <cffunction name="onApplicationStart">
 
 	<cfset Application.myCfc = createObject( "component", "my.lib.Comp" )>
 </cffunction>
-</source>
+```
 
 then you can get a reference to it in Java like this:
 
-<source lang="java">
+```java
 Component cfc		= 	(Component) pc.getVariable( "Application.myCfc" );
 
 if ( cfc != null ) {
 
 	... do something with cfc ...
 }
-</source>
+```
 
 alternatively, if you want to create a new CFC in your Java code, you can use the PageContext's loadComponent method:
 
-<source lang="java">
+```java
 // this will cause Railo to search it's component mapping paths for my.lib.Comp and create a new component
 Component cfc		= 	pc.loadComponent( "my.lib.Comp" );
 	
 // set it to a variable in the Application scope
 pc.setVariable( "Application.myCfc", cfc );
-</source>
+```
 
 ==== Calling CFC Methods from Java ====
 
 once you have a reference to a CFC you can invoke its methods by using the call() or callWithNamedValues() methods:
 
 ===== calling method with no arguments =====
-<source lang="java">
+```java
 // call the CFC's funcation getLastName with no args (empty array):
 String lastName = (String) cfc.call( pc, "getLastName", new Object[0] );
-</source>
+```
 
 ===== calling method with ordered arguments =====
-<source lang="java">
+```java
 // execute the cfc with ordered arguments
 cfc.call( pc, "setLastName", new Object[]{ "Smith" } );
-</source>
+```
 
 ===== calling method with named arguments =====
-<source lang="java">
+```java
 // execute the cfc with named arguments
 Struct	args	=	engine.getCreationUtil().createStruct();
 args.set( "name", "Smith" );
 cfc.callWithNamedValues( pc, "setLastName", args );
-</source>
+```
 
 
 === Other Useful Methods of the PageContext class ===
 
 ==== Get Railo Scopes ====
-<source lang="java">
+```java
 Scope varialbesScope	= pc.variablesScope();
 
 Scope requestScope	= pc.requestScope();
@@ -145,10 +146,10 @@ Scope requestScope	= pc.requestScope();
 Scope sessionScope	= pc.sessionScope();
 
 Scope applicationScope	= pc.applicationScope();
-</source>
+```
 
 ==== Get/Set Variables ====
-<source lang="java">
+```java
 // get variable by using its fully qualified name
 String username = (String) pc.getVariable( "session.username" );
 
@@ -160,11 +161,10 @@ String username = (String) sessionScope.get( "username" );
 
 // set variable in scope obtained earlier
 sessionScope.set( "username", "Susanne" );
-</source>
+```
 (of course, as with your CFML code, you should only set values to shared objects in a synchronized manner)
- 
 ==== Create CF Objects ====
-<source lang="java">
+```java
 // get a reference to the creation utility class
 Creation	creationUtil		=	engine.getCreationUtil();
 
@@ -176,64 +176,55 @@ railo.runtime.type.Struct cfStruct	=	creationUtil.createStruct();
 
 // create CF Query named qNames with two columns (firstName and lastName) and 1 row
 railo.runtime.type.Query cfQuery	=	creationUtil.createQuery( new String[]{ "firstName","lastName" }, 1, "qNames" );
-</source>
- 
+```
+
 ==== Decision Util ====
-<source lang="java">
+```java
 Decision decisionUtil = engine.getDecisionUtil();
 
 if ( decisionUtil.isDate( obj, false ) || decisionUtil.isStruct( obj ) );
-</source>
- 
+```
+
 ==== Operations Util ====
-<source lang="java">
+```java
 Operation opUtil = engine.getOperatonUtil();
-
 int c = opUtil.compare( left, right );	// cfml comparison rules
-
 if ( c < 0 ) { 
-
 	// negative value = "left" is Less Than "right"
 } else if ( c > 0 ) {
-
 	// positive value = "left" is Greater than "right"
 } else {
-
 	// zero = "left" Equals "right"
 }
-</source>
-
+```
 
 ==== Casting ====
-<source lang="java">
+```java
 Cast castUtil	=	engine.getCastUtil();
-
 castUtil.toArray( obj );
-
 castUtil.toStruct( obj );
-</source>
- 
+```
+
 ==== Exceptions Util ====
-<source lang="java">
+```java
 Excepton exp = engine.getExceptionUtil();
 
 if ( doAbort ) 
 	throw exp.createAbort();
 else 
 	throw exp.createApplicationException( "this is wrong", "you cannot ..." );
-</source>
+```
 
 ==== Evaluate ====
-<source lang="java">
+```java
 Object	obj =	pc.evaluate( "url.test=len( 'Railo is awesome!' )" );	// same as function evaluate(string)
-</source>
+```
 
 ==== Serialize ====
 (new in Railo 4.0)
-<source lang="java">
+```ruby
 String	str =	pc.serialize( obj ); 					// same as function serialize(object)
-</source>
-
+```
 
 see also the tutorial: Using Java in Railo: 
 http://wiki.getrailo.org/wiki/Tutorial:using_Java_in_Railo
