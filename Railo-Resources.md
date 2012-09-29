@@ -1,5 +1,3 @@
-## Resources
-
 ### Extend your file system with any virtual file system
 With Railo 2.0 we introduced resources. Resources are what we call virtual file systems. Resources can be used in any file related tag or function. By default Railo supported the following 
 File System Types.
