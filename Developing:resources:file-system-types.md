@@ -3,7 +3,7 @@
 Provides access to the files on the local physical file system.
 
 #Format 
- [file://] absolute-path
+`[file://] absolute-path`
 
 Where absolute-path is a valid absolute file name for the local filesystem. 
 Examples
