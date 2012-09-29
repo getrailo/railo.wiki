@@ -1,16 +1,16 @@
-Resources
+## Resources
 
-Extend your file system with any virtual file systeme.
+### Extend your file system with any virtual file system
 With Railo 2.0 we introduced resources. Resources are what we call virtual file systems. Resources can be used in any file related tag or function. By default Railo supported the following 
 File System Types.
 
-in Railo 3.0 we introduced the S3 (Amazon Simple Storage Service) resource which allows you to connect to any buckets you want to use your Amazon S3 account. Resources can be used very easily. The following code fragment should clarify this fact:
+In Railo 3.0 we introduced the S3 (Amazon Simple Storage Service) resource which allows you to connect to any buckets you want to use your Amazon S3 account. Resources can be used very easily. The following code fragment should clarify this fact:
 
-<cffile action="write" file=ftp://user:pass@www.mysite.com/file.txt" output="#var#">
+`<cffile action="write" file=ftp://user:pass@www.mysite.com/file.txt" output="#var#">`
 
-All other file related tags like <cfmodule>, <cfdirectory> can be used in the same manner, just like all file related functions like fileExists(), directoryExists() etc. So it will be possible to use the following construct:
+All other file related tags like `<cfmodule>`, `<cfdirectory>` can be used in the same manner, just like all file related functions like `fileExists()`, `directoryExists()` etc. So it will be possible to use the following construct:
 
-<cfset bFileIsThere = FileExists("db://user:pass@datasource/file.txt")>
+`<cfset bFileIsThere = FileExists("db://user:pass@datasource/file.txt")>`
 
 You can use the resource notation in most of the Admin settings. So if you define a mapping to a distant resource you can use CFINCLUDE for it.
 
@@ -21,6 +21,8 @@ This command copies the file myFile.cfm from the local server?s RAM to the dista
 Mappings
 
 An other advantage is the usage of resources with mappings. You can define your mappings as follows (not to mention the fact, that you can use resources together with archives stored in a resource):
+
+
 
 Virtual	Physical
 /ram	ram://cfm-files
