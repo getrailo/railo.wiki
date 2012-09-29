@@ -23,6 +23,10 @@ Welcome to the official Railo Documentation. This wiki is designed to help you g
 * [[RailoLicense|Railo License - LGPL v2.1]]
 * https://github.com/getrailo/railo/blob/master/License.txt - Actual Railo License @ Github
 == CFML Documentation ==
+
+* [[developing:main|Developing Railo Applications]]
+
+
 Visit our language documentation viewers:
 === CFML TAGS ===
 * [http://wiki.getrailo.org/space/3-1-Tags 3.1 Tags Documentation Viewer (OLD)]
@@ -36,7 +40,9 @@ Visit our language documentation viewers:
 * [[Functions_Not_Supported|CFML Functions Not Supported]]
 * [[FUNCTIONS|Functions (New Section - Work in Progress)]]
 * [[3-3:Calling_functions_with_named_arguments|Calling functions with named arguments]]
-===	[[developing:main|] Developing Railo Applications] ===
+
+
+
 === Misc ===
 * [[3-2:NewFeatures|New Features in Railo 3.2]]
 * [[3-2:CFSCRIPT|CFScript Enhancements]]
