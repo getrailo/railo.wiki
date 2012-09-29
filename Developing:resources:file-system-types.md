@@ -12,6 +12,7 @@ Where absolute-path is a valid absolute file name for the local filesystem.
 Examples
 
 `/home/someuser/somedir`
+
 `c:\program files\some dir`
 
 `c:/program files/some dir`
