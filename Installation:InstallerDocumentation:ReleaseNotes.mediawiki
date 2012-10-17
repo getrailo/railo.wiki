@@ -3,8 +3,24 @@
 |-
 | __TOC__
 |}
-== Railo 3.3.3.000 pl0 ==
-Railo 3.3.3.000 pl0 is not yet released...
+== Railo 3.3.4.003 pl0 ==
+Railo Railo 3.3.4.003 pl0 is not yet released...
+
+* [UPDATE] All: Railo has been upgraded from 3.3.3.001 to 3.3.4.003 (jordan)
+
+== Railo 3.3.3.001 pl1 ==
+Railo 3.3.3.001 pl1 was released June 13, 2012 <sup>1</sup>
+
+* [UPDATE] Linux: Amazon Linux is now officially supported by the Railo Linux Installers. (jordan)
+* [FIX] Linux: mod_cfml install script now defaults to YUM-based install method when it encounters an unknown OS. (jordan)
+* [FIX] Linux: mod_cfml install script now fails gracefully when it cannot install mod_perl to an unknown OS. (jordan)
+* [FIX] Linux: mod_cfml install script no longer contains unused CPAN references. (jordan)
+* [FIX] Linux: mod_cfml install script feedback should now be easier to read; better layout logic. (jordan)
+
+<sup>1</sup> Only the Linux installers were updated so there is no "pl1" release for Windows.
+
+== Railo 3.3.3.001 pl0 ==
+Railo 3.3.3.001 pl0 was released June 4, 2012
 
 * [FIX] Linux: mod_cfml install script will now fail gracefully instead of throwing an error during an upgrade. (jordan)
 * [UPDATE] Windows: The BonCode Connector has been upgraded from version 1.0.4 to 1.0.5 (bilal, jordan)
