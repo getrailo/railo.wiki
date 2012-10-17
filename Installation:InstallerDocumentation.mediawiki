@@ -13,14 +13,12 @@ If you do not find the answers you are looking for here, we encourage you to pos
 ==== Windows ====
 * [[Installation:InstallerDocumentation:MSSystemReq| System Requirements]]
 * [[Installation:InstallerDocumentation:MSLaunching| Launching The Installer]]
-* [[Installation:InstallerDocumentation:MSAutoUpdate| Upgrading With The Installer]]
 * [[Installation:InstallerDocumentation:MSUpgradingTomcat| Manually Upgrading Tomcat]]
 * [[Installation:InstallerDocumentation:MSUpgradingJRE| Manually Upgrading The JRE]]
 * [[Installation:InstallerDocumentation:MSCommonProblems| Solutions to Common Problems]]
 ==== Linux ====
 * [[Installation:InstallerDocumentation:LinSystemReq| System Requirements]]
 * [[Installation:InstallerDocumentation:LinLaunching| Launching The Installer]]
-* [[Installation:InstallerDocumentation:MSAutoUpdate| Upgrading With The Installer]]
 * [[Installation:InstallerDocumentation:LinRunAsUser| Security and User Accounts]]
 * [[Installation:InstallerDocumentation:LinUpgradingTomcat| Manually Upgrading Tomcat]]
 * [[Installation:InstallerDocumentation:LinUpgradingJRE| Manually Upgrading The JRE]]
