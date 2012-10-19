@@ -8,6 +8,7 @@ If you do not find the answers you are looking for here, we encourage you to pos
 === General Information ===
 * [[Installation:InstallerDocumentation:ReleaseNotes| Release Notes]]
 * [[Installation:InstallerDocumentation:Credits| Credits]]
+* [[Installation:InstallerDocumentation:TranslationTeam| Translation Team]]
 
 === Installing and Upgrading ===
 ==== Windows ====
