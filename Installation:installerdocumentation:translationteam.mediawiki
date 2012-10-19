@@ -22,7 +22,7 @@ If you would like to help, please contact jordan (at) getrailo [dot] ORG.
 * Hebrew - [Open!]
 * Croatian - [Open!]
 * Hungarian - [Open!]
-* Italian - Pending?
+* Italian - Salvatore Fusto
 * Japanese - 田中 知明(Tomoaki Tanaka)
 * Korean - [Open!]
 * Polish - [Open!]
