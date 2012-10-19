@@ -1,0 +1,45 @@
+[[Installation:InstallerDocumentation| Documentation Home]]
+= Railo Installer Translations =
+The Railo Installer Translation Team helps keep the Railo Installer available in as many native languages as possible. The following is a list of languages that we can support and the names of the volunteers who currently assist with the translations.<br>
+<br>
+Would you like to help support Railo and provide a translation? It's easy! You simply select the language or languages you can help with, and we send you an English-version of the translation. You translate the English words into your selected language, save the file to a specific name, and send it back to us. That's all there is to it! Your translation will be available in the next Railo Installer build.
+
+If you would like to help, please contact jordan (at) getrailo [dot] ORG.
+
+* English - Jordan Michaels
+* Arabic - [Open!]
+* Bulgarian - [Open!]
+* Catalan - [Open!]
+* Danish - [Open!]
+* Dutch - Paul Klinkenberg 
+* Estonian - [Open!]
+* French - Maximilien Chagnon
+* Finnish - [Open!]
+* German - Bilal Soylu
+* Greek - [Open!]
+* Spanish - [Open!]
+* Argentine Spanish - [Open!]
+* Hebrew - [Open!]
+* Croatian - [Open!]
+* Hungarian - [Open!]
+* Italian - Pending?
+* Japanese - 田中 知明(Tomoaki Tanaka)
+* Korean - [Open!]
+* Polish - [Open!]
+* Brazilian Portuguese - Ronan Lucio
+* Portuguese - [Open!]
+* Romanian - [Open!]
+* Russian - [Open!]
+* Norwegian - [Open!]
+* Slovenian - [Open!]
+* Slovak - [Open!]
+* Albanian - [Open!]
+* Swedish - [Open!]
+* Turkish - [Open!]
+* Traditional Chinese - [Open!]
+* Simplified Chinese - [Open!]
+* Valencian - [Open!]
+* Welsh - [Open!]
+* Czech - [Open!]
+
+[[Installation:InstallerDocumentation| Documentation Home]]
