@@ -13,11 +13,11 @@ If you would like to help, please contact jordan (at) getrailo [dot] ORG.
 * Danish - [Open!]
 * Dutch - Paul Klinkenberg 
 * Estonian - [Open!]
-* French - Maximilien Chagnon
+* French - Jean Moniatte
 * Finnish - [Open!]
 * German - Bilal Soylu
 * Greek - [Open!]
-* Spanish - [Open!]
+* Spanish - David Sedeño Fernández
 * Argentine Spanish - [Open!]
 * Hebrew - [Open!]
 * Croatian - [Open!]
@@ -25,19 +25,19 @@ If you would like to help, please contact jordan (at) getrailo [dot] ORG.
 * Italian - Salvatore Fusto
 * Japanese - 田中 知明(Tomoaki Tanaka)
 * Korean - [Open!]
-* Polish - [Open!]
+* Polish - Jacek Mejnarowicz
 * Brazilian Portuguese - Ronan Lucio
 * Portuguese - [Open!]
 * Romanian - [Open!]
-* Russian - [Open!]
+* Russian - Azadi Saryev
 * Norwegian - [Open!]
 * Slovenian - [Open!]
 * Slovak - [Open!]
 * Albanian - [Open!]
 * Swedish - [Open!]
 * Turkish - [Open!]
-* Traditional Chinese - [Open!]
-* Simplified Chinese - [Open!]
+* Traditional Chinese - Li, Da
+* Simplified Chinese - Li, Da
 * Valencian - [Open!]
 * Welsh - [Open!]
 * Czech - [Open!]
