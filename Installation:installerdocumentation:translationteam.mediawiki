@@ -1,4 +1,8 @@
 [[Installation:InstallerDocumentation| Documentation Home]]
+{|align="right"
+|-
+| __TOC__
+|}
 = Railo Installer Translations =
 The Railo Installer Translation Team helps keep the Railo Installer available in as many native languages as possible. The following is a list of languages that we can support and the names of the volunteers who currently assist with the translations.<br>
 <br>
@@ -41,5 +45,70 @@ If you would like to help, please contact jordan (at) getrailo [dot] ORG.
 * Valencian - [Open!]
 * Welsh - [Open!]
 * Czech - [Open!]
+
+= How to Translate =
+The process of creating a translation for the Railo Installers is quite simple. You will be emailed a file called messages.en.txt. This is the English Translation of every message that's used in the Railo Installers. The structure of the file is just a bunch of variable name->value pairs. In each translation the variable name will be the same, but the value will need to be translated to your language.
+
+The following is an example of a Variable with a Translation value:
+
+messages.en.txt:
+Installer.Welcome.Text=Welcome to the %1$s Setup Wizard.
+
+messages.de.txt:
+Installer.Welcome.Text=Wilkommen beim Setup Assistenten für %1$s .
+
+In the example above, notice how "Installer.Welcome.Text" did NOT change in either translation. The variable names need to stay the same in every translation. Also notice the "%1$s". This is an Installer Variable, and will be replaced by the word "Railo". Currently, it doesn't matter if you change that to read "Railo" or just leave it set to "%1$s". As a member of the translation team, you are free to make the decision to leave that or replace it.
+
+If you need to add a line-break, you can do that with a "\n". For example:
+
+messages.en.txt:
+postInstall.UpgradingConnectors=Upgrading Tomcat Connectors\n (this can take some time...)
+
+The above will be displayed in the installer as:
+"Upgrading Tomcat Connectors
+(this can take some time...)"
+
+Additional documentation on formatting options can (currently) be found here:
+http://installbuilder.bitrock.com/docs/installbuilder-userguide/ar01s12.html#languages
+
+Once you've translated the messages.en.txt, you need to save it to a specific file name and send it back. The file names for each language is outlined below:
+
+* English - messages.en.txt
+* Arabic - messages.ar.txt
+* Bulgarian - messages.bg.txt
+* Catalan - messages.ca.txt
+* Danish - messages.da.txt
+* Dutch - messages.nl.txt
+* Estonian - messages.et.txt
+* French - messages.fr.txt
+* Finnish - messages.fi.txt
+* German - messages.de.txt
+* Greek - messages.el.txt
+* Spanish - messages.es.txt
+* Argentine Spanish - messages.es_AR.txt
+* Hebrew - messages.he.txt
+* Croatian - messages.hr.txt
+* Hungarian - messages.hu.txt
+* Italian - messages.it.txt
+* Japanese - messages.ja.txt
+* Korean - messages.ko.txt
+* Polish - messages.pl.txt
+* Brazilian Portuguese - messages.pt_BR.txt
+* Portuguese - messages.pt.txt
+* Romanian - messages.ro.txt
+* Russian - messages.ru.txt
+* Norwegian - messages.no.txt
+* Slovenian - messages.sl.txt
+* Slovak - messages.sk.txt
+* Albanian - messages.sq.txt
+* Swedish - messages.sv.txt
+* Turkish - messages.tr.txt
+* Traditional Chinese - messages.zh_TW.txt
+* Simplified Chinese - messages.zh_CN.txt
+* Valencian - messages.va.txt
+* Welsh - messages.cy.txt
+* Czech - messages.cs.txt
+
+Once you've sent back the translated file, expect to see your translation in the next Railo Installer release! Thank you for supporting Railo and open-source!
 
 [[Installation:InstallerDocumentation| Documentation Home]]
