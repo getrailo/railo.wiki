@@ -62,10 +62,10 @@ In the example above, notice how "Installer.Welcome.Text" did NOT change in eith
 If you need to add a line-break, you can do that with a "\n". For example:
 
 messages.en.txt:<br>
-postInstall.UpgradingConnectors=Upgrading Tomcat Connectors\n (this can take some time...)
+postInstall.installingBonCodeConnector=Installing IIS Connector\n (this can take some time...)
 
 The above will be displayed in the installer as:<br>
-"Upgrading Tomcat Connectors<br>
+"Installing IIS Connector<br>
 (this can take some time...)"
 
 Additional documentation on formatting options can (currently) be found here:<br>
