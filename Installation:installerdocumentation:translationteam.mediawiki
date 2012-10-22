@@ -68,9 +68,6 @@ The above will be displayed in the installer as:<br>
 "Installing IIS Connector<br>
 (this can take some time...)"
 
-Additional documentation on formatting options can (currently) be found here:<br>
-http://installbuilder.bitrock.com/docs/installbuilder-userguide/ar01s12.html#languages
-
 Once you've translated the messages.en.txt, you need to save it to a specific file name and send it back. The file names for each language is outlined below:
 
 * English - messages.en.txt
