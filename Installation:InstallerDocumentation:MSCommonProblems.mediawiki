@@ -13,6 +13,7 @@ If you get the Railo Welcome page instead of the web site that you're trying to 
 2) Clear your browser's cache to make sure that your browser isn't caching the page.<br>
 3) It's possible the host was created improperly. Restart both your web server (IIS and Apache) and Tomcat/Railo and see if the host is created properly after the restart.<br>
 4) It's possible that mod_cfml doesn't have something it needs to create the new host. Try adding the host manually to Tomcat's server.xml file ([[Installation:InstallerDocumentation:MSTomcatServerXML| Documentation]])
+5) If the host continues to not resolve, check the server.xml file for CaSe SeNsiTivIty issues. The XML used in the Tomcat server.xml file is case-sensitive, so if something isn't working even if you add it manually, it might be due to case-sensitivity.
 
 If you continue to have trouble, we encourage you to tell us about it on the [http://groups.google.com/group/railo/ Railo Open Source Community Mailing List].
 
