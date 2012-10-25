@@ -4,41 +4,14 @@
 | __TOC__
 |}
 
-== Adding New Sites to IIS7 ==
+== Windows 2008 / IIS7 ==
 
-Adding new sites to IIS consists of both adding the "jakarta" directory, and modifying Tomcat's server.xml file. The following assumes that you installed to the default directory of C:\railo\.
+As of Railo 3.3.2, the Railo Installers come bundled with the BonCode Connector for IIS and mod_cfml. These two modules together automate the process of configuring Tomcat. Configuring Tomcat manually is still possible, but no longer required.
 
-=== Create IIS Site ===
-Open IIS and create a new site like you normally would. Note that if you are using a Control Panel, your control panel may perform this step for you.
+The purpose of this documentation is to explain the "recommended" way to set up a site with IIS and Tomcat. There are other ways of setting up sites, so if you need to customize your install a bit, you are welcome to do so.
 
-=== Create "jakarta" Virtual Directory ===
-Create a Virtual Directory in your new site called "jakarta" and point it to c:\railo\connector\. When creating the virtual directory on IIS 6, choose Read, Execute Scripts and Execute CGI/ISAPI for the connector to work properly.
+=== Create The Site in IIS ===
 
-[[Image:http://img695.imageshack.us/img695/604/w2k8openbdjakartarequir.png]]
-
-=== Edit Tomcat "server.xml" File ===
-Next, go your start menu and click on "Tomcat Host Config" link. This will open the Tomcat server.xml file in Notepad.
-
-[[Image:http://img265.imageshack.us/img265/3124/win7railoserverxml.png]]
-
-=== Add Host Entry ===
-Notice the comments, and add an additional host entry accordingly.
-
-[[Image:http://img32.imageshack.us/img32/222/win7railoserverxml2.png]]
-
-=== Restart Tomcat ===
-Next just restart the Tomcat service so your changes take effect. You can do this from the service control area or from the Tomcat Service Control start manu option.
-
-That's all there is it!
-
-== Debugging ==
-
-If you try the above, and run into problems, there are a couple places to look for pointers on what went wrong.
-
-1) Check the catalina file (open it with Notepad)
-
-[[Image:http://img517.imageshack.us/img517/5930/win7railocatalinalog.png]]
-
-2) The IIS Event Manager may also contain useful information.
+still under development...
 
 [[Installation:InstallerDocumentation| Documentation Home]]
