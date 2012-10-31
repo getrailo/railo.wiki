@@ -3,7 +3,7 @@
 |-
 | __TOC__
 |}
-== Security and User Accounts ==
+== Changing the User Account Railo Runs As ==
 This section is intended to cover the security issues of running Railo/Tomcat under specific user accounts. It is not intended to be a full paper on securing your Railo installation. It should be noted that when you install ANY piece of software on a server, you are opening your server up to potential security risks. It is important to be aware of what those risks are, and how to manage them. It is also important to note that no matter how hard you try, nothing you can do will ever make anything 100% secure. There will always be SOME security risk. The key is difficulty, and managing those risks appropriately.<br />
 <br />
 
