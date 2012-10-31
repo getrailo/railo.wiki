@@ -18,7 +18,7 @@ On Windows, running Tomcat on port 80 (the standard web server port), is as simp
 
 You can also access the server.xml file directly from the Start Menu:<br>
 <br>
-[[Image:http://img204.imageshack.us/img204/8555/tchostcfg.png|tomcat config]]
+[[http://img204.imageshack.us/img204/8555/tchostcfg.png|alt=tomcat config]]
 <br>
 <br>
 Once you've found the file, update this section:
@@ -37,13 +37,13 @@ to this:
                redirectPort="443" />
 </code>
 
-[[Image:http://img72.imageshack.us/img72/6535/tchostcfgnp.png|tomcat host config notepad]]
+[[http://img72.imageshack.us/img72/6535/tchostcfgnp.png|alt=tomcat host config notepad]]
 
 === Restart Tomcat ===
 
 You can restart Tomcat a number of ways, but the most familiar way is probably through the services applet:
 
-[[Image:http://img691.imageshack.us/img691/4510/stoptomcatrailo.png| Stop Railo/Tomcat Service]]<br>
+[[http://img691.imageshack.us/img691/4510/stoptomcatrailo.png|alt=Stop Railo/Tomcat Service]]<br>
 <br>
 
 === Check the Port ===
@@ -56,7 +56,7 @@ Next check to make sure Tomcat is listening on port 80. You can check with a bro
 
 and you should see that it's tomcat that's listening to TCP port 80:<br>
 <br>
-[[Image:http://img193.imageshack.us/img193/8236/tc80powershell.png|tomcat port 80 powershell]]
+[[http://img193.imageshack.us/img193/8236/tc80powershell.png|alt=tomcat port 80 powershell]]
 <br>
 <br>
 [[Installation:InstallerDocumentation| Documentation Home]]
