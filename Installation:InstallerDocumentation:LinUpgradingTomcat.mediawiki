@@ -39,12 +39,12 @@ Now unzip it:
   # tar -xzf apache-tomcat-6.0.32.tar.gz
 </code>
 
-[[Image:http://img691.imageshack.us/img691/1483/dltomcat.png|Tomcat Core Tar.GZ Download]]
+[[http://img691.imageshack.us/img691/1483/dltomcat.png|alt=Tomcat Core Tar.GZ Download]]
 <br>
 <br>
 Once you download and unzip it, you should see a "lib" directory in the unzipped files:<br>
 <br>
-[[Image:http://img138.imageshack.us/img138/2116/libtomcat.png|Tomcat Libs]]
+[[http://img138.imageshack.us/img138/2116/libtomcat.png|alt=Tomcat Libs]]
 <br>
 <br>
 === STEP 3 - Create a Backup ===
@@ -63,10 +63,11 @@ Now copy the library files over using the following command:
 <br>
 
 === STEP 5 - Start Tomcat and Check Version ===
-Start up the Tomcat/Railo:
+Start up the Tomcat/Railo:<br>
 <code>
   sudo /opt/railo/railo_ctl start
-</code>
+</code><br>
+<br>
 Once it's started, log in to your tomcat administrator - usually at http://localhost:8888/manager/html/. You will be prompted with your Tomcat username and password. You set up your Tomcat username and password when you installed Railo via the installer. Once logged in, your Tomcat version number will be located at the bottom-left of the screen.
 
 Have fun and stay secure!
