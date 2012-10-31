@@ -5,7 +5,7 @@
 |}
 
 == Updating Tomcat's Server.xml File ==
-One of the most important differences between running a Railo server on Tomcat and running a commercial CFML engine is this extra step of adding your site configurations to the JEE engine. This step is vital though, so that your JEE engine knows how to resolve URL's to directories on your server.
+As of Railo 3.3.2 and the addition of mod_cfml into the default installation of the Railo Installers, you are no longer required to add site configurations to the Tomcat server.xml file, but you still can if you would like to. Adding a site config to Tomcat's server.xml file will save the context from having to be created on a server researt. This can increase response time of your sites especially after a server restart. The performance gains are minimal, however, so if you chose to not configure sites in the Tomcat server.xml file, it's not a big issue.
 
 === Adding Hosts and Contexts ===
 
