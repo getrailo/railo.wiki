@@ -20,7 +20,7 @@ If you do not find the answers you are looking for here, we encourage you to pos
 ==== Linux ====
 * [[Installation:InstallerDocumentation:LinSystemReq| System Requirements]]
 * [[Installation:InstallerDocumentation:LinLaunching| Launching The Installer]]
-* [[Installation:InstallerDocumentation:LinRunAsUser| Security and User Accounts]]
+* [[Installation:InstallerDocumentation:LinRunAsUser| Changing the User Account Railo Uses]]
 * [[Installation:InstallerDocumentation:LinUpgradingTomcat| Manually Upgrading Tomcat]]
 * [[Installation:InstallerDocumentation:LinUpgradingJRE| Manually Upgrading The JRE]]
 * [[Installation:InstallerDocumentation:LinCommonProblems| Solutions to Common Problems]]
