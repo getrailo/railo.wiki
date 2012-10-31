@@ -22,13 +22,13 @@ The following example will demonstrate how to activate the installer using the G
 Start by downloading the installer from the [http://www.getrailo.org/index.cfm/download/ GetRailo.org Download Site] if you haven't already. In this example, I will download mine to my desktop.<br>
 <br>
 Once downloaded, we need to give the installer "Execute" permissions. To do that, start by right-clicking on the installer and selecting the "Properties" option:<br>
-[[Image:http://img638.imageshack.us/img638/7599/centosrailoguiprop.png|centos gui railo properties]]<Br>
+[[http://img638.imageshack.us/img638/7599/centosrailoguiprop.png|alt=centos gui railo properties]]<Br>
 <br>
 This will open the "properties" window. Next, select the "Permissions" tab, and click the check-box next to "Execute". Then, click the "close" button:<br>
-[[Image:http://img577.imageshack.us/img577/6452/centosrailoguiexeperms.png|centos gui railo exe perms]]<br>
+[[http://img577.imageshack.us/img577/6452/centosrailoguiexeperms.png|alt=centos gui railo exe perms]]<br>
 <br>
 This should give the installer the execute permissions it needs to run like it should:<br>
-[[Image:http://img571.imageshack.us/img571/9643/centosrailoguiclick.png|centos railo gui click]]<br>
+[[http://img571.imageshack.us/img571/9643/centosrailoguiclick.png|alt=centos railo gui click]]<br>
 <br>
 
 === Command-Line Install ===
@@ -39,7 +39,7 @@ Once you've downloaded the installer and logged in as the root user, you can run
   $ sudo ./railo-[version]-linux-installer.bin
 </code>
 <br>
-[[Image:http://img853.imageshack.us/img853/8413/centosrailoclicommands.png|CentOS CLI install]]<br>
+[[http://img853.imageshack.us/img853/8413/centosrailoclicommands.png|alt=CentOS CLI install]]<br>
 <br>
 If your console has access to your Desktop, the Graphic installer should start up at this point. If the console that you're running this command from does not have access to your Desktop, the installer will default to console, or "text" mode. Text mode is not as hard to use as it may sound. Just like in graphic mode, you will be presented with a series of options, most of which have defaults and you can just hit "enter" as you see fit.<br>
 
@@ -56,16 +56,16 @@ The installer can be run graphically when launched both from the command-line an
 Start by downloading the installer from the [http://www.getrailo.org/index.cfm/download/ GetRailo.org Download Site] if you haven't already.<br>
 <br>
 Next, right click the installer, select properties:<br>
-[[Image:http://img200.imageshack.us/img200/8068/railoubuntuguiprop.png|Ubuntu File Properties]]<br>
+[[http://img200.imageshack.us/img200/8068/railoubuntuguiprop.png|alt=Ubuntu File Properties]]<br>
 <br>
 This should open the File Properties Window. Select the "Permissions" tab, and make sure the "Execute" check-boxes are checked:<br>
-[[Image:http://img846.imageshack.us/img846/7333/railoubuntuguiperms.png|ubuntu GUI permissions]]<br>
+[[http://img846.imageshack.us/img846/7333/railoubuntuguiperms.png|alt=ubuntu GUI permissions]]<br>
 <br>
 Now that we know we can execute the installer, let's run it! Right click the file, and select "Open With Other Application":<br>
-[[Image:http://img823.imageshack.us/img823/4118/railoubuntuguiopen1.png|ubuntu GUI permissions]]<br>
+[[http://img823.imageshack.us/img823/4118/railoubuntuguiopen1.png|alt=ubuntu GUI permissions]]<br>
 <br>
 We're going to open the installer with "gksudo" which is a graphical form of the "sudo" command. This will run the installer with Root Permissions. When the "Open With" window pops up, notice at the bottom there's a "Use a custom command" option, click it, and a text field will pop up. Type in "gksudo" into that text field and hit the "Open" button at the bottom.<br>
-[[Image:http://img843.imageshack.us/img843/6349/railoubuntuguiopen2.png|Ubuntu GUI open with gksudo]]<br>
+[[http://img843.imageshack.us/img843/6349/railoubuntuguiopen2.png|alt=Ubuntu GUI open with gksudo]]<br>
 <br>
 '''IMPORTANT:''' Ubuntu will prompt you for your password here. It needs your password so it can assign root permissions to the installer. Once you provide your login password to Ubuntu, it will launch the installer and you should be off and running!<br>
 <br>
@@ -80,7 +80,7 @@ For a command-line install on Ubuntu, after you've downloaded the Installer (In 
   $ sudo ./railo-[version]-linux-installer.bin
 </code>
 <br>
-[[Image:http://img815.imageshack.us/img815/7795/railoubuntucli01.png|Ubuntu launching from command line]]<br>
+[[http://img815.imageshack.us/img815/7795/railoubuntucli01.png|alt=Ubuntu launching from command line]]<br>
 <br>
 You'll be prompted for your user's password. This is UBUNTU asking for permission to run the script as root - it is not a prompt from the installer. Once you enter your password the installer should continue normally.<br>
 <br>
