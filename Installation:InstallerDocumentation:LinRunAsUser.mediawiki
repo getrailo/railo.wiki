@@ -21,12 +21,12 @@ The installer comes packaged with a script that makes it easy to switch the user
 * '''installdir''' - Required. States the root directory that Railo is installed into. Usually this will be /opt/railo/, unless you selected something other then the default.
 * '''nobackup''' - Optional. Recommended. This is a switch. If the script sees you added the word "nobackup" as the third parameter, the script will not perform backups of the control scripts. This is useful if you're using the change_user.sh script frequently and don't want to clutter up your directories with old control scripts.
 
-Example Usage (Debian/Ubuntu/Mint):
+Example Usage (Debian/Ubuntu/Mint):<br>
 <code>
   $ sudo /opt/railo/sys/change_user.sh apache /opt/railo/ nobackup
 </code>
 
-Example Usage (RedHat/CentOS):
+Example Usage (RedHat/CentOS):<br>
 <code>
   # /opt/railo/sys/change_user.sh apache /opt/railo/ nobackup
 </code>
@@ -35,14 +35,19 @@ Example Usage (RedHat/CentOS):
 If you change the Railo to something other then the ROOT user, you need to configure your sites to allow write access from whatever the Railo user is. This will allow Railo/Tomcat to write the WEB-INF files to that directory. If you don't want the Railo/Tomcat user to have write access to your site directory, you'll need to create the WEB-INF directory yourself and at least provide write access to that WEB-INF directory.<br />
 <br />
 To show how this is done, let's use the "apache" user again, like we did above. If our site directory is /home/admin/www.sitename.com/, we'll need to create the directory and assign permissions to it so that the "apache" user can write to it. We can do that with this command:<br />
-<br />
-Example Usage (Debian/Ubuntu/Mint):
+<br>
+Example Usage (Debian/Ubuntu/Mint):<br>
 <code>
   $ sudo mkdir /home/admin/www.sitename.com/WEB-INF/
+</code><br>
+<code>
   $ sudo chown apache:apache /home/admin/www.sitename.com/WEB-INF/
-</code>
-Do that for each site you've configured in your tomcat server.xml file. After you've got a WEB-INF directory in every site with permissions adjusted on each of them, don't forget to restart Railo/Tomcat!
+</code><br>
+
+Do that for each site you've configured in your tomcat server.xml file. After you've got a WEB-INF directory in every site with permissions adjusted on each of them, don't forget to restart Railo/Tomcat!<br>
 <code>
   $ sudo /opt/railo/railo_ctl restart
 </code>
+
+
 [[Installation:InstallerDocumentation| Documentation Home]]
