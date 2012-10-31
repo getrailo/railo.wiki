@@ -14,7 +14,7 @@ The default location for the uriworkermap.properties file is here:
 </pre>
 
 and it contains text similar to the following:<br />
-[[Image:http://img200.imageshack.us/img200/6907/uriworkermap.png|uriworkermap.properties]]
+[[http://img200.imageshack.us/img200/6907/uriworkermap.png|alt=uriworkermap.properties]]
 
 === URL Pattern Formatting ===
 Each line in the uriworkermap.properties file constitutes a pattern that the connector needs to watch for and where to send it to when it sees that pattern. Take, for example, the following pattern:
