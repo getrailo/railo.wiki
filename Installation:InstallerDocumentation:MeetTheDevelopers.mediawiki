@@ -29,13 +29,5 @@ Some other open source projects:<br>
 [http://pgp.riaforge.org/ PGP for ColdFusion]<br>
 [http://tofile.riaforge.org/ Debug to File]<br>
 <br>
-=== Translation Team ===
-<br>
-Dutch - Paul Klinkenberg<br>
-German - Bilal Soylu<br>
-Italian - Salvatore Fusto<br>
-Japanese - Tomoaki Tanaka<br>
-Portuguese (Brazilian) - Ronan Lucio<br>
-<br>
 <br>
 [[Installation:InstallerDocumentation| Documentation Home]]
