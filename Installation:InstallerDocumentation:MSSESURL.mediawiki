@@ -5,6 +5,8 @@
 |}
 
 == Configuring SES URL's on Windows OS's ==
+'''''NOTE: This information is only relevant for Railo 3.3.2 and BELOW. Newer releases of the Railo Installer come with the improved BonCode Connector which does not require a workermap.'''''
+
 The following describes how to configure Search Engine Safe (SES) URL's working on Windows systems and the installer. I would say 95% of the problems that are encountered with setting up SES URL's have to do with a service not knowing where to hand off the request.<br />
 <br />
 When a request comes in on a Windows System, it hits IIS, which looks at the uriworkermap.properties file and (theoretically) gets passed to Tomcat. From there, Tomcat checks it's web.xml file, and (theoretically) the request gets passed to the Railo servlet, from there, the CFML is read from the file system and the request is processed accordingly. The following flow chart may exemplify it better:<br />
