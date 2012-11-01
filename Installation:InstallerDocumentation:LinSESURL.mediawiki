@@ -5,6 +5,7 @@
 |}
 
 == Configuring SES URL's ==
+'''''NOTE: This information is only relevant for Railo 3 and BELOW. Newer releases of the Railo 4 Installer come with mod_proxy installed by default instead of mod_jk.'''''
 
 Search Engine Safe (SES) URL's are very cool for getting all of your site indexed in a meaningful way by a lot of search engines. It's also a handy way of linking to various aspects of your site in a way that looks good.<br />
 <br />
