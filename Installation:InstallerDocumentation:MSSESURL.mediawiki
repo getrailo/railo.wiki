@@ -9,7 +9,7 @@ The following describes how to configure Search Engine Safe (SES) URL's working 
 <br />
 When a request comes in on a Windows System, it hits IIS, which looks at the uriworkermap.properties file and (theoretically) gets passed to Tomcat. From there, Tomcat checks it's web.xml file, and (theoretically) the request gets passed to the Railo servlet, from there, the CFML is read from the file system and the request is processed accordingly. The following flow chart may exemplify it better:<br />
 <br />
-[[Image:http://img862.imageshack.us/img862/8619/flowx.png|request flow]]
+[[http://img862.imageshack.us/img862/8619/flowx.png|alt=request flow]]
 
 === Configuring IIS ===
 IIS configuration is governed by the uriworkermap.properties file. The IIS connector knows what to hand off to Tomcat based on the URL patterns that are laid out in this file.<br />
