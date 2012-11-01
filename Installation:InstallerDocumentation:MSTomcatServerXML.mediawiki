@@ -17,8 +17,8 @@ By default, the Tomcat server.xml file can be found at the following URL:
 
 Open the file in notpad (you don't want additional formatting characters in there) and scroll to the bottom, where you will see something similar to the following:
 
-<code>
-     <nowiki><!--</nowiki>
+ <nowiki>
+     < !--
          Add additional VIRTUALHOSTS by copying the following example config:
          REPLACE:
          [ENTER DOMAIN NAME] with a domain, IE: mysite.com
@@ -26,7 +26,7 @@ Open the file in notpad (you don't want additional formatting characters in ther
          [ENTER ALIAS DOMAIN] with a domain alias, like www.mysite.com (This is an optional parameter)
          Don't forget to remove comments! ;)
      -->
-     <nowiki><!--</nowiki>
+     < !--
          <Host name="[ENTER DOMAIN NAME]" appBase="webapps"
               unpackWARs="true" autoDeploy="true"
               xmlValidation="false" xmlNamespaceAware="false">
@@ -37,21 +37,21 @@ Open the file in notpad (you don't want additional formatting characters in ther
       </Engine>
      </Service>
     </Server>
-</code>
+</nowiki>
 
 Just copy the example <Host> entry and match up the two areas in square brackets with real information. Something like this:
 
-<code>
+ <nowiki>
  <Host name="getrailo.org" appBase="webapps"
      unpackWARs="true" autoDeploy="true"
      xmlValidation="false" xmlNamespaceAware="false">
      <Context path="" docBase="/home/railo/getrailo.org/" />
  </Host>
-</code>
+ </nowiki>
 
 If this domain can be found using more then one domain, just add an alias entry, like this:
 
-<code>
+ <nowiki>
  <Host name="getrailo.org" appBase="webapps"
      unpackWARs="true" autoDeploy="true"
      xmlValidation="false" xmlNamespaceAware="false">
@@ -61,7 +61,7 @@ If this domain can be found using more then one domain, just add an alias entry,
      <Alias>railo.ch</Alias>
      <Alias>www.railo.ch</Alias>
  </Host>
-</code>
+ </nowiki>
 
 '''IMPOARTANT''': Wildcards are '''NOT''' currently supported by <Alias>. So, the following will '''NOT''' work:
 
