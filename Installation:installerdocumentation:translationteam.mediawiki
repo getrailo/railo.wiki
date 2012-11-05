@@ -108,4 +108,15 @@ Once you've translated the messages.en.txt, you need to save it to a specific fi
 
 Once you've sent back the translated file, expect to see your translation in the next Railo Installer release! Thank you for supporting Railo and open-source!
 
+=Changing Built-In Installer Strings=
+
+The InstallBuilder Software that is used for creating the Railo Installers have several built-in strings in all supported languages that it uses for common messages. As a member of the Translation team, you may find that these messages could be better stated, or stated more clearly, if the built-in language were a bit different then it is by default. If you wish to change a string that is used by the installer by default, simply include the built-in variable name along with your customized translation into the translation file you return to the Distribution Coordinator. However, please speak with the Distribution Coordinator and inform them that you are customizing this variable.
+
+A complete list of built-in InstallBuilder strings can be found here:<br>
+http://installbuilder.bitrock.com/docs/en.lng
+
+If you do not include a customized variable value, the InstallBuilder default value will be used.
+
+If you have any questions, please speak with the Distribution Coordinator. Thank you for your help!
+
 [[Installation:InstallerDocumentation| Documentation Home]]
