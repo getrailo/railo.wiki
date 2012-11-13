@@ -1,0 +1,101 @@
+[[Installation:InstallerDocumentation| Documentation Home]]
+{|align="right"
+|-
+| __TOC__
+|}
+
+= Installing in Unattended Mode =
+
+In some situations, it may be usful to launch the installer via a script or maybe you just want to install Railo silently without being prompted at all or using any kind of GUI interface. Thankfully, unattended mode installations are a built-in feature of the Railo Installers, and it's easy to use. The following instructions will talk about how to launch the installers in unattended mode and what variables can be customized via command-line inputs.
+
+== Launch the Installer in Unattended Mode ==
+
+To launch the installer in unattended mode, you will need to run the following from the command-line:
+
+<pre># railo-[version]-installer.run --mode unattended</pre>
+
+After unattended mode has been initialized, default values will be used in required locations with the exception of where there are no default values. If there is no default value on a variable where a value is required.
+
+The following is required and does not have a default. This value MUST be specified or the installer will fail with an error saying this variable doesn't have a value.
+
+'''--tomcatpass'''<br>
+'''Default Value:''' [None]<br>
+The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. '''This password must be 6 characters or more.'''
+
+<pre># railo-[version]-installer.run --mode unattended --tomcatpass “this is my password”</pre>
+
+Simply running the above will make the installer use default values, including the default ports, installing  the Apache connector if Apache is present, and use default usernames and installation directories. The default values for these variables is defined in detail below...
+
+== Installer Variables ==
+
+The following variables can also be customized by passing them to the installer via the command-line.
+
+'''--installdir'''<br>
+'''Default Value:''' <nowiki>[/opt/railo]</nowiki><br>
+This is the directory Railo will be installed into.
+
+'''--tomcatuser'''<br>
+'''Default Value:''' [admin]<br>
+The username that will be used for the Tomcat administrators (ignored for Railo administrators).
+
+'''--tomcatport'''<br>
+'''Default Value:''' [8888]<br>
+The port number Tomcat will use for it's internal web server (coyote). This port is what's used by default for Apache mod_proxy_html.
+
+'''--tomcatshutdownport'''<br>
+'''Default Value:''' [8005]<br>
+The Tomcat shutdown port number. This port should not be open to the Internet.
+
+'''--tomcatajpport'''<br>
+'''Default Value:''' [8009]<br>
+This is the port the AJP listener will be connecting to. This port is used by mod_jk and mod_proxy_ajp and is requried to be available to your apache server if you are using either of those connection methods.
+
+'''--systemuser'''<br>
+'''Default Value:''' [root]<br>
+This is the user account that Railo will run as on your system. If this user account doesn't exist at Install time, a user and group account will be made using this name and Railo will run as this system user.
+
+'''--startatboot'''<br>
+'''Default Value:''' [true]<br>
+''This is a BOOLEAN value, meaning it must be true or false.''<br>
+The default setting of "true" will copy the railo_ctl script to the /etc/init.d/ directory and use system commands to set the service to start at boot time. Setting the variable to "false" will cause the script to only exist in the installation directory. /opt/railo/railo_ctl for example.
+
+'''--installconn'''<br>
+'''Default Value:''' [true]<br>
+''This is a BOOLEAN value, meaning it must be true or false.''<br>
+This value tells the installer to install the Apache connector. (Ignored on Windows) This variable must be set to [true] if any of the Apache-specific variables are to have any relevance. If this variable is set to [false], the Apache-specific variables will be ignored.
+
+'''--apachecontrolloc'''<br>
+'''Default Value:''' <nowiki>[/usr/sbin/apachectl]</nowiki><br>
+'''Requires:''' "--installconn true"<br>
+Specifies the location of the "apachectl" control script.
+
+'''--apachemodulesloc'''<br>
+'''Default Value (RHEL/32):''' <nowiki>[/usr/lib/httpd/modules]</nowiki><br>
+'''Default Value (RHEL/64):''' <nowiki>[/usr/lib64/httpd/modules]</nowiki><br>
+'''Default Value (Debian/32):''' <nowiki>[/usr/lib/apache2/modules]</nowiki><br>
+'''Default Value (Debian/64):''' <nowiki>[/usr/lib64/apache2/modules]</nowiki><br>
+'''Requires:''' "--installconn true"<br>
+Specifies the location for new Apache modules. Default value changes depending on default system and the existence of the default directory.
+
+'''--apacheconfigloc'''<br>
+'''Default Value (RHEL):''' <nowiki>[/etc/httpd/conf/httpd.conf]</nowiki><br>
+'''Default Value (Debian):''' <nowiki>[/etc/apache2/apache2.conf]</nowiki><br>
+'''Requires:''' "--installconn true"<br>
+Specifies the location of the primary Apache configuration script. Global installs for mod_proxy and mod_cfml will be placed in this file.
+
+'''--apachelogloc'''<br>
+'''Default Value (RHEL):''' <nowiki>[/var/log/httpd/]</nowiki><br>
+'''Default Value (Debian):''' <nowiki>[/var/log/apache2/]</nowiki><br>
+'''Requires:''' "--installconn true"<br>
+Specifies the location of the Apache log files. Used in the configuration of the connector logs for mod_jk.
+
+'''--installiis'''<br>
+'''Default Value:''' [true]<br>
+''This is a BOOLEAN value, meaning it must be true or false.''<br>
+This value tells the installer to install the connector for IIS, the BonCode Connector. (Ignored on Linux) By setting this variable to [true], the Windows Railo Installer will launch the BonCode Connector installer silently during the install process. You will see several DOS windows pop-up during the connector install process as the BonCode Connector varifies modules and installs what it needs.
+
+'''--bittype'''<br>
+'''Default Value (64-bit):''' [64]<br>
+'''Default Value (32-bit):''' [32]<br>
+''Value MUST be either 64 or 32. Any other value will cause the installer to malfunction and not install correctly''<br>
+This value tells the installer what JVM bit-type to install. This is particularly useful if you wish to install a 32-bit JVM on to a 64-bit system.
