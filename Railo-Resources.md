@@ -1,6 +1,5 @@
 ### Extend your file system with any virtual file system
-With Railo 2.0 we introduced resources. Resources are what we call virtual file systems. Resources can be used in any file related tag or function. By default Railo supported the following 
-File System Types.
+With Railo 2.0 we introduced resources. Resources are what we call virtual file systems. Resources can be used in any file related tag or function. By default Railo supported the following File System Types.
 
 In Railo 3.0 we introduced the S3 (Amazon Simple Storage Service) resource which allows you to connect to any buckets you want to use your Amazon S3 account. Resources can be used very easily. The following code fragment should clarify this fact:
 
@@ -14,32 +13,34 @@ You can use the resource notation in most of the Admin settings. So if you defin
 
 What's interesting about resources is, is the fact that you as a programmer do not need to know how the file is reaching its destination. You just use your regular commands with the specified syntax and the rest happens in the background. Railo takes care of it. The following image should display this functionality:
 
-
 This command copies the file myFile.cfm from the local server?s RAM to the distant ftp server at ftp.myserver.com. Now just imagine how much effort this would cost, if you would try to do this with regular tools in CFML.
-Mappings
+
+## Mappings
 
 An other advantage is the usage of resources with mappings. You can define your mappings as follows (not to mention the fact, that you can use resources together with archives stored in a resource):
 
+    Virtual        Physical
+    /ram           ram://cfm-files
+    /liveserver    ssh://username:password@www.live.com/webroot/publishfiles
+    /testserver    ftp:// username:password@www.test.com/webroot/publishfiles
 
-
-Virtual	Physical
-/ram	ram://cfm-files
-/liveserver	ssh://username:password@www.live.com/webroot/publishfiles
-/testserver	ftp:// username:password@www.test.com/webroot/publishfiles
 Now an application can use the defined mappings as follows: 
 
-<CFSET aPublicationMappings = Array("/liveserver","/testserver")>
-<CFLOOP index="iMapping" to="#arrayLen(aPublicationMappings)#" from="1">
-  <CFLOOP index="iFile" to="#arrayLen(aPublishFiles)#" from="1">
-      <CFFILE 
-         action="COPY" 
-         source="/staging/#aPublishFiles[iFile]#" 
-         destination="#aPublicationMappings[iMapping]#/#aPublishFiles[iFile]#"> 
-      </CFLOOP>
-</CFLOOP>
+    <CFSET aPublicationMappings = Array("/liveserver","/testserver")>
+    <CFLOOP index="iMapping" to="#arrayLen(aPublicationMappings)#" from="1">
+        <CFLOOP index="iFile" to="#arrayLen(aPublishFiles)#" from="1">
+            <CFFILE 
+                action="COPY" 
+                source="/staging/#aPublishFiles[iFile]#" 
+                destination="#aPublicationMappings[iMapping]#/#aPublishFiles[iFile]#"> 
+        </CFLOOP>
+    </CFLOOP>
+
 The important thing here is to know, that it is not necessary to implement the different methods for the different publish methods (FTP, SFTP, SSH etc.). Just use Railo resources. If you for example like to copy a file from the staging server to the live server just use the cffile tag and the two defined mappings.
+
 Done.
-Real World Example
+
+## Real World Example
 
 The Railo interface allows an own implementation of a special ressource. How you do this will be shown in one of the upcoming blogs. 
 
