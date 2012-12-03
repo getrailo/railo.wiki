@@ -26,13 +26,15 @@ To do this, add the following to your global web.xml (i.e. `{tomcat}/conf/web.xm
 		<servlet-name>RestServlet</servlet-name>
 		<servlet-class>railo.loader.servlet.RestServlet</servlet-class>
 
-		<load-on-startup>0</load-on-startup>
+		<load-on-startup>2</load-on-startup>
 	</servlet>
 
 	<servlet-mapping>
 		<servlet-name>RestServlet</servlet-name>
 		<url-pattern>/rest/*</url-pattern>
 	</servlet-mapping>
+
+The `load-on-startup` value should be the same or higher as the equivalent value for the Railo CFMLServlet.
 
 ## 6. Start Railo's servlet engine (Tomcat/Jetty/etc)
 The method for this will vary depending on how you installed Railo and what Operating System you are on.
