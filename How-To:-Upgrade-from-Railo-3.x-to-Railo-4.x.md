@@ -15,7 +15,7 @@ The archive may contain a directory, e.g. named "railo-4.0.2.002-jars", when ext
 
 ## 4. Remove ehcache.jar, railo-sl4j.jar and sl4j-api.jar files.
 These files will be replaced in a later step - however, they must be manually removed so that they do not get locked by the servlet engine.
-You can either delete them outright, or rename to, for example `ehcache.jar.old`.
+You can either delete them outright, or rename the files to have a non-JAR extension, for example `ehcache.jar.old`.
 
 ## 5. Setup the REST servlet mappings.
 If you will be using Railo 4's REST functionality, you will need to add the servlet definition and mappings for this.
