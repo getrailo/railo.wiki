@@ -3,7 +3,7 @@ Most of the time, upgrading Railo is a simple matter of using the Services>Updat
 As always, it is recommended to ensure you have valid backups of any important files before proceeding.
 
 ## 1. Download the new Railo 4.x JAR files
-Go to getrailo.org/download and select the "Jar Files (56MB)" option under "Railo Custom" (select either zip or tar.gz as preferred)
+Go to [getrailo.org/download](http://getrailo.org/download) and select the "Jar Files (56MB)" option under "Railo Custom" (select either zip or tar.gz as preferred)
 
 ## 2. Stop Railo's servlet engine (Tomcat/Jetty/etc)
 The method for this will vary depending on how you installed Railo and what Operating System you are on.
