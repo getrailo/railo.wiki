@@ -3,12 +3,12 @@
 |-
 | __TOC__
 |}
-== Railo 4.0.0.013 pl0 ==
-Railo Railo 4.0.0.013 pl0 is not yet released...
+== Railo 4.0.2.002 pl0 ==
+Railo 4.0.2.002 pl0 was released November 28, 2012
 
-* [UPDATE] All: Railo has been upgraded to version 4.0.0.013 (jordan)
+* [UPDATE] All: Railo has been upgraded to version 4.0.2.002 (jordan)
 * [UPDATE] All: The JRE has been upgraded to version 1.7.0_09 (jordan)
-* [UPDATE] All: Updated Tomcat from version 7.0.27 to version 7.0.32 (jordan)
+* [UPDATE] All: Updated Tomcat from version 7.0.27 to version 7.0.33 (jordan)
 * [UPDATE] Windows: BonCode Connector has been updated to version 1.0.12 (bilal)
 * [NEW] All: Graphics and images have been upgraded for Railo 4 (jordan,mark,integral)
 * [NEW] All: Installer prompt for Tomcat User/Password now merged and hidden for better security (jordan)
