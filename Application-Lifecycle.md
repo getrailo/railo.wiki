@@ -1,0 +1,1 @@
+You can define applications in Railo Server by simply adding a file called Application.cfc
