@@ -52,10 +52,12 @@ Visit our language documentation viewers:
 * [[3-2:CFC_based_Custom_Tags|CFC based Custom Tags]]
 
 == Tutorials / How to ==
+* [[How To: Upgrade from Railo 3.x to Railo 4.x]]
 * [[Tutorial:Getting_Started|Getting Started with Railo Server]]
 * [[Tutorial:Extension_Provider|Extension Provider Development Guide]]
 * [[Tutorial:Reporting_Bugs|How to report a bug]]
 * [[Tutorial:Patch_Behind_Proxy|How to patch Railo Server behind a proxy server]]
+* [[How To: Enable Jetty's built in URL rewriting functionality]]
 
 == Configuration ==
 * [[Configuration:Flex_configuration|Configuring the creation of the WEB-INF directories]]
