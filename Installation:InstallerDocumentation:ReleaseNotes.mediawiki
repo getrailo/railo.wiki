@@ -3,6 +3,13 @@
 |-
 | __TOC__
 |}
+== Railo 4.0.2.002 pl1 ==
+Railo 4.0.2.002 pl1 was released December 5, 2012
+
+* [FIX] Linux: The "Start at boot" option now works as intended using a new script in the "sys" folder named "service_config.sh". This script can be used to add or remove the "start at boot" functioanlity on RHEL or Debian-based systems such as CentOS and Ubuntu. (jordan)
+* [FIX] Windows: Installation directories can now contain spaces (jordan)
+
+
 == Railo 4.0.2.002 pl0 ==
 Railo 4.0.2.002 pl0 was released November 28, 2012
 
