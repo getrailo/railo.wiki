@@ -60,18 +60,19 @@ Please note that when you hover with your cursor over the title of the dump, you
 ==== numberFormat ====
 numberFormat(number [, string format]):String
 
-Number Format supports next to the other  known functions  to allow numbers  following a certain pattern but it also offers the possibility to change them into Roman numbers.
+Number Format supports next to the other known functions to allow numbers following a certain pattern but it also offers the possibility to change them into Roman numbers.
 
-Examplel:
-<source lang="coldfusion">
+Example:
+
+'''
 <cfdump var="#numberFormat(1973,"roman")#">
 output: MCMLXXIII
-</source>
+'''
 
 ==== structNew() ====
 structNew([string type]):Struct
 
-The function structNew can make optinally use an initalizing parameter which influences the type of struct.
+The function structNew can make use an initalizing parameter which influences the type of struct.
 
 The following values are allowed:
 
