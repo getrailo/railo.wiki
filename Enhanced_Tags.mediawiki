@@ -30,7 +30,7 @@ cfcache
 The tag cfcache has been enhanced with a certain functionality. Normally the tag caches a complete page depending on the contents of the url and form scope. In Railo 3.0 you can now use the opening tag CFCACHE with the closing one in order to cache parts of your output. So for instance if you want to cache the header of your application you can do this in the following way:
 <source lang="coldfusion">
 <cfcache action="content" timespan="#createTimeSpan(0,0,15,0)#">
-  <cfinclude "header.cfm">
+  <cfinclude template="header.cfm">
 </cfcache>
 </source>
 This caches the output of the file header.cfm for 15 minutes. It will be stored as a file in the WEB-INF/railo/cfcache folder and will be read from this file for the next 15 minutes. In addition to the environment state (url, form etc.) you can use the "key" attribute to generate a key like you wish. This key could for instance be something like serialize(request). Please note this differs from CF9.
