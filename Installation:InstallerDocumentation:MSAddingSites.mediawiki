@@ -19,6 +19,7 @@ The purpose of this documentation is to explain the "recommended" way to set up 
 Start off by adding your new site to IIS like you normally would. It is recommended that you place your site is an easy-to-identify location such as C:\inetpub\ (The default location for IIS), C:\websites\, C:\sites\, or something equally easy to identify and remember. For the purpose of this example, we'll be using C:\inetpub\.
 
 # Open IIS Manager and in the left-hand menu, open it up to where you see "sites"
+[[http://imageshack.us/a/img832/8793/iisaddsite.png]]
 # When you add your new site to IIS, create a separate directory for it.
 # So that all domains resolve, be sure to add a binding for any subdomains, like "www". Right-click the new site, and select "edit bindings". From there, add bindings as needed.
 # Add your files to your site or just add a test "index.cfm" file for now. You can use notepad to edit your new CFM file if do not have an editor installed.
