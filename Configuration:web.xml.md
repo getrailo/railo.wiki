@@ -115,3 +115,16 @@ Below are the settings for the servlets that ship with Railo:
 
 
 ## AMF Servlet
+    <!-- ===================================================================== -->
+    <!-- Railo AMF Servlet - Flash Gateway                                     -->
+    <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+    <servlet id="AMFServlet">
+      <servlet-name>AMFServlet</servlet-name>
+      <description>AMF servlet for flash remoting</description>
+      <servlet-class>railo.loader.servlet.AMFServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+      <servlet-name>AMFServlet</servlet-name>
+      <url-pattern>/openamf/gateway/*</url-pattern>
+    </servlet-mapping>
