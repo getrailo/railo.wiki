@@ -9,8 +9,7 @@ Most Servlet Containers use two configuration files:
 
 When the Servlet Container starts up, the Global configuration file is read, and if the Local web.xml exists, it is read as well and overrides the Global settings.
 
-Below are the settings for the servlets that ship with Railo.  The Servlets usually have good default values
-so if you don't need to change them they can be used without any init-param(s).
+Below are the settings for the servlets that ship with Railo.  Some of the values are commented out (using standard XML comments), and can be un-commented and modified as needed.  The Servlets usually have good default values so if you don't need to change them they can be used without any init-param(s).
 
 ## Railo CFML Servlet - The Main Railo Servlet
     <!-- ===================================================================== -->
