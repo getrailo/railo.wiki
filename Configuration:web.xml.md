@@ -67,6 +67,7 @@ The Railo CFML Servlet is the main servlet for Railo and is always required.  Th
       <!-- url-pattern>*.jsp</url-pattern !-->
     </servlet-mapping>
 
+
 <a name="REST"/>
 ## REST Servlet - for processing RESTful services
     <!-- ===================================================================== -->
@@ -84,6 +85,8 @@ The Railo CFML Servlet is the main servlet for Railo and is always required.  Th
       <url-pattern>/rest/*</url-pattern>
     </servlet-mapping>
 
+
+<a name="MessageBroker"/>
 ## MessageBroker Servlet - Flex Gateway
     <!-- ===================================================================== -->
     <!-- Railo MessageBroker Servlet - Flex Gateway                            -->
@@ -119,6 +122,7 @@ The Railo CFML Servlet is the main servlet for Railo and is always required.  Th
     </servlet-mapping>
 
 
+<a name="AMF"/>
 ## AMF Servlet - Flash Gateway
 
 The configuration for the AMF Servlet is not included with the Railo distributions by default anymore.  It 
