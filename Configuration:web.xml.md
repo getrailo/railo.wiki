@@ -11,7 +11,10 @@ When the Servlet Container starts up, the Global configuration file is read, and
 
 Below are the settings for the servlets that ship with Railo.  Some of the values are commented out (using standard XML comments), and can be un-commented and modified as needed.  The Servlets usually have good default values so if you don't need to change them they can be used without any init-param(s).
 
+The Railo CFML Servlet is the main servlet for Railo and is always required.  The other servlets are optional, and can be disabled (by either commenting out, or completely removing the section) if you are not using the services that they provide.
+
 ## Railo CFML Servlet - The Main Railo Servlet
+
     <!-- ===================================================================== -->
     <!-- Railo CFML Servlet - this is the main Railo servlet                   -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
