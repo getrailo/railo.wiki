@@ -13,7 +13,8 @@ Below are the settings for the servlets that ship with Railo.  Some of the value
 
 The Railo CFML Servlet is the main servlet for Railo and is always required.  The other servlets are optional, and can be disabled (by either commenting out, or completely removing the section) if you are not using the services that they provide.
 
-## <a name="Railo"/> Railo CFML Servlet - The Main Railo Servlet
+<a name="Railo"/>
+## Railo CFML Servlet - The Main Railo Servlet
 
     <!-- ===================================================================== -->
     <!-- Railo CFML Servlet - this is the main Railo servlet                   -->
@@ -66,7 +67,7 @@ The Railo CFML Servlet is the main servlet for Railo and is always required.  Th
       <!-- url-pattern>*.jsp</url-pattern !-->
     </servlet-mapping>
 
-
+<a name="REST"/>
 ## REST Servlet - for processing RESTful services
     <!-- ===================================================================== -->
     <!-- Railo REST Servlet - handles Railo's RESTful web services             -->
