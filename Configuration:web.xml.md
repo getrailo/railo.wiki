@@ -8,9 +8,10 @@ Most Servlet Containers use two configuration files:
 
 When the Servlet Container starts up, the Global configuration file is read, and if the Local web.xml exists, it is read as well and overrides the Global settings.
 
-Below are the settings for the servlets that ship with Railo:
+Below are the settings for the servlets that ship with Railo.  The Servlets usually have good default values
+so if you don't need to change them they can be used without any init-param(s).
 
-## Railo CFML Servlet
+## Railo CFML Servlet - The Main Railo Servlet
     <!-- ===================================================================== -->
     <!-- Railo CFML Servlet - this is the main Railo servlet                   -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
@@ -63,7 +64,7 @@ Below are the settings for the servlets that ship with Railo:
     </servlet-mapping>
 
 
-## REST Servlet
+## REST Servlet - for processing RESTful services
     <!-- ===================================================================== -->
     <!-- Railo REST Servlet - handles Railo's RESTful web services             -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
@@ -79,7 +80,7 @@ Below are the settings for the servlets that ship with Railo:
       <url-pattern>/rest/*</url-pattern>
     </servlet-mapping>
 
-## MessageBroker Servlet
+## MessageBroker Servlet - Flex Gateway
     <!-- ===================================================================== -->
     <!-- Railo MessageBroker Servlet - Flex Gateway                            -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
@@ -114,7 +115,11 @@ Below are the settings for the servlets that ship with Railo:
     </servlet-mapping>
 
 
-## AMF Servlet
+## AMF Servlet - Flash Gateway
+
+The configuration for the AMF Servlet is not included with the Railo distributions by default anymore.  It 
+is presented here in case you want to use it.
+
     <!-- ===================================================================== -->
     <!-- Railo AMF Servlet - Flash Gateway                                     -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
