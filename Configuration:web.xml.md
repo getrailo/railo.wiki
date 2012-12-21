@@ -64,6 +64,20 @@ Below are the settings for the servlets that ship with Railo:
 
 
 ## REST Servlet
+    <!-- ===================================================================== -->
+    <!-- Railo REST Servlet - handles Railo's RESTful web services             -->
+    <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+    <servlet id="RESTServlet">
+      <description>Railo Servlet for RESTful services</description>
+      <servlet-name>RESTServlet</servlet-name>    
+      <servlet-class>railo.loader.servlet.RestServlet</servlet-class>
+      <load-on-startup>2</load-on-startup>
+    </servlet>  
+
+    <servlet-mapping>
+      <servlet-name>RESTServlet</servlet-name>
+      <url-pattern>/rest/*</url-pattern>
+    </servlet-mapping>
 
 ## MessageBroker Servlet
 
