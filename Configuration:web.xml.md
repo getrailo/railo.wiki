@@ -70,6 +70,9 @@ The Railo CFML Servlet is the main servlet for Railo and is always required.  Th
 
 <a name="REST"/>
 ## REST Servlet - for processing RESTful services
+
+If you need to enable REST web services, add the xml snippet below to your Global or Local (see above) web.xml configuration file.
+
     <!-- ===================================================================== -->
     <!-- Railo REST Servlet - handles Railo's RESTful web services             -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
