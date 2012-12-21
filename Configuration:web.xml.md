@@ -10,7 +10,58 @@ When the Servlet Container starts up, the Global configuration file is read, and
 
 Below are the settings for the servlets that ship with Railo:
 
-## CFML Servlet
+## Railo CFML Servlet
+    <!-- ===================================================================== -->
+    <!-- Railo CFML Servlet - this is the main Railo servlet                   -->
+    <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+    <servlet id="Railo">
+      <description>Railo CFML Engine</description>
+      <servlet-name>CFMLServlet</servlet-name>    
+      <servlet-class>railo.loader.servlet.CFMLServlet</servlet-class>
+      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-- to specify the location of the Railo Server config and libraries,   -->
+      <!-- uncomment the init-param below.  make sure that the param-value     -->
+      <!-- points to a valid folder, and that the process that runs Railo has  -->
+      <!-- write permissions to that folder.  leave commented for defaults.    -->
+      <!--
+      <init-param>
+        <param-name>railo-server-root</param-name>
+        <param-value>/var/Railo/config/server/</param-value>
+        <description>Railo Server configuration directory (for Server-wide configurations, settings, and libraries)</description>
+      </init-param>
+      !-->
+      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-- to specify the location of the Web Contexts' config and libraries,  -->
+      <!-- uncomment the init-param below.  make sure that the param-value     -->
+      <!-- points to a valid folder, and that the process that runs Railo has  -->
+      <!-- write permissions to that folder.  the {web-context-label} can be   -->
+      <!-- set in Railo Server Admin homepage.  leave commented for defaults.  -->
+      <!--
+      <init-param>
+        <param-name>railo-web-directory</param-name>
+        <param-value>/var/Railo/config/web/{web-context-label}/</param-value> 
+        <description>Railo Web Directory (for Website-specific configurations, settings, and libraries)</description>
+      </init-param>
+      !-->
+      <load-on-startup>1</load-on-startup>
+    </servlet>
+    
+    <servlet-mapping>
+      <servlet-name>CFMLServlet</servlet-name>
+      <url-pattern>*.cfc</url-pattern>
+      <url-pattern>*.cfm</url-pattern>
+      <url-pattern>*.cfml</url-pattern>   
+      <url-pattern>/index.cfc/*</url-pattern>
+      <url-pattern>/index.cfm/*</url-pattern>
+      <url-pattern>/index.cfml/*</url-pattern>
+      
+      <!-- url-pattern>*.cfm/*</url-pattern !-->
+      <!-- url-pattern>*.cfml/*</url-pattern !-->
+      <!-- url-pattern>*.cfc/*</url-pattern !-->
+      <!-- url-pattern>*.htm</url-pattern !-->
+      <!-- url-pattern>*.jsp</url-pattern !-->
+    </servlet-mapping>
+
 
 ## REST Servlet
 
