@@ -4,6 +4,6 @@
 * Or if you want it globally to all context: {railo installation directory}railo-server/context/library/function
 
 === Bonus Material ===
-* [http://www.railo.ch/blog/index.cfm/2009/7/23/Railo-31-Building-your-own-BuiltInFunction Railo Blog Post: Building your own Built-In-Function]
+* [http://blog.getrailo.com/post.cfm/railo-3-1-building-your-own-built-in-function Railo Blog Post: Building your own Built-In-Function]
 
 Return to [[FAQS|FAQs]] or [[Tips_And_Tricks|Tips And Tricks]]
