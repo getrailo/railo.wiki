@@ -33,65 +33,73 @@ or:
 1. You may also notice a new application running, called org.apache.catalina.startup.Bootstrap. 
 1. If it complains it cannot find ./catalina.sh, you didn't get the 'chmod' command right (see above).
 
-=== Testing Tomcat ===
-# Browse to [[http://localhost:8080/]]. You should see the Tomcat welcome page (you can't access the manager or admin consoles without doing some initial configuration - which is out of the scope of this list).
-# Now we need to get Railo installed and running...
+### Testing Tomcat
+1. Browse to [[http://localhost:8080/]]. You should see the Tomcat welcome page (you can't access the manager or admin consoles without doing some initial configuration - which is out of the scope of this list).
+1. Now we need to get Railo installed and running...
 
-=== Download Railo ===
-# Go to the [http://www.getrailo.org/index.cfm/download/ Railo Download page] and under "Railo Custom", pick the "war" (web archive) file: railo-3.0.2.xxxx.war
-# In the Finder rename the file to railo.war (it'll make life easier when we test things below). 
-# Now drag railo.war and drop it into the webapps folder inside the expanded Tomcat folder. After a couple of seconds, you'll see a new railo folder appear next to the existing manager, ROOT and other folders.
-# Tomcat has automatically deployed the web archive for you! You can now remove railo.war or at least move it somewhere else in case you need it again.
+### Download Railo
+1. Go to the [http://www.getrailo.org/index.cfm/download/ Railo Download page] and under "Railo Custom", pick the "war" (web archive) file: railo-3.0.2.xxxx.war
+1. In the Finder rename the file to railo.war (it'll make life easier when we test things below). 
+1. Now drag railo.war and drop it into the webapps folder inside the expanded Tomcat folder. After a couple of seconds, you'll see a new railo folder appear next to the existing manager, ROOT and other folders.
+1. Tomcat has automatically deployed the web archive for you! You can now remove railo.war or at least move it somewhere else in case you need it again.
 
-=== Testing Railo ===
-# Now browse to [http://localhost:8080/railo/] and you should see the familiar Railo test page. You can now do all the usual stuff with Railo at this point
+### Testing Railo
+1. Now browse to [http://localhost:8080/railo/] and you should see the familiar Railo test page. You can now do all the usual stuff with Railo at this point
 
-=== Stopping Railo ===
-# Go back to your Terminal window and make sure you're still in the bin folder (the pwd command will print your current 'working' directory), then type:
- sh shutdown.sh
+### Stopping Railo
+1. Go back to your Terminal window and make sure you're still in the bin folder (the pwd command will print your current 'working' directory), then type:
+
+`sh shutdown.sh`
+
 or:
- ./shutdown.sh
-# After four lines of output, Tomcat will shutdown. As with startup, you can use ./sh[tab] to save yourself some key strokes.
-# If you want to be able to just double-click the startup script from the Finder, rename it so it has no extension. The Finder will confirm you really want to remove the extension - click Remove.
-# You can stop Tomcat by switching to the org.apache.catalina.startup.Bootstrap application (using Cmd-Tab) and quitting it like any regular application - or right-click > Quit on its dock icon.
 
-=== Preparing Tomcat  ===
-# If Tomcat is running, shut it down (by quitting the org.apache.catalina.startup.Bootstrap application).
-# You want move the Tomcat folder to a more permanent home. Using the Finder, drag apache-tomcat-6.0.18 to your /Developer folder but you can put it in your home directory or wherever else you want. 
-# Rename it to tomcat so that the directory path is easier to type
-# We want to make Railo the 'root' web application so that it no longer needs the /railo prefix on its URLs. In the Finder,rename  the 'ROOT' folder to 'welcome' (you can also remove it for production).
-# Rename 'railo' to 'ROOT'.  
-# Restart Tomca using the following shell command:
- /Developer/tomcat/bin/startup.sh
-# At this point, we can browse to http://localhost:8080/ and see the Railo test page. (you might have to force your browser to refresh since it had cached the previous Tomcat welcome page).
-# If you renamed the old ROOT folder to welcome, you can still reach it on http://localhost:8080/welcome/. 
+`./shutdown.sh`
+
+1. After four lines of output, Tomcat will shutdown. As with startup, you can use ./sh[tab] to save yourself some key strokes.
+1. If you want to be able to just double-click the startup script from the Finder, rename it so it has no extension. The Finder will confirm you really want to remove the extension - click Remove.
+1. You can stop Tomcat by switching to the org.apache.catalina.startup.Bootstrap application (using Cmd-Tab) and quitting it like any regular application - or right-click > Quit on its dock icon.
+
+### Preparing Tomcat
+1. If Tomcat is running, shut it down (by quitting the org.apache.catalina.startup.Bootstrap application).
+1. You want move the Tomcat folder to a more permanent home. Using the Finder, drag apache-tomcat-6.0.18 to your /Developer folder but you can put it in your home directory or wherever else you want. 
+1. Rename it to tomcat so that the directory path is easier to type
+1. We want to make Railo the 'root' web application so that it no longer needs the /railo prefix on its URLs. In the Finder,rename  the 'ROOT' folder to 'welcome' (you can also remove it for production).
+1. Rename 'railo' to 'ROOT'.  
+1. Restart Tomca using the following shell command:
+
+`/Developer/tomcat/bin/startup.sh`
+
+1. At this point, we can browse to [http://localhost:8080/] and see the Railo test page. (you might have to force your browser to refresh since it had cached the previous Tomcat welcome page).
+1. If you renamed the old ROOT folder to welcome, you can still reach it on http://localhost:8080/welcome/. 
 
 
-==== Enabling Tomcat Users (optional) ====
-# If you want to look at the Tomcat Manager console, you need to do one more piece of configuration on Tomcat: adding a Tomcat user.
-# In the Finder, navigate to the conf folder under Tomcat and open tomcat-users.xml with your favorite text editor
-# In the <tomcat-users> section, add a user definition like this:
+### Enabling Tomcat Users (optional)
+1. If you want to look at the Tomcat Manager console, you need to do one more piece of configuration on Tomcat: adding a Tomcat user.
+1.In the Finder, navigate to the conf folder under Tomcat and open tomcat-users.xml with your favorite text editor
+1. In the <tomcat-users> section, add a user definition like this:
  <user username="someuser" password="secret" roles="admin,manager"/>
-# Pick whatever username and password you want - make it nice and secure! 
-# Restart Tomcat to pick up the change
-# Now you can browse to http://localhost:8080/manager/html and you will be challenged for the username and password you defined above.
-# When you've logged in, you'll see a list of the web applications that are active on Tomcat, along with the number of active sessions and basic controls to stop / start / reload / undeploy the applications.
+1. Pick whatever username and password you want - make it nice and secure! 
+1. Restart Tomcat to pick up the change
+1. Now you can browse to http://localhost:8080/manager/html and you will be challenged for the username and password you defined above.
+1. When you've logged in, you'll see a list of the web applications that are active on Tomcat, along with the number of active sessions and basic controls to stop / start / reload / undeploy the applications.
+
 {{{Messagebox message="Warning: undeploying an application removes the entire directory structure from webapps!" type="info"}}}
-# As you see, in addition to the Railo web application (now at /), there are web applications for documentation (/docs), examples (/examples) and a couple of 'manager' applications. In production, you would want to remove anything you don't need. Since you can 'manage' Tomcat by editing XML files, you could remove everything except the ROOT (Railo) application.
+
+1. As you see, in addition to the Railo web application (now at /), there are web applications for documentation (/docs), examples (/examples) and a couple of 'manager' applications. In production, you would want to remove anything you don't need. Since you can 'manage' Tomcat by editing XML files, you could remove everything except the ROOT (Railo) application.
 
 Two main issues remain at this point:
-# The web root is webapps/ROOT/ under the Tomcat install
-# We are using port 8080 and not routing through Apache on port 80
+1. The web root is webapps/ROOT/ under the Tomcat install
+1. We are using port 8080 and not routing through Apache on port 80
 
-=== Changing the Tomcat web root by default ===
-# Tomcat assumes the web root for each application is a folder under webapps. Also by default, the URL for each web application begins with a 'context root' that is the name of that directory (with the empty context - / - for the ROOT folder). This behavior is controlled by Tomcat's conf/server.xml file.
-# Open it up in your favorite text editor and go to the bottom of the file. You'll see a <Host..> section that defines the behavior for the default virtual host. You can add <Context..> tags inside this section to override the default 'context root' behavior for web applications. To point the default context  to, for example: "/Users/scorfield/Sites" add:
+### Changing the Tomcat web root by default
+1. Tomcat assumes the web root for each application is a folder under webapps. Also by default, the URL for each web application begins with a 'context root' that is the name of that directory (with the empty context - / - for the ROOT folder). This behavior is controlled by Tomcat's conf/server.xml file.
+1. Open it up in your favorite text editor and go to the bottom of the file. You'll see a <Host..> section that defines the behavior for the default virtual host. You can add <Context..> tags inside this section to override the default 'context root' behavior for web applications. To point the default context  to, for example: "/Users/scorfield/Sites" add:
  <Context path="" docBase="/Users/scorfield/Sites"/>
-# Then copy the WEB-INF folder from Tomcat's webapps/ROOT folder to your local site and restart Tomcat. WEB-INF contains the full definition of a Java web application so you can easily clone applications just by copying them. 
-# Now, when you browse to http://localhost:8080/ you get your local site instead of the Railo site under Tomcat.
-# As you might imagine from reading the comments around the <Host..> tag, you can have multiple hosts defined, each with a different set of applications, each having their own 'context root' and their own web root. Read the [http://tomcat.apache.org/tomcat-6.0-doc/index.html Tomcat 6 Documentation] for more details of what other configurations are possible.
+1. Then copy the WEB-INF folder from Tomcat's webapps/ROOT folder to your local site and restart Tomcat. WEB-INF contains the full definition of a Java web application so you can easily clone applications just by copying them. 
+1. Now, when you browse to http://localhost:8080/ you get your local site instead of the Railo site under Tomcat.
+1. As you might imagine from reading the comments around the <Host..> tag, you can have multiple hosts defined, each with a different set of applications, each having their own 'context root' and their own web root. Read the [http://tomcat.apache.org/tomcat-6.0-doc/index.html Tomcat 6 Documentation] for more details of what other configurations are possible.
 
-=== Configuring Apache with Tomcat ===
+### Configuring Apache with Tomcat
 In most blog posts, this is always the hardest part to follow. Almost everyone shows how to configure mod_jk which, whilst fairly standard, is a lot of work. For example, see [http://www.lynchconsulting.com.au/blog/index.cfm/2009/3/27/Installing-Railo-on-Tomcat-via-Apache-on-Leopard--Step-by-Step Marko Tomic's post on the Lynch Consulting] blog which walks you through building mod_jk from source in order to get Apache up and running.
 
 That's far too much work for my taste and there is a much simpler solution. What a lot of people forget is that Tomcat is a very robust, high performance web server in its own right. With JRun, you usually want have Apache handle static content and JRun handle the requests for CFML pages and that's why you would use the JRun connector (which is what Adobe ColdFusion installs by default when you tell it to connect to a web server).
