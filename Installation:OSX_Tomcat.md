@@ -1,32 +1,37 @@
-== Installing Railo on OS X and Tomcat  ==
+
+# Installing Railo on OS X and Tomcat
 Instructions by Sean Corfield from [http://www.corfield.org/blog/post.cfm/Railo_for_Dummies_Part_III Railo For Dummies Part III] and [http://www.corfield.org/blog/post.cfm/Railo_for_Dummies_Part_IV Railo For Dummies Part IV]
 
-=== Why Tomcat?  ===
+## Why Tomcat?
 Tomcat is a robust, high-performance Java-based web server and Servlet engine and it's also very light and lean. Tomcat is also the basis of the JBoss Web Server  so all that you learn about getting things up and running on Tomcat can be carried over to JBoss when you need a full JEE server rather than "just" a Servlet engine.
 
 
-=== Download Tomcat ===
-# Go to the [http://tomcat.apache.org/download-60.cgi Tomcat 6 download page] and select the appropriate binary distribution of the "Core". Select the 'zip' version for Mac OS X. If you are targeting Linux, you can use the 'tar.gz' version but the only difference is how you extract the files.
+### Download Tomcat
+1. Go to the [http://tomcat.apache.org/download-60.cgi Tomcat 6 download page] and select the appropriate binary distribution of the "Core". Select the 'zip' version for Mac OS X. If you are targeting Linux, you can use the 'tar.gz' version but the only difference is how you extract the files.
 
-# This puts a 6.3MB ZIP file in your Downloads folder which you can expand by double-clicking it. 
-# At this point, you need to fire up Terminal and start working on the command line since the startup/shutdown shell scripts and not executable directly in Finder. You'll find Terminal in Applications > Utilities
-# In Terminal, navigate to the bin folder inside the expanded Tomcat directory, e.g.: cd Downloads/apache-tomcat-6.0.18/bin
-# A useful tip is that you can press 'tab' to auto-complete file paths in most Unix shells so this will probably get you there:
- cd Dow[tab]apa[tab]/bin
+1. This puts a 6.3MB ZIP file in your Downloads folder which you can expand by double-clicking it. 
+1. At this point, you need to fire up Terminal and start working on the command line since the startup/shutdown shell scripts and not executable directly in Finder. You'll find Terminal in Applications > Utilities
+1. In Terminal, navigate to the bin folder inside the expanded Tomcat directory, e.g.: cd Downloads/apache-tomcat-6.0.18/bin
+1. A useful tip is that you can press 'tab' to auto-complete file paths in most Unix shells so this will probably get you there:
+ `cd Dow[tab]apa[tab]/bin`
 (depending on what other files you have on your system).
-# Now we'll make the various shell scripts executable:
-	chmod +x *.sh
-# If you use ls -l you'll see most files have permissions -rw-r--r--@ for owner-read/write and group/world readable. The shell scripts (*.sh) are now -rwxr-xr-x@ so they are executable (by owner, group and world).
-# Now you can start Tomcat
+1. Now we'll make the various shell scripts executable:
+	`chmod +x *.sh`
+1. If you use ls `-l` you'll see most files have permissions -rw-r--r--@ for owner-read/write and group/world readable. The shell scripts (*.sh) are now -rwxr-xr-x@ so they are executable (by owner, group and world).
+1. Now you can start Tomcat
 
-=== Starting Tomcat ===
-# If you're still in the bin folder, you can start Tomcat by typing:
- sh startup.sh
+### Starting Tomcat
+1. If you're still in the bin folder, you can start Tomcat by typing:
+
+`sh startup.sh`
+
 or:
- ./startup.sh
-# You should just get four lines of output saying which paths it is using. That's it, Tomcat is running!
-# You may also notice a new application running, called org.apache.catalina.startup.Bootstrap. 
-# If it complains it cannot find ./catalina.sh, you didn't get the 'chmod' command right (see above).
+
+`./startup.sh`
+
+1. You should just get four lines of output saying which paths it is using. That's it, Tomcat is running!
+1. You may also notice a new application running, called org.apache.catalina.startup.Bootstrap. 
+1. If it complains it cannot find ./catalina.sh, you didn't get the 'chmod' command right (see above).
 
 === Testing Tomcat ===
 # Browse to [[http://localhost:8080/]]. You should see the Tomcat welcome page (you can't access the manager or admin consoles without doing some initial configuration - which is out of the scope of this list).
@@ -119,4 +124,3 @@ I added the virtual host above to /etc/apache2/extra/proxy.conf and then edited 
 I prefer to keep my httpd.conf file as clean as possible and use include files for virtual hosts and other customization. You can restart Apache from the command line:
  sudo apachectl restart
 It will usually prompt you for your password. At this point you have Apache+Tomcat+Railo configured and you should be able to set up as many local virtual hosts as you want, each with its own web root and a local configuration of Railo.
-
