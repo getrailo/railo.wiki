@@ -110,19 +110,19 @@ However, most systems run an existing web server on port 80 and you probably don
 
 Here's an example of an Apache virtual host for railo.corfield.org (an entry /etc/hosts file that points to 127.0.0.1 for testing sites locally):
 
-`
- <VirtualHost *:80>
-  ServerName railo.corfield.org
-  DocumentRoot /Users/scorfield/Sites
-  ProxyRequests Off
- <Proxy *>
-  Order deny,allow
-  Allow from all
- </Proxy>
-  ProxyPass / http://localhost:8080/
-  ProxyPassReverse / http://localhost:8080/
- </VirtualHost>
-`
+	`
+	 <VirtualHost *:80>
+	  ServerName railo.corfield.org
+	  DocumentRoot /Users/scorfield/Sites
+	  ProxyRequests Off
+	 <Proxy *>
+	  Order deny,allow
+	  Allow from all
+	 </Proxy>
+	  ProxyPass / http://localhost:8080/
+	  ProxyPassReverse / http://localhost:8080/
+	 </VirtualHost>
+	`
 
 This maps any request to Apache for [http://railo.corfield.org/] to Tomcat using the empty context root, which we already mapped to the same document root above. 
 
