@@ -109,6 +109,8 @@ You could simply tell Tomcat to use port 80 and leave Apache out of the picture 
 However, most systems run an existing web server on port 80 and you probably don't want to interfere with that - and instead just connect it to Tomcat. The easiest way to connect Apache to Tomcat is to proxy requests. This way you have control over which URLs are passed to Tomcat and can easily leverage all the other useful Apache modules.
 
 Here's an example of an Apache virtual host for railo.corfield.org (an entry /etc/hosts file that points to 127.0.0.1 for testing sites locally):
+
+`
  <VirtualHost *:80>
   ServerName railo.corfield.org
   DocumentRoot /Users/scorfield/Sites
@@ -120,15 +122,20 @@ Here's an example of an Apache virtual host for railo.corfield.org (an entry /et
   ProxyPass / http://localhost:8080/
   ProxyPassReverse / http://localhost:8080/
  </VirtualHost>
+`
 
-This maps any request to Apache for http://railo.corfield.org/ to Tomcat using the empty context root, which we already mapped to the same document root above. 
+This maps any request to Apache for [http://railo.corfield.org/] to Tomcat using the empty context root, which we already mapped to the same document root above. 
 
 You can use additional ProxyPass directives to exclude mapping certain requests. For example, you could exclude the  images directory (and let Apache serve that instead of Tomcat) by adding this as the first ProxyPass directive:
- ProxyPass /images !
 
-I added the virtual host above to /etc/apache2/extra/proxy.conf and then edited /etc/apache2/httpd.conf to add the following immediately after the NameVirtualHost *:80 directive:
- Include /private/etc/apache2/extra/proxy.conf
+` ProxyPass /images !`
+
+I added the virtual host above to `/etc/apache2/extra/proxy.conf` and then edited `/etc/apache2/httpd.conf` to add the following immediately after the NameVirtualHost *:80 directive:
+
+`Include /private/etc/apache2/extra/proxy.conf`
 
 I prefer to keep my httpd.conf file as clean as possible and use include files for virtual hosts and other customization. You can restart Apache from the command line:
- sudo apachectl restart
+
+` sudo apachectl restart`
+
 It will usually prompt you for your password. At this point you have Apache+Tomcat+Railo configured and you should be able to set up as many local virtual hosts as you want, each with its own web root and a local configuration of Railo.
