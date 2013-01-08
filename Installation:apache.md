@@ -53,3 +53,27 @@ This would be a load balanced way for multiple instances of Tomcat
 		</Location>
 	</VirtualHost>
 
+## Handle Multiple Virtual Hosts
+
+This entry would be placed at the top of the httpd-vhosts.conf file so that you don't have to add individual configurations to each VirtualHost entry. 
+
+    NameVirtualHost *:80
+
+    <Proxy *>
+    Allow from 127.0.0.1
+    </Proxy>
+    ProxyPreserveHost On
+     ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ ajp://localhost:8009/$1$2
+    #ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ http://localhost:8888/$1$2
+    #Uncomment the above to handle HTTP (such as with Jetty) rather than AJP
+
+    <VirtualHost *:80>
+        ServerName getrailo.com
+        DocumentRoot "/Users/markdrew/Sites/dev.railoserver.local"
+        ServerName getrailo.com
+        ServerAlias www.getrailo.com
+    </VirtualHost>
+
+    <VirtualHost *:80>
+        ...
+    </VirtualHost>
