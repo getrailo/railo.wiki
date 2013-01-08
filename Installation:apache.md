@@ -23,6 +23,7 @@ A simple proxy could be in your Virtual Hosts apache file (such as httpd-vhosts.
 ## Load Balanced
 
 This would be a load balanced way for multiple instances of Tomcat 
+
 	<VirtualHost *:80>
 		DocumentRoot "/Users/markdrew/Sites/mydomain.local/"
 		ServerName mydomain.local
