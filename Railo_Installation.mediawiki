@@ -28,6 +28,7 @@ As of version 3.2, the Railo installers are now officially part of Railo.
 * [[Installation:Jboss|JBoss]]
 
 === By Web Server ===
+* [[Installation:Apache|Apache Server]]
 * [[Installation:nginx|Nginx]]
 * [[Installation:cherokee|Cherokee Web Server]]
 
