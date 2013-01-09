@@ -29,7 +29,7 @@ A simple proxy could be in your Virtual Hosts apache file (such as httpd-vhosts.
 
 	</VirtualHost>
 ## MOD_CFML
-[[http://www.mod_cfml.org|mod_cfml]] is the preferred way to connect Apache to Tomcat. It's a great way to reduce the setup for each VirtualHost you have setup. It works by passing the domain + DocumentRoot to Tomcat, which then in turn uses a mod_cfml valve to create the domain/context config for you. All you need to do is add the following in Apache:
+[mod_cfml](http://www.mod_cfml.org) is the preferred way to connect Apache to Tomcat. It's a great way to reduce the setup for each VirtualHost you have setup. It works by passing the domain + DocumentRoot to Tomcat, which then in turn uses a mod_cfml valve to create the domain/context config for you. All you need to do is add the following in Apache:
 
 	<Proxy *>
 	Allow from 127.0.0.1
