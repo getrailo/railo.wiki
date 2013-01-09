@@ -4,11 +4,11 @@ Generally the process is to proxy the requests over, but of course, there are ma
 
 All of the items below require that the one or more of the following modules be uncommented:
 
- LoadModule proxy_connect_module libexec/apache2/mod_proxy_connect.so
- LoadModule proxy_ajp_module libexec/apache2/mod_proxy_ajp.so
- LoadModule proxy_module libexec/apache2/mod_proxy.so
- LoadModule proxy_http_module libexec/apache2/mod_proxy_http.so
- LoadModule proxy_balancer_module libexec/apache2/mod_proxy_balancer.so
+	LoadModule proxy_connect_module libexec/apache2/mod_proxy_connect.so
+	LoadModule proxy_ajp_module libexec/apache2/mod_proxy_ajp.so
+	LoadModule proxy_module libexec/apache2/mod_proxy.so
+	LoadModule proxy_http_module libexec/apache2/mod_proxy_http.so
+	LoadModule proxy_balancer_module libexec/apache2/mod_proxy_balancer.so
 
 
 ## Simple Proxy
