@@ -3,26 +3,26 @@
 In general, Railo maintains a high level of compatibility with Adobe ColdFusion (ACF).  Below are some of the known issues, differences, and incompatibilities.
 
 ## Unsupported tags
-cfapplet
-cfgrid*
-cfreport*
-cftree
-cfformitem
-cfformgroup
-cfexchange*
-cfpresent*
-cfpod
-cflayout*
-cfmenu*
-cfprint
-cfslider
-cfsprydataset
-cftooltip
-cfcalendar
-cfNTauthenticate
-cfpdfform
-cfpdfformparam
-cfpdfsubform
+* cfapplet
+* cfgrid*
+* cfreport*
+* cftree
+* cfformitem
+* cfformgroup
+* cfexchange*
+* cfpresent*
+* cfpod
+* cflayout*
+* cfmenu*
+* cfprint
+* cfslider
+* cfsprydataset
+* cftooltip
+* cfcalendar
+* cfNTauthenticate
+* cfpdfform
+* cfpdfformparam
+* cfpdfsubform
 
 
 Supported Tags with limitations
