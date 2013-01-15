@@ -19,7 +19,9 @@ To locate the directory where your existing JAR files are installed you can sear
 
 The archive may contain a directory, e.g. named "railo-4.0.2.002-jars", when extracting make sure the *contents* of this directory are what you replace the existing files with.
 
-## 4. Remove ehcache.jar, railo-sl4j.jar and sl4j-api.jar files.
+Remove any old patches from `{install-dir}/lib/railo-server/patches/`
+
+## 4. Remove ehcache.jar, railo-sl4j.jar and slf4j-api.jar files.
 These three files will be replaced in a later step, however they must be manually removed now so that the files do not get locked by the servlet engine.
 You can either delete them outright, or rename the files to have a non-JAR extension, for example `ehcache.jar.old`.
 
