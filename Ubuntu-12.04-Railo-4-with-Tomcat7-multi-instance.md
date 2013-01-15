@@ -1,5 +1,5 @@
 # Introduction
-This page try to clarify the installation of Railo 4.0 Beta in Ubuntu 12.04 with Java7, Tomcat 7 with multiple instances and Apache webserver acting as a front-end.
+This page try to clarify the installation of Railo 4.0 in Ubuntu 12.04 with Java7, Tomcat 7 with multiple instances and Apache webserver acting as a front-end.
 
 All instances will serve the same website.
 
