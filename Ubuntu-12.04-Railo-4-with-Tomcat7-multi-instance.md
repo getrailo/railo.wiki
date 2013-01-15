@@ -8,7 +8,7 @@ I’m really not a Railo or Java expert, feel free to comment and revise the doc
 # Installing basic packages
 * Java 7 
 
-`apt-get install openjdk-7-jdk-headless`
+`apt-get install openjdk-7-jre-headless`
 
 * Tomcat7, Apache2
 
@@ -22,11 +22,11 @@ I’m really not a Railo or Java expert, feel free to comment and revise the doc
 
  `apt-get install fontconfig ttf-mscorefonts-installer`
 
-# Railo 4.0Beta
+# Railo 4.0
 I will first install the .war and let Tomcat to deploy it. After that, move the railo lib to a lib directory inside the tomcat7 system installation:
 
-    wget http://www.getrailo.org/down.cfm?item=/railo/remote/download/4.0.0.013/custom/all/railo-4.0.0.013.war -O railo-4.0.0.013.war
-    cp  railo-4.0.0.013.war /var/lib/tomcat7/webapps/railo.war
+     wget http://www.getrailo.org/down.cfm\?item=/railo/remote/download/4.0.2.002/custom/all/railo-4.0.2.002.war\&thankyou=false -O railo-4.0.2.002.war
+    cp  railo-4.0.2.002.war /var/lib/tomcat7/webapps/railo.war
     service tomcat7 start
     mkdir /usr/share/tomcat7/railo
     cp -R /var/lib/tomcat7/webapps/railo/WEB-INF/lib/* /usr/share/tomcat7/railo
