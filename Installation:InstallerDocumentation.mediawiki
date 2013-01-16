@@ -1,5 +1,5 @@
 == Railo Installer Documentation ==
-The Railo Installer was created with the hope that it would make the deployment of Railo a very simple process. The Installer creates a stand-alone instance of Railo, Tomcat, and Sun's JRE 1.6 specifically for use with Railo. It can be run "by itself" or it can be connected to a pre-installed web server: IIS on Windows and Apache on Linux. This installer also performs the web-server to Tomcat server connections for you, which can be customized at any point after the install to meet your own unique needs.<br>
+The Railo Installer was created with the hope that it would make the deployment of Railo a very simple process. The Installer creates a stand-alone instance of Railo, Tomcat, and Oracle's JRE 1.7 specifically for use with Railo. It can be run "by itself" or it can be connected to a pre-installed web server: IIS on Windows and Apache on Linux. This installer also performs the web-server to Tomcat server connections for you, which can be customized at any point after the install to meet your own unique needs.<br>
 <br>
 === Mailing Lists: ===
 If you do not find the answers you are looking for here, we encourage you to post to Railo Mailing List. There are many friendly members of the community who are willing to help:
