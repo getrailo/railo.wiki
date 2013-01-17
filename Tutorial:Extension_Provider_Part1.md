@@ -8,27 +8,26 @@ In the Railo admin you are able to add extension providers to the existing list 
 
 This method returns information about the extension provider. This is important when the applications are listed in the admin. This method creates a struct called 'info' (which is returned) that contains the following keys:
 
-    * title - Title of the provider
-    * description - Descriptive text of the provider
-    * image - An image if you like to provide one
-    * url - URL of the provider
-    * mode - production (caching is turned on) or develop (caching turned off - for development)
+
+* title - Title of the provider
+* description - Descriptive text of the provider
+* image - An image if you like to provide one
+* url - URL of the provider
+* mode - production (caching is turned on) or develop (caching turned off - for development)
 
 Here's an example:
 
-<source lang="coldfusion">
-<cffunction name="getInfo" access="remote" returntype="struct" output="no">
-	<cfset var info = {}>
-	<cfset info.title="Railo ("&cgi.HTTP_HOST&")">
-	<cfset info.description="">
-	<cfset info.image="http://www.railo.ch/img.jpg">
-	<cfset info.url="http://"&cgi.HTTP_HOST>
-	<cfset info.mode="develop">
-	<cfreturn info>
-</cffunction>
-</source>
+	<cffunction name="getInfo" access="remote" returntype="struct" output="no">
+		<cfset var info = {}>
+		<cfset info.title="Railo ("&cgi.HTTP_HOST&")">
+		<cfset info.description="">
+		<cfset info.image="http://www.railo.ch/img.jpg">
+		<cfset info.url="http://"&cgi.HTTP_HOST>
+		<cfset info.mode="develop">
+		<cfreturn info>
+	</cffunction>
 
-'''listApplications()'''
+**listApplications()**
 This method returns a query that contains information about the applications that the provider contains. The following data & metadata can be defined:
 
 * id - Application id
@@ -53,40 +52,40 @@ This method returns a query that contains information about the applications tha
 * category - category of the application
 * download - download url of the application
 
-The most important element is the download link. This link defines where the installation repository is located. If you return an empty stung here, the method getDownloadDetails() is called. Here's an example of a listApplications() method.
+The most important element is the download link. This link defines where the installation repository is located. If you return an empty stung here, the method getDownloadDetails() is called. Here's an example of a **listApplications()** method.
 
-<source lang="coldfusion">
-<cffunction name="listApplications" access="remote" returntype="query" output="no">
-	<cfset var apps = queryNew('type,id,name,label,description,version,category,image,download,author,codename,video,support,documentation,forum,mailinglist,network,created')>
-	<cfset var rootURL=getInfo().url>
-	<!--- Mango Blog --->
-	<cfsavecontent variable="desc">Mango Blog is an extensible blog engine released under the Apache license, built with ColdFusion. It provides the core engine to administer and publish entries and the necessary architecture to extend its basic functionality by adding plugins. Mango Blog can be easily customized by the use of exchangeable and completely customizable skins.</cfsavecontent>
-	<cfset QueryAddRow(apps)>
-	<cfset QuerySetCell(apps,'id','13')>
-	<cfset QuerySetCell(apps,'name','Mango Blog')>
-	<cfset QuerySetCell(apps,'type','web')>
-	<cfset QuerySetCell(apps,'label','Mango Blog - A sweet CFML blog engine')>
-	<cfset QuerySetCell(apps,'description',desc)>
-	<cfset QuerySetCell(apps,'author','Laura Arguello')>
-	<cfset QuerySetCell(apps,'codename','')>
-	<cfset QuerySetCell(apps,'video','')>
-	<cfset QuerySetCell(apps,'image','http://www.mangoblog.org/assets/content/images/badges/mangoblog_logo_railo.png')>
-	<cfset QuerySetCell(apps,'support','http://www.mangoblog.org/forums/forums.cfm?conferenceid=9AE6B18E-3048-2A53-70ED34C1EDD7251D')>
-	<cfset QuerySetCell(apps,'documentation','http://www.mangoblog.org/docs/documentation')>
-	<cfset QuerySetCell(apps,'forum','')>
-	<cfset QuerySetCell(apps,'mailinglist','')>
-	<cfset QuerySetCell(apps,'network','')>
-	<cfset QuerySetCell(apps,'created',CreateDate(2009,2,24))>
-	<cfset QuerySetCell(apps,'version',"1_3_1")>
-	<cfset QuerySetCell(apps,'category',"Application")>
-	<cfset QuerySetCell(apps,'download',rootURL&'/mangoinstaller.zip')>
-	<cfreturn apps>
-</cffunction>
-</source>
+
+	<cffunction name="listApplications" access="remote" returntype="query" output="no">
+		<cfset var apps = queryNew('type,id,name,label,description,version,category,image,download,author,codename,video,support,documentation,forum,mailinglist,network,created')>
+		<cfset var rootURL=getInfo().url>
+		<!--- Mango Blog --->
+		<cfsavecontent variable="desc">Mango Blog is an extensible blog engine released under the Apache license, built with ColdFusion. It provides the core engine to administer and publish entries and the necessary architecture to extend its basic functionality by adding plugins. Mango Blog can be easily customized by the use of exchangeable and completely customizable skins.</cfsavecontent>
+		<cfset QueryAddRow(apps)>
+		<cfset QuerySetCell(apps,'id','13')>
+		<cfset QuerySetCell(apps,'name','Mango Blog')>
+		<cfset QuerySetCell(apps,'type','web')>
+		<cfset QuerySetCell(apps,'label','Mango Blog - A sweet CFML blog engine')>
+		<cfset QuerySetCell(apps,'description',desc)>
+		<cfset QuerySetCell(apps,'author','Laura Arguello')>
+		<cfset QuerySetCell(apps,'codename','')>
+		<cfset QuerySetCell(apps,'video','')>
+		<cfset QuerySetCell(apps,'image','http://www.mangoblog.org/assets/content/images/badges/mangoblog_logo_railo.png')>
+		<cfset QuerySetCell(apps,'support','http://www.mangoblog.org/forums/forums.cfm?conferenceid=9AE6B18E-3048-2A53-70ED34C1EDD7251D')>
+		<cfset QuerySetCell(apps,'documentation','http://www.mangoblog.org/docs/documentation')>
+		<cfset QuerySetCell(apps,'forum','')>
+		<cfset QuerySetCell(apps,'mailinglist','')>
+		<cfset QuerySetCell(apps,'network','')>
+		<cfset QuerySetCell(apps,'created',CreateDate(2009,2,24))>
+		<cfset QuerySetCell(apps,'version',"1_3_1")>
+		<cfset QuerySetCell(apps,'category',"Application")>
+		<cfset QuerySetCell(apps,'download',rootURL&'/mangoinstaller.zip')>
+		<cfreturn apps>
+	</cffunction>
+
 
 The above method returns a query that is hardcoded. Since it is the one I am using for the creation of this extension I'll leave it that way. Typically, this is where you would query a database here that returns all applications and their data your extension provider offers
 
-'''getDownloadDetails()'''
+**getDownloadDetails()**
 
 This method is actually important since with its help you can implement a payment method if you plan to offer paid extensions. The function takes the following arguments:
 * type - type of the administrator calling this method remotly (web�server)
@@ -101,32 +100,33 @@ We normally recommend the following process:
 * If the query for credit responds with a positive number the download link can be returnded otherwise not.
 
 Here's an example for a getDownloadDetails() method:
-<source lang="coldfusion">
-<cffunction name="getDownloadDetails" access="remote" returntype="struct" output="no">
-	<cfargument name="type" required="yes" type="string">
-	<cfargument name="serverId" required="yes" type="string">
-	<cfargument name="webId" required="yes" type="string">
-	<cfargument name="appId" required="yes" type="string">
-	<cfargument name="serialNumber" required="no" type="string" default="" />
-	<cfset var data= {}>
-	<cfset data.error=appId EQ 15>
-	<cfif data.error>
-		<cfif structKeyExists(form, "username")>
-			<cfquery>
-			<!--- cfquery your database for the user and his credits for this app --->
-			</cfquery>
-			<cfset data.url=getInfo().url&'/'&getNameById(arguments.appId)&'/mangoinstaller.zip'>
-		<cfelse>
-			<cfset data.message = "Please enter your login credentials: <form action>...</form>">
-		</cfif>
-	</cfif>
-	<cfset data.url="">
-	<cfreturn data>
-</cffunction>
-</source>
-=== Adding the extension provider to a local context ===
 
-Now you need to add the newly created ExtensionProvider.cfc to one of your local web contexts. Just go to the Railo web admin and click on Extensions/providers and add for instance the following extension provider: http://localcontext/ext/ExtensionProvider.cfc Assuming that the cfc is located in a subfolder called 'ext' below the webroot.
+	<cffunction name="getDownloadDetails" access="remote" returntype="struct" output="no">
+		<cfargument name="type" required="yes" type="string">
+		<cfargument name="serverId" required="yes" type="string">
+		<cfargument name="webId" required="yes" type="string">
+		<cfargument name="appId" required="yes" type="string">
+		<cfargument name="serialNumber" required="no" type="string" default="" />
+		<cfset var data= {}>
+		<cfset data.error=appId EQ 15>
+		<cfif data.error>
+			<cfif structKeyExists(form, "username")>
+				<cfquery>
+				<!--- cfquery your database for the user and his credits for this app --->
+				</cfquery>
+				<cfset data.url=getInfo().url&'/'&getNameById(arguments.appId)&'/mangoinstaller.zip'>
+			<cfelse>
+				<cfset data.message = "Please enter your login credentials: <form action>...</form>">
+			</cfif>
+		</cfif>
+		<cfset data.url="">
+		<cfreturn data>
+	</cffunction>
+
+** Adding the extension provider to a local context
+
+Now you need to add the newly created ExtensionProvider.cfc to one of your local web contexts. Just go to the Railo web admin and click on Extensions/providers and add for instance the following extension provider: (http://localcontext/ext/ExtensionProvider.cfc) Assuming that the cfc is located in a subfolder called 'ext' below the webroot.
+
 
 [[Image:http://wiki.getrailo.org/images/tutorials/provider.png|Screenshot: provider]]
 
