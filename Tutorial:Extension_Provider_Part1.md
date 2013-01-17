@@ -88,7 +88,7 @@ The above method returns a query that is hardcoded. Since it is the one I am usi
 **getDownloadDetails()**
 
 This method is actually important since with its help you can implement a payment method if you plan to offer paid extensions. The function takes the following arguments:
-* type - type of the administrator calling this method remotly (web�server)
+* type - type of the administrator calling this method remotely (webserver)
 * serverid - ID of the server that is calling the method (uuid)
 * webid - ID of the web calling the method (uuid)
 * appid - ID of the application that is supposed to be installed. Defined in the listApplications() query
@@ -123,17 +123,16 @@ Here's an example for a getDownloadDetails() method:
 		<cfreturn data>
 	</cffunction>
 
-** Adding the extension provider to a local context
+## Adding the extension provider to a local context
 
 Now you need to add the newly created ExtensionProvider.cfc to one of your local web contexts. Just go to the Railo web admin and click on Extensions/providers and add for instance the following extension provider: (http://localcontext/ext/ExtensionProvider.cfc) Assuming that the cfc is located in a subfolder called 'ext' below the webroot.
 
-
-[[Image:http://wiki.getrailo.org/images/tutorials/provider.png|Screenshot: provider]]
+[[Image:http://assets.railowiki.s3.amazonaws.com/tutorials/provider.png|Screenshot: provider]]
 
 When you now call the extensions/applications page your extension should be listed.
 
-[[Image:http://wiki.getrailo.org/images/tutorials/provider-details.png|Screenshot: Provider details]]
+[[Image:http://assets.railowiki.s3.amazonaws.com/tutorials/provider-details.png|Screenshot: Provider details]]
 
-If you did everything correctly, your example should look like [http://wiki.getrailo.org/images/tutorials/Part_I_Example.zip Part_I_Example.zip]. If you go any further with the installation, you'll get an error in Railo. That's because we now have to setup our zip file to accomdate being install through Railo's Applications panel which will be discussed in Part II.
+If you did everything correctly, your example should look like [http://assets.railowiki.s3.amazonaws.com/tutorials/Part_I_Example.zip Part_I_Example.zip]. If you go any further with the installation, you'll get an error in Railo. That's because we now have to setup our zip file to accomdate being install through Railo's Applications panel which will be discussed in Part II.
 
 [[Tutorial:Extension_Provider| Back to Main Extension Provider Tutorial]]
