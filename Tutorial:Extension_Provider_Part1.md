@@ -127,12 +127,14 @@ Here's an example for a getDownloadDetails() method:
 
 Now you need to add the newly created ExtensionProvider.cfc to one of your local web contexts. Just go to the Railo web admin and click on Extensions/providers and add for instance the following extension provider: (http://localcontext/ext/ExtensionProvider.cfc) Assuming that the cfc is located in a subfolder called 'ext' below the webroot.
 
-[[Image:http://assets.railowiki.s3.amazonaws.com/tutorials/provider.png|Screenshot: provider]]
+<img src="http://assets.railowiki.s3.amazonaws.com/tutorials/provider.png">
+
 
 When you now call the extensions/applications page your extension should be listed.
 
-[[Image:http://assets.railowiki.s3.amazonaws.com/tutorials/provider-details.png|Screenshot: Provider details]]
+<img src="http://assets.railowiki.s3.amazonaws.com/tutorials/provider-details.png">
+
 
 If you did everything correctly, your example should look like [http://assets.railowiki.s3.amazonaws.com/tutorials/Part_I_Example.zip Part_I_Example.zip]. If you go any further with the installation, you'll get an error in Railo. That's because we now have to setup our zip file to accomdate being install through Railo's Applications panel which will be discussed in Part II.
 
-[[Tutorial:Extension_Provider| Back to Main Extension Provider Tutorial]]
+[Back to Tutorial Main](Tutorial:Extension_Provider)
