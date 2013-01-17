@@ -1,4 +1,4 @@
-[Back to Tutorial Main](Tutorial:Extension_Provider)
+[Back to Tutorial Main](https://github.com/getrailo/railo/wiki/Tutorial:Extension_Provider)
 # Creating an extension for Railo 3.1 - Part I
 ## Step 1 - Creating a local extension provider
 
@@ -137,4 +137,4 @@ When you now call the extensions/applications page your extension should be list
 
 If you did everything correctly, your example should look like (Part_I_Example.zip)[http://assets.railowiki.s3.amazonaws.com/tutorials/Part_I_Example.zip]. If you go any further with the installation, you'll get an error in Railo. That's because we now have to setup our zip file to accomdate being install through Railo's Applications panel which will be discussed in Part II.
 
-[Back to Tutorial Main](Tutorial:Extension_Provider)
+[Back to Tutorial Main](https://github.com/getrailo/railo/wiki/Tutorial:Extension_Provider)
