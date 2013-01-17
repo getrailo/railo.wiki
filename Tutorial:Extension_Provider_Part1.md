@@ -1,10 +1,10 @@
-[[Tutorial:Extension_Provider| Back to Main Extension Provider Tutorial]]
-== Creating an extension for Railo 3.1 - Part I ==
-=== Step 1 - Creating a local extension provider ===
+[Back to Tutorial Main](Tutorial:Extension_Provider)
+# Creating an extension for Railo 3.1 - Part I
+## Step 1 - Creating a local extension provider
 
 In the Railo admin you are able to add extension providers to the existing list of providers. So we are going to create a local provider that runs on the local system and get's queried in the application listing. In order to do so just create a component named ExtensionProvider.cfc that contains the following remote methods:
 
-'''getInfo()'''
+**getInfo()**
 
 This method returns information about the extension provider. This is important when the applications are listed in the admin. This method creates a struct called 'info' (which is returned) that contains the following keys:
 
