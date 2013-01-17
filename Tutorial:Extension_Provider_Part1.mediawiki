@@ -89,7 +89,7 @@ The above method returns a query that is hardcoded. Since it is the one I am usi
 '''getDownloadDetails()'''
 
 This method is actually important since with its help you can implement a payment method if you plan to offer paid extensions. The function takes the following arguments:
-* type - type of the administrator calling this method remotly (web¦server)
+* type - type of the administrator calling this method remotly (webï¿½server)
 * serverid - ID of the server that is calling the method (uuid)
 * webid - ID of the web calling the method (uuid)
 * appid - ID of the application that is supposed to be installed. Defined in the listApplications() query
