@@ -1,4 +1,5 @@
-This section needs to be fleshed out with more information on how to create your own plugins. For the moment we have moved the details here. 
+This section needs to be fleshed out with more information on how to create your own plugins.
+
 
 Web Administrator plugins are installed into the WEB-INF folder, so for example: 
 * Note : code can be found in `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/Note`
@@ -7,6 +8,52 @@ Web Administrator plugins are installed into the WEB-INF folder, so for example:
 Server Administrator plugins are installed in the Server context, which is usually found in the same folder that the railo.jar is placed, so for example in the Railo Express version it would be in:
 
 `<railo install dir>/lib/etc/railo-server/context/context/admin/plugin`
+
+
+
+## Building a plugin
+
+(We are going to assume you are building a plugin for the Server Adminstator, the same rules could be applied for the Web Adminsitrator).
+When building a plugin, you need three things:
+
+* A component called `Action.cfc` that extends `railo-context.admin.plugin.Plugin` which will be your controller
+* An xml file with the plugin definition called `language.xml` which defines the strings for multiple languages
+* An `overview.cfm` file which is the main page of your plugin and you can add your own code to. 
+
+Create these files and place them under the plugins folder, for example: `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/MyPlugin`
+
+
+The Action.cfc looks something like this:
+
+`
+	component extends="railo-context.admin.plugin.Plugin"{
+
+
+		/**
+		*	@hint this function will be called to initalize the plugin
+		*/
+		function init(Struct lang, Struct app){
+
+		}
+
+		/** 
+		* 	@hint this function will be called when the overview page is calle*
+		*/
+		function overview(Struct lang, Struct app, Struct req){
+
+		}
+
+		/**
+		* @hint this function will be called when the update button is pressed
+		*/
+		function update(Struct lang, Struct app, Struct req){
+
+		}
+
+	}
+`
+
+
 
 
 
