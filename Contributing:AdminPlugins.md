@@ -1,8 +1,13 @@
 This section needs to be fleshed out with more information on how to create your own plugins. For the moment we have moved the details here. 
 
-There are two plugins you can look at, currently both installed in the Web Administrator: 
+Web Administrator plugins are installed into the WEB-INF folder, so for example: 
 * Note : code can be found in `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/Note`
 * Simon : code can be found in `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/Simon`
+
+Server Administrator plugins are installed in the Server context, which is usually found in the same folder that the railo.jar is placed, so for example in the Railo Express version it would be in:
+
+`<railo install dir>/lib/etc/railo-server/context/context/admin/plugin`
+
 
 
 ## Adding your plugin to a separate section
