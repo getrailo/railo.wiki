@@ -26,31 +26,31 @@ Create these files and place them under the plugins folder, for example: `<railo
 The Action.cfc looks something like this:
 
 
-		component extends="railo-context.admin.plugin.Plugin"{
+	component extends="railo-context.admin.plugin.Plugin"{
 
 
-			/**
-			*	@hint this function will be called to initalize the plugin
-			*/
-			function init(Struct lang, Struct app){
-
-			}
-
-			/** 
-			* 	@hint this function will be called when the overview page is calle*
-			*/
-			function overview(Struct lang, Struct app, Struct req){
-
-			}
-
-			/**
-			* @hint this function will be called when the update button is pressed
-			*/
-			function update(Struct lang, Struct app, Struct req){
-
-			}
+		/**
+		*	@hint this function will be called to initalize the plugin
+		*/
+		function init(Struct lang, Struct app){
 
 		}
+
+		/** 
+		* 	@hint this function will be called when the overview page is calle*
+		*/
+		function overview(Struct lang, Struct app, Struct req){
+
+		}
+
+		/**
+		* @hint this function will be called when the update button is pressed
+		*/
+		function update(Struct lang, Struct app, Struct req){
+
+		}
+
+	}
 
 
 
