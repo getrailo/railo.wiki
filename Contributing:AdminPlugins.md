@@ -23,6 +23,7 @@ When building a plugin, you need three things:
 Create these files and place them under the plugins folder, for example: `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/MyPlugin`
 
 
+### Action.cfc
 The Action.cfc looks something like this:
 
 
@@ -52,7 +53,58 @@ The Action.cfc looks something like this:
 
 	}
 
+### language.xml
+The language.xml looks something like this:
 
+	<?xml version="1.0" encoding="UTF-8"?>
+	<languages action="myplugin" position="6">
+		<language key="de">
+			<group>MyPlugin</group>
+			<title>Configuration</title>
+			<description>This is my plugin, and this is the German text describing it.</description>
+			<custom key="btnUpdate">Erneuern</custom>
+		</language>
+		<language key="en">
+			<group>MyPlugin</group>
+			<title>Configuration</title>
+			<description>This is my plugin, and this is the English text describing it.</description>
+			<custom key="btnUpdate">Update</custom>
+		</language>
+	</languages>
+
+
+### overview.cfm
+The overview form is a simple form, we have included the default table we use to lay stuff out (you dont have to use this of coursE!)
+
+	<cfoutput>
+		<cfform action="#action('update')#" method="post">
+
+		<table class="tbl" width="590">
+		<colgroup>
+		    <col width="150">
+		    <col width="400">
+		    <col width="90">
+		</colgroup>
+		<tr>
+			<td class="tblHead" height="45">
+		      Some Field:
+		    </td>
+			<td class="tblContent" valign="bottom">
+		       <input type="text" name="someValue">
+			</td>
+		</tr>
+		<tr>
+			<td class="tblHead" id="submitTD" align="center">
+				<input class="submit" type="submit" class="submit" name="mainAction" value="#lang.btnUpdate#">
+			</td>
+
+		</tr>
+
+
+		</table>
+
+		</cfform>
+	</cfoutput>
 
 
 
