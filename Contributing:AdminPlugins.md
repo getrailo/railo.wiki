@@ -1,5 +1,11 @@
+This section needs to be fleshed out with more information on how to create your own plugins. For the moment we have moved the details here. 
 
-# Adding your plugin to a separate section
+There are two plugins you can look at, currently both installed in the Web Administrator: 
+* Note : code can be found in `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/Note`
+* Simon : code can be found in `<railo install dir>/webroot/WEB-INF/railo/context/admin/plugin/Simon`
+
+
+## Adding your plugin to a separate section
 Plugins written for the Railo Server/Web Administrators until version 3.3 would all appear under the section called _Plugins_
 
 
