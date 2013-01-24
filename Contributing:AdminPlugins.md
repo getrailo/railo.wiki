@@ -14,6 +14,9 @@ There are times when you want your plugin to appear in a different menu group, f
 The definition of the location for the menu entry is defined in a file called: `language.xml`
 
 In there just define the tag:
-  <languages action="services">
+
+`
+    <languages action="services">
+`
 
 which then determines in which section the menu entry should appear. It will appear at the end of the group and at the moment the position is not changeable.
