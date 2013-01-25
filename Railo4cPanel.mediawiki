@@ -12,8 +12,12 @@ If you do not find the answers you are looking for here, we encourage you to pos
 === Installing and Upgrading ===
 * [[Railo4cPanel:SysReqs| System Requirements]]
 * [[Railo4cPanel:Launching| Downloading & Launching the Installer]]
+* [[Railo4cPanel:EnableContextSecurity| Enable Context Security]]
 * [[Railo4cPanel:TCUpgrade| Upgrading Tomcat]]
 * [[Railo4cPanel:JREUpgrade| Upgrading the JRE]]
 
 === Administrators Guide ===
-* [[Railo4cPanel:CommonProblems| Solutions to Common Problems]]
+* [[Railo4cPanel:CreatingNewUsers| Creating New Accounts]]
+* [[Railo4cPanel:CorrectingPermissions| Correcting Account Permissions]]
+* [[Railo4cPanel:ResetServerAdminPass| Reset The Railo Server Admin Password]]
+* [[Railo4cPanel:ResetWebAdminPass| Reset The Railo Web Admin Password]]
