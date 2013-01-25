@@ -2,7 +2,7 @@
 
 == WHM/cPanel Version Support ==
 The Railo4cPanel Installer has been tested on the following:
-* WHM 11.34.1 (build 7)
+* WHM 11.34
 
 ... additional WHM/cPanel versions may function but have not been tested.
 
