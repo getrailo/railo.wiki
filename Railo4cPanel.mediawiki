@@ -6,10 +6,14 @@ If you do not find the answers you are looking for here, we encourage you to pos
 * [http://groups.google.com/group/railo/ Railo Open Source Community Mailing List]
 
 === General Information ===
-* [[Installation:InstallerDocumentation:ReleaseNotes| Release Notes]]
-* [[Installation:InstallerDocumentation:Credits| Credits]]
+* [[Railo4cPanel:ReleaseNotes| Release Notes]]
+* [[Railo4cPanel:Credits| Credits]]
 
 === Installing and Upgrading ===
-
+* [[Railo4cPanel:SysReqs| System Requirements]]
+* [[Railo4cPanel:Launching| Downloading & Launching the Installer]]
+* [[Railo4cPanel:TCUpgrade| Upgrading Tomcat]]
+* [[Railo4cPanel:JREUpgrade| Upgrading the JRE]]
 
 === Administrators Guide ===
+* [[Railo4cPanel:CommonProblems| Solutions to Common Problems]]
