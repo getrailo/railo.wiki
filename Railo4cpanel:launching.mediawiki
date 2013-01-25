@@ -1,0 +1,32 @@
+[[Railo4cPanel| Documentation Home]]
+
+== Downloading the Installer ==
+Currently, the Railo4cPanel installer is available over at the http://railo.viviotech.net/ download mirror. Select the "Railo4cPanel" folder, then select the newest version available.
+
+== Launching the Installer ==
+
+The installer is a command-line utility. As such, it is expected that you have a small amount of experience in the Linux command-line. You should be comfortable with executing basic BASH Shell commands and editing files if necessary.
+
+To launch the installer, it is recommended to run the following commands:
+
+<pre>
+# cd /opt/
+# wget http://railo.viviotech.net/[location]/railo4cpanel-[version]-installer.run
+# chmod 700 railo4cpanel-[version]-installer.run
+# ./railo4cpanel-[version]-installer.run
+</pre>
+
+This will launch the self-extraction process which will, in turn, kick off the installer script automatically. The self-extraction process will extract to ''/opt/railo4cpanel'' by default, so all necessary files will be there should you need to run or review anything manually.
+
+== Running the Installer Script Manually ==
+
+If you encounter an error the first time you run the installation process, you can re-run the installer script by running the following commands:
+
+<pre>
+# cd /opt/railo4cpanel/
+# ./install_railo4cpanel.sh -m test -p "test123"
+</pre>
+
+The above command will launch the installer in "''test''" mode. Test mode checks for common problems with installation and will help you avoid a botched installation. It is highly recommended that you launch the installer in test mode. The value of -p or --password, set above as "test123" is not relevant when running in test mode.
+
+[[Railo4cPanel| Documentation Home]]
