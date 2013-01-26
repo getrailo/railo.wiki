@@ -1,0 +1,8 @@
+[[Railo4cPanel| Documentation Home]]
+
+== Important Password Considerations ==
+Currently, the Railo4cPanel do not support symbols, so if you want the Railo Web Administrator that the user gets to be automatically configured with the new user's password, you will need to NOT USE SYMBOLS when you create the password for the new user. Instead, stick with a long, alpha-numeric password.
+
+This is supported by the automatic WHM password generator by clicking on the "Advanced" link in the password generation screen.
+
+[[Railo4cPanel| Documentation Home]]
