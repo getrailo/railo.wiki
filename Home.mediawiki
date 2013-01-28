@@ -73,4 +73,4 @@ Visit our language documentation viewers:
 == Supporting Projects ==
 Documentation for projects created to enhance or support Railo Server:
 * [[Installation:InstallerDocumentation| Railo Installer Documentation]]
-* [[Railo4cPanel| Railo4cPanel Documentation]]
+* [https://github.com/utdream/Railo4cPanel/wiki Railo4cPanel Documentation]
