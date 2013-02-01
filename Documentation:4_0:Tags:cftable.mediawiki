@@ -24,57 +24,57 @@ java
 | colheaders
 | boolean
 | false
-| Displays headers for each column, as specified in the cfcol tag.
+| <nowiki>Displays headers for each column, as specified in the cfcol tag.</nowiki>
 | implemeted
 
 |-
 | query
 | string
 | true
-| Name of the cfquery from which to draw data.
+| <nowiki>Name of the cfquery from which to draw data.</nowiki>
 | implemeted
 
 |-
 | headerlines
 | number
 | false
-| Number of lines to use for the table header. The default is 2, which leaves one line between
-		the headers and the first row of the table.
+| <nowiki>Number of lines to use for the table header. The default is 2, which leaves one line between
+		the headers and the first row of the table.</nowiki>
 | implemeted
 
 |-
 | colspacing
 | number
 | false
-| Number of spaces to insert between columns 'default is 2'.
+| <nowiki>Number of spaces to insert between columns 'default is 2'.</nowiki>
 | implemeted
 
 |-
 | border
 | boolean
 | false
-| Adds a border to the table. Use only when you specify the HTMLTable attribute for the table.
+| <nowiki>Adds a border to the table. Use only when you specify the HTMLTable attribute for the table.</nowiki>
 | implemeted
 
 |-
 | startrow
 | number
 | false
-| Specifies the query row from which to start processing.
+| <nowiki>Specifies the query row from which to start processing.</nowiki>
 | implemeted
 
 |-
 | htmltable
 | boolean
 | false
-| Renders the table as an HTML 3.0 table.
+| <nowiki>Renders the table as an HTML 3.0 table.</nowiki>
 | implemeted
 
 |-
 | maxrows
 | number
 | false
-| Maximum number of rows to display in the table.
+| <nowiki>Maximum number of rows to display in the table.</nowiki>
 | implemeted
 
 |}

@@ -21,28 +21,28 @@ java
 | result
 | string
 | false
-| name for variables for action size
+| <nowiki>name for variables for action size</nowiki>
 | implemeted
 
 |-
 | filterignorecase
 | string
 | false
-| filter for the elements to delete
+| <nowiki>filter for the elements to delete</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | false
-| Clears queries from the cache in the Application scope.
+| <nowiki>Clears queries from the cache in the Application scope.</nowiki>
 | implemeted
 
 |-
 | filter
 | object
 | false
-| filter for the elements to delete
+| <nowiki>filter for the elements to delete</nowiki>
 | implemeted
 
 |}

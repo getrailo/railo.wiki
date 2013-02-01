@@ -21,49 +21,49 @@ java
 | default
 | any
 | false
-| default value of the argument
+| <nowiki>default value of the argument</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| The name of the argument
+| <nowiki>The name of the argument</nowiki>
 | implemeted
 
 |-
 | passby
 | string
 | false
-| should the argument passed as reference (default) or as a value
+| <nowiki>should the argument passed as reference (default) or as a value</nowiki>
 | implemeted
 
 |-
 | hint
 | string
 | false
-| hint to the argument (only used by components)
+| <nowiki>hint to the argument (only used by components)</nowiki>
 | implemeted
 
 |-
 | required
 | boolean
 | false
-| is argument required or not
+| <nowiki>is argument required or not</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| the type of the argumentany (array, binary, boolean, date, guid, numeric, query, string, struct, uuid)
+| <nowiki>the type of the argumentany (array, binary, boolean, date, guid, numeric, query, string, struct, uuid)</nowiki>
 | implemeted
 
 |-
 | displayname
 | string
 | false
-| name to display (only used by components)
+| <nowiki>name to display (only used by components)</nowiki>
 | implemeted
 
 |}

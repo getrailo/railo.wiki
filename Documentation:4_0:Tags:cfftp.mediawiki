@@ -21,177 +21,177 @@ java
 | port
 | number
 | false
-| server port of the connection
+| <nowiki>server port of the connection</nowiki>
 | implemeted
 
 |-
 | result
 | string
 | false
-| Name of the result value (default:cfftp)
+| <nowiki>Name of the result value (default:cfftp)</nowiki>
 | implemeted
 
 |-
 | existing
 | string
 | false
-| source or existing file or directory to rename
+| <nowiki>source or existing file or directory to rename</nowiki>
 | implemeted
 
 |-
 | remotefile
 | string
 | false
-| File on the Server
+| <nowiki>File on the Server</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | false
-| The Password for the connection
+| <nowiki>The Password for the connection</nowiki>
 | implemeted
 
 |-
 | username
 | string
 | false
-| The Username for the connection
+| <nowiki>The Username for the connection</nowiki>
 | implemeted
 
 |-
 | transfermode
 | string
 | false
-| ASCII, binary or auto mode
+| <nowiki>ASCII, binary or auto mode</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| name of the query for list directory
+| <nowiki>name of the query for list directory</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | true
-| the action that should be execute
+| <nowiki>the action that should be execute</nowiki>
 | implemeted
 
 |-
 | connection
 | string
 | false
-| the name for the connection, used to cache the connection
+| <nowiki>the name for the connection, used to cache the connection</nowiki>
 | implemeted
 
 |-
 | asciiextensionlist
 | string
 | false
-| Delimited list of file extensions that force ASCII transfer mode, if transferMode = "auto".
+| <nowiki>Delimited list of file extensions that force ASCII transfer mode, if transferMode = "auto".</nowiki>
 | implemeted
 
 |-
 | proxypassword
 | string
 | false
-| When required by a proxy server, a valid password.
+| <nowiki>When required by a proxy server, a valid password.</nowiki>
 | implemeted
 
 |-
 | localfile
 | string
 | false
-| File on the current machine
+| <nowiki>File on the current machine</nowiki>
 | implemeted
 
 |-
 | stoponerror
 | boolean
 | false
-| define if execution halt on error or not
+| <nowiki>define if execution halt on error or not</nowiki>
 | implemeted
 
 |-
 | proxyport
 | number
 | false
-| The port number on the proxy server from which the object is requested. Default is 80. When
+| <nowiki>The port number on the proxy server from which the object is requested. Default is 80. When
 	used with resolveURL, the URLs of retrieved documents that specify a port number are automatically
-	resolved to preserve links in the retrieved document.
+	resolved to preserve links in the retrieved document.</nowiki>
 | implemeted
 
 |-
 | failifexists
 | boolean
 | false
-| throw a error if local file already exist or overwrite it
+| <nowiki>throw a error if local file already exist or overwrite it</nowiki>
 | implemeted
 
 |-
 | new
 | string
 | false
-| new name for file or directory
+| <nowiki>new name for file or directory</nowiki>
 | implemeted
 
 |-
 | retrycount
 | number
 | false
-| retry count
+| <nowiki>retry count</nowiki>
 | implemeted
 
 |-
 | directory
 | string
 | false
-| remote directory to list
+| <nowiki>remote directory to list</nowiki>
 | implemeted
 
 |-
 | proxyuser
 | string
 | false
-| When required by a proxy server, a valid username.
+| <nowiki>When required by a proxy server, a valid username.</nowiki>
 | implemeted
 
 |-
 | item
 | string
 | false
-| item on the server
+| <nowiki>item on the server</nowiki>
 | implemeted
 
 |-
 | passive
 | boolean
 | false
-| enable passive mode
+| <nowiki>enable passive mode</nowiki>
 | implemeted
 
 |-
 | server
 | string
 | false
-| The Server to connect
+| <nowiki>The Server to connect</nowiki>
 | implemeted
 
 |-
 | proxyserver
 | string
 | false
-| Host name or IP address of a proxy server.
+| <nowiki>Host name or IP address of a proxy server.</nowiki>
 | implemeted
 
 |-
 | timeout
 | number
 | false
-| timeout for the connection
+| <nowiki>timeout for the connection</nowiki>
 | implemeted
 
 |}

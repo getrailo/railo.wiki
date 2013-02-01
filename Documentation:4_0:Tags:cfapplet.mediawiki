@@ -22,63 +22,63 @@ java
 | height
 | number
 | false
-| The height of the applet, in pixels.
+| <nowiki>The height of the applet, in pixels.</nowiki>
 | implemeted
 
 |-
 | hspace
 | number
 | false
-| Space on each side of the applet, in pixels.
+| <nowiki>Space on each side of the applet, in pixels.</nowiki>
 | implemeted
 
 |-
 | appletsource
 | string
 | true
-| The name of the registered applet.
+| <nowiki>The name of the registered applet.</nowiki>
 | implemeted
 
 |-
 | align
 | string
 | false
-| Alignment
+| <nowiki>Alignment</nowiki>
 | implemeted
 
 |-
 | width
 | number
 | false
-| The width of the applet, in pixels.
+| <nowiki>The width of the applet, in pixels.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| The form variable name for the applet.
+| <nowiki>The form variable name for the applet.</nowiki>
 | implemeted
 
 |-
 | paramn
 | string
 | false
-| The name of a registered parameter for the applet.
+| <nowiki>The name of a registered parameter for the applet.</nowiki>
 | implemeted
 
 |-
 | notsupported
 | string
 | false
-| The text to display if a page containing a Java applet-based cfform control is opened by a browser that does not support Java or has Java support disabled.
+| <nowiki>The text to display if a page containing a Java applet-based cfform control is opened by a browser that does not support Java or has Java support disabled.</nowiki>
 | implemeted
 
 |-
 | vspace
 | number
 | false
-| Space above and below applet, in pixels.
+| <nowiki>Space above and below applet, in pixels.</nowiki>
 | implemeted
 
 |}

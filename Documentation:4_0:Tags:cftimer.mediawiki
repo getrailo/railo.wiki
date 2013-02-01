@@ -22,15 +22,15 @@ java
 | label
 | string
 | false
-| Label to display with timing information.
-            Default: " "
+| <nowiki>Label to display with timing information.
+            Default: " "</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| - inline: displays timing information inline, following the
+| <nowiki>- inline: displays timing information inline, following the
               resulting HTML.
             - outline: displays timing information and also displays a line
               around the output produced by the timed code. The browser
@@ -40,7 +40,7 @@ java
               is cftimer.
             - debug: displays timing information in the debug output
               under the heading CFTimer Times.
-            Default: debug
+            Default: debug</nowiki>
 | implemeted
 
 |}

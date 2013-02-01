@@ -21,54 +21,54 @@ java
 | formfields
 | string
 | false
-| A comma-separated list of form fields to insert. If this attribute is not specified, all
-	fields in the form are included in the operation.
+| <nowiki>A comma-separated list of form fields to insert. If this attribute is not specified, all
+	fields in the form are included in the operation.</nowiki>
 | implemeted
 
 |-
 | username
 | string
 | false
-| If specified, username overrides the username value specified in the ODBC setup.
+| <nowiki>If specified, username overrides the username value specified in the ODBC setup.</nowiki>
 | implemeted
 
 |-
 | tablequalifier
 | string
 | false
-| For data sources that support table qualifiers, use this field to specify the qualifier for the
+| <nowiki>For data sources that support table qualifiers, use this field to specify the qualifier for the
 	table. The purpose of table qualifiers varies across drivers. For SQL Server and Oracle, the qualifier
 	refers to the name of the database that contains the table. For the Intersolv dBase driver, the
-	qualifier refers to the directory where the DBF files are located.
+	qualifier refers to the directory where the DBF files are located.</nowiki>
 | implemeted
 
 |-
 | tablename
 | string
 | true
-| Name of the table you want the form fields inserted in.
+| <nowiki>Name of the table you want the form fields inserted in.</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | false
-| If specified, password overrides the password value specified in the ODBC setup.
+| <nowiki>If specified, password overrides the password value specified in the ODBC setup.</nowiki>
 | implemeted
 
 |-
 | tableowner
 | string
 | false
-| For data sources that support table ownership such as SQL Server, Oracle, and Sybase SQL
-	Anywhere, use this field to specify the owner of the table.
+| <nowiki>For data sources that support table ownership such as SQL Server, Oracle, and Sybase SQL
+	Anywhere, use this field to specify the owner of the table.</nowiki>
 | implemeted
 
 |-
 | datasource
 | string
 | false
-| Name of the data source that contains your table.
+| <nowiki>Name of the data source that contains your table.</nowiki>
 | implemeted
 
 |}

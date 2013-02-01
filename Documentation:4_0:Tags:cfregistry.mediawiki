@@ -22,66 +22,66 @@ java
 | sort
 | string
 | false
-| Sorts query column data (case-insensitive). Sorts on Entry, Type, and Value columns as text. Specify a combination of columns from query output, in a comma-delimited list. For example:
+| <nowiki>Sorts query column data (case-insensitive). Sorts on Entry, Type, and Value columns as text. Specify a combination of columns from query output, in a comma-delimited list. For example:
 sort = "value desc, entry asc"
 
 asc: ascending (a to z) sort order
-desc: descending (z to a) sort order
+desc: descending (z to a) sort order</nowiki>
 | implemeted
 
 |-
 | entry
 | string
 | false
-| Registry value to access.
+| <nowiki>Registry value to access.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| Name of record set to contain returned keys and values.
+| <nowiki>Name of record set to contain returned keys and values.</nowiki>
 | implemeted
 
 |-
 | value
 | string
 | false
-| Value data to set. If you omit this attribute, cfregistry creates default value, as follows:
+| <nowiki>Value data to set. If you omit this attribute, cfregistry creates default value, as follows:
 
 string: creates an empty string: ""
-dWord: creates a value of 0 (zero)
+dWord: creates a value of 0 (zero)</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | true
-| action to the registry
+| <nowiki>action to the registry</nowiki>
 | implemeted
 
 |-
 | branch
 | string
 | true
-| Name of a registry branch.
+| <nowiki>Name of a registry branch.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| string: return string values
+| <nowiki>string: return string values
 dWord: return DWord values
 key: return keys
-any: return keys and values
+any: return keys and values</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | false
-| Variable into which to put value.
+| <nowiki>Variable into which to put value.</nowiki>
 | implemeted
 
 |}

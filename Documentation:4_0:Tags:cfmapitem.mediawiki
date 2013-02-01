@@ -21,56 +21,56 @@ cfml
 | markerwindowcontent
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | address
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | markercolor
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | longitude
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | markericon
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | latitude
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tip
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |}

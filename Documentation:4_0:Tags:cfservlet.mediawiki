@@ -21,35 +21,35 @@ java
 | jrunproxy
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | writeoutput
 | boolean
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | debug
 | boolean
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | code
 | string
 | true
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | timeout
 | number
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |}

@@ -21,14 +21,14 @@ java
 | trim
 | boolean
 | false
-| trim result
+| <nowiki>trim result</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | true
-| The name of the variable in which to save the generated content inside the tag.
+| <nowiki>The name of the variable in which to save the generated content inside the tag.</nowiki>
 | implemeted
 
 |}

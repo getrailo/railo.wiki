@@ -22,7 +22,7 @@ java
 | template
 | string
 | true
-| template path to forward to
+| <nowiki>template path to forward to</nowiki>
 | implemeted
 
 |}

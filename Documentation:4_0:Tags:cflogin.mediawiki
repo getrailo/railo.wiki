@@ -23,21 +23,21 @@ java
 | applicationtoken
 | string
 | false
-| The login that applies to the application. To let users log in to only one application, specify a unique value for that application. To let users log in to multiple applications, specify the same value for those applications. If you do not set a value for the applicationtoken attribute, the default value is CFAUTHORIZATION_applicationname.
+| <nowiki>The login that applies to the application. To let users log in to only one application, specify a unique value for that application. To let users log in to multiple applications, specify the same value for those applications. If you do not set a value for the applicationtoken attribute, the default value is CFAUTHORIZATION_applicationname.</nowiki>
 | unimplemeted
 
 |-
 | idletimeout
 | number
 | false
-| Time interval, in seconds, after which Railo logs off the user.
+| <nowiki>Time interval, in seconds, after which Railo logs off the user.</nowiki>
 | unimplemeted
 
 |-
 | cookiedomain
 | string
 | false
-| Domain of the cookie that is used to mark a user as logged in. Use this attribute to enable a user login cookie to work with multiple clustered servers in the same domain.
+| <nowiki>Domain of the cookie that is used to mark a user as logged in. Use this attribute to enable a user login cookie to work with multiple clustered servers in the same domain.</nowiki>
 | unimplemeted
 
 |}

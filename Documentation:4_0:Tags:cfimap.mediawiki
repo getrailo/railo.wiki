@@ -27,95 +27,95 @@ java
 | uid
 | string
 | false
-| Specifies the unique ID or a comma-delimited list of Uids to retrieve or delete. If you set invalid Uids, then they are ignored.
+| <nowiki>Specifies the unique ID or a comma-delimited list of Uids to retrieve or delete. If you set invalid Uids, then they are ignored.</nowiki>
 | implemeted
 
 |-
 | port
 | number
 | false
-| Defaults to the standard Imap port, 143.
+| <nowiki>Defaults to the standard Imap port, 143.</nowiki>
 | implemeted
 
 |-
 | attachmentpath
 | string
 | false
-| Allows attachments to be written to the specified directory when action = "getAll". If an
-		invalid attachmentPath is specified, no attachment files are written to the server.
+| <nowiki>Allows attachments to be written to the specified directory when action = "getAll". If an
+		invalid attachmentPath is specified, no attachment files are written to the server.</nowiki>
 | implemeted
 
 |-
 | messagenumber
 | string
 | false
-| Can be a comma-separated list of the message ids
+| <nowiki>Can be a comma-separated list of the message ids</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | false
-| Password that corresponds to user name.
+| <nowiki>Password that corresponds to user name.</nowiki>
 | implemeted
 
 |-
 | username
 | string
 | false
-| If no user name is specified, the Imap connection is anonymous.
+| <nowiki>If no user name is specified, the Imap connection is anonymous.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| Name for the index query.
+| <nowiki>Name for the index query.</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | false
-| Specifies the mail action.
+| <nowiki>Specifies the mail action.</nowiki>
 | implemeted
 
 |-
 | generateuniquefilenames
 | boolean
 | false
-| Boolean indicating whether to generate unique filenames for the files attached to an e-mail
-		message to avoid naming conflicts when the files are saved. Default is NO.
+| <nowiki>Boolean indicating whether to generate unique filenames for the files attached to an e-mail
+		message to avoid naming conflicts when the files are saved. Default is NO.</nowiki>
 | implemeted
 
 |-
 | server
 | string
 | true
-| Host name biff.upperlip.com or IP address 192.1.2.225 of the Imap server.
+| <nowiki>Host name biff.upperlip.com or IP address 192.1.2.225 of the Imap server.</nowiki>
 | implemeted
 
 |-
 | startrow
 | number
 | false
-| Specifies the first row number to be retrieved. Default is 1. This attribute is ignored if
-		messageNumber is specified.
+| <nowiki>Specifies the first row number to be retrieved. Default is 1. This attribute is ignored if
+		messageNumber is specified.</nowiki>
 | implemeted
 
 |-
 | timeout
 | number
 | false
-| Specifies the maximum time, in seconds, to wait for mail processing. Defaults is 60 seconds.
+| <nowiki>Specifies the maximum time, in seconds, to wait for mail processing. Defaults is 60 seconds.</nowiki>
 | implemeted
 
 |-
 | maxrows
 | number
 | false
-| Sets the number of messages returned, starting with the number in the startRow attribute.
-		This attribute is ignored if messageNumber is specified.
+| <nowiki>Sets the number of messages returned, starting with the number in the startRow attribute.
+		This attribute is ignored if messageNumber is specified.</nowiki>
 | implemeted
 
 |}

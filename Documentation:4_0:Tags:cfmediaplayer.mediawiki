@@ -21,154 +21,154 @@ cfml
 | onstart
 | string
 | false
-| Custom JavaScript function to run when the FLV file starts playing.
+| <nowiki>Custom JavaScript function to run when the FLV file starts playing.</nowiki>
 | implemeted
 
 |-
 | hideborder
 | boolean
 | false
-| A Boolean value that specifies if you want a border for the media player panel
+| <nowiki>A Boolean value that specifies if you want a border for the media player panel</nowiki>
 | implemeted
 
 |-
 | align
 | string
 | false
-| Specifies the horizontal alignment of the media player. You can select from left, right, and center.
+| <nowiki>Specifies the horizontal alignment of the media player. You can select from left, right, and center.</nowiki>
 | implemeted
 
 |-
 | width
 | numeric
 | false
-| Width of the media player, in pixels.
+| <nowiki>Width of the media player, in pixels.</nowiki>
 | implemeted
 
 |-
 | controlbar
 | boolean
 | false
-| A Boolean value that specifies if you want to display the control panel for the media player
+| <nowiki>A Boolean value that specifies if you want to display the control panel for the media player</nowiki>
 | implemeted
 
 |-
 | oncomplete
 | string
 | false
-| Custom JavaScript function to run when the FLV file has finished playing.
+| <nowiki>Custom JavaScript function to run when the FLV file has finished playing.</nowiki>
 | implemeted
 
 |-
 | image
 | string
 | false
-| image displayed when movie is stopped
+| <nowiki>image displayed when movie is stopped</nowiki>
 | implemeted
 
 |-
 | fullscreencontrol
 | boolean
 | false
-| Whether full screen is enabled
+| <nowiki>Whether full screen is enabled</nowiki>
 | implemeted
 
 |-
 | hidetitle
 | boolean
 | false
-| If true, displays the title.
+| <nowiki>If true, displays the title.</nowiki>
 | implemeted
 
 |-
 | wmode
 | string
 | false
-| Specifies the absolute positioning and layering capabilities in your browser
+| <nowiki>Specifies the absolute positioning and layering capabilities in your browser</nowiki>
 | implemeted
 
 |-
 | bgcolor
 | string
 | false
-| The background color of the media player specified as a Hexadecimal value or or a recognized color name, for example red.
+| <nowiki>The background color of the media player specified as a Hexadecimal value or or a recognized color name, for example red.</nowiki>
 | implemeted
 
 |-
 | autoplay
 | boolean
 | false
-| A Boolean value that specifies if the media player must automatically play the FLV file on loading the CFM page
+| <nowiki>A Boolean value that specifies if the media player must automatically play the FLV file on loading the CFM page</nowiki>
 | implemeted
 
 |-
 | delimiter
 | string
 | false
-| delimiter used to separate urls in source attribute, default is comma
+| <nowiki>delimiter used to separate urls in source attribute, default is comma</nowiki>
 | implemeted
 
 |-
 | title
 | string
 | false
-| Title for the video, if not set, the video file name is used.
+| <nowiki>Title for the video, if not set, the video file name is used.</nowiki>
 | implemeted
 
 |-
 | height
 | numeric
 | false
-| Height of the media player, in pixels.
+| <nowiki>Height of the media player, in pixels.</nowiki>
 | implemeted
 
 |-
 | source
 | any
 | true
-| The URL (absolute or relative to the current page) to the movie files, supported formats are (mp4,ogg,webm). not every Browser supports the same format, define as many formats possible. You can define the urls as string list or as array
+| <nowiki>The URL (absolute or relative to the current page) to the movie files, supported formats are (mp4,ogg,webm). not every Browser supports the same format, define as many formats possible. You can define the urls as string list or as array</nowiki>
 | implemeted
 
 |-
 | style
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | onload
 | string
 | false
-| Custom JavaScript function to run on loading of the player component.
+| <nowiki>Custom JavaScript function to run on loading of the player component.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| Name of the media player. the name attribute is required when you invoke JavaScript functions.
+| <nowiki>Name of the media player. the name attribute is required when you invoke JavaScript functions.</nowiki>
 | implemeted
 
 |-
 | quality
 | string
 | false
-| The quality of the media playback (only used for flash fallback)
+| <nowiki>The quality of the media playback (only used for flash fallback)</nowiki>
 | implemeted
 
 |-
 | load
 | boolean
 | false
-| if set to true, start loading before play was pressed.
+| <nowiki>if set to true, start loading before play was pressed.</nowiki>
 | implemeted
 
 |-
 | printjscontrols
 | boolean
 | false
-| it set to true, all possible JS Controls ar printed after the video.
+| <nowiki>it set to true, all possible JS Controls ar printed after the video.</nowiki>
 | implemeted
 
 |}

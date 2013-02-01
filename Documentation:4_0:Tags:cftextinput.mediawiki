@@ -22,63 +22,63 @@ java
 | textcolor
 | string
 | false
-| Text color for the control. See bgColor for color options.
+| <nowiki>Text color for the control. See bgColor for color options.</nowiki>
 | implemeted
 
 |-
 | hspace
 | number
 | false
-| Horizontal spacing of the control, in pixels.
+| <nowiki>Horizontal spacing of the control, in pixels.</nowiki>
 | implemeted
 
 |-
 | range
 | string
 | false
-| Minimum value, maximum value range, separated by a comma. Valid only for numeric data.
+| <nowiki>Minimum value, maximum value range, separated by a comma. Valid only for numeric data.</nowiki>
 | implemeted
 
 |-
 | font
 | string
 | false
-| Font name for text.
+| <nowiki>Font name for text.</nowiki>
 | implemeted
 
 |-
 | align
 | string
 | false
-| Alignment value.
+| <nowiki>Alignment value.</nowiki>
 | implemeted
 
 |-
 | width
 | number
 | false
-| Width value of the control, in pixels.
+| <nowiki>Width value of the control, in pixels.</nowiki>
 | implemeted
 
 |-
 | italic
 | boolean
 | false
-| Yes for italicized text, No for normal text. Default is No.
+| <nowiki>Yes for italicized text, No for normal text. Default is No.</nowiki>
 | implemeted
 
 |-
 | bgcolor
 | string
 | false
-| Background color of the control.
+| <nowiki>Background color of the control.</nowiki>
 | implemeted
 
 |-
 | validate
 | boolean
 | false
-| date: verifies format mm/dd/yy.
+| <nowiki>date: verifies format mm/dd/yy.
             eurodate: verifies date format dd/mm/yyyy.
             time: verifies time format hh:mm:ss.
             float: verifies floating point format.
@@ -93,101 +93,101 @@ java
             social_security_number: verifies format ###-##-####. The
                 separator can be a blank.
             regular_expression: matches input against pattern
-                attribute.
+                attribute.</nowiki>
 | implemeted
 
 |-
 | size
 | number
 | false
-| Number of characters displayed before horizontal scroll bar displays.
+| <nowiki>Number of characters displayed before horizontal scroll bar displays.</nowiki>
 | implemeted
 
 |-
 | message
 | string
 | false
-| Message text to display if validation fails.
+| <nowiki>Message text to display if validation fails.</nowiki>
 | implemeted
 
 |-
 | onerror
 | string
 | false
-| Name of a JavaScript function to execute in the event of a failed validation.
+| <nowiki>Name of a JavaScript function to execute in the event of a failed validation.</nowiki>
 | implemeted
 
 |-
 | bold
 | boolean
 | false
-| Yes for boldface text, No for medium text. Default is No.
+| <nowiki>Yes for boldface text, No for medium text. Default is No.</nowiki>
 | implemeted
 
 |-
 | maxlength
 | number
 | false
-| The maximum length of text entered.
+| <nowiki>The maximum length of text entered.</nowiki>
 | implemeted
 
 |-
 | height
 | number
 | false
-| Height value of the control, in pixels.
+| <nowiki>Height value of the control, in pixels.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| A name for the cftextinput control.
+| <nowiki>A name for the cftextinput control.</nowiki>
 | implemeted
 
 |-
 | value
 | string
 | false
-| Initial value that displays in the text control.
+| <nowiki>Initial value that displays in the text control.</nowiki>
 | implemeted
 
 |-
 | notsupported
 | string
 | false
-| The text to display if the page containing a Java applet-based
-	cfform control is opened by a browser that does not support Java or has Java support disabled.
+| <nowiki>The text to display if the page containing a Java applet-based
+	cfform control is opened by a browser that does not support Java or has Java support disabled.</nowiki>
 | implemeted
 
 |-
 | required
 | boolean
 | false
-| Yes or No. If Yes, the user must enter or change text. Default is No.
+| <nowiki>Yes or No. If Yes, the user must enter or change text. Default is No.</nowiki>
 | implemeted
 
 |-
 | onvalidate
 | string
 | false
-| The name of a JavaScript function used to validate user input. The form object, input object,
+| <nowiki>The name of a JavaScript function used to validate user input. The form object, input object,
 	and input object value are passed to the routine, which should return TRUE if validation succeeds and
-	FALSE otherwise. When used, the validate attribute is ignored.
+	FALSE otherwise. When used, the validate attribute is ignored.</nowiki>
 | implemeted
 
 |-
 | vspace
 | number
 | false
-| Vertical spacing of the control, in pixels.
+| <nowiki>Vertical spacing of the control, in pixels.</nowiki>
 | implemeted
 
 |-
 | fontsize
 | number
 | false
-| Font size for text.
+| <nowiki>Font size for text.</nowiki>
 | implemeted
 
 |}

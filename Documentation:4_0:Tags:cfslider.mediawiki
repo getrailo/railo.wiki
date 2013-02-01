@@ -22,195 +22,195 @@ java
 | scale
 | number
 | false
-| Unsigned integer. Defines the slider scale within the value of range.
+| <nowiki>Unsigned integer. Defines the slider scale within the value of range.</nowiki>
 | implemeted
 
 |-
 | vertical
 | boolean
 | false
-| Yes renders the slider in the browser vertically. No renders the slider horizontally.
-	This is the default.
+| <nowiki>Yes renders the slider in the browser vertically. No renders the slider horizontally.
+	This is the default.</nowiki>
 | implemeted
 
 |-
 | hspace
 | number
 | false
-| Horizontal margin spacing to the left and right of slider control, in pixels.
+| <nowiki>Horizontal margin spacing to the left and right of slider control, in pixels.</nowiki>
 | implemeted
 
 |-
 | range
 | string
 | false
-| The values of the left and right slider range. The slider value displays as the slider is moved.
-    Separate values by a comma.
+| <nowiki>The values of the left and right slider range. The slider value displays as the slider is moved.
+    Separate values by a comma.</nowiki>
 | implemeted
 
 |-
 | textcolor
 | string
 | false
-| Slider label text color. Valid entries are: black, magenta,
-	cyan, orange, darkgray, pink, gray, white, lightgray, yellow.
+| <nowiki>Slider label text color. Valid entries are: black, magenta,
+	cyan, orange, darkgray, pink, gray, white, lightgray, yellow.</nowiki>
 | implemeted
 
 |-
 | lookandfeel
 | string
 | false
-| A stylistic choice for the slider.
+| <nowiki>A stylistic choice for the slider.</nowiki>
 | implemeted
 
 |-
 | tickmarklabels
 | string
 | false
-| label used for tickmarks
+| <nowiki>label used for tickmarks</nowiki>
 | implemeted
 
 |-
 | italic
 | boolean
 | false
-| Yes for italicized label text, No for normal text. Default is No.
+| <nowiki>Yes for italicized label text, No for normal text. Default is No.</nowiki>
 | implemeted
 
 |-
 | bgcolor
 | string
 | false
-| Background color of slider label. See textColor for color options.
+| <nowiki>Background color of slider label. See textColor for color options.</nowiki>
 | implemeted
 
 |-
 | onerror
 | string
 | false
-| The name of a valid JavaScript function to execute in the event of a failed validation.
+| <nowiki>The name of a valid JavaScript function to execute in the event of a failed validation.</nowiki>
 | implemeted
 
 |-
 | bold
 | boolean
 | false
-| Enter Yes for bold label text, No for medium text. Default is No.
+| <nowiki>Enter Yes for bold label text, No for medium text. Default is No.</nowiki>
 | implemeted
 
 |-
 | height
 | number
 | false
-| Height of the slider control, in pixels.
+| <nowiki>Height of the slider control, in pixels.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| A name for the cfslider control.
+| <nowiki>A name for the cfslider control.</nowiki>
 | implemeted
 
 |-
 | value
 | number
 | false
-| The starting slider setting. Must be within the values specified in range. Defaults to the
-		minimum value specified in range.
+| <nowiki>The starting slider setting. Must be within the values specified in range. Defaults to the
+		minimum value specified in range.</nowiki>
 | implemeted
 
 |-
 | tickmarkmajor
 | boolean
 | false
-| Yes to render major tickmarks in the slider scale.
+| <nowiki>Yes to render major tickmarks in the slider scale.</nowiki>
 | implemeted
 
 |-
 | notsupported
 | string
 | false
-| The text to display if a page containing a Java applet-based cfform control is opened by a
-		browser that does not support Java or has Java support disabled.
+| <nowiki>The text to display if a page containing a Java applet-based cfform control is opened by a
+		browser that does not support Java or has Java support disabled.</nowiki>
 | implemeted
 
 |-
 | vspace
 | number
 | false
-| Vertical margin spacing above and below slider control, in pixels.
+| <nowiki>Vertical margin spacing above and below slider control, in pixels.</nowiki>
 | implemeted
 
 |-
 | tickmarkminor
 | boolean
 | false
-| Yes to render minor tickmarks in the slider scale.
+| <nowiki>Yes to render minor tickmarks in the slider scale.</nowiki>
 | implemeted
 
 |-
 | font
 | string
 | false
-| Font name for label text.
+| <nowiki>Font name for label text.</nowiki>
 | implemeted
 
 |-
 | width
 | number
 | false
-| Width of the slider control, in pixels.
+| <nowiki>Width of the slider control, in pixels.</nowiki>
 | implemeted
 
 |-
 | align
 | string
 | false
-| Alignment value.
+| <nowiki>Alignment value.</nowiki>
 | implemeted
 
 |-
 | label
 | string
 | false
-| A label that displays with the slider control.
+| <nowiki>A label that displays with the slider control.</nowiki>
 | implemeted
 
 |-
 | message
 | string
 | false
-| Message text to appear if validation fails.
+| <nowiki>Message text to appear if validation fails.</nowiki>
 | implemeted
 
 |-
 | refreshlabel
 | boolean
 | false
-| Yes or No. If Yes, the label is not refreshed when the slider is moved. Default is Yes.
+| <nowiki>Yes or No. If Yes, the label is not refreshed when the slider is moved. Default is Yes.</nowiki>
 | implemeted
 
 |-
 | tickmarkimages
 | string
 | false
-| image used for tickmarks
+| <nowiki>image used for tickmarks</nowiki>
 | implemeted
 
 |-
 | onvalidate
 | string
 | false
-| The name of a valid JavaScript function used to validate user input; in this case,
-		a change to the default slider value.
+| <nowiki>The name of a valid JavaScript function used to validate user input; in this case,
+		a change to the default slider value.</nowiki>
 | implemeted
 
 |-
 | fontsize
 | number
 | false
-| Font size for label text measured in points.
+| <nowiki>Font size for label text measured in points.</nowiki>
 | implemeted
 
 |}

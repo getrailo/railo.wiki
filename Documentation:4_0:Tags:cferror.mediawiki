@@ -22,29 +22,29 @@ java
 | mailto
 | string
 | false
-| The e-mail address of the administrator to notify of the error. The value
-	is available to your custom error page in the MailTo property of the error object.
+| <nowiki>The e-mail address of the administrator to notify of the error. The value
+	is available to your custom error page in the MailTo property of the error object.</nowiki>
 | implemeted
 
 |-
 | template
 | string
 | true
-| The relative path to the custom error page.
+| <nowiki>The relative path to the custom error page.</nowiki>
 | implemeted
 
 |-
 | exception
 | string
 | false
-| Type of exception. Required if type = "exception" or "monitor".
+| <nowiki>Type of exception. Required if type = "exception" or "monitor".</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | true
-| The type of error that the custom error page handles.
+| <nowiki>The type of error that the custom error page handles.</nowiki>
 | implemeted
 
 |}

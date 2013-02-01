@@ -22,50 +22,50 @@ java
 | min
 | number
 | false
-| define the smallest size of a numeric value, used for type range
+| <nowiki>define the smallest size of a numeric value, used for type range</nowiki>
 | implemeted
 
 |-
 | maxlength
 | int
 | false
-| define the maxlength of a value for this types: email, url and string
+| <nowiki>define the maxlength of a value for this types: email, url and string</nowiki>
 | implemeted
 
 |-
 | max
 | number
 | false
-| define the biggest size of a numeric value, used for type range
+| <nowiki>define the biggest size of a numeric value, used for type range</nowiki>
 | implemeted
 
 |-
 | default
 | any
 | false
-| Default value to set the parameter to if it does not exist.
+| <nowiki>Default value to set the parameter to if it does not exist.</nowiki>
 | implemeted
 
 |-
 | pattern
 | string
 | false
-| define a regular expression pattern, to check value against
+| <nowiki>define a regular expression pattern, to check value against</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| The name of the parameter to test, such as Client.Email or Cookie.BackgroundColor. If
-		you omit the DEFAULT attribute, an error occurs if the specified parameter does not exist
+| <nowiki>The name of the parameter to test, such as Client.Email or Cookie.BackgroundColor. If
+		you omit the DEFAULT attribute, an error occurs if the specified parameter does not exist</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| The type of parameter that is required. The default is 'any' and valid values are:
+| <nowiki>The type of parameter that is required. The default is 'any' and valid values are:
 - any: any type of value
 - array: an array of values
 - binary: a binary value
@@ -89,7 +89,7 @@ java
 - usdate: a U.S. date of the format mm/dd/yy, with 1-2 digit days and months, 1-4 digit years
 - variableName: a string formatted according to ColdFusion variable naming conventions
 - xml: XML objects and XML strings
-- zipcode: U.S., 5- or 9-digit format ZIP codes
+- zipcode: U.S., 5- or 9-digit format ZIP codes</nowiki>
 | implemeted
 
 |}

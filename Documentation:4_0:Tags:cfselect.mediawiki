@@ -23,339 +23,339 @@ java
 | visible
 | boolean
 | false
-| Flash only: Boolean value specifying whether to show the control.
+| <nowiki>Flash only: Boolean value specifying whether to show the control.
             Space that would be occupied by an invisible control is
             blank.
-            Default: true
+            Default: true</nowiki>
 | unimplemeted
 
 |-
 | passthrough
 | any
 | false
-| HTML attributes that are not explicitly supported by cfselect. If you specify an attribute and
+| <nowiki>HTML attributes that are not explicitly supported by cfselect. If you specify an attribute and
 		its value, the attribute and its value are passed to the HTML code that is generated for the cfselect
-		tag.
+		tag.</nowiki>
 | implemeted
 
 |-
 | query
 | string
 | false
-| Name of the query to be used to populate the drop-down list box.
+| <nowiki>Name of the query to be used to populate the drop-down list box.</nowiki>
 | implemeted
 
 |-
 | lang
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | id
 | string
 | false
-| ID for form input element.
+| <nowiki>ID for form input element.</nowiki>
 | implemeted
 
 |-
 | onerror
 | string
 | false
-| The name of a valid JavaScript function to execute in the event of a failed validation.
+| <nowiki>The name of a valid JavaScript function to execute in the event of a failed validation.</nowiki>
 | implemeted
 
 |-
 | title
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | selected
 | string
 | false
-| A value matching at least one entry in value to preselect the entry in the drop-down list box.
+| <nowiki>A value matching at least one entry in value to preselect the entry in the drop-down list box.</nowiki>
 | implemeted
 
 |-
 | height
 | number
 | false
-| The height of the control, in pixels.
+| <nowiki>The height of the control, in pixels.</nowiki>
 | unimplemeted
 
 |-
 | style
 | string
 | false
-| Railo passes the
-            style attribute to the browser.
+| <nowiki>Railo passes the
+            style attribute to the browser.</nowiki>
 | implemeted
 
 |-
 | dir
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onblur
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | onmouseup
 | string
 | false
-| JavaScript to run
-            when the user presses a mouse button in the control.
+| <nowiki>JavaScript to run
+            when the user presses a mouse button in the control.</nowiki>
 | implemeted
 
 |-
 | casesensitive
 | boolean
 | false
-| is compare for selected case sensitive or not
+| <nowiki>is compare for selected case sensitive or not</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| Name of the form you are creating.
+| <nowiki>Name of the form you are creating.</nowiki>
 | implemeted
 
 |-
 | queryposition
 | string
 | false
-| If you populate the options list with a query and use HTML
+| <nowiki>If you populate the options list with a query and use HTML
             option child tags to specify additional entries, determines
             the location of the items from the query relative to the items
             from the option tags:
              - above: Put the query items above the options items.
              - below: Put the query items below the options items.
-            Default: above
+            Default: above</nowiki>
 | implemeted
 
 |-
 | value
 | string
 | false
-| The query column value for the list element. Used with the query attribute.
+| <nowiki>The query column value for the list element. Used with the query attribute.</nowiki>
 | implemeted
 
 |-
 | dataformatas
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | datafld
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | required
 | boolean
 | false
-| Yes or No. If Yes, a list element must be selected when the form is submitted, and the size of
-		the drop-down list must be at least two. Default is No.
+| <nowiki>Yes or No. If Yes, a list element must be selected when the form is submitted, and the size of
+		the drop-down list must be at least two. Default is No.</nowiki>
 | implemeted
 
 |-
 | multiple
 | string
 | false
-| Yes or No. Yes permits selection of multiple elements in the drop-down list box. The default
-		is No.
+| <nowiki>Yes or No. Yes permits selection of multiple elements in the drop-down list box. The default
+		is No.</nowiki>
 | implemeted
 
 |-
 | enabled
 | boolean
 | false
-| Flash only: Boolean value specifying whether to show the control.
+| <nowiki>Flash only: Boolean value specifying whether to show the control.
             Space that would be occupied by an invisible control is
             blank.
-            Default: true
+            Default: true</nowiki>
 | implemeted
 
 |-
 | onmousemove
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | ondblclick
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onmouseout
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | width
 | number
 | false
-| The width of the control, in pixels.
+| <nowiki>The width of the control, in pixels.</nowiki>
 | unimplemeted
 
 |-
 | tabindex
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | class
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onkeyup
 | string
 | false
-| JavaScript to run
-            when the user releases a keyboard key in the control.
+| <nowiki>JavaScript to run
+            when the user releases a keyboard key in the control.</nowiki>
 | implemeted
 
 |-
 | label
 | string
 | false
-| Label to put next to the control on a Flash or XML-format form.
+| <nowiki>Label to put next to the control on a Flash or XML-format form.</nowiki>
 | unimplemeted
 
 |-
 | onfocus
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | display
 | string
 | false
-| The query column displayed. Defaults to the value of value. Used with the query attribute.
+| <nowiki>The query column displayed. Defaults to the value of value. Used with the query attribute.</nowiki>
 | implemeted
 
 |-
 | onkeypress
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onkeydown
 | string
 | false
-| JavaScript to run when the user depresses a keyboard
-            key in the control.
+| <nowiki>JavaScript to run when the user depresses a keyboard
+            key in the control.</nowiki>
 | implemeted
 
 |-
 | datasrc
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | editable
 | boolean
 | false
-| Boolean value specifying whether you can edit the
-                    contents of the control.
+| <nowiki>Boolean value specifying whether you can edit the
+                    contents of the control.</nowiki>
 | unimplemeted
 
 |-
 | onchange
 | string
 | false
-| JavaScript to run
-            when the control changes due to user action.
+| <nowiki>JavaScript to run
+            when the control changes due to user action.</nowiki>
 | implemeted
 
 |-
 | onmouseover
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | size
 | number
 | false
-| Number of entries in the drop-down list.
+| <nowiki>Number of entries in the drop-down list.</nowiki>
 | implemeted
 
 |-
 | message
 | string
 | false
-| Message that displays if required = 'Yes' and no selection is made.
+| <nowiki>Message that displays if required = 'Yes' and no selection is made.</nowiki>
 | implemeted
 
 |-
 | onclick
 | string
 | false
-| JavaScript to run when the user clicks the control.
+| <nowiki>JavaScript to run when the user clicks the control.</nowiki>
 | implemeted
 
 |-
 | onmousedown
 | string
 | false
-| JavaScript to run
-            when the user releases a mouse button in the control.
+| <nowiki>JavaScript to run
+            when the user releases a mouse button in the control.</nowiki>
 | implemeted
 
 |-
 | group
 | string
 | false
-| Query column to use to group the items in the drop-down
-            list into a two-level hierarchical list.
+| <nowiki>Query column to use to group the items in the drop-down
+            list into a two-level hierarchical list.</nowiki>
 | implemeted
 
 |-
 | disabled
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | tooltip
 | string
 | false
-| Flash only: Text to display when the mouse pointer hovers over the control.
+| <nowiki>Flash only: Text to display when the mouse pointer hovers over the control.</nowiki>
 | unimplemeted
 
 |}

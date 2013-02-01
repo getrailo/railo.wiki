@@ -21,21 +21,21 @@ java
 | roles
 | any
 | true
-| The Roles of the User
+| <nowiki>The Roles of the User</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| The Name of the User
+| <nowiki>The Name of the User</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | true
-| The Password of the User
+| <nowiki>The Password of the User</nowiki>
 | implemeted
 
 |}

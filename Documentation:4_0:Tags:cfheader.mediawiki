@@ -21,39 +21,39 @@ java
 | statustext
 | string
 | false
-| Text that explains the status code. This attribute is used in conjunction with the
-	statusCode attribute.
+| <nowiki>Text that explains the status code. This attribute is used in conjunction with the
+	statusCode attribute.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| A name for the header.
+| <nowiki>A name for the header.</nowiki>
 | implemeted
 
 |-
 | value
 | string
 | false
-| A value for the HTTP header. This attribute is used in conjunction with the name attribute.
+| <nowiki>A value for the HTTP header. This attribute is used in conjunction with the name attribute.</nowiki>
 | implemeted
 
 |-
 | charset
 | string
 | false
-| The character encoding in which to encode the header value.
+| <nowiki>The character encoding in which to encode the header value.
 
             For more information on character encodings, see:
-            www.w3.org/International/O-charset.html.
+            www.w3.org/International/O-charset.html.</nowiki>
 | implemeted
 
 |-
 | statuscode
 | number
 | false
-| A number that sets the HTTP status code.
+| <nowiki>A number that sets the HTTP status code.</nowiki>
 | implemeted
 
 |}

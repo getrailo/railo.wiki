@@ -21,7 +21,7 @@ java
 | condition
 | boolean
 | false
-| condition o the expression
+| <nowiki>condition o the expression</nowiki>
 | implemeted
 
 |}

@@ -21,14 +21,14 @@ java
 | name
 | string
 | false
-| name for variable, by default it is cfcatch
+| <nowiki>name for variable, by default it is cfcatch</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| Type of catch, default:Any
+| <nowiki>Type of catch, default:Any</nowiki>
 | implemeted
 
 |}

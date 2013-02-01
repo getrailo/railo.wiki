@@ -21,21 +21,21 @@ java
 | source
 | any
 | true
-| Source PDF file to merge. You can specify a PDF variable, a cfdocument variable, or the pathname to a file.
+| <nowiki>Source PDF file to merge. You can specify a PDF variable, a cfdocument variable, or the pathname to a file.</nowiki>
 | implemeted
 
 |-
 | pages
 | string
 | false
-| age or pages of the PDF source file to merge. You can specify a range of pages, for example, "1-5 ", or a comma-separated list of pages, for example, "1-5,9-10,18".
+| <nowiki>age or pages of the PDF source file to merge. You can specify a range of pages, for example, "1-5 ", or a comma-separated list of pages, for example, "1-5,9-10,18".</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | false
-| User or owner password, if the source PDF file is password-protected.
+| <nowiki>User or owner password, if the source PDF file is password-protected.</nowiki>
 | implemeted
 
 |}

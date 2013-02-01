@@ -22,140 +22,140 @@ java
 | fixnewline
 | boolean
 | false
-| - true: changes embedded line-ending characters in string
+| <nowiki>- true: changes embedded line-ending characters in string
             variables to operating-system specific line endings
             - false: (default) do not change embedded line-ending
-            characters in string variables.
+            characters in string variables.</nowiki>
 | implemeted
 
 |-
 | result
 | string
 | false
-| Name of the result value (default:cffile)
+| <nowiki>Name of the result value (default:cffile)</nowiki>
 | implemeted
 
 |-
 | serverpassword
 | string
 | false
-| allow you to access filesystem, also when access is denied for your context
+| <nowiki>allow you to access filesystem, also when access is denied for your context</nowiki>
 | implemeted
 
 |-
 | acl
 | object
 | false
-| An array of struct where each struct represents a permission or grant.
+| <nowiki>An array of struct where each struct represents a permission or grant.
 Example:
-[{email="xxx@yyy.com", permission="full_control"}, {group="all", permission="read"}]
+[{email="xxx@yyy.com", permission="full_control"}, {group="all", permission="read"}]</nowiki>
 | implemeted
 
 |-
 | accept
 | string
 | false
-| list of supported extensions or/and mimetypes.
+| <nowiki>list of supported extensions or/and mimetypes.</nowiki>
 | implemeted
 
 |-
 | filefield
 | string
 | false
-| Name of form field used to select the file.
+| <nowiki>Name of form field used to select the file.</nowiki>
 | implemeted
 
 |-
 | addnewline
 | boolean
 | false
-| Yes: appends newline character to text written to file
+| <nowiki>Yes: appends newline character to text written to file</nowiki>
 | implemeted
 
 |-
 | charset
 | string
 | false
-| Character set name for the file contents.
+| <nowiki>Character set name for the file contents.</nowiki>
 | implemeted
 
 |-
 | destination
 | string
 | false
-| Absolute pathname of directory or file on web server.
+| <nowiki>Absolute pathname of directory or file on web server.</nowiki>
 | implemeted
 
 |-
 | mode
 | string
 | false
-| Applies only to Solaris and HP-UX. Permissions. Octal values of UNIX chmod command. Assigned to owner, group, and other, respectively.
+| <nowiki>Applies only to Solaris and HP-UX. Permissions. Octal values of UNIX chmod command. Assigned to owner, group, and other, respectively.</nowiki>
 | implemeted
 
 |-
 | source
 | string
 | false
-| Absolute pathname of file on web server.
-On Windows, use backward slashes; on UNIX, use forward slashes.
+| <nowiki>Absolute pathname of file on web server.
+On Windows, use backward slashes; on UNIX, use forward slashes.</nowiki>
 | implemeted
 
 |-
 | file
 | string
 | false
-| Absolute pathname of file on web server.
+| <nowiki>Absolute pathname of file on web server.</nowiki>
 | implemeted
 
 |-
 | storeacl
 | object
 | false
-| alias for attribute "acl"
+| <nowiki>alias for attribute "acl"</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | true
-| Type of file manipulation that the tag performs.
+| <nowiki>Type of file manipulation that the tag performs.</nowiki>
 | implemeted
 
 |-
 | nameconflict
 | string
 | false
-| Action to take if filename is the same as that of a file in the directory.
+| <nowiki>Action to take if filename is the same as that of a file in the directory.</nowiki>
 | implemeted
 
 |-
 | attributes
 | string
 | false
-| One attribute (Windows) or a comma-delimited list of attributes (other platforms) to set on the file.
-If omitted, the file's attributes are maintained.
+| <nowiki>One attribute (Windows) or a comma-delimited list of attributes (other platforms) to set on the file.
+If omitted, the file's attributes are maintained.</nowiki>
 | implemeted
 
 |-
 | output
 | any
 | false
-| Content of the file to be created.
+| <nowiki>Content of the file to be created.</nowiki>
 | implemeted
 
 |-
 | strict
 | boolean
 | false
-| if set to true (default), only mimetypes are supported.
+| <nowiki>if set to true (default), only mimetypes are supported.</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | false
-| Name of variable to contain contents of text file.
+| <nowiki>Name of variable to contain contents of text file.</nowiki>
 | implemeted
 
 |}

@@ -22,51 +22,51 @@ java
 | content
 | binary
 | false
-| this attribute is deprecated, use variable instead
+| <nowiki>this attribute is deprecated, use variable instead</nowiki>
 | deprecated
 
 |-
 | range
 | boolean
 | false
-| Yes or No. Yes allows download ranges, no forbids download range, default let it open for client.
+| <nowiki>Yes or No. Yes allows download ranges, no forbids download range, default let it open for client.</nowiki>
 | implemeted
 
 |-
 | file
 | string
 | false
-| The name of the file being retrieved
+| <nowiki>The name of the file being retrieved</nowiki>
 | implemeted
 
 |-
 | deletefile
 | boolean
 | false
-| Yes or No. Yes deletes the file after the download operation. Defaults to No.
-	This attribute applies only if you specify a file with the file attribute.
+| <nowiki>Yes or No. Yes deletes the file after the download operation. Defaults to No.
+	This attribute applies only if you specify a file with the file attribute.</nowiki>
 | implemeted
 
 |-
 | reset
 | boolean
 | false
-| Yes or No. Yes discards output that precedes the call to cfcontent. No preserves the output that precedes the call. Defaults to Yes. The reset
-		and file attributes are mutually exclusive. If you specify a file, the reset attribute has no effect.
+| <nowiki>Yes or No. Yes discards output that precedes the call to cfcontent. No preserves the output that precedes the call. Defaults to Yes. The reset
+		and file attributes are mutually exclusive. If you specify a file, the reset attribute has no effect.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| Defines the File/ MIME content type returned by the current page.
+| <nowiki>Defines the File/ MIME content type returned by the current page.</nowiki>
 | implemeted
 
 |-
 | variable
 | any
 | false
-| the variable name to the content to output as binary
+| <nowiki>the variable name to the content to output as binary</nowiki>
 | implemeted
 
 |}

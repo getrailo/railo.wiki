@@ -21,21 +21,21 @@ java
 | wraptext
 | number
 | false
-| Specifies the maximum line length, in characters of the mail text
+| <nowiki>Specifies the maximum line length, in characters of the mail text</nowiki>
 | implemeted
 
 |-
 | charset
 | string
 | false
-| The character encoding in which the part text is encoded
+| <nowiki>The character encoding in which the part text is encoded</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | true
-| The MIME media type of the part
+| <nowiki>The MIME media type of the part</nowiki>
 | implemeted
 
 |}

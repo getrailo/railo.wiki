@@ -21,305 +21,305 @@ java
 | showborder
 | boolean
 | false
-| Whether to display a border around the chart
+| <nowiki>Whether to display a border around the chart</nowiki>
 | implemeted
 
 |-
 | showxlabel
 | boolean
 | false
-| yes: shows the x-axis labels
+| <nowiki>yes: shows the x-axis labels</nowiki>
 | implemeted
 
 |-
 | tipbgcolor
 | string
 | false
-| color for control. For a hex value, use the form:
+| <nowiki>color for control. For a hex value, use the form:
             textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
-            signs or none.
+            signs or none.</nowiki>
 | unimplemeted
 
 |-
 | showmarkers
 | boolean
 | false
-| Applies to chartseries type attribute values line, curve
+| <nowiki>Applies to chartseries type attribute values line, curve
             and scatter.
-            yes: display markers at data points
+            yes: display markers at data points</nowiki>
 | implemeted
 
 |-
 | yaxistype
 | string
 | false
-| Currently has no effect, as Y axis is always used for data
-            values. Valid values are category and scale
+| <nowiki>Currently has no effect, as Y axis is always used for data
+            values. Valid values are category and scale</nowiki>
 | unimplemeted
 
 |-
 | gridlines
 | number
 | false
-| Number of grid lines to display on value axis, including
-            axis; positive integer.
+| <nowiki>Number of grid lines to display on value axis, including
+            axis; positive integer.</nowiki>
 | unimplemeted
 
 |-
 | title
 | string
 | false
-| Title of the chart.
+| <nowiki>Title of the chart.</nowiki>
 | implemeted
 
 |-
 | scalefrom
 | number
 | false
-| Y-axis minimum value; integer
+| <nowiki>Y-axis minimum value; integer</nowiki>
 | implemeted
 
 |-
 | style
 | string
 | false
-| XML file or string to use to specify the style of the chart.
+| <nowiki>XML file or string to use to specify the style of the chart.</nowiki>
 | unimplemeted
 
 |-
 | fontbold
 | boolean
 | false
-| Yes: displays grid control text in bold
+| <nowiki>Yes: displays grid control text in bold</nowiki>
 | implemeted
 
 |-
 | showxgridlines
 | boolean
 | false
-| yes: display X-axis gridlines
+| <nowiki>yes: display X-axis gridlines</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| Page variable name. String. Generates the the graph as
+| <nowiki>Page variable name. String. Generates the the graph as
             binary data and assigns it to the specified variable.
             Suppresses chart display. You can use the name value in
-            the cffile tag to write the chart to a file.
+            the cffile tag to write the chart to a file.</nowiki>
 | implemeted
 
 |-
 | sortxaxis
 | boolean
 | false
-| Display column labels in alphabetic order along X-axis.
-            Ignored if the xAxisType attribute is scale.
+| <nowiki>Display column labels in alphabetic order along X-axis.
+            Ignored if the xAxisType attribute is scale.</nowiki>
 | implemeted
 
 |-
 | chartheight
 | number
 | false
-| Chart height; integer number of pixels
+| <nowiki>Chart height; integer number of pixels</nowiki>
 | implemeted
 
 |-
 | chartwidth
 | number
 | false
-| Chart width; integer number of pixels
+| <nowiki>Chart width; integer number of pixels</nowiki>
 | implemeted
 
 |-
 | markersize
 | number
 | false
-| Size of data point marker. in pixels. Integer.
+| <nowiki>Size of data point marker. in pixels. Integer.</nowiki>
 | implemeted
 
 |-
 | labelformat
 | string
 | false
-| Format for Y-axis labels.
+| <nowiki>Format for Y-axis labels.</nowiki>
 | implemeted
 
 |-
 | databackgroundcolor
 | string
 | false
-| color for control. For a hex value, use the form:
+| <nowiki>color for control. For a hex value, use the form:
             textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
-            signs or none.
+            signs or none.</nowiki>
 | implemeted
 
 |-
 | foregroundcolor
 | string
 | false
-| color for control. For a hex value, use the form:
+| <nowiki>color for control. For a hex value, use the form:
             textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
-            signs or none.
+            signs or none.</nowiki>
 | implemeted
 
 |-
 | yoffset
 | number
 | false
-| Applies if show3D="yes". Number of units by which to
-            display the chart as angled, horizontally.
+| <nowiki>Applies if show3D="yes". Number of units by which to
+            display the chart as angled, horizontally.</nowiki>
 | implemeted
 
 |-
 | font
 | string
 | false
-| Font of data in column.
+| <nowiki>Font of data in column.</nowiki>
 | implemeted
 
 |-
 | pieslicestyle
 | string
 | false
-| Applies to chartseries type attribute value pie.
+| <nowiki>Applies to chartseries type attribute value pie.</nowiki>
 | implemeted
 
 |-
 | show3d
 | boolean
 | false
-| Display chart with three-dimensional appearance.
+| <nowiki>Display chart with three-dimensional appearance.</nowiki>
 | implemeted
 
 |-
 | xaxistype
 | string
 | false
-| - category The axis indicates the data category. Data is
+| <nowiki>- category The axis indicates the data category. Data is
             sorted according to the sortXAxis attribute.
             - scale The axis is numeric. All cfchartdata item attribute
             values must numeric. The X axis is automatically sorted
-            numerically.
+            numerically.</nowiki>
 | unimplemeted
 
 |-
 | showtooltip
 | boolean
 | false
-| show the tooltip or not
+| <nowiki>show the tooltip or not</nowiki>
 | implemeted
 
 |-
 | format
 | string
 | false
-| File format in which to save graph.
+| <nowiki>File format in which to save graph.</nowiki>
 | implemeted
 
 |-
 | backgroundcolor
 | string
 | false
-| Color of the area between the data background and the chart
+| <nowiki>Color of the area between the data background and the chart
             border, around labels and around the legend. Hexadecimal
             value or supported named color. For a hex value, use the form:
             textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
-            signs or none.
+            signs or none.</nowiki>
 | implemeted
 
 |-
 | scaleto
 | number
 | false
-| Y-axis max value; integer
+| <nowiki>Y-axis max value; integer</nowiki>
 | implemeted
 
 |-
 | url
 | string
 | false
-| URL to open if the user clicks item in a data series; the
-            onClick destination page.
+| <nowiki>URL to open if the user clicks item in a data series; the
+            onClick destination page.</nowiki>
 | implemeted
 
 |-
 | xaxistitle
 | string
 | false
-| text; X-axis title
+| <nowiki>text; X-axis title</nowiki>
 | implemeted
 
 |-
 | seriesplacement
 | string
 | false
-| Applies to charts that have more than one data series.
-            Relative positions of series.
+| <nowiki>Applies to charts that have more than one data series.
+            Relative positions of series.</nowiki>
 | unimplemeted
 
 |-
 | fontitalic
 | boolean
 | false
-| Yes: displays grid control text in italics
+| <nowiki>Yes: displays grid control text in italics</nowiki>
 | implemeted
 
 |-
 | xoffset
 | number
 | false
-| Applies if show3D="yes". Number of units by which to
-            display the chart as angled, horizontally
+| <nowiki>Applies if show3D="yes". Number of units by which to
+            display the chart as angled, horizontally</nowiki>
 | implemeted
 
 |-
 | source
 | string
 | false
-| variable name of the source path, if set the path to the source file is returned and no image tag is written to response strea.
+| <nowiki>variable name of the source path, if set the path to the source file is returned and no image tag is written to response strea.</nowiki>
 | implemeted
 
 |-
 | showygridlines
 | boolean
 | false
-| yes: display Y-axis gridlines
+| <nowiki>yes: display Y-axis gridlines</nowiki>
 | implemeted
 
 |-
 | tipstyle
 | string
 | false
-| Determines the action that opens a popup window to display
+| <nowiki>Determines the action that opens a popup window to display
             information about the current chart element.
             - mouseDown: display if the user positions the cursor at the element
             and clicks the mouse. Applies only to Flash format graph files (Flash not supported).
             - mouseOver: displays if the user positions the cursor at the element
-            - none: suppresses display
+            - none: suppresses display</nowiki>
 | unimplemeted
 
 |-
 | yaxistitle
 | string
 | false
-| text; X-axis title
+| <nowiki>text; X-axis title</nowiki>
 | implemeted
 
 |-
 | showlegend
 | boolean
 | false
-| yes: if chart contains more than one data series, display
-            legend
+| <nowiki>yes: if chart contains more than one data series, display
+            legend</nowiki>
 | implemeted
 
 |-
 | fontsize
 | number
 | false
-| Size of text in column.
+| <nowiki>Size of text in column.</nowiki>
 | implemeted
 
 |}

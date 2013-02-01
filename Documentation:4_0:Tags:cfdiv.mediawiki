@@ -21,37 +21,37 @@ cfml
 | id
 | string
 | false
-| The HTML ID attribute value to assign to the generated container tag.
+| <nowiki>The HTML ID attribute value to assign to the generated container tag.</nowiki>
 | implemeted
 
 |-
 | bind
 | string
 | false
-| A bind expression that returns the container contents. Note: If a CFML page specified in this attribute contains tags that use AJAX features, such as cfform, cfgrid, and cfwindow, you must use a tag on the page with the tag. For more information, see cfajaximport.
+| <nowiki>A bind expression that returns the container contents. Note: If a CFML page specified in this attribute contains tags that use AJAX features, such as cfform, cfgrid, and cfwindow, you must use a tag on the page with the tag. For more information, see cfajaximport.</nowiki>
 | implemeted
 
 |-
 | onbinderror
 | string
 | false
-| The name of a JavaScript function to execute if evaluating a bind expression results in an error. The function must take two attributes: an HTTP status code and a message.
+| <nowiki>The name of a JavaScript function to execute if evaluating a bind expression results in an error. The function must take two attributes: an HTTP status code and a message.</nowiki>
 | implemeted
 
 |-
 | tagname
 | string
 | false
-| The HTML container tag to create.
+| <nowiki>The HTML container tag to create.</nowiki>
 | implemeted
 
 |-
 | bindonload
 | boolean
 | false
-| - true (executes the bind attribute expression when first loading the tag. 
+| <nowiki>- true (executes the bind attribute expression when first loading the tag. 
 		- false (does not execute the bind attribute expression until the first bound event)
-		To use this attribute, you must also specify a bind attribute
+		To use this attribute, you must also specify a bind attribute</nowiki>
 | implemeted
 
 |}

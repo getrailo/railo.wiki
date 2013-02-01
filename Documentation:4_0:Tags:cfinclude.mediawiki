@@ -22,14 +22,14 @@ java
 | template
 | string
 | true
-| A logical path to an existing page.
+| <nowiki>A logical path to an existing page.</nowiki>
 | implemeted
 
 |-
 | runonce
 | boolean
 | false
-| if set to true, the given template is only included once within the current request.
+| <nowiki>if set to true, the given template is only included once within the current request.</nowiki>
 | implemeted
 
 |}

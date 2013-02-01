@@ -21,78 +21,78 @@ java
 | caller
 | struct
 | false
-| scope used for var evaluation, if not defined the current scope is used.
+| <nowiki>scope used for var evaluation, if not defined the current scope is used.</nowiki>
 | hidden
 
 |-
 | text
 | string
 | false
-| User-defined string, which can include simple variable,
+| <nowiki>User-defined string, which can include simple variable,
             but not complex variables such as arrays. Outputs to cflog
-            text attribute
+            text attribute</nowiki>
 | implemeted
 
 |-
 | category
 | string
 | false
-| User-defined string for identifying trace groups
+| <nowiki>User-defined string for identifying trace groups</nowiki>
 | implemeted
 
 |-
 | var
 | string
 | false
-| The name of a simple or complex variable to display.
+| <nowiki>The name of a simple or complex variable to display.
 
             Useful for displaying a temporary value, or a value that
-            does not display on any CFM page.
+            does not display on any CFM page.</nowiki>
 | implemeted
 
 |-
 | inline
 | boolean
 | false
-| Displays trace code in line on the page in the
+| <nowiki>Displays trace code in line on the page in the
             location of the cftrace tag, addition to the debugging
-            information output.
+            information output.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| Corresponds to the cflog type attribute; displays an
+| <nowiki>Corresponds to the cflog type attribute; displays an
             appropriate icon.
             - Information
             - Warning
             - Error
-            - Fatal
+            - Fatal</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | false
-| The name of a simple or complex variable to display.
+| <nowiki>The name of a simple or complex variable to display.
 
             Useful for displaying a temporary value, or a value that
-            does not display on any CFM page (alias for attribute "var").
+            does not display on any CFM page (alias for attribute "var").</nowiki>
 | implemeted
 
 |-
 | follow
 | boolean
 | false
-| If true, Railo follows the object defined in the [var] attribute and will log any changes to it. Ignored when attribute [var] is not defined.
+| <nowiki>If true, Railo follows the object defined in the [var] attribute and will log any changes to it. Ignored when attribute [var] is not defined.</nowiki>
 | implemeted
 
 |-
 | abort
 | boolean
 | false
-| Calls cfabort tag when the tag is executed
+| <nowiki>Calls cfabort tag when the tag is executed</nowiki>
 | implemeted
 
 |}

@@ -21,77 +21,77 @@ cfml
 | tabheight
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tabsenable
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | style
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tabsload
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tabsselect
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | jslib
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tabsadd
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tabsdisable
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | type
 | string
 | true
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | tabsremove
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |}

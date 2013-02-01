@@ -21,14 +21,14 @@ java
 | basetag
 | string
 | true
-| The name of the base tag.
+| <nowiki>The name of the base tag.</nowiki>
 | implemeted
 
 |-
 | datacollection
 | string
 | false
-| The name of the structure in which the base tag stores subtag data.
+| <nowiki>The name of the structure in which the base tag stores subtag data.</nowiki>
 | implemeted
 
 |}

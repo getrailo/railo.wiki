@@ -23,7 +23,7 @@ java
 | condition
 | boolean
 | false
-| Expression condition
+| <nowiki>Expression condition</nowiki>
 | implemeted
 
 |}

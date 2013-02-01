@@ -21,97 +21,97 @@ cfml
 | keys
 | number
 | false
-| For a structure, number of keys to display.
+| <nowiki>For a structure, number of keys to display.</nowiki>
 | implemeted
 
 |-
 | var
 | any
 | false
-| Variable to display. Enclose a variable name in pound signs.
+| <nowiki>Variable to display. Enclose a variable name in pound signs.</nowiki>
 | implemeted
 
 |-
 | eval
 | any
 | false
-| name of the variable to display, also used as label, when no label defined.
+| <nowiki>name of the variable to display, also used as label, when no label defined.</nowiki>
 | implemeted
 
 |-
 | showudfs
 | boolean
 | false
-| show UDFs in cfdump output.
+| <nowiki>show UDFs in cfdump output.</nowiki>
 | implemeted
 
 |-
 | label
 | string
 | false
-| header for the dump output.
+| <nowiki>header for the dump output.</nowiki>
 | implemeted
 
 |-
 | show
 | string
 | false
-| show column or keys.
+| <nowiki>show column or keys.</nowiki>
 | implemeted
 
 |-
 | format
 | string
 | false
-| specify the output format of the dump, the following formats are supported:
+| <nowiki>specify the output format of the dump, the following formats are supported:
 - simple: - a simple html output (no javascript or css)
 - text (default when output equal console): plain text output (no html)
 - html (default when output  equal "browser"): regular output with html/css/javascript
-- classic: classic view with html/css/javascript
+- classic: classic view with html/css/javascript</nowiki>
 | implemeted
 
 |-
 | metainfo
 | boolean
 | false
-| Includes information about the query in the cfdump results.
+| <nowiki>Includes information about the query in the cfdump results.</nowiki>
 | implemeted
 
 |-
 | hide
 | string
 | false
-| hide column or keys.
+| <nowiki>hide column or keys.</nowiki>
 | implemeted
 
 |-
 | expand
 | boolean
 | false
-| expands views
+| <nowiki>expands views</nowiki>
 | implemeted
 
 |-
 | output
 | string
 | false
-| Where to send the results:
+| <nowiki>Where to send the results:
 - console: the result is written to the console (System.out).
-- browser (default): the result is written the the browser response stream.
+- browser (default): the result is written the the browser response stream.</nowiki>
 | implemeted
 
 |-
 | top
 | number
 | false
-| The number of rows to display.
+| <nowiki>The number of rows to display.</nowiki>
 | implemeted
 
 |-
 | abort
 | boolean
 | false
-| stops further processing of request.
+| <nowiki>stops further processing of request.</nowiki>
 | implemeted
 
 |}

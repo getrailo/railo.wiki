@@ -21,7 +21,7 @@ java
 | language
 | string
 | false
-| language used inside cfscript (only cfml supported in this version)
+| <nowiki>language used inside cfscript (only cfml supported in this version)</nowiki>
 | implemeted
 
 |}

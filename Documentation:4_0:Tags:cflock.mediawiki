@@ -29,54 +29,54 @@ java
 | id
 | string
 | false
-| alias for name
+| <nowiki>alias for name</nowiki>
 | implemeted
 
 |-
 | scope
 | string
 | false
-| Specifies the scope as one of the following: Application, Server, or Session. This attribute is mutually
-	exclusive with the name attribute.
+| <nowiki>Specifies the scope as one of the following: Application, Server, or Session. This attribute is mutually
+	exclusive with the name attribute.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| Specifies the name of the lock. Only one request can execute inside a cflock tag with a given
+| <nowiki>Specifies the name of the lock. Only one request can execute inside a cflock tag with a given
 	name. Therefore, providing the name attribute allows for synchronizing access to resources from
 	different parts of an application. Lock names are global to a server. They are shared
 	between applications and user sessions, but not across clustered servers. This attribute is mutually
 	exclusive with the scope attribute. Therefore, do not specify the scope attribute and the name attribute
-	in a tag. The value of name cannot be an empty string.
+	in a tag. The value of name cannot be an empty string.</nowiki>
 | implemeted
 
 |-
 | throwontimeout
 | boolean
 | false
-| Yes or No. Specifies how timeout conditions are handled. If the value is Yes, an exception is
+| <nowiki>Yes or No. Specifies how timeout conditions are handled. If the value is Yes, an exception is
 	generated to provide notification of the timeout. If the value is No, execution continues past the
-   cfclock tag. Default is Yes.
+   cfclock tag. Default is Yes.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| readOnly or Exclusive. Specifies the type of lock: read-only or exclusive. Default is Exclusive.
+| <nowiki>readOnly or Exclusive. Specifies the type of lock: read-only or exclusive. Default is Exclusive.
 	A read-only lock allows more than one request to read shared data. An exclusive lock allows only one
-	request to read or write to shared data.
+	request to read or write to shared data.</nowiki>
 | implemeted
 
 |-
 | timeout
 | object
 | true
-| Specifies the maximum amount of time, in seconds, to wait to obtain a lock. If a lock can be
+| <nowiki>Specifies the maximum amount of time, in seconds, to wait to obtain a lock. If a lock can be
 		obtained within the specified period, execution continues inside the body of the tag. Otherwise, the
-		behavior depends on the value of the throwOnTimeout attribute.
+		behavior depends on the value of the throwOnTimeout attribute.</nowiki>
 | implemeted
 
 |}

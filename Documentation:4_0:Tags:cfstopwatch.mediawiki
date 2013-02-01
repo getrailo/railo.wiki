@@ -21,14 +21,14 @@ java
 | label
 | string
 | false
-| Label of the stopwatch
+| <nowiki>Label of the stopwatch</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | false
-| Name of variable to write time to it
+| <nowiki>Name of variable to write time to it</nowiki>
 | implemeted
 
 |}

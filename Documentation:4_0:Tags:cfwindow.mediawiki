@@ -21,119 +21,119 @@ cfml
 | initshow
 | boolean
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | width
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | buttons
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | jslib
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | onbinderror
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | minwidth
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | title
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | height
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | source
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | resizable
 | boolean
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | modal
 | boolean
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | refreshonshow
 | boolean
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | draggable
 | boolean
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | y
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | minheight
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | x
 | numeric
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |}

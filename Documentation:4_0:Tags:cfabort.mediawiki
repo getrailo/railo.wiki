@@ -21,16 +21,16 @@ java
 | showerror
 | string
 | false
-| The error to display when cfabort executes.
-				The error message displays in the standard CFML error page.
+| <nowiki>The error to display when cfabort executes.
+				The error message displays in the standard CFML error page.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| define if only current page execution will aborted or the hole request.
-				values are "page" for the current page or "request" for all.
+| <nowiki>define if only current page execution will aborted or the hole request.
+				values are "page" for the current page or "request" for all.</nowiki>
 | implemeted
 
 |}

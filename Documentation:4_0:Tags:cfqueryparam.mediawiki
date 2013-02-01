@@ -23,55 +23,55 @@ java
 | scale
 | number
 | false
-| Number of decimal places of the parameter. The default value is zero.
+| <nowiki>Number of decimal places of the parameter. The default value is zero.</nowiki>
 | implemeted
 
 |-
 | cfsqltype
 | string
 | false
-| The SQL type that the parameter (any type) will be bound to.
+| <nowiki>The SQL type that the parameter (any type) will be bound to.</nowiki>
 | implemeted
 
 |-
 | maxlength
 | number
 | false
-| Maximum length of the parameter. The default value is the length of the string specified in
-	the value attribute.
+| <nowiki>Maximum length of the parameter. The default value is the length of the string specified in
+	the value attribute.</nowiki>
 | implemeted
 
 |-
 | value
 | any
 | false
-| Specifies the actual value that Railo passes to the right of the comparison operator in a
-	where clause.
+| <nowiki>Specifies the actual value that Railo passes to the right of the comparison operator in a
+	where clause.</nowiki>
 | implemeted
 
 |-
 | list
 | boolean
 | false
-| Yes or No. Indicates that the parameter value of the value attribute is a list of values,
-	separated by a separator character. The default is No
+| <nowiki>Yes or No. Indicates that the parameter value of the value attribute is a list of values,
+	separated by a separator character. The default is No</nowiki>
 | implemeted
 
 |-
 | separator
 | string
 | false
-| Specifies the character that separates values in the list of parameter values in the value
+| <nowiki>Specifies the character that separates values in the list of parameter values in the value
 	attribute. The default is a comma. If you specify a list of values for the value attribute, you must
-	also specify the list attribute.
+	also specify the list attribute.</nowiki>
 | implemeted
 
 |-
 | null
 | boolean
 | false
-| Yes or No. Indicates whether the parameter is passed as a null. If Yes, the tag ignores the
-	value attribute. The default is No.
+| <nowiki>Yes or No. Indicates whether the parameter is passed as a null. If Yes, the tag ignores the
+	value attribute. The default is No.</nowiki>
 | implemeted
 
 |}

@@ -21,67 +21,67 @@ java
 | default
 | string
 | false
-| This sets the default value on the property when the object is created.
+| <nowiki>This sets the default value on the property when the object is created.</nowiki>
 | implemeted
 
 |-
 | getter
 | boolean
 | false
-| Specifies whether to generate getter methods or not
+| <nowiki>Specifies whether to generate getter methods or not</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| A string; a property name. Must be a static value.
+| <nowiki>A string; a property name. Must be a static value.</nowiki>
 | implemeted
 
 |-
 | setter
 | boolean
 | false
-| Specifies whether to generate setter methods or not
+| <nowiki>Specifies whether to generate setter methods or not</nowiki>
 | implemeted
 
 |-
 | hint
 | string
 | false
-| Text to be displayed when using introspection to show
+| <nowiki>Text to be displayed when using introspection to show
             information about the CFC. This attribute can be useful
-            for describing the purpose of the parameter.
+            for describing the purpose of the parameter.</nowiki>
 | implemeted
 
 |-
 | access
 | string
 | false
-| The client security context from which the method can be invoked
+| <nowiki>The client security context from which the method can be invoked</nowiki>
 | implemeted
 
 |-
 | required
 | boolean
 | false
-| Whether the parameter is required
+| <nowiki>Whether the parameter is required</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| A string; a property type name; data type.
+| <nowiki>A string; a property type name; data type.</nowiki>
 | implemeted
 
 |-
 | displayname
 | string
 | false
-| A value to be displayed when using introspection to show
+| <nowiki>A value to be displayed when using introspection to show
             information about the CFC. The value appears in parentheses
-            following the property name.
+            following the property name.</nowiki>
 | implemeted
 
 |}

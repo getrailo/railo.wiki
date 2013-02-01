@@ -21,232 +21,232 @@ java
 | graphheight
 | number
 | false
-| Height of the graph, in pixels. Default is 240.
+| <nowiki>Height of the graph, in pixels. Default is 240.</nowiki>
 | implemeted
 
 |-
 | query
 | string
 | false
-| Name of the query containing the data to graph. Required if you do not use cfgraphdata tags in the cfgraph tag body to specify the data values.
+| <nowiki>Name of the query containing the data to graph. Required if you do not use cfgraphdata tags in the cfgraph tag body to specify the data values.</nowiki>
 | implemeted
 
 |-
 | valuelabelsize
 | number
 | false
-| The size the value text, in points.
+| <nowiki>The size the value text, in points.</nowiki>
 | implemeted
 
 |-
 | titlefont
 | string
 | false
-| The font used to display the title.
+| <nowiki>The font used to display the title.</nowiki>
 | implemeted
 
 |-
 | urlcolumn
 | string
 | false
-| Query column containing URL information to load when the user clicks the corresponding data point.
+| <nowiki>Query column containing URL information to load when the user clicks the corresponding data point.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | true
-| Type of chart to display.
+| <nowiki>Type of chart to display.</nowiki>
 | implemeted
 
 |-
 | gridlines
 | number
 | false
-| An integer that specifies the number of grid lines to display on the chart between the top and bottom lines.
+| <nowiki>An integer that specifies the number of grid lines to display on the chart between the top and bottom lines.</nowiki>
 | implemeted
 
 |-
 | bordercolor
 | string
 | false
-| Border color.
+| <nowiki>Border color.</nowiki>
 | implemeted
 
 |-
 | title
 | string
 | false
-| Title to display centered above the chart, or below the chart if the legend is above the chart.
+| <nowiki>Title to display centered above the chart, or below the chart if the legend is above the chart.</nowiki>
 | implemeted
 
 |-
 | scalefrom
 | number
 | false
-| The minimum value of the graph value axis (the vertical axis for Bar charts, the horizontal axis for HorizontalBar charts).
+| <nowiki>The minimum value of the graph value axis (the vertical axis for Bar charts, the horizontal axis for HorizontalBar charts).</nowiki>
 | implemeted
 
 |-
 | colorlist
 | string
 | false
-| Comma delimited list of colors to use for each data point.
+| <nowiki>Comma delimited list of colors to use for each data point.</nowiki>
 | implemeted
 
 |-
 | showitemlabel
 | boolean
 | false
-| Specifies whether to put item labels on the horizontal axis of bar charts and the vertical axis of HorizontalBar charts.
+| <nowiki>Specifies whether to put item labels on the horizontal axis of bar charts and the vertical axis of HorizontalBar charts.</nowiki>
 | implemeted
 
 |-
 | valuecolumn
 | string
 | false
-| Query column that contains the data values.
-      Required if you do not use cfgraphdata tags in the cfgraph tag body to specify the data values.
+| <nowiki>Query column that contains the data values.
+      Required if you do not use cfgraphdata tags in the cfgraph tag body to specify the data values.</nowiki>
 | implemeted
 
 |-
 | legendfont
 | string
 | false
-| The font used to display the legend.
+| <nowiki>The font used to display the legend.</nowiki>
 | implemeted
 
 |-
 | showvaluelabel
 | boolean
 | false
-| Specifies whether values are displayed for the data points.
+| <nowiki>Specifies whether values are displayed for the data points.</nowiki>
 | implemeted
 
 |-
 | barspacing
 | number
 | false
-| Spacing between bars in the chart, in pixels.
+| <nowiki>Spacing between bars in the chart, in pixels.</nowiki>
 | implemeted
 
 |-
 | graphwidth
 | number
 | false
-| Width of the graph, in pixels. Default is 320.
+| <nowiki>Width of the graph, in pixels. Default is 320.</nowiki>
 | implemeted
 
 |-
 | fileformat
 | string
 | false
-| File type to be used for the output displayed in the browser.
+| <nowiki>File type to be used for the output displayed in the browser.</nowiki>
 | implemeted
 
 |-
 | linecolor
 | string
 | false
-| The color used to draw the data line.
+| <nowiki>The color used to draw the data line.</nowiki>
 | implemeted
 
 |-
 | valuelabelfont
 | string
 | false
-| The font used to display data values.
+| <nowiki>The font used to display data values.</nowiki>
 | implemeted
 
 |-
 | fill
 | number
 | false
-| Width of the graph line, in pixels.
+| <nowiki>Width of the graph line, in pixels.</nowiki>
 | implemeted
 
 |-
 | itemlabelorientation
 | string
 | false
-| Orientation of item labels.
+| <nowiki>Orientation of item labels.</nowiki>
 | implemeted
 
 |-
 | backgroundcolor
 | string
 | false
-| Color of the chart background.
+| <nowiki>Color of the chart background.</nowiki>
 | implemeted
 
 |-
 | scaleto
 | number
 | false
-| The maximum value of the graph value axis.
+| <nowiki>The maximum value of the graph value axis.</nowiki>
 | implemeted
 
 |-
 | valuelocation
 | string
 | false
-| Where value labels are placed.
+| <nowiki>Where value labels are placed.</nowiki>
 | implemeted
 
 |-
 | depth
 | number
 | false
-| Depth of 3D chart appearance, in pixels.
+| <nowiki>Depth of 3D chart appearance, in pixels.</nowiki>
 | implemeted
 
 |-
 | url
 | string
 | false
-| A URL to load when the user clicks any data point on the chart.
+| <nowiki>A URL to load when the user clicks any data point on the chart.</nowiki>
 | implemeted
 
 |-
 | linewidth
 | number
 | false
-| Specifies whether to fill the area below the line with the line color to create an area graph.
+| <nowiki>Specifies whether to fill the area below the line with the line color to create an area graph.</nowiki>
 | implemeted
 
 |-
 | borderwidth
 | string
 | false
-| Border thickness, in pixels.
+| <nowiki>Border thickness, in pixels.</nowiki>
 | implemeted
 
 |-
 | itemlabelsize
 | number
 | false
-| The size of the item labels, in points.
+| <nowiki>The size of the item labels, in points.</nowiki>
 | implemeted
 
 |-
 | showlegend
 | string
 | false
-| The placement of the legend that identifies colors with the data labels.
+| <nowiki>The placement of the legend that identifies colors with the data labels.</nowiki>
 | implemeted
 
 |-
 | itemcolumn
 | string
 | false
-| Query column that contains the item label for the corresponding data point. The item labels appear in the chart legend.
+| <nowiki>Query column that contains the item label for the corresponding data point. The item labels appear in the chart legend.</nowiki>
 | implemeted
 
 |-
 | itemlabelfont
 | string
 | false
-| The font used for the item labels.
+| <nowiki>The font used for the item labels.</nowiki>
 | implemeted
 
 |}

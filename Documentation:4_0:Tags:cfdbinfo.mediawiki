@@ -21,42 +21,42 @@ java
 | username
 | string
 | false
-| User name to connect to the database.
+| <nowiki>User name to connect to the database.</nowiki>
 | implemeted
 
 |-
 | pattern
 | string
 | false
-| Specifies a filter to retrieve information about specific tables, columns, or stored procedures
+| <nowiki>Specifies a filter to retrieve information about specific tables, columns, or stored procedures</nowiki>
 | implemeted
 
 |-
 | dbname
 | string
 | false
-| Name of the database
+| <nowiki>Name of the database</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| Name to use to refer to the result.
+| <nowiki>Name to use to refer to the result.</nowiki>
 | implemeted
 
 |-
 | table
 | string
 | false
-| Name of the table from which you retrieve information.
+| <nowiki>Name of the table from which you retrieve information.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | true
-| Type of information to get:
+| <nowiki>Type of information to get:
 - dbnames: database name and type
 - tables: information to all tables
 - columns: column information to a single table/view
@@ -66,35 +66,35 @@ java
 - foreignkeys: information to all foreignkeys
 - index: information to all indexes
 
-,tables,columns,version,procedures,foreignkeys,index,users
+,tables,columns,version,procedures,foreignkeys,index,users</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | false
-| Password to connect to the database.
+| <nowiki>Password to connect to the database.</nowiki>
 | implemeted
 
 |-
 | dbnames
 | string
 | false
-| Name of the database (alias for dbname)
+| <nowiki>Name of the database (alias for dbname)</nowiki>
 | implemeted
 
 |-
 | procedure
 | string
 | false
-| Name of the procedure from which you retrieve information.
+| <nowiki>Name of the procedure from which you retrieve information.</nowiki>
 | implemeted
 
 |-
 | datasource
 | string
 | false
-| Datasource to use to connect to the database.
+| <nowiki>Datasource to use to connect to the database.</nowiki>
 | implemeted
 
 |}

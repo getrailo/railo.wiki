@@ -21,194 +21,194 @@ java
 | result
 | string
 | false
-| Specifies a name for the structure in which cfquery returns
+| <nowiki>Specifies a name for the structure in which cfquery returns
             the result variables.
             - SQL: The SQL statement that was executed. (string)
             - Cached: If the query was cached. (boolean)
             - SqlParameters: An ordered Array of cfqueryparam values. (array)
             - RecordCount: Total number of records in the query. (numeric)
             - ColumnList: Column list, comma separated. (numeric)
-            - ExecutionTime: Execution time for the SQL request. (numeric)
+            - ExecutionTime: Execution time for the SQL request. (numeric)</nowiki>
 | implemeted
 
 |-
 | blockfactor
 | number
 | false
-| Specifies the maximum number of rows to fetch at a time from the server. The range is 1,
+| <nowiki>Specifies the maximum number of rows to fetch at a time from the server. The range is 1,
 		default to 100. This parameter applies to ORACLE native database drivers and to ODBC drivers.
-		Certain ODBC drivers may dynamically reduce the block factor at runtime.
+		Certain ODBC drivers may dynamically reduce the block factor at runtime.</nowiki>
 | implemeted
 
 |-
 | dbtype
 | string
 | false
-| support the following values:
+| <nowiki>support the following values:
 			- query: for doing a query on a existing query object
-			- hql: for doing a query on orm
+			- hql: for doing a query on orm</nowiki>
 | implemeted
 
 |-
 | unique
 | boolean
 | false
-| Specifies if the object parameter is unique, used only for dbtype=orm or hql
+| <nowiki>Specifies if the object parameter is unique, used only for dbtype=orm or hql</nowiki>
 | implemeted
 
 |-
 | providerdsn
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | provider
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | debug
 | boolean
 | false
-| Used for debugging queries. Specifying this attribute causes the SQL statement submitted to the
-		data source and the number of records returned from the query to be returned.
+| <nowiki>Used for debugging queries. Specifying this attribute causes the SQL statement submitted to the
+		data source and the number of records returned from the query to be returned.</nowiki>
 | implemeted
 
 |-
 | dbserver
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | password
 | string
 | false
-| If specified, password overrides the password value specified in the data source setup.
+| <nowiki>If specified, password overrides the password value specified in the data source setup.</nowiki>
 | implemeted
 
 |-
 | returntype
 | string
 | false
-| one of the following values:
+| <nowiki>one of the following values:
 			- query: default for all dbtype expect "hql", returns a query object
-			- array_of_entity: works only with dbtype "hql" and is also the default value for dbtype "hql"
+			- array_of_entity: works only with dbtype "hql" and is also the default value for dbtype "hql"</nowiki>
 | implemeted
 
 |-
 | ormoptions
 | struct
 | false
-| Object parameter for the entity.
+| <nowiki>Object parameter for the entity.</nowiki>
 | implemeted
 
 |-
 | timezone
 | string
 | false
-| the timezone used to convert a date object to a timestamp (string), this value is needed when your database runs in another timezone and you are not using cfqueryparam to to insert dates.
+| <nowiki>the timezone used to convert a date object to a timestamp (string), this value is needed when your database runs in another timezone and you are not using cfqueryparam to to insert dates.</nowiki>
 | implemeted
 
 |-
 | cachedwithin
 | timeSpan
 | false
-| Timespan, using the CreateTimeSpan function. If original
+| <nowiki>Timespan, using the CreateTimeSpan function. If original
             query date falls within the time span, cached query data is
             used. CreateTimeSpan defines a period from the present,
             back. Takes effect only if query caching is enabled in the
             Administrator.
 
             To use cached data, the current query must use the same SQL
-            statement, data source, query name, user name, and password.
+            statement, data source, query name, user name, and password.</nowiki>
 | implemeted
 
 |-
 | username
 | string
 | false
-| If specified, username overrides the username value specified in the data source setup.
+| <nowiki>If specified, username overrides the username value specified in the data source setup.</nowiki>
 | implemeted
 
 |-
 | connectstring
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | name
 | string
 | false
-| The name query. Must begin with a letter and may consist of letters, numbers, and the underscore
+| <nowiki>The name query. Must begin with a letter and may consist of letters, numbers, and the underscore
 		character, spaces are not allowed. The query name is used later in the page to reference the query's
-		record set.
+		record set.</nowiki>
 | implemeted
 
 |-
 | dbname
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |-
 | lazy
 | boolean
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | cachedafter
 | datetime
 | false
-| This is the age of which the query data can be
+| <nowiki>This is the age of which the query data can be</nowiki>
 | implemeted
 
 |-
 | psq
 | boolean
 | false
-| preserve single quote or not
+| <nowiki>preserve single quote or not</nowiki>
 | implemeted
 
 |-
 | datasource
 | string
 | false
-| The name of the data source from which this query should retrieve data.
+| <nowiki>The name of the data source from which this query should retrieve data.</nowiki>
 | implemeted
 
 |-
 | maxrows
 | number
 | false
-| Specifies the maximum number of rows to return in the record set.
+| <nowiki>Specifies the maximum number of rows to return in the record set.</nowiki>
 | implemeted
 
 |-
 | timeout
 | number
 | false
-| The maximum number of milliseconds for the query to execute before returning an error
+| <nowiki>The maximum number of milliseconds for the query to execute before returning an error
 		indicating that the query has timed-out. This attribute is not supported by most ODBC drivers.
 		timeout is supported by the SQL Server 6.x or above driver. The minimum and maximum allowable values
-		vary, depending on the driver.
+		vary, depending on the driver.</nowiki>
 | implemeted
 
 |-
 | cachename
 | string
 | false
-| This attribute has been deprecated and is non-functional.
+| <nowiki>This attribute has been deprecated and is non-functional.</nowiki>
 | deprecated
 
 |}

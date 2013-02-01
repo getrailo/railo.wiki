@@ -22,24 +22,24 @@ java
 | validator
 | string
 | false
-| Any of the following:
+| <nowiki>Any of the following:
 - A string containing a DTD or Schema
 - The name of a DTD or Schema file
-- The URL of a DTD or Schema file; valid protocol identifiers include http, https, ftp, and file
+- The URL of a DTD or Schema file; valid protocol identifiers include http, https, ftp, and file</nowiki>
 | implemeted
 
 |-
 | casesensitive
 | boolean
 | false
-| if set to true maintains the case of document elements and attributes
+| <nowiki>if set to true maintains the case of document elements and attributes</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | true
-| name of an xml variable
+| <nowiki>name of an xml variable</nowiki>
 | implemeted
 
 |}

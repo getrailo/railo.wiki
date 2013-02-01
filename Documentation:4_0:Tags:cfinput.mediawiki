@@ -22,55 +22,55 @@ java
 | sourcefortooltip
 | string
 | false
-| The URL of a page to display as a tool tip. The page can include HTML markup to control the format, and the tip can include images.
-If you specify this attribute, an animated icon appears with the text "Loading..." while the tip is being loaded.
+| <nowiki>The URL of a page to display as a tool tip. The page can include HTML markup to control the format, and the tip can include images.
+If you specify this attribute, an animated icon appears with the text "Loading..." while the tip is being loaded.</nowiki>
 | implemeted
 
 |-
 | visible
 | string
 | false
-| Flash only: Boolean value specifying whether to show the
+| <nowiki>Flash only: Boolean value specifying whether to show the
             control. Space that would be occupied by an invisible
             control is blank.
-            Default: true
+            Default: true</nowiki>
 | unimplemeted
 
 |-
 | passthrough
 | any
 | false
-| HTML attributes that are not explicitly supported by cfinput.
+| <nowiki>HTML attributes that are not explicitly supported by cfinput.
 				If you specify an attribute and value,
-				they are passed to the HTML code generated for the cfinput tag.
+				they are passed to the HTML code generated for the cfinput tag.</nowiki>
 | implemeted
 
 |-
 | accept
 | string
 | false
-| passed through to input tag created, only used for type html.
+| <nowiki>passed through to input tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | notab
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | formtarget
 | string
 | false
-| HTML attribute: Overrides the form's target attribute. Specifies the target window used when the form is submitted (for type="submit" and type="image")
+| <nowiki>HTML attribute: Overrides the form's target attribute. Specifies the target window used when the form is submitted (for type="submit" and type="image")</nowiki>
 | implemeted
 
 |-
 | mask
 | string
 | false
-| A mask pattern that controls the character pattern that
+| <nowiki>A mask pattern that controls the character pattern that
             users can enter, or that the form sends to Railo.
             In HTML and Flash for type=text use:
              - A = [A-Za-z]
@@ -82,14 +82,14 @@ If you specify this attribute, an animated icon appears with the text "Loading..
              - D = day; can use 0-2 mask characters.
              - M = month; can use 0-4 mask characters.
              - Y = year; can use 0, 2, or 4 characters.
-             - E = day in week; can use 0-4 characters.
+             - E = day in week; can use 0-4 characters.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | false
-| The input control type to create:
+| <nowiki>The input control type to create:
             - button: push button.
             - checkbox: check box.
             - file: file selector; not supported in Flash.
@@ -101,14 +101,14 @@ If you specify this attribute, an animated icon appears with the text "Loading..
             - submit: form submission button.
             - text: text entry box.
             - datefield: Flash only; date entry field with an
-              expanding calendar for selecting dates.
+              expanding calendar for selecting dates.</nowiki>
 | implemeted
 
 |-
 | validate
 | string
 | false
-| date: verifies format mm/dd/yy.
+| <nowiki>date: verifies format mm/dd/yy.
             eurodate: verifies date format dd/mm/yyyy.
             time: verifies time format hh:mm:ss.
             float: verifies floating point format.
@@ -123,37 +123,37 @@ If you specify this attribute, an animated icon appears with the text "Loading..
             social_security_number: verifies format ###-##-####. The
                 separator can be a blank.
             regular_expression: matches input against pattern
-                attribute.
+                attribute.</nowiki>
 | implemeted
 
 |-
 | autofocus
 | string
 | false
-| Specifies that the input field should have focus on page load (not for type="hidden")
+| <nowiki>Specifies that the input field should have focus on page load (not for type="hidden")</nowiki>
 | implemeted
 
 |-
 | maxlength
 | number
 | false
-| The maximum length of text entered, if n type is Text.
+| <nowiki>The maximum length of text entered, if n type is Text.</nowiki>
 | implemeted
 
 |-
 | height
 | string
 | false
-| Applies to most Flash types, HTML image type on
+| <nowiki>Applies to most Flash types, HTML image type on
             some browsers. The height of the control, in pixels. The
-            displayed height might be less than the specified size.
+            displayed height might be less than the specified size.</nowiki>
 | implemeted
 
 |-
 | autosuggest
 | string
 | false
-| Specifies entry completion suggestions to
+| <nowiki>Specifies entry completion suggestions to
                     display as the user types into a text input. The
                     user can select a suggestion to complete the text
                     entry.
@@ -163,573 +163,573 @@ If you specify this attribute, an animated icon appears with the text "Loading..
                     delimiter attribute.
                     - A bind expression that gets the suggestion
                     values based on the current input text.
-                    Valid only for cfinput type="text".
+                    Valid only for cfinput type="text".</nowiki>
 | implemeted
 
 |-
 | onblur
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | value
 | string
 | false
-| An initial value for the form input element.
+| <nowiki>An initial value for the form input element.</nowiki>
 | implemeted
 
 |-
 | datafld
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | autosuggestbinddelay
 | number
 | false
-| The minimum time between autosuggest bind
+| <nowiki>The minimum time between autosuggest bind
                     expression invocations, in seconds. Use this
                     attribute to limit the number of requests that are
                     sent to the server when a user types.
-                    Valid only for cfinput type="text"
+                    Valid only for cfinput type="text"</nowiki>
 | implemeted
 
 |-
 | border
 | string
 | false
-| passed through to input tag created, only used for type html.
+| <nowiki>passed through to input tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | required
 | boolean
 | false
-| Enter Yes or No. Default is No.
+| <nowiki>Enter Yes or No. Default is No.</nowiki>
 | implemeted
 
 |-
 | bindonload
 | boolean
 | false
-| A Boolean value that specifies whether to
+| <nowiki>A Boolean value that specifies whether to
                         execute the bind attribute expression when first
                         loading the form.
                         Ignored if there is no bind attribute.
-                        Valid only for cfinput type="text".
+                        Valid only for cfinput type="text".</nowiki>
 | implemeted
 
 |-
 | monthnames
 | string
 | false
-| A comma-delimited list of the month names that are
-            displayed at the top of the calendar.
+| <nowiki>A comma-delimited list of the month names that are
+            displayed at the top of the calendar.</nowiki>
 | implemeted
 
 |-
 | enabled
 | string
 | false
-| Flash only: Boolean value specifying whether the control is
+| <nowiki>Flash only: Boolean value specifying whether the control is
             enabled. A disabled control appears in light gray. The
             inverse of the disabled attribute. Flash only.
-            Default: true
+            Default: true</nowiki>
 | unimplemeted
 
 |-
 | form
 | string
 | false
-| HTML attribute: Specifies one ore more forms the input field belongs to
+| <nowiki>HTML attribute: Specifies one ore more forms the input field belongs to</nowiki>
 | implemeted
 
 |-
 | ondblclick
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onmouseout
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | align
 | string
 | false
-| passed through to input tag created, only used for type html.
+| <nowiki>passed through to input tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | width
 | string
 | false
-| Applies to most Flash types, HTML image type on
+| <nowiki>Applies to most Flash types, HTML image type on
             some browsers. The width of the control, in pixels. For
             Flash forms, Railo ignores this attribute if you also
-            specify a size attribute value.
+            specify a size attribute value.</nowiki>
 | implemeted
 
 |-
 | onkeyup
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | class
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | firstdayofweek
 | number
 | false
-| Integer in the range 0-6 specifying the first day of the
+| <nowiki>Integer in the range 0-6 specifying the first day of the
             week in the calendar, 0 indicates Sunday, 6 indicates Saturday.
-            Default is: 0
+            Default is: 0</nowiki>
 | implemeted
 
 |-
 | onfocus
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | label
 | string
 | false
-| Label to put next to the control on a Flash or XML form.
-            Not used for button, hidden, image, reset, or submit types.
+| <nowiki>Label to put next to the control on a Flash or XML form.
+            Not used for button, hidden, image, reset, or submit types.</nowiki>
 | implemeted
 
 |-
 | onbinderror
 | string
 | false
-| The name of a JavaScript function to execute if evaluating a bind expression, including an autosuggest bind expression, results in an error. The function must take two attributes: an HTTP status code and a message.
+| <nowiki>The name of a JavaScript function to execute if evaluating a bind expression, including an autosuggest bind expression, results in an error. The function must take two attributes: an HTTP status code and a message.</nowiki>
 | implemeted
 
 |-
 | size
 | string
 | false
-| The size of the input control. Ignored if type is Radio or Checkbox.
+| <nowiki>The size of the input control. Ignored if type is Radio or Checkbox.</nowiki>
 | implemeted
 
 |-
 | onselect
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onmousedown
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | maxresultsdisplayed
 | number
 | false
-| The maximum number suggestions to display in the autosuggest list.
-Valid only for cfinput type="text".
+| <nowiki>The maximum number suggestions to display in the autosuggest list.
+Valid only for cfinput type="text".</nowiki>
 | implemeted
 
 |-
 | onvalidate
 | string
 | false
-| The name of a JavaScript function used to validate user input. The form object, input object,
+| <nowiki>The name of a JavaScript function used to validate user input. The form object, input object,
 	and input object value are passed to the specified routine, which should return true if validation
-	succeeds and false otherwise. If used, the validate attribute is ignored.
+	succeeds and false otherwise. If used, the validate attribute is ignored.</nowiki>
 | implemeted
 
 |-
 | daynames
 | string
 | false
-| A comma-delimited list that sets the names of the
+| <nowiki>A comma-delimited list that sets the names of the
             weekdays displayed in the calendar. Sunday is the
             first day and the rest of the weekday names follow in
             the normal order.
-            Default is: S,M,T,W,Th,F,S
+            Default is: S,M,T,W,Th,F,S</nowiki>
 | implemeted
 
 |-
 | range
 | string
 | false
-| Enter a minimum and maximum value range, separated by a comma. Valid only for numeric data.
+| <nowiki>Enter a minimum and maximum value range, separated by a comma. Valid only for numeric data.</nowiki>
 | implemeted
 
 |-
 | hspace
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | usemap
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | autosuggestminlength
 | number
 | false
-| The minimum number of characters required in
+| <nowiki>The minimum number of characters required in
                     the text box before invoking a bind expression to
                     return items for suggestion.
-                    Valid only for cfinput type="text".
+                    Valid only for cfinput type="text".</nowiki>
 | implemeted
 
 |-
 | lang
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | accesskey
 | string
 | false
-| passed through to input tag created, only used for type html.
+| <nowiki>passed through to input tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | id
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onerror
 | string
 | false
-| The name of a JavaScript function you want to execute in the event of a failed validation.
+| <nowiki>The name of a JavaScript function you want to execute in the event of a failed validation.</nowiki>
 | implemeted
 
 |-
 | ismap
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | title
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | style
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | dir
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | alt
 | string
 | false
-| passed through to input tag created, only used for type html.
+| <nowiki>passed through to input tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | validateat
 | string
 | false
-| How to do the validation; one or more of the following:
+| <nowiki>How to do the validation; one or more of the following:
             onSubmit, onServer or onBlur.
             onBlur and onSubmit are identical in Flash forms. For
             multiple values, use a comma-delimited list.
-            Default: onSubmit
+            Default: onSubmit</nowiki>
 | implemeted
 
 |-
 | onmouseup
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| A name for the form input element.
+| <nowiki>A name for the form input element.</nowiki>
 | implemeted
 
 |-
 | bindattribute
 | string
 | false
-| Specifies the HTML tag attribute whose value is
+| <nowiki>Specifies the HTML tag attribute whose value is
                     set by the bind attribute. You can only specify
                     attributes in the browser's HTML DOM tree, not
                     Railo-specific attributes.
                     Ignored if there is no bind attribute.
-                    Valid only for cfinput type="text".
+                    Valid only for cfinput type="text".</nowiki>
 | implemeted
 
 |-
 | showautosuggestloadingicon
 | boolean
 | false
-| A Boolean value that specifies whether to display an animated icon when loading an autosuggest value for a text input.
+| <nowiki>A Boolean value that specifies whether to display an animated icon when loading an autosuggest value for a text input.</nowiki>
 | implemeted
 
 |-
 | dataformatas
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | src
 | string
 | false
-| Applies to Flash button, reset, submit, and image types,
+| <nowiki>Applies to Flash button, reset, submit, and image types,
             and the HTML image type. URL of an image to use on
-            the button. Flash does not support GIF images.
+            the button. Flash does not support GIF images.</nowiki>
 | implemeted
 
 |-
 | multiple
 | string
 | false
-| HTML attribute: If present the user is allowed more than one value
+| <nowiki>HTML attribute: If present the user is allowed more than one value</nowiki>
 | implemeted
 
 |-
 | min
 | string
 | false
-| HTML attribute: Specifies the input field's minimum value. Use together with the "max" attribute to create a range of legal values
+| <nowiki>HTML attribute: Specifies the input field's minimum value. Use together with the "max" attribute to create a range of legal values</nowiki>
 | implemeted
 
 |-
 | onmousemove
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | typeahead
 | boolean
 | false
-| A Boolean value that specifies whether the autosuggest feature should automatically complete a user's entry with the first result in the suggestion list.
-Valid only for cfinput type="text".
+| <nowiki>A Boolean value that specifies whether the autosuggest feature should automatically complete a user's entry with the first result in the suggestion list.
+Valid only for cfinput type="text".</nowiki>
 | implemeted
 
 |-
 | max
 | string
 | false
-| HTML attribute: Specifies the input field's maximum value. Use together with the "min" attribute to create a range of legal values
+| <nowiki>HTML attribute: Specifies the input field's maximum value. Use together with the "min" attribute to create a range of legal values</nowiki>
 | implemeted
 
 |-
 | formaction
 | string
 | false
-| HTML attribute: Overrides the form's action attribute. Must be a valid URL that defines where to send the data when the form is submitted (for type="submit" and type="image")
+| <nowiki>HTML attribute: Overrides the form's action attribute. Must be a valid URL that defines where to send the data when the form is submitted (for type="submit" and type="image")</nowiki>
 | implemeted
 
 |-
 | formnovalidate
 | string
 | false
-| HTML attribute: Overrides the form's novalidate attribute. If present the input field should not be validated when submitted
+| <nowiki>HTML attribute: Overrides the form's novalidate attribute. If present the input field should not be validated when submitted</nowiki>
 | implemeted
 
 |-
 | placeholder
 | string
 | false
-| HTML attribute: Specifies a hint to help users fill out the input field
+| <nowiki>HTML attribute: Specifies a hint to help users fill out the input field</nowiki>
 | implemeted
 
 |-
 | formmethod
 | string
 | false
-| HTML attribute: Overrides the form's method attribute. Defines the HTTP method for sending data to the action URL (for type="submit" and type="image")
+| <nowiki>HTML attribute: Overrides the form's method attribute. Defines the HTTP method for sending data to the action URL (for type="submit" and type="image")</nowiki>
 | implemeted
 
 |-
 | formenctype
 | string
 | false
-| HTML attribute: Overrides the form's enctype attribute. Specifies how form-data should be encoded before sending it to the server (for type="submit" and type="image")
+| <nowiki>HTML attribute: Overrides the form's enctype attribute. Specifies how form-data should be encoded before sending it to the server (for type="submit" and type="image")</nowiki>
 | implemeted
 
 |-
 | tabindex
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | list
 | string
 | false
-| HTML attribute: Refers to a datalist containing predefined options for the input field
+| <nowiki>HTML attribute: Refers to a datalist containing predefined options for the input field</nowiki>
 | implemeted
 
 |-
 | onkeypress
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onkeydown
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | autocomplete
 | string
 | false
-| HTML attribute: Specifies the types of files that can be submitted through a file upload (only for type="file")
+| <nowiki>HTML attribute: Specifies the types of files that can be submitted through a file upload (only for type="file")</nowiki>
 | implemeted
 
 |-
 | datasrc
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onchange
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | onmouseover
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | delimiter
 | string
 | false
-| The delimiter to use to separate entries in a static autosuggest list. This attribute is meaningful only if the autosuggest attribute is a string of delimited values.
+| <nowiki>The delimiter to use to separate entries in a static autosuggest list. This attribute is meaningful only if the autosuggest attribute is a string of delimited values.</nowiki>
 | implemeted
 
 |-
 | message
 | string
 | false
-| Message text to appear if validation fails.
+| <nowiki>Message text to appear if validation fails.</nowiki>
 | implemeted
 
 |-
 | pattern
 | string
 | false
-| The JavaScript regular expression pattern to use to validate the input. Required only if you
-	specify validate = "regular_expression".
+| <nowiki>The JavaScript regular expression pattern to use to validate the input. Required only if you
+	specify validate = "regular_expression".</nowiki>
 | implemeted
 
 |-
 | onclick
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | checked
 | string
 | false
-| Selects a control. No value is required. Applies if
+| <nowiki>Selects a control. No value is required. Applies if
             type=radio or checkbox.
-            Default: false
+            Default: false</nowiki>
 | implemeted
 
 |-
 | bind
 | string
 | false
-| A Flash bind expression that populates the field with
-            information from other form fields.
+| <nowiki>A Flash bind expression that populates the field with
+            information from other form fields.</nowiki>
 | implemeted
 
 |-
 | readonly
 | string
 | false
-| passed through to form tag created, only used for type html.
+| <nowiki>passed through to form tag created, only used for type html.</nowiki>
 | implemeted
 
 |-
 | step
 | string
 | false
-| HTML attribute: Specifies the legal number intervals for the input field
+| <nowiki>HTML attribute: Specifies the legal number intervals for the input field</nowiki>
 | implemeted
 
 |-
 | disabled
 | string
 | false
-| Disables user input, making the control read-only. To
+| <nowiki>Disables user input, making the control read-only. To
             disable input, specify disabled without an attribute or
             disabled="true". To enable input, omit the attribute
-            or specify disabled="false".
+            or specify disabled="false".</nowiki>
 | implemeted
 
 |-
 | tooltip
 | string
 | false
-| Flash only: Text to display when the mouse pointer hovers
-            over the control.
+| <nowiki>Flash only: Text to display when the mouse pointer hovers
+            over the control.</nowiki>
 | unimplemeted
 
 |}

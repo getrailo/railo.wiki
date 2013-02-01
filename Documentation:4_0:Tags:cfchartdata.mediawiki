@@ -21,14 +21,14 @@ java
 | item
 | string
 | true
-| string; data point name
+| <nowiki>string; data point name</nowiki>
 | implemeted
 
 |-
 | value
 | number
 | true
-| number or expression; data point value
+| <nowiki>number or expression; data point value</nowiki>
 | implemeted
 
 |}

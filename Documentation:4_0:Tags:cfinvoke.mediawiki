@@ -22,90 +22,90 @@ java
 | username
 | string
 | false
-| Overrides username specified in Administrator > Web Services
+| <nowiki>Overrides username specified in Administrator > Web Services</nowiki>
 | implemeted
 
 |-
 | proxypassword
 | string
 | false
-| The user's password on the proxy server.
+| <nowiki>The user's password on the proxy server.</nowiki>
 | implemeted
 
 |-
 | component
 | any
 | false
-| String or component object; a reference to a component, or
-            component to instantiate.
+| <nowiki>String or component object; a reference to a component, or
+            component to instantiate.</nowiki>
 | implemeted
 
 |-
 | proxyuser
 | string
 | false
-| The user ID to send to the proxy server.
+| <nowiki>The user ID to send to the proxy server.</nowiki>
 | implemeted
 
 |-
 | returnvariable
 | string
 | false
-| Name of a variable for the invocation result.
+| <nowiki>Name of a variable for the invocation result.</nowiki>
 | implemeted
 
 |-
 | method
 | string
 | false
-| Name of a method. For a web service, the name of an
-            operation.
+| <nowiki>Name of a method. For a web service, the name of an
+            operation.</nowiki>
 | implemeted
 
 |-
 | proxyport
 | number
 | false
-| The port to use on The proxy server.
+| <nowiki>The port to use on The proxy server.</nowiki>
 | implemeted
 
 |-
 | proxyserver
 | string
 | false
-| The proxy server required to access the webservice URL.
+| <nowiki>The proxy server required to access the webservice URL.</nowiki>
 | implemeted
 
 |-
 | webservice
 | string
 | false
-| The URL of the WSDL file for the web service.
+| <nowiki>The URL of the WSDL file for the web service.</nowiki>
 | implemeted
 
 |-
 | password
 | string
 | false
-| Overrides password specified in Administrator > Web Services
+| <nowiki>Overrides password specified in Administrator > Web Services</nowiki>
 | implemeted
 
 |-
 | serviceport
 | string
 | false
-| The port name for the web service. This value is
+| <nowiki>The port name for the web service. This value is
             case-sensitive and corresponds to the port element's
             name attribute under the service element. Specify this
             attribute if the web service contains multiple ports.
-            Default: first port found in the WSDL.
+            Default: first port found in the WSDL.</nowiki>
 | unimplemeted
 
 |-
 | timeout
 | number
 | false
-| The timeout for the web service request, in seconds
+| <nowiki>The timeout for the web service request, in seconds</nowiki>
 | unimplemeted
 
 |}

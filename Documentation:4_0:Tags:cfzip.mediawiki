@@ -23,58 +23,58 @@ java
 | charset
 | string
 | false
-| The character set used to translate the ZIP or JAR
+| <nowiki>The character set used to translate the ZIP or JAR
             entry into a text string. Examples of character sets are:
             JIS
             RFC1345
-            UTF-16 (optional, default=encoding of the host machine)
+            UTF-16 (optional, default=encoding of the host machine)</nowiki>
 | implemeted
 
 |-
 | entrypath
 | string
 | false
-| Pathname on which the action is performed.
+| <nowiki>Pathname on which the action is performed.</nowiki>
 | implemeted
 
 |-
 | recurse
 | boolean
 | false
-| Specifies whether the action
+| <nowiki>Specifies whether the action
             applies to subdirectories:
             yes: includes subdirectories.
-            no: does not include subdirectories. (optional, default=yes)
+            no: does not include subdirectories. (optional, default=yes)</nowiki>
 | implemeted
 
 |-
 | destination
 | string
 | false
-| Destination directory where the ZIP or JAR file is extracted.
+| <nowiki>Destination directory where the ZIP or JAR file is extracted.</nowiki>
 | implemeted
 
 |-
 | source
 | string
 | false
-| Source directory to be zipped. Not required
-            if cfzipparam is specified.
+| <nowiki>Source directory to be zipped. Not required
+            if cfzipparam is specified.</nowiki>
 | implemeted
 
 |-
 | file
 | string
 | false
-| Absolute pathname of the file on which the action is performed.
-            For example, the full pathname of the ZIP file: c:\temp\log.zip.
+| <nowiki>Absolute pathname of the file on which the action is performed.
+            For example, the full pathname of the ZIP file: c:\temp\log.zip.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| Record set name in which the result of the list action is stored.
+| <nowiki>Record set name in which the result of the list action is stored.
             The record set columns are:
             name: filename of the entry in the JAR file. For example, if the entry is
             help/docs/index.htm, the name is index.htm.
@@ -86,14 +86,14 @@ java
             type: type of entry (directory or file).
             dateLastModified: last modified date of the entry, cfdate object.
             comment: any comment, if present, for the entry.
-            crc: crc-32 checksum of the uncompressed entry data.
+            crc: crc-32 checksum of the uncompressed entry data.</nowiki>
 | implemeted
 
 |-
 | overwrite
 | boolean
 | false
-| unzip: Specifies whether to overwrite the extracted files:
+| <nowiki>unzip: Specifies whether to overwrite the extracted files:
             yes: if the extracted file already exists at the destination specified,
             the file is overwritten.
             no: if the extracted file already exists at the destination specified,
@@ -102,23 +102,23 @@ java
             zip: Specifies whether to overwrite the contents of a ZIP or JAR file:
             yes: overwrites all of the content in the ZIP or JAR file if it exists.
             no: updates existing entries and adds new entries to the ZIP or JAR file
-            if it exists. (optional, default=no)
+            if it exists. (optional, default=no)</nowiki>
 | implemeted
 
 |-
 | prefix
 | string
 | false
-| String added as a prefix to the ZIP or JAR entry.
+| <nowiki>String added as a prefix to the ZIP or JAR entry.
             The string is the name of a subdirectory in which the
-            entries are added.
+            entries are added.</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | false
-| The action to take. Must be one of the following:
+| <nowiki>The action to take. Must be one of the following:
             delete
             list
             read
@@ -126,14 +126,14 @@ java
             unzip
             zip
             If you do not specify an action, Railo
-            applies the default action, zip.
+            applies the default action, zip.</nowiki>
 | implemeted
 
 |-
 | storepath
 | boolean
 | false
-| zip: Specifies whether pathnames are stored in the ZIP or JAR file:
+| <nowiki>zip: Specifies whether pathnames are stored in the ZIP or JAR file:
             yes: pathnames of entries are stored in the ZIP or JAR file.
             no: pathnames of the entries are not stored in the ZIP or JAR file.
             All the files are placed at the root level. In case of a name conflict,
@@ -141,30 +141,30 @@ java
             unzip: Specifies whether files are stored at the entrypath:
             yes: the files are extracted to the entrypath.
             no: the entrypath is ignored and all the files are extracted
-            at the root level. (optional, default= yes)
+            at the root level. (optional, default= yes)</nowiki>
 | implemeted
 
 |-
 | showdirectory
 | boolean
 | false
-| yes: lists the directories.
-            no: does not list directories. (optional, default= no)
+| <nowiki>yes: lists the directories.
+            no: does not list directories. (optional, default= no)</nowiki>
 | implemeted
 
 |-
 | variable
 | string
 | false
-| Variable in which the read content is stored.
+| <nowiki>Variable in which the read content is stored.</nowiki>
 | implemeted
 
 |-
 | filter
 | string
 | false
-| File filter applied to the action. The action
-            applies to all files in the pathname specified that match the filter.
+| <nowiki>File filter applied to the action. The action
+            applies to all files in the pathname specified that match the filter.</nowiki>
 | implemeted
 
 |}

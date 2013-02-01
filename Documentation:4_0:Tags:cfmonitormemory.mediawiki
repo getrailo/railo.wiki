@@ -21,35 +21,35 @@ java
 | to
 | datetime
 | false
-| if set only records older or equal to the given date are returnd
+| <nowiki>if set only records older or equal to the given date are returnd</nowiki>
 | implemeted
 
 |-
 | serverpassword
 | string
 | false
-| password for the server admin. needed for action "scopes"
+| <nowiki>password for the server admin. needed for action "scopes"</nowiki>
 | implemeted
 
 |-
 | returnvariable
 | string
 | false
-| Name of a variable for the result.
+| <nowiki>Name of a variable for the result.</nowiki>
 | implemeted
 
 |-
 | from
 | datetime
 | false
-| if set only records newer or equal to the given date are returnd
+| <nowiki>if set only records newer or equal to the given date are returnd</nowiki>
 | implemeted
 
 |-
 | maxrows
 | number
 | false
-| the maximum number of rows for the returning resultset generated.
+| <nowiki>the maximum number of rows for the returning resultset generated.</nowiki>
 | implemeted
 
 |}

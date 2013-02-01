@@ -21,30 +21,30 @@ java
 | encode
 | boolean
 | false
-| if set to true, Railo url encodes the given name and value if necessary.
+| <nowiki>if set to true, Railo url encodes the given name and value if necessary.</nowiki>
 | implemeted
 
 |-
 | expires
 | object
 | false
-| Schedules the expiration of a cookie variable. Can be specified as a date (as in, 10/09/97),
+| <nowiki>Schedules the expiration of a cookie variable. Can be specified as a date (as in, 10/09/97),
 	number of days (as in, 10, 100), "Now", or "Never". Using Now effectively deletes the cookie from
-	the client browser.
+	the client browser.</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | true
-| The name of the cookie variable.
+| <nowiki>The name of the cookie variable.</nowiki>
 | implemeted
 
 |-
 | domain
 | string
 | false
-| Domain in which cookie is valid and to which cookie content
+| <nowiki>Domain in which cookie is valid and to which cookie content
             can be sent from the user's system. By default, the cookie
             is only available to the server that set it. Use this
             attribute to make the cookie available to other servers.
@@ -52,56 +52,56 @@ java
             Must start with a period. If the value is a subdomain, the
             valid domain is all domain names that end with this string.
             This attribute sets the available subdomains on the site
-            upon which the cookie can be used.
+            upon which the cookie can be used.</nowiki>
 | implemeted
 
 |-
 | path
 | string
 | false
-| URL, within a domain, to which the cookie applies;
+| <nowiki>URL, within a domain, to which the cookie applies;
             typically a directory. Only pages in this path can use the
             cookie. By default, all pages on the server that set the
             cookie can access the cookie.
 
-            path = "/services/login"
+            path = "/services/login"</nowiki>
 | implemeted
 
 |-
 | secure
 | boolean
 | false
-| Yes or No. Specifies that the variable must transmit securely. If the browser does not support
-	Secure Socket Layer (SSL) security, the cookie is not sent.
+| <nowiki>Yes or No. Specifies that the variable must transmit securely. If the browser does not support
+	Secure Socket Layer (SSL) security, the cookie is not sent.</nowiki>
 | implemeted
 
 |-
 | value
 | string
 | false
-| The value assigned to the cookie variable.
+| <nowiki>The value assigned to the cookie variable.</nowiki>
 | implemeted
 
 |-
 | preservecase
 | boolean
 | false
-| if set to true Railo keep the original case for the name, otherise the name is converted to a upper case string
+| <nowiki>if set to true Railo keep the original case for the name, otherise the name is converted to a upper case string</nowiki>
 | implemeted
 
 |-
 | httponly
 | boolean
 | false
-| If HttpOnly is set to true, this cookie is marked as HttpOnly, by adding the HttpOnly attribute to it.
-			HttpOnly cookies are not supposed to be exposed to client-side scripting code, and may therefore help mitigate certain kinds of cross-site scripting attacks.
+| <nowiki>If HttpOnly is set to true, this cookie is marked as HttpOnly, by adding the HttpOnly attribute to it.
+			HttpOnly cookies are not supposed to be exposed to client-side scripting code, and may therefore help mitigate certain kinds of cross-site scripting attacks.</nowiki>
 | implemeted
 
 |-
 | encodevalue
 | boolean
 | false
-| alias for encode.
+| <nowiki>alias for encode.</nowiki>
 | deprecated
 
 |}

@@ -22,42 +22,42 @@ java
 | mimetype
 | string
 | false
-| Applies to File type; invalid for all other types. Specifies the MIME media type of the file contents. The content type can include an identifier for the character encoding of the file; for example, text/html; charset=ISO-8859-1 indicates that the file is HTML text in the ISO Latin-1 character encoding.
+| <nowiki>Applies to File type; invalid for all other types. Specifies the MIME media type of the file contents. The content type can include an identifier for the character encoding of the file; for example, text/html; charset=ISO-8859-1 indicates that the file is HTML text in the ISO Latin-1 character encoding.</nowiki>
 | implemeted
 
 |-
 | file
 | string
 | false
-| Required for type = "File".
+| <nowiki>Required for type = "File".</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| A variable name for the data being passed.
+| <nowiki>A variable name for the data being passed.</nowiki>
 | implemeted
 
 |-
 | value
 | any
 | false
-| Specifies the value of the URL, FormField, Cookie, File, or CGI variable being passed.
+| <nowiki>Specifies the value of the URL, FormField, Cookie, File, or CGI variable being passed.</nowiki>
 | implemeted
 
 |-
 | encoded
 | boolean
 | false
-| Applies to FormField and CGI types; ignored for all other types. Specifies whether to URLEncode the form field or header.
+| <nowiki>Applies to FormField and CGI types; ignored for all other types. Specifies whether to URLEncode the form field or header.</nowiki>
 | implemeted
 
 |-
 | type
 | string
 | true
-| The transaction type.
+| <nowiki>The transaction type.</nowiki>
 | implemeted
 
 |}

@@ -21,231 +21,231 @@ java
 | result
 | string
 | false
-| name of struct that hold action info (default:cfvideo)
+| <nowiki>name of struct that hold action info (default:cfvideo)</nowiki>
 | implemeted
 
 |-
 | videobitratemax
 | string
 | false
-| maximal video bitrate of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| <nowiki>maximal video bitrate of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
 | implemeted
 
 |-
 | videobitratetolerance
 | string
 | false
-| video bitrate tolerance of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| <nowiki>video bitrate tolerance of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
 | implemeted
 
 |-
 | audiocodec
 | string
 | false
-| force audio codec
+| <nowiki>force audio codec</nowiki>
 | implemeted
 
 |-
 | buffersize
 | number
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | audiosamplerate
 | string
 | false
-| audio sampling rate, default same as input or part of defined quality
+| <nowiki>audio sampling rate, default same as input or part of defined quality</nowiki>
 | implemeted
 
 |-
 | data
 | struct
 | false
-| for internal use only
+| <nowiki>for internal use only</nowiki>
 | implemeted
 
 |-
 | debug
 | string
 | false
-| 
+| <nowiki></nowiki>
 | implemeted
 
 |-
 | source2
 | string
 | false
-| "right" source video to read in for concatenation
+| <nowiki>"right" source video to read in for concatenation</nowiki>
 | implemeted
 
 |-
 | source1
 | string
 | false
-| "left" source video to read in for concatenation
+| <nowiki>"left" source video to read in for concatenation</nowiki>
 | implemeted
 
 |-
 | execution
 | string
 | false
-| values can be "quality" or "performance"
+| <nowiki>values can be "quality" or "performance"</nowiki>
 | implemeted
 
 |-
 | author
 | string
 | false
-| author meta data of the destination video
+| <nowiki>author meta data of the destination video</nowiki>
 | implemeted
 
 |-
 | title
 | string
 | false
-| title meta data of the destination video
+| <nowiki>title meta data of the destination video</nowiki>
 | implemeted
 
 |-
 | height
 | string
 | false
-| height of destination video
+| <nowiki>height of destination video</nowiki>
 | implemeted
 
 |-
 | name
 | string
 | false
-| name of the destination video
+| <nowiki>name of the destination video</nowiki>
 | implemeted
 
 |-
 | videobitrate
 | string
 | false
-| video bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| <nowiki>video bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
 | implemeted
 
 |-
 | action
 | string
 | true
-| Type of video manipulation that the tag performs. provided actions are [info,convert,cutimage,concat]
+| <nowiki>Type of video manipulation that the tag performs. provided actions are [info,convert,cutimage,concat]</nowiki>
 | implemeted
 
 |-
 | aspectratio
 | string
 | false
-| aspect ratio (16:9,4:3)
+| <nowiki>aspect ratio (16:9,4:3)</nowiki>
 | implemeted
 
 |-
 | profile
 | string
 | false
-| standard profile definition (declared in video.xml)
+| <nowiki>standard profile definition (declared in video.xml)</nowiki>
 | implemeted
 
 |-
 | framerate
 | number
 | false
-| how many frames are used per second (alias for fps)
+| <nowiki>how many frames are used per second (alias for fps)</nowiki>
 | implemeted
 
 |-
 | max
 | string
 | false
-| maximal length of destination video, you can defines max frame (10f) or max time (1145ms,3.123s)
+| <nowiki>maximal length of destination video, you can defines max frame (10f) or max time (1145ms,3.123s)</nowiki>
 | implemeted
 
 |-
 | videobitratemin
 | string
 | false
-| minimal video bitrate of variable bitrate, default same as input or part of defined quality  (example: 10kbps, 10mbps, 10bps)
+| <nowiki>minimal video bitrate of variable bitrate, default same as input or part of defined quality  (example: 10kbps, 10mbps, 10bps)</nowiki>
 | implemeted
 
 |-
 | width
 | string
 | false
-| width of destination video
+| <nowiki>width of destination video</nowiki>
 | implemeted
 
 |-
 | fps
 | number
 | false
-| how many frames are used per second
+| <nowiki>how many frames are used per second</nowiki>
 | implemeted
 
 |-
 | videocodec
 | string
 | false
-| force video codec
+| <nowiki>force video codec</nowiki>
 | implemeted
 
 |-
 | copyright
 | string
 | false
-| copyright meta data of the destination video
+| <nowiki>copyright meta data of the destination video</nowiki>
 | implemeted
 
 |-
 | destination
 | string
 | false
-| directory of the destination video to create
+| <nowiki>directory of the destination video to create</nowiki>
 | implemeted
 
 |-
 | source
 | string
 | false
-| source video to read in
+| <nowiki>source video to read in</nowiki>
 | implemeted
 
 |-
 | start
 | string
 | false
-| offset of destination video based on source, you can defines frames (10f) or time (1145ms,3.123s)
+| <nowiki>offset of destination video based on source, you can defines frames (10f) or time (1145ms,3.123s)</nowiki>
 | implemeted
 
 |-
 | audiobitrate
 | string
 | false
-| audio bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| <nowiki>audio bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)</nowiki>
 | implemeted
 
 |-
 | quality
 | string
 | false
-| alias for profile
+| <nowiki>alias for profile</nowiki>
 | implemeted
 
 |-
 | nameconflict
 | string
 | false
-| Action to take if filename is the same as that of a file in the directory. (error,skip,overwrite,makeunique)
+| <nowiki>Action to take if filename is the same as that of a file in the directory. (error,skip,overwrite,makeunique)</nowiki>
 | implemeted
 
 |-
 | comment
 | string
 | false
-| comment meta data of the destination video
+| <nowiki>comment meta data of the destination video</nowiki>
 | implemeted
 
 |}
