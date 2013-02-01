@@ -1,0 +1,78 @@
+= cfMapItem =
+__TOC__
+== Description ==
+
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| markerwindowcontent
+| string
+| false
+| 
+| implemeted
+
+|-
+| address
+| string
+| false
+| 
+| implemeted
+
+|-
+| name
+| string
+| false
+| 
+| implemeted
+
+|-
+| markercolor
+| string
+| false
+| 
+| implemeted
+
+|-
+| longitude
+| string
+| false
+| 
+| implemeted
+
+|-
+| markericon
+| string
+| false
+| 
+| implemeted
+
+|-
+| latitude
+| string
+| false
+| 
+| implemeted
+
+|-
+| tip
+| string
+| false
+| 
+| implemeted
+
+|}
+
+== Example Usage ==

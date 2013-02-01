@@ -1,0 +1,176 @@
+= cfMap =
+__TOC__
+== Description ==
+
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| markerwindowcontent
+| string
+| false
+| 
+| implemeted
+
+|-
+| onnotfound
+| string
+| false
+| 
+| implemeted
+
+|-
+| centerlatitude
+| string
+| false
+| 
+| implemeted
+
+|-
+| width
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| continuouszoom
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| markericon
+| string
+| false
+| 
+| implemeted
+
+|-
+| doubleclickzoom
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| type
+| string
+| false
+| 
+| implemeted
+
+|-
+| zoomcontrol
+| string
+| false
+| 
+| implemeted
+
+|-
+| tip
+| string
+| false
+| 
+| implemeted
+
+|-
+| typecontrol
+| string
+| false
+| 
+| implemeted
+
+|-
+| zoomlevel
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| showscale
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| onerror
+| string
+| false
+| 
+| implemeted
+
+|-
+| showcentermarker
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| height
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| overview
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| onload
+| string
+| false
+| 
+| implemeted
+
+|-
+| centeraddress
+| string
+| false
+| 
+| implemeted
+
+|-
+| name
+| string
+| false
+| 
+| implemeted
+
+|-
+| markercolor
+| string
+| false
+| 
+| implemeted
+
+|-
+| centerlongitude
+| string
+| false
+| 
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,170 @@
+= cfcache =
+__TOC__
+== Description ==
+Speeds up page rendering when dynamic content does not have to be retrieved each time a user accesses
+  the page. To accomplish this, cfcache creates temporary files that contain the static HTML returned from
+  a page. You can use cfcache for simple URLs and URLs that contain URL parameters.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| port
+| number
+| false
+| Port number of the web server from which the URL for the cached page is requested.
+			In the internal call from cfcache to cfhttp, Railo resolves each URL variable in the page; this ensures that links in the page remain functional.
+| implemeted
+
+|-
+| protocol
+| string
+| false
+| Specifies the protocol used to create pages from cache. Either http:// or https://. The default
+		is http://.
+| implemeted
+
+|-
+| idletime
+| timespan
+| false
+| Flushes the cached item if it is not accessed for the specified time span:
+A decimal number of days, for example: ".25", for one-fourth day (6 hours); "1", for one day; "1.5", for one and one half days
+A return value from the CreateTimeSpan function, for example, "#CreateTimeSpan(0,6,0,0)#".
+| implemeted
+
+|-
+| password
+| string
+| false
+| When required for basic authentication, a valid password.
+| unimplemeted
+
+|-
+| id
+| any
+| false
+| Id of the cached object
+| implemeted
+
+|-
+| username
+| string
+| false
+| When required for basic authentication, a valid username.
+| unimplemeted
+
+|-
+| timespan
+| timespan
+| false
+| The interval until the item is flushed from the cache.
+A decimal number of days, for example: ".25", for one-fourth day (6 hours); "1", for one day; "1.5", for one and one half days
+A return value from the CreateTimeSpan function, for example, "#CreateTimeSpan(0,6,0,0)#".
+The default action is to flush the item when it is idle for the time specified by the idleTime attribute, or cfcache action="flush" executes.
+| implemeted
+
+|-
+| throwonerror
+| boolean
+| false
+| A Boolean value specifying whether t throw an error if the
+flush
+action encounters an error. Otherwise the action does not generate an error if it fails. If this attribute is
+true
+you can handle the error in a
+cfcatch
+block, for example, if a specified id value is invalid
+| implemeted
+
+|-
+| directory
+| string
+| false
+| Absolute path of cache directory.
+| implemeted
+
+|-
+| name
+| string
+| false
+| name of return variable, valid with action="get"
+| implemeted
+
+|-
+| action
+| string
+| false
+| - cache: server-side and client-side template caching.
+            - flush: refresh cached pages (template caching).
+            - clientcache: browser-side caching only. To cache a personalized page, use this option.
+            - servercache: server-side caching only. Not recommended.
+            - optimal: same as "cache".
+            - content: same as cache, but cache only the body of the tag, not the complete template (template caching).
+            - put: adds a key value pair to object cache (see function cachePut for more details)
+            - get: gets value matching given key from object cache (see function cacheGet for more details)
+| implemeted
+
+|-
+| value
+| any
+| false
+| For action="set", object which needs to be stored
+| implemeted
+
+|-
+| expireurl
+| string
+| false
+| A URL reference. Can include wildcards, for example: "*/view.cfm?id=*". Railo flushes, from the cache, pages that match the specified URL or pattern.
+| implemeted
+
+|-
+| timeout
+| any
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| cachedirectory
+| string
+| false
+| Absolute path of cache directory (alias for directory).
+| implemeted
+
+|-
+| key
+| string
+| false
+| key to access cache
+| implemeted
+
+|-
+| metadata
+| string
+| false
+| Name of the struct variable
+| implemeted
+
+|-
+| cachename
+| string
+| false
+| definition of the cache used by name, when not set the "default Object Cache" defined in Railo Administrator is used instead.
+| implemeted
+
+|}
+
+== Example Usage ==

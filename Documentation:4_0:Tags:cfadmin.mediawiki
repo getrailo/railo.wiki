@@ -1,0 +1,22 @@
+= cfadmin =
+__TOC__
+== Description ==
+Tag for the railo web/server administrator
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

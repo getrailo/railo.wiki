@@ -1,0 +1,23 @@
+= cfrethrow =
+__TOC__
+== Description ==
+Rethrows the currently active exception. Preserves the exception's cfcatch.type and cfcatch.
+  agContext information.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

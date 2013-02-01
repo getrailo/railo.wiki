@@ -1,0 +1,33 @@
+= cfexit =
+__TOC__
+== Description ==
+Used to: Abort the processing of the currently executing CFML custom tag, exit the template
+	within the currently executing CFML custom tag and reexecute a section of code within the currently
+	executing CFML custom tag
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| method
+| string
+| false
+| exittag: aborts processing of currently executing tag
+            exittemplate: exits page of currently executing tag
+            loop: reexecutes body of currently executing tag
+| implemeted
+
+|}
+
+== Example Usage ==

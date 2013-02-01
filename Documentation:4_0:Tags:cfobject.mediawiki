@@ -1,0 +1,148 @@
+= cfobject =
+__TOC__
+== Description ==
+Lets you call methods in COM, CORBA, and JAVA objects.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| proxypassword
+| string
+| false
+| The user's password on the proxy server.
+| implemeted
+
+|-
+| delimiters
+| string
+| false
+| if specified a classpath, use as delimiter for the entries, default is comma.
+| implemeted
+
+|-
+| locale
+| string
+| false
+| Sets arguments for a call to init_orb. Use this attribute only for VisiBroker ORBs. It is available on C++, Version 3.2. The value must be in the form:
+locale = " -ORBagentAddr 199.99.129.33 -ORBagentPort 19000"
+
+Each type-value pair must start with a hyphen.
+| implemeted
+
+|-
+| class
+| string
+| false
+| Component ProgID for the object to invoke. When using Java stubs to connect to the COM object, the class must be the ProgID of the COM object.
+| implemeted
+
+|-
+| proxyport
+| number
+| false
+| The port to use on the proxy server.
+| implemeted
+
+|-
+| type
+| string
+| false
+| The object type. You can omit this attribute or specify component. Railo automatically sets the type to component.
+| implemeted
+
+|-
+| password
+| string
+| false
+| The password to use to access the web service. If the webservice attribute specifies a web service name configured in the Railo Administrator, overrides any password specified in the Administrator entry.
+| implemeted
+
+|-
+| username
+| string
+| false
+| The user name to use to access the web service. If the webservice attribute specifies a web service configured name in the Railo Administrator, overrides any user name specified in the Administrator entry.
+| implemeted
+
+|-
+| component
+| string
+| false
+| Name of component to instantiate.
+| implemeted
+
+|-
+| proxyuser
+| string
+| false
+| The user ID to send to the proxy server.
+| implemeted
+
+|-
+| name
+| string
+| true
+| name for the instantiated component.
+| implemeted
+
+|-
+| action
+| string
+| false
+| -  create: instantiates a COM object (typically, a DLL) before invoking methods or properties.
+    - connect: connects to a COM object (typically, an EXE) running on server.
+| implemeted
+
+|-
+| context
+| string
+| false
+| -  inproc
+    - local
+    - remote
+
+In Windows, if not specified, uses Registry setting.
+| implemeted
+
+|-
+| server
+| string
+| false
+| Server name, using Universal Naming Convention (UNC) or Domain Name Serve (DNS) convention, in one of these forms:
+
+    * \\lanserver
+    * lanserver
+    * http://www.servername.com
+    * www.servername.com
+    * 127.0.0.1
+| implemeted
+
+|-
+| webservice
+| string
+| false
+| The absolute URL of the web service.
+| implemeted
+
+|-
+| proxyserver
+| string
+| false
+| The proxy server required to access the web service URL.
+| implemeted
+
+|}
+
+== Example Usage ==

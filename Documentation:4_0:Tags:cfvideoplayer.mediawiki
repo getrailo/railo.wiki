@@ -1,0 +1,240 @@
+= cfvideoplayer =
+__TOC__
+== Description ==
+The tag CFVIDEOPLAYER allows you to display a video in flash (flv) format.
+		It includes the complete functionality to display the player with the necessary html code. Read more on the multimedia functionality.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| thumbs
+| boolean
+| false
+| using Thumbnails in playlist or not (alias for playlistThumbnails)
+| implemeted
+
+|-
+| overstretch
+| string
+| false
+| Sets how to stretch images/movies to make them fit the display. Set this to true to stretch them proportionally to fill the display, fit to stretch them disproportionally and none to keep original dimensions
+| implemeted
+
+|-
+| passthrough
+| struct
+| false
+| attribute to pass natively vales to player
+| implemeted
+
+|-
+| playlistsize
+| number
+| false
+| size of the playlist, if playlist is right of display this is the width otherwise the height
+| implemeted
+
+|-
+| showtimeline
+| string
+| false
+| 
+| implemeted
+
+|-
+| download
+| boolean
+| false
+| Set this to true to show a download button in the player controlbar
+| implemeted
+
+|-
+| debug
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| fgcolor
+| string
+| false
+| foreground color
+| implemeted
+
+|-
+| linkfromdisplay
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| bgcolor
+| string
+| false
+| background color
+| implemeted
+
+|-
+| id
+| string
+| false
+| 
+| implemeted
+
+|-
+| screencolor
+| string
+| false
+| 
+| implemeted
+
+|-
+| height
+| string
+| false
+| 
+| implemeted
+
+|-
+| playlist
+| string
+| false
+| define if and where the playlist will be displayed
+| implemeted
+
+|-
+| video
+| string
+| false
+| path to Movie File (flv/mp4)
+| implemeted
+
+|-
+| foreground
+| string
+| false
+| alias for fgcolor
+| implemeted
+
+|-
+| foregroundcolor
+| string
+| false
+| alias for fgcolor
+| implemeted
+
+|-
+| linktarget
+| string
+| false
+| 
+| implemeted
+
+|-
+| allowfullscreen
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| width
+| string
+| false
+| 
+| implemeted
+
+|-
+| lightcolor
+| string
+| false
+| 
+| implemeted
+
+|-
+| thumbnails
+| boolean
+| false
+| using Thumbnails in playlist or not (alias for playlistThumbnails)
+| implemeted
+
+|-
+| backgroundcolor
+| string
+| false
+| alias for bgcolor
+| implemeted
+
+|-
+| autostart
+| boolean
+| false
+| Set this to true in the player to automatically start playing when the page loads
+| implemeted
+
+|-
+| showpause
+| string
+| false
+| 
+| implemeted
+
+|-
+| preview
+| string
+| false
+| set this to the path of a preview image.
+| implemeted
+
+|-
+| showplay
+| string
+| false
+| 
+| implemeted
+
+|-
+| background
+| string
+| false
+| alias for bgcolor
+| implemeted
+
+|-
+| target
+| string
+| false
+| 
+| implemeted
+
+|-
+| playlistthumbnails
+| boolean
+| false
+| using Thumbnails in playlist or not
+| implemeted
+
+|-
+| group
+| boolean
+| false
+| if multiple video are defined, you have to define if this videos should be break a part or played as a single video
+| implemeted
+
+|}
+
+== Example Usage ==

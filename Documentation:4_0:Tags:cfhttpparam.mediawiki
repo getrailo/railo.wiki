@@ -1,0 +1,65 @@
+= cfhttpparam =
+__TOC__
+== Description ==
+Required for cfhttp POST operations, cfhttpparam is used to specify the parameters necessary to
+	 build a cfhttp POST.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| mimetype
+| string
+| false
+| Applies to File type; invalid for all other types. Specifies the MIME media type of the file contents. The content type can include an identifier for the character encoding of the file; for example, text/html; charset=ISO-8859-1 indicates that the file is HTML text in the ISO Latin-1 character encoding.
+| implemeted
+
+|-
+| file
+| string
+| false
+| Required for type = "File".
+| implemeted
+
+|-
+| name
+| string
+| false
+| A variable name for the data being passed.
+| implemeted
+
+|-
+| value
+| any
+| false
+| Specifies the value of the URL, FormField, Cookie, File, or CGI variable being passed.
+| implemeted
+
+|-
+| encoded
+| boolean
+| false
+| Applies to FormField and CGI types; ignored for all other types. Specifies whether to URLEncode the form field or header.
+| implemeted
+
+|-
+| type
+| string
+| true
+| The transaction type.
+| implemeted
+
+|}
+
+== Example Usage ==

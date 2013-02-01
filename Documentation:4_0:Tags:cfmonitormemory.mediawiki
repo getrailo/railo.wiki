@@ -1,0 +1,57 @@
+= cfmonitormemory =
+__TOC__
+== Description ==
+
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| to
+| datetime
+| false
+| if set only records older or equal to the given date are returnd
+| implemeted
+
+|-
+| serverpassword
+| string
+| false
+| password for the server admin. needed for action "scopes"
+| implemeted
+
+|-
+| returnvariable
+| string
+| false
+| Name of a variable for the result.
+| implemeted
+
+|-
+| from
+| datetime
+| false
+| if set only records newer or equal to the given date are returnd
+| implemeted
+
+|-
+| maxrows
+| number
+| false
+| the maximum number of rows for the returning resultset generated.
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,188 @@
+= cfimage =
+__TOC__
+== Description ==
+Lets you resize and add labels to GIF and JPEG format images.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| result
+| string
+| false
+| Name of the structure to be created (alias for structname).
+| implemeted
+
+|-
+| text
+| string
+| false
+| Text string displayed in the CAPTCHA image. Use capital letters for better readability. Do not include spaces because users cannot detect them in the resulting CAPTCHA image.
+| implemeted
+
+|-
+| passthrough
+| string
+| false
+| HTML attributes that are not explicitly supported by cfimage.
+				If you specify an attribute and value,
+				they are passed to the tag "img".
+| implemeted
+
+|-
+| isbase64
+| boolean
+| false
+| Specifies whether the source is a Base64 string
+| implemeted
+
+|-
+| width
+| string
+| false
+| Width in pixels of the image.
+| implemeted
+
+|-
+| difficulty
+| string
+| false
+| Level of complexity of the CAPTCHA text.
+			Specify one of the following levels of text distortion:
+			low, medium, high
+| implemeted
+
+|-
+| format
+| string
+| false
+| Format of the image displayed in the browser.
+			If you do not specify a format, the image is displayed in PNG format.
+| implemeted
+
+|-
+| angle
+| number
+| false
+| Angle in degrees to rotate the image.
+| implemeted
+
+|-
+| destination
+| string
+| false
+| Absolute or relative pathname where the image output is written.
+				The image format is determined by the file extension.
+				The convert and write actions require a destination attribute.
+				The border, captcha, resize, and rotate actions require a name attribute or a destination attribute.
+				You can specify both.
+				If you do not enter a destination,
+				the CAPTCHA image is placed inline in the HTML output and displayed in the web browser.
+| implemeted
+
+|-
+| base64
+| boolean
+| false
+| should action "writetobrowser" embed the source of the image as base64 encoded string, default is false.
+| implemeted
+
+|-
+| height
+| string
+| false
+| Height in pixels of the image.
+			For the resize attribute, you also can specify the height as a percentage.
+			When you resize an image, if you specify a value for the width.
+| implemeted
+
+|-
+| source
+| any
+| false
+| source file
+| implemeted
+
+|-
+| color
+| string
+| false
+| Border color. Hexadecimal value or supported named color. For a hexadecimal value, use the form "#xxxxxx" or "xxxxxx", where x = 0-9 or A-F; use two number signs or none.
+| implemeted
+
+|-
+| structname
+| string
+| false
+| Name of the structure to be created.
+| implemeted
+
+|-
+| name
+| string
+| false
+| Name of the image variable to create.
+			The read action requires a name attribute.
+			The border, resize, and rotate actions require a name attribute or a destination attribute.
+			You can specify both.
+| implemeted
+
+|-
+| overwrite
+| boolean
+| false
+| If the destination file already exists, Railo generates an error if the overwrite action is not set to yes.
+| implemeted
+
+|-
+| quality
+| number
+| false
+| Quality of the JPEG destination file. Applies only to files with an extension of JPG or JPEG. Valid values are fractions that range from 0 through 1 (the lower the number, the lower the quality).
+| implemeted
+
+|-
+| action
+| string
+| false
+| Action to execute. Must be one of the following:
+			border, captcha, convert, info, read, resize, rotate, write, writeToBrowser
+			The default action is read, which you do not need to specify explicitly.
+| implemeted
+
+|-
+| thickness
+| number
+| false
+| Border thickness in pixels. The border is added to the outside edge of the source image, increasing the image area accordingly.
+| implemeted
+
+|-
+| fonts
+| string
+| false
+| One or more valid fonts to use for the CAPTCHA text. Separate multiple fonts with commas.
+			Railo supports only the system fonts that the JDK can recognize. For example, TTF fonts in the Windows directory are supported on Windows.
+| implemeted
+
+|-
+| fontsize
+| number
+| false
+| font size of the text in the CAPTCHA image.
+| implemeted
+
+|}
+
+== Example Usage ==

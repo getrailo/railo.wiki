@@ -1,0 +1,118 @@
+= cfpop =
+__TOC__
+== Description ==
+Retrieves and deletes e-mail messages from a POP mail server.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| uid
+| string
+| false
+| UID or a comma-delimited list of UIDs to get or delete.
+            Invalid UIDs are ignored.
+| implemeted
+
+|-
+| port
+| number
+| false
+| Defaults to the standard POP port, 110.
+| implemeted
+
+|-
+| attachmentpath
+| string
+| false
+| Allows attachments to be written to the specified directory when action = "getAll". If an
+		invalid attachmentPath is specified, no attachment files are written to the server.
+| implemeted
+
+|-
+| messagenumber
+| string
+| false
+| Can be a comma-separated list of the message ids
+| implemeted
+
+|-
+| password
+| string
+| false
+| Password that corresponds to user name.
+| implemeted
+
+|-
+| username
+| string
+| false
+| If no user name is specified, the POP connection is anonymous.
+| implemeted
+
+|-
+| name
+| string
+| false
+| Name for the index query.
+| implemeted
+
+|-
+| action
+| string
+| false
+| Specifies the mail action.
+| implemeted
+
+|-
+| generateuniquefilenames
+| boolean
+| false
+| Boolean indicating whether to generate unique filenames for the files attached to an e-mail
+		message to avoid naming conflicts when the files are saved. Default is NO.
+| implemeted
+
+|-
+| server
+| string
+| true
+| Host name biff.upperlip.com or IP address 192.1.2.225 of the POP server.
+| implemeted
+
+|-
+| startrow
+| number
+| false
+| Specifies the first row number to be retrieved. Default is 1. This attribute is ignored if
+		messageNumber is specified.
+| implemeted
+
+|-
+| timeout
+| number
+| false
+| Specifies the maximum time, in seconds, to wait for mail processing. Defaults is 60 seconds.
+| implemeted
+
+|-
+| maxrows
+| number
+| false
+| Sets the number of messages returned, starting with the number in the startRow attribute.
+		This attribute is ignored if messageNumber is specified.
+| implemeted
+
+|}
+
+== Example Usage ==

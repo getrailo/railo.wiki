@@ -1,0 +1,72 @@
+= cfcollection =
+__TOC__
+== Description ==
+Allows you to create and administer Search collections.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| engine
+| string
+| false
+| This attribute only exists for compatibility reasons to other CFML engines, the attribute is completely ignored by Railo.
+| implemeted
+
+|-
+| name
+| string
+| false
+| Name for the query results returned by the list action.
+| implemeted
+
+|-
+| path
+| string
+| false
+| Absolute path to a Lucene collection.
+| implemeted
+
+|-
+| action
+| string
+| false
+| Specifies the action to perform.
+| implemeted
+
+|-
+| categories
+| boolean
+| false
+| Used only for creating a collection
+| implemeted
+
+|-
+| language
+| string
+| false
+| language the collection is based on: possible values are:
+		english,german,russian,dutch,french,italian,norwegian,portuguese,spanish,brazilian,chinese,greek,thai,danish,japanese,norwegian,korean
+| implemeted
+
+|-
+| collection
+| string
+| false
+| Specifies a collection name or an alias if action = "map"
+| implemeted
+
+|}
+
+== Example Usage ==

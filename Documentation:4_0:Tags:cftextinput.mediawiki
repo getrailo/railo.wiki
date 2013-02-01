@@ -1,0 +1,195 @@
+= cftextinput =
+__TOC__
+== Description ==
+Lets you place a single-line text entry box in a cfform. The tag also gives you control over
+  font characteristics.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| textcolor
+| string
+| false
+| Text color for the control. See bgColor for color options.
+| implemeted
+
+|-
+| hspace
+| number
+| false
+| Horizontal spacing of the control, in pixels.
+| implemeted
+
+|-
+| range
+| string
+| false
+| Minimum value, maximum value range, separated by a comma. Valid only for numeric data.
+| implemeted
+
+|-
+| font
+| string
+| false
+| Font name for text.
+| implemeted
+
+|-
+| align
+| string
+| false
+| Alignment value.
+| implemeted
+
+|-
+| width
+| number
+| false
+| Width value of the control, in pixels.
+| implemeted
+
+|-
+| italic
+| boolean
+| false
+| Yes for italicized text, No for normal text. Default is No.
+| implemeted
+
+|-
+| bgcolor
+| string
+| false
+| Background color of the control.
+| implemeted
+
+|-
+| validate
+| boolean
+| false
+| date: verifies format mm/dd/yy.
+            eurodate: verifies date format dd/mm/yyyy.
+            time: verifies time format hh:mm:ss.
+            float: verifies floating point format.
+            integer: verifies integer format.
+            telephone: verifies telephone format ###-###-####. The
+                separator can be a blank. Area code and exchange must
+                begin with digit 1 - 9.
+            zipcode: verifies, in U.S. formats only, 5- or 9-digit
+                format #####-####. The separator can be a blank.
+            creditcard: strips blanks and dashes; verifies number using
+                mod10 algorithm. Number must have 13-16 digits.
+            social_security_number: verifies format ###-##-####. The
+                separator can be a blank.
+            regular_expression: matches input against pattern
+                attribute.
+| implemeted
+
+|-
+| size
+| number
+| false
+| Number of characters displayed before horizontal scroll bar displays.
+| implemeted
+
+|-
+| message
+| string
+| false
+| Message text to display if validation fails.
+| implemeted
+
+|-
+| onerror
+| string
+| false
+| Name of a JavaScript function to execute in the event of a failed validation.
+| implemeted
+
+|-
+| bold
+| boolean
+| false
+| Yes for boldface text, No for medium text. Default is No.
+| implemeted
+
+|-
+| maxlength
+| number
+| false
+| The maximum length of text entered.
+| implemeted
+
+|-
+| height
+| number
+| false
+| Height value of the control, in pixels.
+| implemeted
+
+|-
+| name
+| string
+| true
+| A name for the cftextinput control.
+| implemeted
+
+|-
+| value
+| string
+| false
+| Initial value that displays in the text control.
+| implemeted
+
+|-
+| notsupported
+| string
+| false
+| The text to display if the page containing a Java applet-based
+	cfform control is opened by a browser that does not support Java or has Java support disabled.
+| implemeted
+
+|-
+| required
+| boolean
+| false
+| Yes or No. If Yes, the user must enter or change text. Default is No.
+| implemeted
+
+|-
+| onvalidate
+| string
+| false
+| The name of a JavaScript function used to validate user input. The form object, input object,
+	and input object value are passed to the routine, which should return TRUE if validation succeeds and
+	FALSE otherwise. When used, the validate attribute is ignored.
+| implemeted
+
+|-
+| vspace
+| number
+| false
+| Vertical spacing of the control, in pixels.
+| implemeted
+
+|-
+| fontsize
+| number
+| false
+| Font size for text.
+| implemeted
+
+|}
+
+== Example Usage ==

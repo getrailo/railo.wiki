@@ -1,0 +1,36 @@
+= cfassociate =
+__TOC__
+== Description ==
+Allows subtag data to be saved with the base tag. Applies only to custom tags.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| basetag
+| string
+| true
+| The name of the base tag.
+| implemeted
+
+|-
+| datacollection
+| string
+| false
+| The name of the structure in which the base tag stores subtag data.
+| implemeted
+
+|}
+
+== Example Usage ==

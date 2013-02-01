@@ -1,0 +1,171 @@
+= cfsearch =
+__TOC__
+== Description ==
+Executes searches against data indexed
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| criteria
+| string
+| false
+| Specifies the criteria for the search following the syntactic rules specified by type.
+| implemeted
+
+|-
+| status
+| string
+| false
+| Specifies the name of the structure variable into
+            which Railo places search information, including
+            alternative criteria suggestions (spelling corrections).
+| implemeted
+
+|-
+| external
+| boolean
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| contextbytes
+| number
+| false
+| The maximum number of bytes Lucene returns in the
+            context summary.
+            Default: 300
+| implemeted
+
+|-
+| contexthighlightbegin
+| string
+| false
+| The HTML to prepend to search terms in the context
+            summary. Use this attribute in conjunction with
+            contextHighlightEnd to highlight search terms in the
+            context summary.
+            Default: <b>
+| implemeted
+
+|-
+| contexthighlightend
+| string
+| false
+| The HTML to prepend to search terms in the context
+            summary. Use this attribute in conjunction with
+            contextHighlightEnd to highlight search terms in the
+            context summary.
+            Default: </b>
+| implemeted
+
+|-
+| collection
+| string
+| true
+| The logical collection name that is the target of the search operation or an external collection
+		with fully qualified path.
+| implemeted
+
+|-
+| type
+| string
+| false
+| Specifies the criteria type for the search.
+| implemeted
+
+|-
+| suggestions
+| string
+| false
+| Specifies whether Lucene returns spelling suggestions
+            for possibly misspelled words.
+| implemeted
+
+|-
+| category
+| string
+| false
+| A list of categories, separated by commas, to which
+            the search is limited. If specified, and the collection
+            does not have categories enabled, Railo
+
+            throws an exception.
+| implemeted
+
+|-
+| name
+| string
+| true
+| A name for the search query.
+| implemeted
+
+|-
+| contextpassages
+| number
+| false
+| The number of passages/sentences Lucene returns in
+            the context summary (that is, the context column of
+            the results).
+            Default: 3
+| implemeted
+
+|-
+| language
+| string
+| false
+| Deprecated. This attribute is now ignored and the language of the collection is used to perform the search.
+| deprecated
+
+|-
+| categorytree
+| string
+| false
+| The location in a hierarchical category tree at which
+            to start the search. Railo searches at and
+            below this level. If specified, and the collection does
+            not have categories enabled, Railo throws an
+            exception. Can be used in addition to category
+            attribute.
+| implemeted
+
+|-
+| startrow
+| number
+| false
+| Specifies the first row number to be retrieved. Default is 1.
+| implemeted
+
+|-
+| maxrows
+| number
+| false
+| Specifies the maximum number of entries for index queries. If omitted, all rows are returned.
+| implemeted
+
+|-
+| previouscriteria
+| string
+| false
+| The name of a result set from an existing set of search
+            results. Lucene searches the result set for criteria
+            without regard to the previous search score or rank.
+            Use this attribute to implement searching within result
+            sets.
+| unimplemeted
+
+|}
+
+== Example Usage ==

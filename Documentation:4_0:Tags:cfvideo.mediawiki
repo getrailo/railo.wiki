@@ -1,0 +1,253 @@
+= cfvideo =
+__TOC__
+== Description ==
+play a video
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| result
+| string
+| false
+| name of struct that hold action info (default:cfvideo)
+| implemeted
+
+|-
+| videobitratemax
+| string
+| false
+| maximal video bitrate of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| implemeted
+
+|-
+| videobitratetolerance
+| string
+| false
+| video bitrate tolerance of variable bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| implemeted
+
+|-
+| audiocodec
+| string
+| false
+| force audio codec
+| implemeted
+
+|-
+| buffersize
+| number
+| false
+| 
+| implemeted
+
+|-
+| audiosamplerate
+| string
+| false
+| audio sampling rate, default same as input or part of defined quality
+| implemeted
+
+|-
+| data
+| struct
+| false
+| for internal use only
+| implemeted
+
+|-
+| debug
+| string
+| false
+| 
+| implemeted
+
+|-
+| source2
+| string
+| false
+| "right" source video to read in for concatenation
+| implemeted
+
+|-
+| source1
+| string
+| false
+| "left" source video to read in for concatenation
+| implemeted
+
+|-
+| execution
+| string
+| false
+| values can be "quality" or "performance"
+| implemeted
+
+|-
+| author
+| string
+| false
+| author meta data of the destination video
+| implemeted
+
+|-
+| title
+| string
+| false
+| title meta data of the destination video
+| implemeted
+
+|-
+| height
+| string
+| false
+| height of destination video
+| implemeted
+
+|-
+| name
+| string
+| false
+| name of the destination video
+| implemeted
+
+|-
+| videobitrate
+| string
+| false
+| video bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| implemeted
+
+|-
+| action
+| string
+| true
+| Type of video manipulation that the tag performs. provided actions are [info,convert,cutimage,concat]
+| implemeted
+
+|-
+| aspectratio
+| string
+| false
+| aspect ratio (16:9,4:3)
+| implemeted
+
+|-
+| profile
+| string
+| false
+| standard profile definition (declared in video.xml)
+| implemeted
+
+|-
+| framerate
+| number
+| false
+| how many frames are used per second (alias for fps)
+| implemeted
+
+|-
+| max
+| string
+| false
+| maximal length of destination video, you can defines max frame (10f) or max time (1145ms,3.123s)
+| implemeted
+
+|-
+| videobitratemin
+| string
+| false
+| minimal video bitrate of variable bitrate, default same as input or part of defined quality  (example: 10kbps, 10mbps, 10bps)
+| implemeted
+
+|-
+| width
+| string
+| false
+| width of destination video
+| implemeted
+
+|-
+| fps
+| number
+| false
+| how many frames are used per second
+| implemeted
+
+|-
+| videocodec
+| string
+| false
+| force video codec
+| implemeted
+
+|-
+| copyright
+| string
+| false
+| copyright meta data of the destination video
+| implemeted
+
+|-
+| destination
+| string
+| false
+| directory of the destination video to create
+| implemeted
+
+|-
+| source
+| string
+| false
+| source video to read in
+| implemeted
+
+|-
+| start
+| string
+| false
+| offset of destination video based on source, you can defines frames (10f) or time (1145ms,3.123s)
+| implemeted
+
+|-
+| audiobitrate
+| string
+| false
+| audio bitrate, default same as input or part of defined quality (example: 10kbps, 10mbps, 10bps)
+| implemeted
+
+|-
+| quality
+| string
+| false
+| alias for profile
+| implemeted
+
+|-
+| nameconflict
+| string
+| false
+| Action to take if filename is the same as that of a file in the directory. (error,skip,overwrite,makeunique)
+| implemeted
+
+|-
+| comment
+| string
+| false
+| comment meta data of the destination video
+| implemeted
+
+|}
+
+== Example Usage ==

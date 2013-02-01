@@ -1,0 +1,226 @@
+= cfschedule =
+__TOC__
+== Description ==
+Provides a programmatic interface to the scheduling engine. You can run a specified
+  page at scheduled intervals with the option to write out static HTML pages. This lets you offer users
+  access to pages that publish data, such as reports, without forcing users to wait while a database transaction
+  is performed in order to populate the data on the page.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| endtime
+| any
+| false
+| The time when the scheduled task ends. Enter a value in seconds.
+| implemeted
+
+|-
+| port
+| any
+| false
+| The port number on the server from which the task is being scheduled. Default is 80. When used
+		with resolveURL, the URLs of retrieved documents that specify a port number are automatically resolved
+		to preserve links in the retrieved document.
+| implemeted
+
+|-
+| interval
+| string
+| false
+| Required when creating tasks with action = 'update'. Interval at which task should be scheduled.
+		Can be set in seconds or as Once, Daily, Weekly, and Monthly. The default interval is one hour. The
+		minimum interval is one minute.
+| implemeted
+
+|-
+| password
+| string
+| false
+| Password if URL is protected.
+| implemeted
+
+|-
+| requesttimeout
+| any
+| false
+| Customizes the requestTimeOut for the task operation. Can be used to extend the default timeout
+		for operations that require more time to execute.
+| implemeted
+
+|-
+| operation
+| string
+| false
+| The type of operation the scheduler performs when executing this task.
+| implemeted
+
+|-
+| username
+| string
+| false
+| Username if URL is protected.
+| implemeted
+
+|-
+| file
+| string
+| false
+| Required with publish ='Yes' A valid filename for the published file.
+| implemeted
+
+|-
+| resolveurl
+| boolean
+| false
+| Specifies whether to resolve links in the result page to absolute references.
+| implemeted
+
+|-
+| path
+| string
+| false
+| Required with publish ='Yes' The path location for the published file.
+| implemeted
+
+|-
+| action
+| string
+| true
+| delete: deletes the specified task
+            update: updates an existing task or creates a new task,
+                if one with the name specified by the task attribute
+                does not exist
+            run: executes the specified task
+| implemeted
+
+|-
+| publish
+| boolean
+| false
+| Specifies whether the result should be saved to a file.
+| implemeted
+
+|-
+| starttime
+| any
+| false
+| Required when creating tasks with action = 'update'. Enter a value in seconds. The time when
+	scheduling of the task starts.
+| implemeted
+
+|-
+| proxypassword
+| string
+| false
+| Password to provide to the proxy server.
+| implemeted
+
+|-
+| serverpassword
+| string
+| false
+| allow you to access filesystem, also when access is denied for your context
+| implemeted
+
+|-
+| task
+| string
+| false
+| The name of the task to delete, update, or run.
+| implemeted
+
+|-
+| autodelete
+| boolean
+| false
+| if set to true, the scheduled task get deleted when there is no possible future execution.
+| hidden
+
+|-
+| paused
+| boolean
+| false
+| if set to true the scheduled task is paused.
+| implemeted
+
+|-
+| returnvariable
+| string
+| false
+| return variable name of action list
+| implemeted
+
+|-
+| proxyport
+| any
+| false
+| The port number on the proxy server from which the task is being requested. Default is 80. When
+		used with resolveURL, the URLs of retrieved documents that specify a port number are automatically
+		resolved to preserve links in the retrieved document.
+| implemeted
+
+|-
+| url
+| string
+| false
+| Required when action = 'update'. The URL to be executed.
+| implemeted
+
+|-
+| startdate
+| any
+| false
+| Required when action ='update'. The date when scheduling of the task should start.
+| implemeted
+
+|-
+| hidden
+| boolean
+| false
+| if set to true the scheduled task is not displayed in the Railo Administrator.
+| implemeted
+
+|-
+| proxyuser
+| string
+| false
+| User name to provide to the proxy server.
+| implemeted
+
+|-
+| enddate
+| any
+| false
+| The date when the scheduled task ends.
+| implemeted
+
+|-
+| proxyserver
+| string
+| false
+| Host name or IP address of a proxy server.
+| implemeted
+
+|-
+| readonly
+| boolean
+| false
+| if set to true the scheduled task can not be modified or deleted in the Railo Administrator.
+| implemeted
+
+|}
+
+== Example Usage ==

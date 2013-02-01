@@ -1,0 +1,216 @@
+= cfquery =
+__TOC__
+== Description ==
+Passes SQL statements to a data source. Not limited to queries.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| result
+| string
+| false
+| Specifies a name for the structure in which cfquery returns
+            the result variables.
+            - SQL: The SQL statement that was executed. (string)
+            - Cached: If the query was cached. (boolean)
+            - SqlParameters: An ordered Array of cfqueryparam values. (array)
+            - RecordCount: Total number of records in the query. (numeric)
+            - ColumnList: Column list, comma separated. (numeric)
+            - ExecutionTime: Execution time for the SQL request. (numeric)
+| implemeted
+
+|-
+| blockfactor
+| number
+| false
+| Specifies the maximum number of rows to fetch at a time from the server. The range is 1,
+		default to 100. This parameter applies to ORACLE native database drivers and to ODBC drivers.
+		Certain ODBC drivers may dynamically reduce the block factor at runtime.
+| implemeted
+
+|-
+| dbtype
+| string
+| false
+| support the following values:
+			- query: for doing a query on a existing query object
+			- hql: for doing a query on orm
+| implemeted
+
+|-
+| unique
+| boolean
+| false
+| Specifies if the object parameter is unique, used only for dbtype=orm or hql
+| implemeted
+
+|-
+| providerdsn
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| provider
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| debug
+| boolean
+| false
+| Used for debugging queries. Specifying this attribute causes the SQL statement submitted to the
+		data source and the number of records returned from the query to be returned.
+| implemeted
+
+|-
+| dbserver
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| password
+| string
+| false
+| If specified, password overrides the password value specified in the data source setup.
+| implemeted
+
+|-
+| returntype
+| string
+| false
+| one of the following values:
+			- query: default for all dbtype expect "hql", returns a query object
+			- array_of_entity: works only with dbtype "hql" and is also the default value for dbtype "hql"
+| implemeted
+
+|-
+| ormoptions
+| struct
+| false
+| Object parameter for the entity.
+| implemeted
+
+|-
+| timezone
+| string
+| false
+| the timezone used to convert a date object to a timestamp (string), this value is needed when your database runs in another timezone and you are not using cfqueryparam to to insert dates.
+| implemeted
+
+|-
+| cachedwithin
+| timeSpan
+| false
+| Timespan, using the CreateTimeSpan function. If original
+            query date falls within the time span, cached query data is
+            used. CreateTimeSpan defines a period from the present,
+            back. Takes effect only if query caching is enabled in the
+            Administrator.
+
+            To use cached data, the current query must use the same SQL
+            statement, data source, query name, user name, and password.
+| implemeted
+
+|-
+| username
+| string
+| false
+| If specified, username overrides the username value specified in the data source setup.
+| implemeted
+
+|-
+| connectstring
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| name
+| string
+| false
+| The name query. Must begin with a letter and may consist of letters, numbers, and the underscore
+		character, spaces are not allowed. The query name is used later in the page to reference the query's
+		record set.
+| implemeted
+
+|-
+| dbname
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| lazy
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| cachedafter
+| datetime
+| false
+| This is the age of which the query data can be
+| implemeted
+
+|-
+| psq
+| boolean
+| false
+| preserve single quote or not
+| implemeted
+
+|-
+| datasource
+| string
+| false
+| The name of the data source from which this query should retrieve data.
+| implemeted
+
+|-
+| maxrows
+| number
+| false
+| Specifies the maximum number of rows to return in the record set.
+| implemeted
+
+|-
+| timeout
+| number
+| false
+| The maximum number of milliseconds for the query to execute before returning an error
+		indicating that the query has timed-out. This attribute is not supported by most ODBC drivers.
+		timeout is supported by the SQL Server 6.x or above driver. The minimum and maximum allowable values
+		vary, depending on the driver.
+| implemeted
+
+|-
+| cachename
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|}
+
+== Example Usage ==

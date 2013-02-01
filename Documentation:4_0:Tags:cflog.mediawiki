@@ -1,0 +1,96 @@
+= cflog =
+__TOC__
+== Description ==
+Writes a message to a log file.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| application
+| boolean
+| false
+| Specifies whether to log the application name if one has been specified in a cfapplication tag.
+| implemeted
+
+|-
+| time
+| boolean
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| text
+| string
+| true
+| The message text to log.
+| implemeted
+
+|-
+| file
+| string
+| false
+| Message file. Specify only the main part of the filename.
+            For example, to log to the Testing.log file, specify
+            "Testing".
+
+            The file must be located in the default log directory. You
+            cannot specify a directory path. If the file does not
+            exist, it is created automatically, with the suffix .log.
+| implemeted
+
+|-
+| thread
+| boolean
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| charset
+| string
+| false
+| Character set name for the file contents.
+| implemeted
+
+|-
+| date
+| boolean
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| type
+| string
+| false
+| Type (severity) of the message:
+- information (default)
+- warning
+- error
+- fatal
+| implemeted
+
+|-
+| log
+| string
+| false
+| If you omit the file attribute, specifies the standard log file in which to write the message.
+		Ignored if you specify a file attribute
+| implemeted
+
+|}
+
+== Example Usage ==

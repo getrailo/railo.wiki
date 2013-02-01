@@ -1,0 +1,71 @@
+= cfargument =
+__TOC__
+== Description ==
+Allows subtag data to be saved with the base tag. Applies only to custom tags.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| default
+| any
+| false
+| default value of the argument
+| implemeted
+
+|-
+| name
+| string
+| true
+| The name of the argument
+| implemeted
+
+|-
+| passby
+| string
+| false
+| should the argument passed as reference (default) or as a value
+| implemeted
+
+|-
+| hint
+| string
+| false
+| hint to the argument (only used by components)
+| implemeted
+
+|-
+| required
+| boolean
+| false
+| is argument required or not
+| implemeted
+
+|-
+| type
+| string
+| false
+| the type of the argumentany (array, binary, boolean, date, guid, numeric, query, string, struct, uuid)
+| implemeted
+
+|-
+| displayname
+| string
+| false
+| name to display (only used by components)
+| implemeted
+
+|}
+
+== Example Usage ==

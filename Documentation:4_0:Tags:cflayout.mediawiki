@@ -1,0 +1,99 @@
+= cfLayout =
+__TOC__
+== Description ==
+
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| tabheight
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| tabsenable
+| string
+| false
+| 
+| implemeted
+
+|-
+| style
+| string
+| false
+| 
+| implemeted
+
+|-
+| tabsload
+| string
+| false
+| 
+| implemeted
+
+|-
+| tabsselect
+| string
+| false
+| 
+| implemeted
+
+|-
+| name
+| string
+| false
+| 
+| implemeted
+
+|-
+| jslib
+| string
+| false
+| 
+| implemeted
+
+|-
+| tabsadd
+| string
+| false
+| 
+| implemeted
+
+|-
+| tabsdisable
+| string
+| false
+| 
+| implemeted
+
+|-
+| type
+| string
+| true
+| 
+| implemeted
+
+|-
+| tabsremove
+| string
+| false
+| 
+| implemeted
+
+|}
+
+== Example Usage ==

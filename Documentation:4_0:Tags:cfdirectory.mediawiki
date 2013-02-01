@@ -1,0 +1,146 @@
+= cfdirectory =
+__TOC__
+== Description ==
+Handles interactions with directories.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| sort
+| string
+| false
+| Optional for action = "list". Ignored by all other actions. The query columns by which to sort
+		the directory listing. Any combination of columns from query output can be specified in comma-separated list.
+		You can specify ASC (ascending) or DESC (descending) as qualifiers for column names. ASC is the default
+| implemeted
+
+|-
+| serverpassword
+| string
+| false
+| allow you to access filesystem, also when access is denied for your context
+| implemeted
+
+|-
+| newdirectory
+| string
+| false
+| Required for action = "rename". Ignored by all other actions. The new name of the directory
+		specified in the directory attribute.
+| implemeted
+
+|-
+| acl
+| object
+| false
+| An array of struct where each struct represents a permission or grant.
+Example:
+[{email="xxx@yyy.com", permission="full_control"}, {group="all", permission="read"}]
+| implemeted
+
+|-
+| type
+| string
+| false
+| -  file: includes only filenames.
+    - dir: includes only directory names.
+    - all: includes both filenames and directory names.
+| implemeted
+
+|-
+| recurse
+| boolean
+| false
+| Whether Railo performs the action on subdirectories
+| implemeted
+
+|-
+| listinfo
+| string
+| false
+| -  all: includes all information in the result set.
+    		- name: includes only filenames in the result set.
+| implemeted
+
+|-
+| destination
+| string
+| false
+| Required for action = "copy". Ignored by all other actions. Path of the destination directory. If not an absolute path, it is relative to the source directory.
+| implemeted
+
+|-
+| mode
+| string
+| false
+| Used with action = "Create" to define the permissions for a directory on UNIX and Linux
+		platforms. Ignored on Windows. Options correspond to the octal values of the UNIX chmod command. From
+		left to right, permissions are assigned for owner, group, and other.
+| implemeted
+
+|-
+| directory
+| string
+| true
+| The name of the directory to perform the action against.
+| implemeted
+
+|-
+| storelocation
+| string
+| false
+| alias for attribute "storage"
+| implemeted
+
+|-
+| name
+| string
+| false
+| Required for action = "list". Ignored by all other actions. Name of output query for directory
+		listing.
+| implemeted
+
+|-
+| action
+| string
+| false
+| Defines the action to be taken with directory(ies) specified in directory.
+| implemeted
+
+|-
+| storeacl
+| object
+| false
+| alias for attribute "acl"
+| implemeted
+
+|-
+| filter
+| any
+| false
+| Optional for action = "list". Ignored by all other actions. File extension filter applied to
+		returned names. For example: *m. Only one mask filter can be applied at a time.
+| implemeted
+
+|-
+| storage
+| string
+| false
+| Only used for S3 Resources. The location of the created bucket/object. The location can either be EU,US or US-WEST. The default location is US.
+| implemeted
+
+|}
+
+== Example Usage ==

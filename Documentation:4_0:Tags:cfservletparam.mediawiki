@@ -1,0 +1,50 @@
+= cfservletparam =
+__TOC__
+== Description ==
+This tag has been deprecated and is non-functional.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| name
+| string
+| true
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| value
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| type
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| variable
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|}
+
+== Example Usage ==

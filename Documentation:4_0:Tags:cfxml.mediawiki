@@ -1,0 +1,47 @@
+= cfxml =
+__TOC__
+== Description ==
+Creates a CFML XML document object that contains the markup in the tag body. This tag can include XML and CFML tags.
+		Railo processes the CFML code in the tag body, then assigns the resulting text to an XML document object variable.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| validator
+| string
+| false
+| Any of the following:
+- A string containing a DTD or Schema
+- The name of a DTD or Schema file
+- The URL of a DTD or Schema file; valid protocol identifiers include http, https, ftp, and file
+| implemeted
+
+|-
+| casesensitive
+| boolean
+| false
+| if set to true maintains the case of document elements and attributes
+| implemeted
+
+|-
+| variable
+| string
+| true
+| name of an xml variable
+| implemeted
+
+|}
+
+== Example Usage ==

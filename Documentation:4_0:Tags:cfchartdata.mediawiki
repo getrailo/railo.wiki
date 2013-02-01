@@ -1,0 +1,36 @@
+= cfchartdata =
+__TOC__
+== Description ==
+Used with the cfchart and cfchartseries tags. This tag defines chart data points. Its data is submitted to the cfchartseries tag.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| item
+| string
+| true
+| string; data point name
+| implemeted
+
+|-
+| value
+| number
+| true
+| number or expression; data point value
+| implemeted
+
+|}
+
+== Example Usage ==

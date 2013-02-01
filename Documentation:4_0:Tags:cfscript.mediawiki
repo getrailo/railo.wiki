@@ -1,0 +1,29 @@
+= cfscript =
+__TOC__
+== Description ==
+Encloses a code segment containing cfscript.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| language
+| string
+| false
+| 
+| implemeted
+
+|}
+
+== Example Usage ==

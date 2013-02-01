@@ -1,0 +1,45 @@
+= cfimport =
+__TOC__
+== Description ==
+To import a JSP Taglibrary or a CFML Custom Tag Directory
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| taglib
+| string
+| false
+| Path to a custom tag libraray or a jsp tld
+| implemeted
+
+|-
+| prefix
+| string
+| false
+| Prefix by which to access the imported custom CFML tags JSP tags.
+
+If you import a CFML custom tag directory and specify an empty value, "", for this attribute, you can call the custom tags without using a prefix. You must specify and use a prefix for a JSP tag library.
+| implemeted
+
+|-
+| path
+| string
+| false
+| path of CFC to be imported
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,89 @@
+= cfregistry =
+__TOC__
+== Description ==
+Reads, writes, and deletes keys and values in the system registry. The cfregistry tag is supported
+  on all platforms, including Linux, Solaris, and HP-UX.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| sort
+| string
+| false
+| Sorts query column data (case-insensitive). Sorts on Entry, Type, and Value columns as text. Specify a combination of columns from query output, in a comma-delimited list. For example:
+sort = "value desc, entry asc"
+
+asc: ascending (a to z) sort order
+desc: descending (z to a) sort order
+| implemeted
+
+|-
+| entry
+| string
+| false
+| Registry value to access.
+| implemeted
+
+|-
+| name
+| string
+| false
+| Name of record set to contain returned keys and values.
+| implemeted
+
+|-
+| value
+| string
+| false
+| Value data to set. If you omit this attribute, cfregistry creates default value, as follows:
+
+string: creates an empty string: ""
+dWord: creates a value of 0 (zero)
+| implemeted
+
+|-
+| action
+| string
+| true
+| action to the registry
+| implemeted
+
+|-
+| branch
+| string
+| true
+| Name of a registry branch.
+| implemeted
+
+|-
+| type
+| string
+| false
+| string: return string values
+dWord: return DWord values
+key: return keys
+any: return keys and values
+| implemeted
+
+|-
+| variable
+| string
+| false
+| Variable into which to put value.
+| implemeted
+
+|}
+
+== Example Usage ==

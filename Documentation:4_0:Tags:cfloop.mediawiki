@@ -1,0 +1,178 @@
+= cfloop =
+__TOC__
+== Description ==
+Looping is a very powerful programming technique that lets you repeat a set of instructions or
+  display output repeatedly until one or more conditions are met. cfloop supports five types of loops.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| to
+| number
+| false
+| Ending value of index.
+| implemeted
+
+|-
+| index
+| string
+| false
+| Index value. Railo sets it to from value and increments or decrements by step value, until it equals to value.
+| implemeted
+
+|-
+| startline
+| number
+| false
+| start line
+| implemeted
+
+|-
+| condition
+| string
+| false
+| Condition that controls the loop.
+| implemeted
+
+|-
+| delimiters
+| string
+| false
+| Character(s) that separates items in list
+| implemeted
+
+|-
+| query
+| object
+| false
+| Query that controls the loop. this can be a variable name or the query itself.
+| implemeted
+
+|-
+| charset
+| string
+| false
+| charset for read the file
+| implemeted
+
+|-
+| list
+| string
+| false
+| A list, variable, or file name; contains a list
+| implemeted
+
+|-
+| from
+| number
+| false
+| Beginning value of index.
+| implemeted
+
+|-
+| collection
+| any
+| false
+| Collection to loop over
+| implemeted
+
+|-
+| endrow
+| number
+| false
+| Last row of query that is included in the loop. You cannot use this attribute together with the attribute maxRows.
+| implemeted
+
+|-
+| endline
+| number
+| false
+| end line
+| implemeted
+
+|-
+| file
+| string
+| false
+| file path
+| implemeted
+
+|-
+| groupcasesensitive
+| boolean
+| false
+| Boolean indicating whether to group with regard to case or not. The default value is NO;
+		case is considered while grouping. If the query attribute specifies a query object that was generated
+		by a case-insensitive SQL query, set the groupCaseSensitive attribute to NO to keep the recordset
+		intact.
+| implemeted
+
+|-
+| item
+| string
+| false
+| Key for the collection
+| implemeted
+
+|-
+| group
+| string
+| false
+| Specifies the query column to use when you group sets of records together to send as an e-mail
+		message. For example, if you send a set of billing statements to customers, you might group on
+		"Customer_ID." The group attribute, which is case sensitive, eliminates adjacent duplicates when the
+		data is sorted by the specified field. See the Usage section for exceptions.
+| implemeted
+
+|-
+| startrow
+| number
+| false
+| First row of query that is included in the loop.
+| implemeted
+
+|-
+| characters
+| number
+| false
+| The number of characters to read during each iteration of the loop from the file specified in the file attribute.
+If the value of the characters attribute is more than the number of characters in the file,
+Railo uses the number of characters in the file.
+| implemeted
+
+|-
+| step
+| number
+| false
+| Step by which to increment or decrement the index value.
+| implemeted
+
+|-
+| maxrows
+| number
+| false
+| Specifies the maximum number of rows to display in the output section. You cannot use this attribute together with the attribute endrow.
+| implemeted
+
+|-
+| array
+| array
+| false
+| An array.
+| implemeted
+
+|}
+
+== Example Usage ==

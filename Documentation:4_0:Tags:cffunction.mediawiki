@@ -1,0 +1,110 @@
+= cffunction =
+__TOC__
+== Description ==
+Defines table column header, width, alignment, and text. Used only inside a cftable.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| abstract
+| boolean
+| false
+| is the function abstract or not, abstract functions are only allowed inside interface or component tags
+| implemeted
+
+|-
+| description
+| string
+| false
+| Supplies a short text description of the function.
+| implemeted
+
+|-
+| roles
+| string
+| false
+| This attribute is used only for a component. If this attribute is omitted, all roles can invoke the method.
+| implemeted
+
+|-
+| name
+| string
+| true
+| A string; a component method that is used within the cfcomponent tag.
+| implemeted
+
+|-
+| securejson
+| boolean
+| false
+| A Boolean value that specifies whether to add a security prefix in front of any value that the function returns in JSON-format in response to a remote call.
+| implemeted
+
+|-
+| hint
+| string
+| false
+| Hint of the Function
+| implemeted
+
+|-
+| returnformat
+| string
+| false
+| The format in which to return values to a remote caller.
+| implemeted
+
+|-
+| output
+| boolean
+| false
+| This attribute is used only for a component.
+
+yes: the function is processed as if it were within a cfoutput tag
+no: the function is processed as if it were within a cfsilent tag
+| implemeted
+
+|-
+| access
+| string
+| false
+| This attribute is used only for a component.
+The client security context from which the method can be invoked
+| implemeted
+
+|-
+| verifyclient
+| boolean
+| false
+| A Boolean value that specifies whether to require remote function calls to include an encrypted security token. For use with AJAX applications only.
+| implemeted
+
+|-
+| displayname
+| string
+| false
+| Display Name of the Function
+| implemeted
+
+|-
+| returntype
+| string
+| false
+| String; a type name; data type of the function return value
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,37 @@
+= cfinclude =
+__TOC__
+== Description ==
+Lets you embed references to pages in CFML. You can embed cfinclude tags recursively.
+  For an additional method of encapsulating CFML
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| template
+| string
+| true
+| A logical path to an existing page.
+| implemeted
+
+|-
+| runonce
+| boolean
+| false
+| if set to true, the given template is only included once within the current request.
+| implemeted
+
+|}
+
+== Example Usage ==

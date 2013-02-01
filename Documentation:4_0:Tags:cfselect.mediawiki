@@ -1,0 +1,363 @@
+= cfselect =
+__TOC__
+== Description ==
+Used inside cfform, cfselect lets you construct a drop-down list box form control. You can
+  populate the drop-down list box from a query, or using the option tag. Use option elements to populate
+  lists. The syntax for the option tag is the same as for its HTML counterpart.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| visible
+| boolean
+| false
+| Flash only: Boolean value specifying whether to show the control.
+            Space that would be occupied by an invisible control is
+            blank.
+            Default: true
+| unimplemeted
+
+|-
+| passthrough
+| any
+| false
+| HTML attributes that are not explicitly supported by cfselect. If you specify an attribute and
+		its value, the attribute and its value are passed to the HTML code that is generated for the cfselect
+		tag.
+| implemeted
+
+|-
+| query
+| string
+| false
+| Name of the query to be used to populate the drop-down list box.
+| implemeted
+
+|-
+| lang
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| id
+| string
+| false
+| ID for form input element.
+| implemeted
+
+|-
+| onerror
+| string
+| false
+| The name of a valid JavaScript function to execute in the event of a failed validation.
+| implemeted
+
+|-
+| title
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| selected
+| string
+| false
+| A value matching at least one entry in value to preselect the entry in the drop-down list box.
+| implemeted
+
+|-
+| height
+| number
+| false
+| The height of the control, in pixels.
+| unimplemeted
+
+|-
+| style
+| string
+| false
+| Railo passes the
+            style attribute to the browser.
+| implemeted
+
+|-
+| dir
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| onblur
+| string
+| false
+| 
+| implemeted
+
+|-
+| onmouseup
+| string
+| false
+| JavaScript to run
+            when the user presses a mouse button in the control.
+| implemeted
+
+|-
+| casesensitive
+| boolean
+| false
+| is compare for selected case sensitive or not
+| implemeted
+
+|-
+| name
+| string
+| true
+| Name of the form you are creating.
+| implemeted
+
+|-
+| queryposition
+| string
+| false
+| If you populate the options list with a query and use HTML
+            option child tags to specify additional entries, determines
+            the location of the items from the query relative to the items
+            from the option tags:
+             - above: Put the query items above the options items.
+             - below: Put the query items below the options items.
+            Default: above
+| implemeted
+
+|-
+| value
+| string
+| false
+| The query column value for the list element. Used with the query attribute.
+| implemeted
+
+|-
+| dataformatas
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| datafld
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| required
+| boolean
+| false
+| Yes or No. If Yes, a list element must be selected when the form is submitted, and the size of
+		the drop-down list must be at least two. Default is No.
+| implemeted
+
+|-
+| multiple
+| string
+| false
+| Yes or No. Yes permits selection of multiple elements in the drop-down list box. The default
+		is No.
+| implemeted
+
+|-
+| enabled
+| boolean
+| false
+| Flash only: Boolean value specifying whether to show the control.
+            Space that would be occupied by an invisible control is
+            blank.
+            Default: true
+| implemeted
+
+|-
+| onmousemove
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| ondblclick
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| onmouseout
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| width
+| number
+| false
+| The width of the control, in pixels.
+| unimplemeted
+
+|-
+| tabindex
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| class
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| onkeyup
+| string
+| false
+| JavaScript to run
+            when the user releases a keyboard key in the control.
+| implemeted
+
+|-
+| label
+| string
+| false
+| Label to put next to the control on a Flash or XML-format form.
+| unimplemeted
+
+|-
+| onfocus
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| display
+| string
+| false
+| The query column displayed. Defaults to the value of value. Used with the query attribute.
+| implemeted
+
+|-
+| onkeypress
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| onkeydown
+| string
+| false
+| JavaScript to run when the user depresses a keyboard
+            key in the control.
+| implemeted
+
+|-
+| datasrc
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| editable
+| boolean
+| false
+| Boolean value specifying whether you can edit the
+                    contents of the control.
+| unimplemeted
+
+|-
+| onchange
+| string
+| false
+| JavaScript to run
+            when the control changes due to user action.
+| implemeted
+
+|-
+| onmouseover
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| size
+| number
+| false
+| Number of entries in the drop-down list.
+| implemeted
+
+|-
+| message
+| string
+| false
+| Message that displays if required = 'Yes' and no selection is made.
+| implemeted
+
+|-
+| onclick
+| string
+| false
+| JavaScript to run when the user clicks the control.
+| implemeted
+
+|-
+| onmousedown
+| string
+| false
+| JavaScript to run
+            when the user releases a mouse button in the control.
+| implemeted
+
+|-
+| group
+| string
+| false
+| Query column to use to group the items in the drop-down
+            list into a two-level hierarchical list.
+| implemeted
+
+|-
+| disabled
+| string
+| false
+| passed through to form tag created, only used for type html.
+| implemeted
+
+|-
+| tooltip
+| string
+| false
+| Flash only: Text to display when the mouse pointer hovers over the control.
+| unimplemeted
+
+|}
+
+== Example Usage ==
