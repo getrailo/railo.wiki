@@ -1,3622 +1,726 @@
 = Documentation: #version_Text# Tags_and_Functions=
 == Tags ==
-
-
-
 * [[Documentation:4_0:Tags:cfabort|cfabort]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfadmin|cfadmin]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfajaximport|cfajaximport]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfajaxproxy|cfajaxproxy]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfapplet|cfapplet]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfapplication|cfapplication]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfargument|cfargument]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfassociate|cfassociate]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfauthenticate|cfauthenticate]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfbreak|cfbreak]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcache|cfcache]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcase|cfcase]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcatch|cfcatch]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfchart|cfchart]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfchartdata|cfchartdata]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfchartseries|cfchartseries]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcol|cfcol]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcollection|cfcollection]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcomponent|cfcomponent]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcontent|cfcontent]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcontinue|cfcontinue]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfcookie|cfcookie]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdbinfo|cfdbinfo]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdefaultcase|cfdefaultcase]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdirectory|cfdirectory]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdiv|cfdiv]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdocument|cfdocument]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdocumentitem|cfdocumentitem]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdocumentsection|cfdocumentsection]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfdump|cfdump]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfelse|cfelse]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfelseif|cfelseif]]
-
-
-
-
 * [[Documentation:4_0:Tags:cferror|cferror]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfexecute|cfexecute]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfexit|cfexit]]
-
-
-
-
 * [[Documentation:4_0:Tags:cffeed|cffeed]]
-
-
-
-
 * [[Documentation:4_0:Tags:cffile|cffile]]
-
-
-
-
 * [[Documentation:4_0:Tags:cffinally|cffinally]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfflush|cfflush]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfform|cfform]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfforward|cfforward]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfftp|cfftp]]
-
-
-
-
 * [[Documentation:4_0:Tags:cffunction|cffunction]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfgraph|cfgraph]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfgraphdata|cfgraphdata]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfheader|cfheader]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfhtmlhead|cfhtmlhead]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfhttp|cfhttp]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfhttpparam|cfhttpparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfif|cfif]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfimage|cfimage]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfimap|cfimap]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfimport|cfimport]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfinclude|cfinclude]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfindex|cfindex]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfinput|cfinput]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfinsert|cfinsert]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfinterface|cfinterface]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfinvoke|cfinvoke]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfinvokeargument|cfinvokeargument]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflayout|cflayout]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflayoutarea|cflayoutarea]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfldap|cfldap]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflocation|cflocation]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflock|cflock]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflog|cflog]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflogin|cflogin]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfloginuser|cfloginuser]]
-
-
-
-
 * [[Documentation:4_0:Tags:cflogout|cflogout]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfloop|cfloop]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmail|cfmail]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmailparam|cfmailparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmailpart|cfmailpart]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmap|cfmap]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmapitem|cfmapitem]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmediaplayer|cfmediaplayer]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmodule|cfmodule]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfmonitormemory|cfmonitormemory]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfobject|cfobject]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfobjectcache|cfobjectcache]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfoutput|cfoutput]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfpageencoding|cfpageencoding]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfparam|cfparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfpdf|cfpdf]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfpdfparam|cfpdfparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfpop|cfpop]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfprocessingdirective|cfprocessingdirective]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfprocparam|cfprocparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfprocresult|cfprocresult]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfproperty|cfproperty]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfquery|cfquery]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfqueryparam|cfqueryparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfregistry|cfregistry]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfrethrow|cfrethrow]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfreturn|cfreturn]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfsavecontent|cfsavecontent]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfschedule|cfschedule]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfscript|cfscript]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfscriptjava|cfscriptjava]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfsearch|cfsearch]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfselect|cfselect]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfservlet|cfservlet]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfservletparam|cfservletparam]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfset|cfset]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfsetting|cfsetting]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfsilent|cfsilent]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfsleep|cfsleep]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfslider|cfslider]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfstopwatch|cfstopwatch]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfstoredproc|cfstoredproc]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfswitch|cfswitch]]
-
-
-
-
 * [[Documentation:4_0:Tags:cftable|cftable]]
-
-
-
-
 * [[Documentation:4_0:Tags:cftextinput|cftextinput]] - (deprecated)
-
-
-
-
 * [[Documentation:4_0:Tags:cfthread|cfthread]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfthrow|cfthrow]]
-
-
-
-
 * [[Documentation:4_0:Tags:cftimer|cftimer]]
-
-
-
-
 * [[Documentation:4_0:Tags:cftrace|cftrace]]
-
-
-
-
 * [[Documentation:4_0:Tags:cftransaction|cftransaction]]
-
-
-
-
 * [[Documentation:4_0:Tags:cftry|cftry]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfupdate|cfupdate]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfvideo|cfvideo]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfvideoplayer|cfvideoplayer]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfvideoplayerparam|cfvideoplayerparam]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfwddx|cfwddx]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfwhile|cfwhile]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfwindow|cfwindow]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfxml|cfxml]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfzip|cfzip]]
-
-
-
-
 * [[Documentation:4_0:Tags:cfzipparam|cfzipparam]]
-
-
-
 == Functions ==
-
-	
-	
-	
-	
-
 * [[Documentation:4_0:Functions:abs|abs]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:acos|acos]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:addsoaprequestheader|addsoaprequestheader]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:addsoapresponseheader|addsoapresponseheader]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ajaxlink|ajaxlink]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ajaxonload|ajaxonload]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:applicationstarttime|applicationstarttime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:applicationstop|applicationstop]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:array|array]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayappend|arrayappend]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayavg|arrayavg]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayclear|arrayclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraycontains|arraycontains]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraycontainsnocase|arraycontainsnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraydelete|arraydelete]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraydeleteat|arraydeleteat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayeach|arrayeach]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayfilter|arrayfilter]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayfind|arrayfind]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayfindall|arrayfindall]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayfindallnocase|arrayfindallnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayfindnocase|arrayfindnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayfirst|arrayfirst]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayindexexists|arrayindexexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayinsertat|arrayinsertat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayisdefined|arrayisdefined]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayisempty|arrayisempty]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraylast|arraylast]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraylen|arraylen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraymax|arraymax]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraymerge|arraymerge]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraymid|arraymid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraymin|arraymin]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraynew|arraynew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayprepend|arrayprepend]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayresize|arrayresize]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayreverse|arrayreverse]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayset|arrayset]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayslice|arrayslice]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraysort|arraysort]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraysum|arraysum]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arrayswap|arrayswap]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraytolist|arraytolist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:arraytostruct|arraytostruct]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:asc|asc]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:asin|asin]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:atn|atn]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:beat|beat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:binarydecode|binarydecode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:binaryencode|binaryencode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitand|bitand]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitmaskclear|bitmaskclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitmaskread|bitmaskread]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitmaskset|bitmaskset]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitnot|bitnot]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitor|bitor]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitshln|bitshln]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitshrn|bitshrn]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:bitxor|bitxor]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cacheclear|cacheclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachecount|cachecount]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachedelete|cachedelete]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cacheget|cacheget]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachegetall|cachegetall]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachegetallids|cachegetallids]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachegetdefaultcachename|cachegetdefaultcachename]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachegetmetadata|cachegetmetadata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachegetproperties|cachegetproperties]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachekeyexists|cachekeyexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cacheput|cacheput]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cacheremove|cacheremove]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cachesetproperties|cachesetproperties]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:callstackdump|callstackdump]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:callstackget|callstackget]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:canonicalize|canonicalize]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ceiling|ceiling]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cfusion_decrypt|cfusion_decrypt]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cfusion_encrypt|cfusion_encrypt]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:charsetdecode|charsetdecode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:charsetencode|charsetencode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:chr|chr]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cjustify|cjustify]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:compare|compare]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:comparenocase|comparenocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:componentcacheclear|componentcacheclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:componentcachelist|componentcachelist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:componentinfo|componentinfo]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:compress|compress]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:contractpath|contractpath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:cos|cos]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createdate|createdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createdatetime|createdatetime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createguid|createguid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createobject|createobject]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createodbcdate|createodbcdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createodbcdatetime|createodbcdatetime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createodbctime|createodbctime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createtime|createtime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createtimespan|createtimespan]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createuniqueid|createuniqueid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:createuuid|createuuid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:csrfgeneratetoken|csrfgeneratetoken]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:csrfverifytoken|csrfverifytoken]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ctcacheclear|ctcacheclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ctcachelist|ctcachelist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:datasourceflushmetacache|datasourceflushmetacache]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dateadd|dateadd]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:datecompare|datecompare]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dateconvert|dateconvert]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:datediff|datediff]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dateformat|dateformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:datepart|datepart]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:day|day]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dayofweek|dayofweek]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dayofweekasstring|dayofweekasstring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dayofweekshortasstring|dayofweekshortasstring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dayofyear|dayofyear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:daysinmonth|daysinmonth]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:daysinyear|daysinyear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:de|de]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:decimalformat|decimalformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:decodefromurl|decodefromurl]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:decrementvalue|decrementvalue]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:decrypt|decrypt]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:decryptbinary|decryptbinary]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:deleteclientvariable|deleteclientvariable]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:deserializejson|deserializejson]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:directorycopy|directorycopy]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:directorycreate|directorycreate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:directorydelete|directorydelete]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:directoryexists|directoryexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:directorylist|directorylist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:directoryrename|directoryrename]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dollarformat|dollarformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dump|dump]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:dumpstruct|dumpstruct]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:duplicate|duplicate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:each|each]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:echo|echo]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:empty|empty]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforcss|encodeforcss]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodefordn|encodefordn]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforhtml|encodeforhtml]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforhtmlattribute|encodeforhtmlattribute]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforjavascript|encodeforjavascript]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforldap|encodeforldap]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforurl|encodeforurl]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforxml|encodeforxml]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforxmlattribute|encodeforxmlattribute]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encodeforxpath|encodeforxpath]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:encrypt|encrypt]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:encryptbinary|encryptbinary]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitydelete|entitydelete]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entityload|entityload]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entityloadbyexample|entityloadbyexample]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entityloadbypk|entityloadbypk]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitymerge|entitymerge]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitynamearray|entitynamearray]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitynamelist|entitynamelist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitynew|entitynew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entityreload|entityreload]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitysave|entitysave]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:entitytoquery|entitytoquery]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:esapidecode|esapidecode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:esapiencode|esapiencode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:evaluate|evaluate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:evaluatecomponent|evaluatecomponent]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:evaluatejava|evaluatejava]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:exp|exp]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:expandpath|expandpath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:extract|extract]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileappend|fileappend]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileclose|fileclose]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filecopy|filecopy]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filedelete|filedelete]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileexists|fileexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filegetmimetype|filegetmimetype]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileiseof|fileiseof]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filemove|filemove]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileopen|fileopen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileread|fileread]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filereadbinary|filereadbinary]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filereadline|filereadline]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileseek|fileseek]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filesetaccessmode|filesetaccessmode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filesetattribute|filesetattribute]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filesetlastmodified|filesetlastmodified]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileskipbytes|fileskipbytes]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileupload|fileupload]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fileuploadall|fileuploadall]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filewrite|filewrite]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:filewriteline|filewriteline]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:find|find]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:findnocase|findnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:findoneof|findoneof]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:firstdayofmonth|firstdayofmonth]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:fix|fix]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:formatbasen|formatbasen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:generatesecretkey|generatesecretkey]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getapplicationmetadata|getapplicationmetadata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getapplicationsettings|getapplicationsettings]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getauthuser|getauthuser]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getbasetagdata|getbasetagdata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getbasetaglist|getbasetaglist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getbasetemplatepath|getbasetemplatepath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getclasspath|getclasspath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getclientvariableslist|getclientvariableslist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getcomponentmetadata|getcomponentmetadata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getcontextroot|getcontextroot]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getcpuusage|getcpuusage]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getcurrentcontext|getcurrentcontext]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:getcurrenttemplatepath|getcurrenttemplatepath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getdirectoryfrompath|getdirectoryfrompath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getencoding|getencoding]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getfilefrompath|getfilefrompath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getfileinfo|getfileinfo]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getfreespace|getfreespace]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getfunctioncalledname|getfunctioncalledname]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getfunctiondata|getfunctiondata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getfunctionlist|getfunctionlist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gethttprequestdata|gethttprequestdata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gethttptimestring|gethttptimestring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getk2serverdoccount|getk2serverdoccount]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:getk2serverdoccountlimit|getk2serverdoccountlimit]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:getlocale|getlocale]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getlocaledisplayname|getlocaledisplayname]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getlocalhostip|getlocalhostip]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getmemoryusage|getmemoryusage]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getmetadata|getmetadata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getmetricdata|getmetricdata]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:getnumericdate|getnumericdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getpagecontext|getpagecontext]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getprofilesections|getprofilesections]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getprofilestring|getprofilestring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getrailoid|getrailoid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getreadableimageformats|getreadableimageformats]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getsoaprequest|getsoaprequest]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getsoaprequestheader|getsoaprequestheader]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getsoapresponse|getsoapresponse]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getsoapresponseheader|getsoapresponseheader]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getsystemfreememory|getsystemfreememory]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getsystemtotalmemory|getsystemtotalmemory]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettagdata|gettagdata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettaglist|gettaglist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettempdirectory|gettempdirectory]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettempfile|gettempfile]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettemplatepath|gettemplatepath]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettickcount|gettickcount]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettimezone|gettimezone]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettimezoneinfo|gettimezoneinfo]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettoken|gettoken]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:gettotalspace|gettotalspace]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getuserroles|getuserroles]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getvariable|getvariable]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getvfsmetadata|getvfsmetadata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:getwriteableimageformats|getwriteableimageformats]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:hash|hash]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:hmac|hmac]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:hour|hour]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:htmlcodeformat|htmlcodeformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:htmleditformat|htmleditformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:htmlparse|htmlparse]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:iif|iif]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageaddborder|imageaddborder]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageblur|imageblur]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageclearrect|imageclearrect]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagecopy|imagecopy]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagecrop|imagecrop]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawarc|imagedrawarc]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawbeveledrect|imagedrawbeveledrect]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawcubiccurve|imagedrawcubiccurve]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawimage|imagedrawimage]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawline|imagedrawline]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawlines|imagedrawlines]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawoval|imagedrawoval]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawpoint|imagedrawpoint]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawquadraticcurve|imagedrawquadraticcurve]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawrect|imagedrawrect]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawroundrect|imagedrawroundrect]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagedrawtext|imagedrawtext]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagefilter|imagefilter]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagefiltercolormap|imagefiltercolormap]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagefiltercurves|imagefiltercurves]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagefilterkernel|imagefilterkernel]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagefilterwarpgrid|imagefilterwarpgrid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageflip|imageflip]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagefonts|imagefonts]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageformats|imageformats]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetblob|imagegetblob]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetbufferedimage|imagegetbufferedimage]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetexifmetadata|imagegetexifmetadata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetexiftag|imagegetexiftag]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetheight|imagegetheight]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetiptctag|imagegetiptctag]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegetwidth|imagegetwidth]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagegrayscale|imagegrayscale]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageinfo|imageinfo]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagenegative|imagenegative]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagenew|imagenew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageoverlay|imageoverlay]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagepaste|imagepaste]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageread|imageread]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagereadbase64|imagereadbase64]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageresize|imageresize]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagerotate|imagerotate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagerotatedrawingaxis|imagerotatedrawingaxis]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagescaletofit|imagescaletofit]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesetantialiasing|imagesetantialiasing]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesetbackgroundcolor|imagesetbackgroundcolor]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesetdrawingalpha|imagesetdrawingalpha]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesetdrawingcolor|imagesetdrawingcolor]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesetdrawingstroke|imagesetdrawingstroke]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesetdrawingtransparency|imagesetdrawingtransparency]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesharpen|imagesharpen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imageshear|imageshear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagesheardrawingaxis|imagesheardrawingaxis]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagetranslate|imagetranslate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagetranslatedrawingaxis|imagetranslatedrawingaxis]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagewrite|imagewrite]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagewritebase64|imagewritebase64]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:imagexordrawingmode|imagexordrawingmode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:incrementvalue|incrementvalue]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:inputbasen|inputbasen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:insert|insert]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:int|int]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:intergralcontext|intergralcontext]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:invoke|invoke]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isarray|isarray]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isbinary|isbinary]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isboolean|isboolean]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isclosure|isclosure]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:iscustomfunction|iscustomfunction]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isdate|isdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isdebugmode|isdebugmode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isdefined|isdefined]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isimage|isimage]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isimagefile|isimagefile]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isinstanceof|isinstanceof]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isipinrange|isipinrange]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isipv6|isipv6]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isjson|isjson]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isk2serverabroker|isk2serverabroker]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:isk2serverdoccountexceeded|isk2serverdoccountexceeded]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:isk2serveronline|isk2serveronline]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:isleapyear|isleapyear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:islocalhost|islocalhost]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isnotmap|isnotmap]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isnull|isnull]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isnumeric|isnumeric]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isnumericdate|isnumericdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isobject|isobject]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ispdfobject|ispdfobject]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isquery|isquery]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:issimplevalue|issimplevalue]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:issoaprequest|issoaprequest]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isstruct|isstruct]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isuserinanyrole|isuserinanyrole]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isuserinrole|isuserinrole]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isuserloggedin|isuserloggedin]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isvalid|isvalid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isvideofile|isvideofile]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:iswddx|iswddx]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isxml|isxml]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isxmlattribute|isxmlattribute]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isxmldoc|isxmldoc]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isxmlelem|isxmlelem]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isxmlnode|isxmlnode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:isxmlroot|isxmlroot]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:iszipfile|iszipfile]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:javacast|javacast]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:jsstringformat|jsstringformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lcase|lcase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:left|left]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:len|len]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listappend|listappend]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listavg|listavg]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listchangedelims|listchangedelims]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listcompact|listcompact]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listcontains|listcontains]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listcontainsnocase|listcontainsnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listdeleteat|listdeleteat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listfilter|listfilter]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listfind|listfind]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listfindnocase|listfindnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listfirst|listfirst]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listgetat|listgetat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listindexexists|listindexexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listinsertat|listinsertat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listitemtrim|listitemtrim]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listlast|listlast]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listlen|listlen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listprepend|listprepend]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listqualify|listqualify]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listremoveduplicates|listremoveduplicates]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listrest|listrest]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listsetat|listsetat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listsort|listsort]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listtoarray|listtoarray]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listtrim|listtrim]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:listvaluecount|listvaluecount]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:listvaluecountnocase|listvaluecountnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ljustify|ljustify]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:location|location]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:log|log]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:log10|log10]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lscurrencyformat|lscurrencyformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsdateformat|lsdateformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsdatetimeformat|lsdatetimeformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsdayofweek|lsdayofweek]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lseurocurrencyformat|lseurocurrencyformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsiscurrency|lsiscurrency]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsisdate|lsisdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsisnumeric|lsisnumeric]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsnumberformat|lsnumberformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsparsecurrency|lsparsecurrency]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsparsedatetime|lsparsedatetime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsparseeurocurrency|lsparseeurocurrency]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsparsenumber|lsparsenumber]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lstimeformat|lstimeformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:lsweek|lsweek]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ltrim|ltrim]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:max|max]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:metaphone|metaphone]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:mid|mid]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:millisecond|millisecond]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:min|min]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:minute|minute]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:month|month]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:monthasstring|monthasstring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:monthshortasstring|monthshortasstring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:newline|newline]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:now|now]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:nowserver|nowserver]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:nullvalue|nullvalue]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:numberformat|numberformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:objectequals|objectequals]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:objectload|objectload]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:objectsave|objectsave]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormclearsession|ormclearsession]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormclosesession|ormclosesession]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormevictcollection|ormevictcollection]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormevictentity|ormevictentity]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormevictqueries|ormevictqueries]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormexecutequery|ormexecutequery]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormflush|ormflush]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormgetsession|ormgetsession]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormgetsessionfactory|ormgetsessionfactory]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ormreload|ormreload]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:pagepoolclear|pagepoolclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:pagepoollist|pagepoollist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:paragraphformat|paragraphformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:parameterexists|parameterexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:parsedatetime|parsedatetime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:parsenumber|parsenumber]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:pi|pi]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:precisionevaluate|precisionevaluate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:preservesinglequotes|preservesinglequotes]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:quarter|quarter]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:query|query]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:queryaddcolumn|queryaddcolumn]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:queryaddrow|queryaddrow]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querycolumnarray|querycolumnarray]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querycolumncount|querycolumncount]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querycolumndata|querycolumndata]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querycolumnexists|querycolumnexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querycolumnlist|querycolumnlist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querydeletecolumn|querydeletecolumn]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querydeleterow|querydeleterow]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querygetcell|querygetcell]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querynew|querynew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:queryrecordcount|queryrecordcount]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querysetcell|querysetcell]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:queryslice|queryslice]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:querysort|querysort]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:quotedvaluelist|quotedvaluelist]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:rand|rand]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:randomize|randomize]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:randrange|randrange]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:refind|refind]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:refindnocase|refindnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:releasecomobject|releasecomobject]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:rematch|rematch]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:rematchnocase|rematchnocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:removechars|removechars]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:repeatstring|repeatstring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:replace|replace]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:replacelist|replacelist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:replacenocase|replacenocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:rereplace|rereplace]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:rereplacenocase|rereplacenocase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:restdeleteapplication|restdeleteapplication]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:restinitapplication|restinitapplication]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:restsetresponse|restsetresponse]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:reverse|reverse]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:right|right]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:rjustify|rjustify]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:round|round]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:rtrim|rtrim]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:second|second]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sendgatewaymessage|sendgatewaymessage]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:serialize|serialize]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:serializejson|serializejson]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sessioninvalidate|sessioninvalidate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sessionrotate|sessionrotate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sessionstarttime|sessionstarttime]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:setencoding|setencoding]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:setlocale|setlocale]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:setprofilestring|setprofilestring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:settimezone|settimezone]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:setvariable|setvariable]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sgn|sgn]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sin|sin]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sizeof|sizeof]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sleep|sleep]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:soundex|soundex]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:spanexcluding|spanexcluding]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:spanincluding|spanincluding]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:spreadsheetnew|spreadsheetnew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:spreadsheetsetcellvalue|spreadsheetsetcellvalue]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:spreadsheetwrite|spreadsheetwrite]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sqr|sqr]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sslcertificateinstall|sslcertificateinstall]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:sslcertificatelist|sslcertificatelist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:storeaddacl|storeaddacl]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:storegetacl|storegetacl]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:storesetacl|storesetacl]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:stringlen|stringlen]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:stripcr|stripcr]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:struct|struct]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structappend|structappend]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structclear|structclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structcopy|structcopy]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structcount|structcount]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structdelete|structdelete]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structeach|structeach]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structfilter|structfilter]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structfind|structfind]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structfindkey|structfindkey]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structfindvalue|structfindvalue]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structget|structget]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structinsert|structinsert]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structisempty|structisempty]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structkeyarray|structkeyarray]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structkeyexists|structkeyexists]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structkeylist|structkeylist]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structkeytranslate|structkeytranslate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structnew|structnew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structsort|structsort]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:structupdate|structupdate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:systemcacheclear|systemcacheclear]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:systemoutput|systemoutput]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:tan|tan]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:threadjoin|threadjoin]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:threadterminate|threadterminate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:throw|throw]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:timeformat|timeformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:tobase64|tobase64]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:tobinary|tobinary]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:tonumeric|tonumeric]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:toscript|toscript]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:tostring|tostring]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:trace|trace]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:transactioncommit|transactioncommit]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:transactionrollback|transactionrollback]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:transactionsetsavepoint|transactionsetsavepoint]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:trim|trim]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:truefalseformat|truefalseformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ucase|ucase]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:ucfirst|ucfirst]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:unserializejava|unserializejava]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:urldecode|urldecode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:urlencode|urlencode]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:urlencodedformat|urlencodedformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:urlsessionformat|urlsessionformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:val|val]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:valuearray|valuearray]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:valuelist|valuelist]] - (deprecated)		
-
-
-	
-
 * [[Documentation:4_0:Functions:verifyclient|verifyclient]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:week|week]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:wrap|wrap]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:writedump|writedump]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:writelog|writelog]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:writeoutput|writeoutput]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlchildpos|xmlchildpos]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlelemnew|xmlelemnew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlformat|xmlformat]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlgetnodetype|xmlgetnodetype]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlnew|xmlnew]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlparse|xmlparse]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlsearch|xmlsearch]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmltransform|xmltransform]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:xmlvalidate|xmlvalidate]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:year|year]] 
-
-
-	
-
 * [[Documentation:4_0:Functions:yesnoformat|yesnoformat]]
