@@ -1,0 +1,30 @@
+= cfforward =
+__TOC__
+== Description ==
+Leads the request to a different page.
+		This tag acts like the tag cflocation except that the relocation is done directly on the server.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| template
+| string
+| true
+| template path to forward to
+| implemeted
+
+|}
+
+== Example Usage ==

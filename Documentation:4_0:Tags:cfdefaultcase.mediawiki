@@ -1,0 +1,22 @@
+= cfdefaultcase =
+__TOC__
+== Description ==
+Handles interactions with directories.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

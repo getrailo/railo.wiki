@@ -1,0 +1,327 @@
+= cfchart =
+__TOC__
+== Description ==
+Generates and displays a chart.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| showborder
+| boolean
+| false
+| Whether to display a border around the chart
+| implemeted
+
+|-
+| showxlabel
+| boolean
+| false
+| yes: shows the x-axis labels
+| implemeted
+
+|-
+| tipbgcolor
+| string
+| false
+| color for control. For a hex value, use the form:
+            textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
+            signs or none.
+| unimplemeted
+
+|-
+| showmarkers
+| boolean
+| false
+| Applies to chartseries type attribute values line, curve
+            and scatter.
+            yes: display markers at data points
+| implemeted
+
+|-
+| yaxistype
+| string
+| false
+| Currently has no effect, as Y axis is always used for data
+            values. Valid values are category and scale
+| unimplemeted
+
+|-
+| gridlines
+| number
+| false
+| Number of grid lines to display on value axis, including
+            axis; positive integer.
+| unimplemeted
+
+|-
+| title
+| string
+| false
+| Title of the chart.
+| implemeted
+
+|-
+| scalefrom
+| number
+| false
+| Y-axis minimum value; integer
+| implemeted
+
+|-
+| style
+| string
+| false
+| XML file or string to use to specify the style of the chart.
+| unimplemeted
+
+|-
+| fontbold
+| boolean
+| false
+| Yes: displays grid control text in bold
+| implemeted
+
+|-
+| showxgridlines
+| boolean
+| false
+| yes: display X-axis gridlines
+| implemeted
+
+|-
+| name
+| string
+| false
+| Page variable name. String. Generates the the graph as
+            binary data and assigns it to the specified variable.
+            Suppresses chart display. You can use the name value in
+            the cffile tag to write the chart to a file.
+| implemeted
+
+|-
+| sortxaxis
+| boolean
+| false
+| Display column labels in alphabetic order along X-axis.
+            Ignored if the xAxisType attribute is scale.
+| implemeted
+
+|-
+| chartheight
+| number
+| false
+| Chart height; integer number of pixels
+| implemeted
+
+|-
+| chartwidth
+| number
+| false
+| Chart width; integer number of pixels
+| implemeted
+
+|-
+| markersize
+| number
+| false
+| Size of data point marker. in pixels. Integer.
+| implemeted
+
+|-
+| labelformat
+| string
+| false
+| Format for Y-axis labels.
+| implemeted
+
+|-
+| databackgroundcolor
+| string
+| false
+| color for control. For a hex value, use the form:
+            textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
+            signs or none.
+| implemeted
+
+|-
+| foregroundcolor
+| string
+| false
+| color for control. For a hex value, use the form:
+            textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
+            signs or none.
+| implemeted
+
+|-
+| yoffset
+| number
+| false
+| Applies if show3D="yes". Number of units by which to
+            display the chart as angled, horizontally.
+| implemeted
+
+|-
+| font
+| string
+| false
+| Font of data in column.
+| implemeted
+
+|-
+| pieslicestyle
+| string
+| false
+| Applies to chartseries type attribute value pie.
+| implemeted
+
+|-
+| show3d
+| boolean
+| false
+| Display chart with three-dimensional appearance.
+| implemeted
+
+|-
+| xaxistype
+| string
+| false
+| - category The axis indicates the data category. Data is
+            sorted according to the sortXAxis attribute.
+            - scale The axis is numeric. All cfchartdata item attribute
+            values must numeric. The X axis is automatically sorted
+            numerically.
+| unimplemeted
+
+|-
+| showtooltip
+| boolean
+| false
+| show the tooltip or not
+| implemeted
+
+|-
+| format
+| string
+| false
+| File format in which to save graph.
+| implemeted
+
+|-
+| backgroundcolor
+| string
+| false
+| Color of the area between the data background and the chart
+            border, around labels and around the legend. Hexadecimal
+            value or supported named color. For a hex value, use the form:
+            textColor = "##xxxxxx", where x = 0-9 or A-F; use two hash
+            signs or none.
+| implemeted
+
+|-
+| scaleto
+| number
+| false
+| Y-axis max value; integer
+| implemeted
+
+|-
+| url
+| string
+| false
+| URL to open if the user clicks item in a data series; the
+            onClick destination page.
+| implemeted
+
+|-
+| xaxistitle
+| string
+| false
+| text; X-axis title
+| implemeted
+
+|-
+| seriesplacement
+| string
+| false
+| Applies to charts that have more than one data series.
+            Relative positions of series.
+| unimplemeted
+
+|-
+| fontitalic
+| boolean
+| false
+| Yes: displays grid control text in italics
+| implemeted
+
+|-
+| xoffset
+| number
+| false
+| Applies if show3D="yes". Number of units by which to
+            display the chart as angled, horizontally
+| implemeted
+
+|-
+| source
+| string
+| false
+| variable name of the source path, if set the path to the source file is returned and no image tag is written to response strea.
+| implemeted
+
+|-
+| showygridlines
+| boolean
+| false
+| yes: display Y-axis gridlines
+| implemeted
+
+|-
+| tipstyle
+| string
+| false
+| Determines the action that opens a popup window to display
+            information about the current chart element.
+            - mouseDown: display if the user positions the cursor at the element
+            and clicks the mouse. Applies only to Flash format graph files (Flash not supported).
+            - mouseOver: displays if the user positions the cursor at the element
+            - none: suppresses display
+| unimplemeted
+
+|-
+| yaxistitle
+| string
+| false
+| text; X-axis title
+| implemeted
+
+|-
+| showlegend
+| boolean
+| false
+| yes: if chart contains more than one data series, display
+            legend
+| implemeted
+
+|-
+| fontsize
+| number
+| false
+| Size of text in column.
+| implemeted
+
+|}
+
+== Example Usage ==

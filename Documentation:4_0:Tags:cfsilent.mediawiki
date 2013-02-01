@@ -1,0 +1,30 @@
+= cfsilent =
+__TOC__
+== Description ==
+Suppresses all output that is produced by the CFML within the tag's scope.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| bufferoutput
+| boolean
+| false
+| if set to true (default) the output written to the body of the tag is buffered and in case of a exception also outputted.
+			if set to false the content to body is ignored and not disabled when a failure in the body of the tag occur.
+| implemeted
+
+|}
+
+== Example Usage ==

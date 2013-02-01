@@ -1,0 +1,29 @@
+= cfpageencoding =
+__TOC__
+== Description ==
+A string literal; the character encoding to use to read the page. The value may be enclosed in single or double quotation marks, or none.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| charset
+| string
+| true
+| A string literal; the character encoding to use to read the page. The value may be enclosed in single or double quotation marks, or none.
+| implemeted
+
+|}
+
+== Example Usage ==

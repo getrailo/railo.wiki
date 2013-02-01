@@ -1,0 +1,50 @@
+= cfobjectcache =
+__TOC__
+== Description ==
+Flushes the query cache
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| result
+| string
+| false
+| name for variables for action size
+| implemeted
+
+|-
+| filterignorecase
+| string
+| false
+| filter for the elements to delete
+| implemeted
+
+|-
+| action
+| string
+| false
+| Clears queries from the cache in the Application scope.
+| implemeted
+
+|-
+| filter
+| object
+| false
+| filter for the elements to delete
+| implemeted
+
+|}
+
+== Example Usage ==

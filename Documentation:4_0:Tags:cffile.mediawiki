@@ -1,0 +1,163 @@
+= cffile =
+__TOC__
+== Description ==
+Handles all interactions with files. The attributes you use with cffile depend on the value of the action attribute.
+ For example, if the action = "write", use the attributes associated with writing a text file.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| fixnewline
+| boolean
+| false
+| - true: changes embedded line-ending characters in string
+            variables to operating-system specific line endings
+            - false: (default) do not change embedded line-ending
+            characters in string variables.
+| implemeted
+
+|-
+| result
+| string
+| false
+| Name of the result value (default:cffile)
+| implemeted
+
+|-
+| serverpassword
+| string
+| false
+| allow you to access filesystem, also when access is denied for your context
+| implemeted
+
+|-
+| acl
+| object
+| false
+| An array of struct where each struct represents a permission or grant.
+Example:
+[{email="xxx@yyy.com", permission="full_control"}, {group="all", permission="read"}]
+| implemeted
+
+|-
+| accept
+| string
+| false
+| list of supported extensions or/and mimetypes.
+| implemeted
+
+|-
+| filefield
+| string
+| false
+| Name of form field used to select the file.
+| implemeted
+
+|-
+| addnewline
+| boolean
+| false
+| Yes: appends newline character to text written to file
+| implemeted
+
+|-
+| charset
+| string
+| false
+| Character set name for the file contents.
+| implemeted
+
+|-
+| destination
+| string
+| false
+| Absolute pathname of directory or file on web server.
+| implemeted
+
+|-
+| mode
+| string
+| false
+| Applies only to Solaris and HP-UX. Permissions. Octal values of UNIX chmod command. Assigned to owner, group, and other, respectively.
+| implemeted
+
+|-
+| source
+| string
+| false
+| Absolute pathname of file on web server.
+On Windows, use backward slashes; on UNIX, use forward slashes.
+| implemeted
+
+|-
+| file
+| string
+| false
+| Absolute pathname of file on web server.
+| implemeted
+
+|-
+| storeacl
+| object
+| false
+| alias for attribute "acl"
+| implemeted
+
+|-
+| action
+| string
+| true
+| Type of file manipulation that the tag performs.
+| implemeted
+
+|-
+| nameconflict
+| string
+| false
+| Action to take if filename is the same as that of a file in the directory.
+| implemeted
+
+|-
+| attributes
+| string
+| false
+| One attribute (Windows) or a comma-delimited list of attributes (other platforms) to set on the file.
+If omitted, the file's attributes are maintained.
+| implemeted
+
+|-
+| output
+| any
+| false
+| Content of the file to be created.
+| implemeted
+
+|-
+| strict
+| boolean
+| false
+| if set to true (default), only mimetypes are supported.
+| implemeted
+
+|-
+| variable
+| string
+| false
+| Name of variable to contain contents of text file.
+| implemeted
+
+|}
+
+== Example Usage ==

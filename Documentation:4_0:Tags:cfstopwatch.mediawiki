@@ -1,0 +1,36 @@
+= cfstopwatch =
+__TOC__
+== Description ==
+Stops the time from starttag to endtag
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| label
+| string
+| false
+| Label of the stopwatch
+| implemeted
+
+|-
+| variable
+| string
+| false
+| Name of variable to write time to it
+| implemeted
+
+|}
+
+== Example Usage ==

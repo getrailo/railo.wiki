@@ -1,0 +1,117 @@
+= cfstoredproc =
+__TOC__
+== Description ==
+Executes stored procedures by an ODBC or native connection to a server database. It specifies database connection
+  information and identifies the stored procedure.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| result
+| string
+| false
+| Specifies a name for the structure in which cfstoredproc returns the statusCode and ExecutionTime variables.
+| implemeted
+
+|-
+| blockfactor
+| number
+| false
+| Specifies the maximum number of rows to fetch at a time from the server. The range is 1
+		which is the default to 100. The ODBC driver may dynamically reduce the block factor at runtime.
+| implemeted
+
+|-
+| cachedwithin
+| timeSpan
+| false
+| Timespan, using the CreateTimeSpan function. If original
+            query date falls within the time span, cached query data is
+            used. CreateTimeSpan defines a period from the present,
+            back. Takes effect only if query caching is enabled in the
+            Administrator.
+
+            To use cached data, the current query must use the same SQL
+            statement, data source, query name, user name, and password.
+| implemeted
+
+|-
+| username
+| string
+| false
+| If specified, username overrides the username value specified in the data source setup.
+| implemeted
+
+|-
+| returncode
+| boolean
+| false
+| Yes or No. Specifies whether the tag populates cfstoredproc.statusCode with the status code
+	returned by the stored procedure. Default is No.
+| implemeted
+
+|-
+| debug
+| boolean
+| false
+| Yes or No. Specifies whether debug info will be listed on each statement. Default is No.
+| implemeted
+
+|-
+| cachedafter
+| datetime
+| false
+| This is the age of which the query data can be
+| implemeted
+
+|-
+| password
+| string
+| false
+| If specified, password overrides the password value specified in the data source setup.
+| implemeted
+
+|-
+| datasource
+| string
+| false
+| The name data source that points to the database that contains the stored
+		procedure.
+| implemeted
+
+|-
+| timeout
+| number
+| false
+| timeout for the stored procedure.
+| implemeted
+
+|-
+| procedure
+| string
+| true
+| The name of the stored procedure on the database server.
+| implemeted
+
+|-
+| cachename
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|}
+
+== Example Usage ==

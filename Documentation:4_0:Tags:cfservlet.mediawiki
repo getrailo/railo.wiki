@@ -1,0 +1,57 @@
+= cfservlet =
+__TOC__
+== Description ==
+This tag has been deprecated and is non-functional.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| jrunproxy
+| string
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| writeoutput
+| boolean
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| debug
+| boolean
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| code
+| string
+| true
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|-
+| timeout
+| number
+| false
+| This attribute has been deprecated and is non-functional.
+| deprecated
+
+|}
+
+== Example Usage ==

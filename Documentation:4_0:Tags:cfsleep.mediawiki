@@ -1,0 +1,29 @@
+= cfsleep =
+__TOC__
+== Description ==
+Pauses the execution of the page for a given interval
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| time
+| number
+| true
+| Expressed in milli seconds.
+| implemeted
+
+|}
+
+== Example Usage ==

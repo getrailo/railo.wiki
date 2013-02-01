@@ -1,0 +1,36 @@
+= cfcatch =
+__TOC__
+== Description ==
+Defines table column header, width, alignment, and text. Used only inside a cftable.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| name
+| string
+| false
+| name for variable, by default it is cfcatch
+| implemeted
+
+|-
+| type
+| string
+| false
+| Type of catch, default:Any
+| implemeted
+
+|}
+
+== Example Usage ==

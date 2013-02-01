@@ -1,0 +1,89 @@
+= cfproperty =
+__TOC__
+== Description ==
+Defines components as complex types that are used for web services authoring. The attributes of this tag are exposed as component metadata and are subject to inheritance rules.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| default
+| string
+| false
+| This sets the default value on the property when the object is created.
+| implemeted
+
+|-
+| getter
+| boolean
+| false
+| Specifies whether to generate getter methods or not
+| implemeted
+
+|-
+| name
+| string
+| true
+| A string; a property name. Must be a static value.
+| implemeted
+
+|-
+| setter
+| boolean
+| false
+| Specifies whether to generate setter methods or not
+| implemeted
+
+|-
+| hint
+| string
+| false
+| Text to be displayed when using introspection to show
+            information about the CFC. This attribute can be useful
+            for describing the purpose of the parameter.
+| implemeted
+
+|-
+| access
+| string
+| false
+| The client security context from which the method can be invoked
+| implemeted
+
+|-
+| required
+| boolean
+| false
+| Whether the parameter is required
+| implemeted
+
+|-
+| type
+| string
+| false
+| A string; a property type name; data type.
+| implemeted
+
+|-
+| displayname
+| string
+| false
+| A value to be displayed when using introspection to show
+            information about the CFC. The value appears in parentheses
+            following the property name.
+| implemeted
+
+|}
+
+== Example Usage ==

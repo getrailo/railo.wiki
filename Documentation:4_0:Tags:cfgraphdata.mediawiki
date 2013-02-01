@@ -1,0 +1,53 @@
+= cfgraphdata =
+__TOC__
+== Description ==
+Specifies a data point to be displayed by a cfgraph tag.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| color
+| string
+| false
+| The color to use when graphing the data point. The default is to use the values from the cfgraph
+		tag colorlist attribute or the built-in default list of colors. Line graphs ignore this attribute.
+| implemeted
+
+|-
+| item
+| string
+| false
+| The item label for the data point. The item labels appear on the horizontal axis of Line and
+		Bar charts, the vertical axis of Horizontal Bar charts, and in the legend of Pie charts.
+| implemeted
+
+|-
+| value
+| string
+| true
+| Value to be represented by the data point.
+| implemeted
+
+|-
+| url
+| string
+| false
+| A URL to load when the user clicks the data point. This attribute works with Pie, Bar, and
+		HorizontalBar charts. This attribute has an effect only if the graph is in Flash file format.
+| implemeted
+
+|}
+
+== Example Usage ==

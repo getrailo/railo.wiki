@@ -1,0 +1,57 @@
+= cfAjaxImport =
+__TOC__
+== Description ==
+Controls the JavaScript files that are imported for use on pages that use Railox AJAX tags and features.
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| tags
+| string
+| false
+| A comma-delimited list of tags or tag-attribute combinations for which to import the supporting JavaScript files on this page.
+| implemeted
+
+|-
+| scriptsrc
+| string
+| false
+| Specifies the URL, relative to the web root, of the directory that contains the JavaScript files used used by Railo.
+| implemeted
+
+|-
+| params
+| struct
+| false
+| 
+| implemeted
+
+|-
+| adapter
+| string
+| false
+| 
+| implemeted
+
+|-
+| csssrc
+| string
+| false
+| Specifies the URL, relative to the web root, of the directory that contains the CSS files used by AJAX features
+| implemeted
+
+|}
+
+== Example Usage ==

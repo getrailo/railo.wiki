@@ -1,0 +1,61 @@
+= cfheader =
+__TOC__
+== Description ==
+Generates custom HTTP response headers to return to the client.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| statustext
+| string
+| false
+| Text that explains the status code. This attribute is used in conjunction with the
+	statusCode attribute.
+| implemeted
+
+|-
+| name
+| string
+| false
+| A name for the header.
+| implemeted
+
+|-
+| value
+| string
+| false
+| A value for the HTTP header. This attribute is used in conjunction with the name attribute.
+| implemeted
+
+|-
+| charset
+| string
+| false
+| The character encoding in which to encode the header value.
+
+            For more information on character encodings, see:
+            www.w3.org/International/O-charset.html.
+| implemeted
+
+|-
+| statuscode
+| number
+| false
+| A number that sets the HTTP status code.
+| implemeted
+
+|}
+
+== Example Usage ==

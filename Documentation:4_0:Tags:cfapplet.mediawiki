@@ -1,0 +1,86 @@
+= cfapplet =
+__TOC__
+== Description ==
+Used in a cfform tag, cfapplet lets you reference custom Java applets that you have registered
+			using the Railo Administrator.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| height
+| number
+| false
+| The height of the applet, in pixels.
+| implemeted
+
+|-
+| hspace
+| number
+| false
+| Space on each side of the applet, in pixels.
+| implemeted
+
+|-
+| appletsource
+| string
+| true
+| The name of the registered applet.
+| implemeted
+
+|-
+| align
+| string
+| false
+| Alignment
+| implemeted
+
+|-
+| width
+| number
+| false
+| The width of the applet, in pixels.
+| implemeted
+
+|-
+| name
+| string
+| true
+| The form variable name for the applet.
+| implemeted
+
+|-
+| paramn
+| string
+| false
+| The name of a registered parameter for the applet.
+| implemeted
+
+|-
+| notsupported
+| string
+| false
+| The text to display if a page containing a Java applet-based cfform control is opened by a browser that does not support Java or has Java support disabled.
+| implemeted
+
+|-
+| vspace
+| number
+| false
+| Space above and below applet, in pixels.
+| implemeted
+
+|}
+
+== Example Usage ==

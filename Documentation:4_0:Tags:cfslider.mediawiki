@@ -1,0 +1,218 @@
+= cfslider =
+__TOC__
+== Description ==
+Used inside cfform, cfslider lets you place a slider control in a CFML form. A slider
+  control is like a sliding volume control. The slider groove is the area over which the slider moves.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| scale
+| number
+| false
+| Unsigned integer. Defines the slider scale within the value of range.
+| implemeted
+
+|-
+| vertical
+| boolean
+| false
+| Yes renders the slider in the browser vertically. No renders the slider horizontally.
+	This is the default.
+| implemeted
+
+|-
+| hspace
+| number
+| false
+| Horizontal margin spacing to the left and right of slider control, in pixels.
+| implemeted
+
+|-
+| range
+| string
+| false
+| The values of the left and right slider range. The slider value displays as the slider is moved.
+    Separate values by a comma.
+| implemeted
+
+|-
+| textcolor
+| string
+| false
+| Slider label text color. Valid entries are: black, magenta,
+	cyan, orange, darkgray, pink, gray, white, lightgray, yellow.
+| implemeted
+
+|-
+| lookandfeel
+| string
+| false
+| A stylistic choice for the slider.
+| implemeted
+
+|-
+| tickmarklabels
+| string
+| false
+| label used for tickmarks
+| implemeted
+
+|-
+| italic
+| boolean
+| false
+| Yes for italicized label text, No for normal text. Default is No.
+| implemeted
+
+|-
+| bgcolor
+| string
+| false
+| Background color of slider label. See textColor for color options.
+| implemeted
+
+|-
+| onerror
+| string
+| false
+| The name of a valid JavaScript function to execute in the event of a failed validation.
+| implemeted
+
+|-
+| bold
+| boolean
+| false
+| Enter Yes for bold label text, No for medium text. Default is No.
+| implemeted
+
+|-
+| height
+| number
+| false
+| Height of the slider control, in pixels.
+| implemeted
+
+|-
+| name
+| string
+| true
+| A name for the cfslider control.
+| implemeted
+
+|-
+| value
+| number
+| false
+| The starting slider setting. Must be within the values specified in range. Defaults to the
+		minimum value specified in range.
+| implemeted
+
+|-
+| tickmarkmajor
+| boolean
+| false
+| Yes to render major tickmarks in the slider scale.
+| implemeted
+
+|-
+| notsupported
+| string
+| false
+| The text to display if a page containing a Java applet-based cfform control is opened by a
+		browser that does not support Java or has Java support disabled.
+| implemeted
+
+|-
+| vspace
+| number
+| false
+| Vertical margin spacing above and below slider control, in pixels.
+| implemeted
+
+|-
+| tickmarkminor
+| boolean
+| false
+| Yes to render minor tickmarks in the slider scale.
+| implemeted
+
+|-
+| font
+| string
+| false
+| Font name for label text.
+| implemeted
+
+|-
+| width
+| number
+| false
+| Width of the slider control, in pixels.
+| implemeted
+
+|-
+| align
+| string
+| false
+| Alignment value.
+| implemeted
+
+|-
+| label
+| string
+| false
+| A label that displays with the slider control.
+| implemeted
+
+|-
+| message
+| string
+| false
+| Message text to appear if validation fails.
+| implemeted
+
+|-
+| refreshlabel
+| boolean
+| false
+| Yes or No. If Yes, the label is not refreshed when the slider is moved. Default is Yes.
+| implemeted
+
+|-
+| tickmarkimages
+| string
+| false
+| image used for tickmarks
+| implemeted
+
+|-
+| onvalidate
+| string
+| false
+| The name of a valid JavaScript function used to validate user input; in this case,
+		a change to the default slider value.
+| implemeted
+
+|-
+| fontsize
+| number
+| false
+| Font size for label text measured in points.
+| implemeted
+
+|}
+
+== Example Usage ==

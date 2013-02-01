@@ -1,0 +1,43 @@
+= cfloginuser =
+__TOC__
+== Description ==
+Identifies an authenticated user to ColdFusion. Specifies the user ID and roles. Used within a cflogin tag.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| roles
+| any
+| true
+| The Roles of the User
+| implemeted
+
+|-
+| name
+| string
+| true
+| The Name of the User
+| implemeted
+
+|-
+| password
+| string
+| true
+| The Password of the User
+| implemeted
+
+|}
+
+== Example Usage ==

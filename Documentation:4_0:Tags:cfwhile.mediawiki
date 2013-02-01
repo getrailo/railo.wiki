@@ -1,0 +1,29 @@
+= cfwhile =
+__TOC__
+== Description ==
+Simplification of the tag cfloop-condition, analog to the cfscript "while" loop.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| condition
+| boolean
+| false
+| condition o the expression
+| implemeted
+
+|}
+
+== Example Usage ==

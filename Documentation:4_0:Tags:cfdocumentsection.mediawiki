@@ -1,0 +1,112 @@
+= cfdocumentsection =
+__TOC__
+== Description ==
+Divides a PDF document into sections.
+		By using this tag in conjunction with a cfdocumentitem tag, each section can have unique headers, footers, and page numbers.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| marginleft
+| number
+| false
+| Specifies the left margin in inches (default) or
+            centimeters. To specify the left margin in centimeters,
+            include the unit="cm" attribute in the parent cfdocument
+            tag.
+| implemeted
+
+|-
+| mimetype
+| string
+| false
+| mimetype of the source (when attribute src or srcfile are defined)
+| implemeted
+
+|-
+| useragent
+| string
+| false
+| Text to put in the HTTP User-Agent request header field. Used to identify the request client software.
+| implemeted
+
+|-
+| authpassword
+| string
+| false
+| Password sent to the target URL for Basic Authentication. Combined with username to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerberos authentication.
+| implemeted
+
+|-
+| name
+| string
+| false
+| Bookmark name for the section
+| implemeted
+
+|-
+| marginright
+| number
+| false
+| Specifies the right margin in inches (default) or
+            centimeters. To specify the right margin in centimeters,
+            include the unit="cm" attribute in the parent cfdocument
+            tag.
+| implemeted
+
+|-
+| src
+| string
+| false
+| define a url or or a relative path on the local system to a file that should be transferred to a pdf
+| implemeted
+
+|-
+| authuser
+| string
+| false
+| User name sent to the target URL for Basic Authentication. Combined with password to form a base64 encoded string that is passed in the Authenticate header. Does not provide support for Integrated Windows, NTLM, or Kerberos authentication.
+| implemeted
+
+|-
+| margintop
+| number
+| false
+| Specifies the top margin in inches (default) or
+            centimeters. To specify the top margin in centimeters,
+            include the unit="cm" attribute in the parent cfdocument
+            tag.
+| implemeted
+
+|-
+| marginbottom
+| number
+| false
+| Specifies the bottom margin in inches (default) or
+            centimeters. To specify the bottom margin in
+            centimeters, include the unit="cm" attribute in the
+            parent cfdocument tag.
+| implemeted
+
+|-
+| srcfile
+| string
+| false
+| define a absolute path to a file that should be transferred to a pdf
+| implemeted
+
+|}
+
+== Example Usage ==

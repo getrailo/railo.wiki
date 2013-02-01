@@ -1,0 +1,141 @@
+= cfWindow =
+__TOC__
+== Description ==
+Creates a pop-up window in the browser. Does not create a separate browser pop-up instance. 
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| initshow
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| width
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| buttons
+| string
+| false
+| 
+| implemeted
+
+|-
+| jslib
+| string
+| false
+| 
+| implemeted
+
+|-
+| onbinderror
+| string
+| false
+| 
+| implemeted
+
+|-
+| minwidth
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| title
+| string
+| false
+| 
+| implemeted
+
+|-
+| height
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| source
+| string
+| false
+| 
+| implemeted
+
+|-
+| name
+| string
+| false
+| 
+| implemeted
+
+|-
+| resizable
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| modal
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| refreshonshow
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| draggable
+| boolean
+| false
+| 
+| implemeted
+
+|-
+| y
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| minheight
+| numeric
+| false
+| 
+| implemeted
+
+|-
+| x
+| numeric
+| false
+| 
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,199 @@
+= cfftp =
+__TOC__
+== Description ==
+Lets users implement File Transfer Protocol (FTP) operations.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| port
+| number
+| false
+| server port of the connection
+| implemeted
+
+|-
+| result
+| string
+| false
+| Name of the result value (default:cfftp)
+| implemeted
+
+|-
+| existing
+| string
+| false
+| source or existing file or directory to rename
+| implemeted
+
+|-
+| remotefile
+| string
+| false
+| File on the Server
+| implemeted
+
+|-
+| password
+| string
+| false
+| The Password for the connection
+| implemeted
+
+|-
+| username
+| string
+| false
+| The Username for the connection
+| implemeted
+
+|-
+| transfermode
+| string
+| false
+| ASCII, binary or auto mode
+| implemeted
+
+|-
+| name
+| string
+| false
+| name of the query for list directory
+| implemeted
+
+|-
+| action
+| string
+| true
+| the action that should be execute
+| implemeted
+
+|-
+| connection
+| string
+| false
+| the name for the connection, used to cache the connection
+| implemeted
+
+|-
+| asciiextensionlist
+| string
+| false
+| Delimited list of file extensions that force ASCII transfer mode, if transferMode = "auto".
+| implemeted
+
+|-
+| proxypassword
+| string
+| false
+| When required by a proxy server, a valid password.
+| implemeted
+
+|-
+| localfile
+| string
+| false
+| File on the current machine
+| implemeted
+
+|-
+| stoponerror
+| boolean
+| false
+| define if execution halt on error or not
+| implemeted
+
+|-
+| proxyport
+| number
+| false
+| The port number on the proxy server from which the object is requested. Default is 80. When
+	used with resolveURL, the URLs of retrieved documents that specify a port number are automatically
+	resolved to preserve links in the retrieved document.
+| implemeted
+
+|-
+| failifexists
+| boolean
+| false
+| throw a error if local file already exist or overwrite it
+| implemeted
+
+|-
+| new
+| string
+| false
+| new name for file or directory
+| implemeted
+
+|-
+| retrycount
+| number
+| false
+| retry count
+| implemeted
+
+|-
+| directory
+| string
+| false
+| remote directory to list
+| implemeted
+
+|-
+| proxyuser
+| string
+| false
+| When required by a proxy server, a valid username.
+| implemeted
+
+|-
+| item
+| string
+| false
+| item on the server
+| implemeted
+
+|-
+| passive
+| boolean
+| false
+| enable passive mode
+| implemeted
+
+|-
+| server
+| string
+| false
+| The Server to connect
+| implemeted
+
+|-
+| proxyserver
+| string
+| false
+| Host name or IP address of a proxy server.
+| implemeted
+
+|-
+| timeout
+| number
+| false
+| timeout for the connection
+| implemeted
+
+|}
+
+== Example Usage ==

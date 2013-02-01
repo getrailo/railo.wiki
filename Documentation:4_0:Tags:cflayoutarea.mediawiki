@@ -1,0 +1,85 @@
+= cfLayoutArea =
+__TOC__
+== Description ==
+
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| title
+| string
+| false
+| 
+| implemeted
+
+|-
+| selected
+| Boolean
+| false
+| 
+| implemeted
+
+|-
+| source
+| string
+| false
+| 
+| implemeted
+
+|-
+| refreshonactivate
+| Boolean
+| false
+| 
+| implemeted
+
+|-
+| style
+| string
+| false
+| 
+| implemeted
+
+|-
+| name
+| string
+| false
+| 
+| implemeted
+
+|-
+| overflow
+| string
+| false
+| 
+| implemeted
+
+|-
+| onbinderror
+| string
+| false
+| 
+| implemeted
+
+|-
+| disabled
+| Boolean
+| false
+| 
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,30 @@
+= cfif =
+__TOC__
+== Description ==
+Used with cfelse and cfelseif, cfif lets you create simple and compound conditional statements
+  in CFML. The value in the cfif tag can be any expression.
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| condition
+| boolean
+| false
+| condition o the expression
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,119 @@
+= cfDump =
+__TOC__
+== Description ==
+Outputs the elements, variables and values of most kinds of CFML objects. Useful for debugging. You can display the contents of simple and complex variables, objects, components, user-defined functions, and other elements.
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Attributes ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| keys
+| number
+| false
+| For a structure, number of keys to display.
+| implemeted
+
+|-
+| var
+| any
+| false
+| Variable to display. Enclose a variable name in pound signs.
+| implemeted
+
+|-
+| eval
+| any
+| false
+| name of the variable to display, also used as label, when no label defined.
+| implemeted
+
+|-
+| showudfs
+| boolean
+| false
+| show UDFs in cfdump output.
+| implemeted
+
+|-
+| label
+| string
+| false
+| header for the dump output.
+| implemeted
+
+|-
+| show
+| string
+| false
+| show column or keys.
+| implemeted
+
+|-
+| format
+| string
+| false
+| specify the output format of the dump, the following formats are supported:
+- simple: - a simple html output (no javascript or css)
+- text (default when output equal console): plain text output (no html)
+- html (default when output  equal "browser"): regular output with html/css/javascript
+- classic: classic view with html/css/javascript
+| implemeted
+
+|-
+| metainfo
+| boolean
+| false
+| Includes information about the query in the cfdump results.
+| implemeted
+
+|-
+| hide
+| string
+| false
+| hide column or keys.
+| implemeted
+
+|-
+| expand
+| boolean
+| false
+| expands views
+| implemeted
+
+|-
+| output
+| string
+| false
+| Where to send the results:
+- console: the result is written to the console (System.out).
+- browser (default): the result is written the the browser response stream.
+| implemeted
+
+|-
+| top
+| number
+| false
+| The number of rows to display.
+| implemeted
+
+|-
+| abort
+| boolean
+| false
+| stops further processing of request.
+| implemeted
+
+|}
+
+== Example Usage ==
