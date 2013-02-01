@@ -1,0 +1,36 @@
+= charsetencode =
+__TOC__
+== Description ==
+<nowiki>Uses the specified encoding to convert binary data to a string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| binary
+| true
+| <nowiki>A variable containing binary data to decode into text.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>The character encoding that was used to encode the string into binary format.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

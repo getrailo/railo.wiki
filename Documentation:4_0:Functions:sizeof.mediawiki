@@ -1,0 +1,36 @@
+= sizeof =
+__TOC__
+== Description ==
+<nowiki>this function is experimentell, to not use in productive enviroment. this function returns the size in bytes of a given object.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| object
+| true
+| <nowiki>object to get size for</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if set to false, the size is returned, if set to true a struct containing the element count and the size is returned</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

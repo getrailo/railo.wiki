@@ -1,0 +1,36 @@
+= deserializejson =
+__TOC__
+== Description ==
+<nowiki>Converts a JSON (JavaScript Object Notation) string data representation into CFML data, such as a struct or array.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string that contains a valid JSON construct, or variable that represents one.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>A Boolean value that specifies whether to convert the JSON strictly</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

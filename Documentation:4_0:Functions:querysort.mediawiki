@@ -1,0 +1,43 @@
+= querysort =
+__TOC__
+== Description ==
+<nowiki>Sorts the query based on the column specified and the order criteria given. Modifies the original query object</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki>the query to sort</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>a list of names or a single column name</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>a list of directions or a single direction defintion (asc,desc), the list must have the same length as the columnName list</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

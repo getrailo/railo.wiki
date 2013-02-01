@@ -1,0 +1,43 @@
+= fileappend =
+__TOC__
+== Description ==
+<nowiki>appends the entire content to the specified file.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>file path</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>data to append to the file</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The character encoding in which the file contents is encoded.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,50 @@
+= imagepaste =
+__TOC__
+== Description ==
+<nowiki>Takes two images and an (x,y) coordinate and draws the second image over the first image with the upper-left corner at coordinate (x,y).</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The bottom image.</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>The image that is pasted on top of image1.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The x coordinate where the upper-left corner of image2 is pasted.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The y coordinate where the upper-left corner of image2 is pasted.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

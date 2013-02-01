@@ -1,0 +1,29 @@
+= isleapyear =
+__TOC__
+== Description ==
+<nowiki>Determines whether a year is a leap year.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>Number representing a year</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

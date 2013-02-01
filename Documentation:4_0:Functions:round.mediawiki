@@ -1,0 +1,29 @@
+= round =
+__TOC__
+== Description ==
+<nowiki>Rounds a number to the closest integer.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>Number to round</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

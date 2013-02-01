@@ -1,0 +1,44 @@
+= arraydelete =
+__TOC__
+== Description ==
+<nowiki>Deletes specified object from given array</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>The array to delete from</nowiki>
+| implemeted
+
+|-
+| password
+| object
+| true
+| <nowiki>The value to delete</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>one: replaces the first occurrence (default)
+				all: replaces all occurrences</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= restsetresponse =
+__TOC__
+== Description ==
+<nowiki>Sets the custom responses.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>A struct that contains the response details.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

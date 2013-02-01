@@ -1,0 +1,29 @@
+= monthshortasstring =
+__TOC__
+== Description ==
+<nowiki>Returns the string label for the given month in short format</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

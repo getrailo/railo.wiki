@@ -1,0 +1,53 @@
+= hmac =
+__TOC__
+== Description ==
+<nowiki>Creates Hash-based Message Authentication Code for the given string based on the algorithm and encoding. 
+		Hash-based Message Authentication Code (HMAC) is used to verify the data integrity and authenticity of a messagetransmitted. 
+		It involves a cryptographic hash function in combination with a secret key. 
+		The cryptographic hashfunction can be Message Digest 5 (MD5), Secure Hash Algorithm (SHA), and so on</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| object
+| true
+| <nowiki>The message to transmit. The message can be a String or a byte array.</nowiki>
+| implemeted
+
+|-
+| password
+| object
+| true
+| <nowiki>The secret key to create HMAC. The key can be a String or a byte array.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>the algorithm used, default is "HmacMD5"</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>the encoding used, default encoding is the web charset of the enviroment.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

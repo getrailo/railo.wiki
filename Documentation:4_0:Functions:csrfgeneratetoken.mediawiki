@@ -1,0 +1,37 @@
+= csrfgeneratetoken =
+__TOC__
+== Description ==
+<nowiki>Provides a random token and stores it in the session. You can also provide a specific key to store in the session.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| false
+| <nowiki>A random token is generated for the key provided.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If set to true, a new token is generated every time the function is called. 
+			If false, in case a token exists for the key, the same key is returned.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

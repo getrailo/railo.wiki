@@ -1,0 +1,43 @@
+= querycolumndata =
+__TOC__
+== Description ==
+<nowiki>Returns all the data in a query for a given column</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki>query object do get data from</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the column returned</nowiki>
+| implemeted
+
+|-
+| password
+| function
+| false
+| <nowiki>UDF/Closure that call with the values from column</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

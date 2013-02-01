@@ -1,0 +1,29 @@
+= isuserinanyrole =
+__TOC__
+== Description ==
+<nowiki>Determines whether an authenticated user belongs to any role in a list of roles.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| false
+| <nowiki>A comma-delimited list of one or more roles to be tested.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,60 @@
+= decrypt =
+__TOC__
+== Description ==
+<nowiki>Decrypts a string that is encrypted with the Encrypt function.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>String to decrypt.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Key or seed used to encrypt the string.
+- For the CFMX_COMPAT algorithm, any combination of any number of characters; used as a seed used to generate a 32-bit encryption key.
+- For all other algorithms, a key in the format used by the algorithm. For these algorithms, use the GenerateSecretKey function to generate the key.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The algorithm to use to decrypt the string. Must be the same as the algorithm used to encrypt the string.
+- CFMX_COMPAT(default): the CFML specific algorithm. This algorithm is the least secure option
+- AES: the Advanced Encryption Standard specified by the National Institute of Standards and Technology (NIST) FIPS-197
+- BLOWFISH: the Blowfish algorithm defined by Bruce Schneier
+- DES: the Data Encryption Standard algorithm defined by NIST FIPS-46-3
+- DESEDE: the "Triple DES" algorithm defined by NIST FIPS-46-3</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The binary encoding used to represent the data as a string. Must be the same as the algorithm used to encrypt the string.
+- Base64: the Base64 algorithm, as specified by IETF RFC 2045
+- Hex: the characters A-F and 0-9 represent the hexadecimal byte values
+- UU(default): the UNIX standard UUEncode algorithm</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

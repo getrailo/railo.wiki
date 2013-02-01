@@ -1,0 +1,43 @@
+= xmlelemnew =
+__TOC__
+== Description ==
+<nowiki>Creates an XML document object element</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| node
+| true
+| <nowiki>Name of the XML document object in which you are creating the element</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>URI of the namespace to which this element belongs or the name of the element to create.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The name of the element to create. This element becomes a child element of xmlObj in the tree.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

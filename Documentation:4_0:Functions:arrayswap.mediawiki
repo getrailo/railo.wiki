@@ -1,0 +1,44 @@
+= arrayswap =
+__TOC__
+== Description ==
+<nowiki>Swaps array values of an array at specified positions. This
+        function is more efficient than multiple cfset tags</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>Array to Swap</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Position of first element to swap</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Position of second element to swap</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

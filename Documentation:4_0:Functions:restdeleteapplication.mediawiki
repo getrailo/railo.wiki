@@ -1,0 +1,36 @@
+= restdeleteapplication =
+__TOC__
+== Description ==
+<nowiki>Deletes a existing REST mapping.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Path to the directory to be registered or reseted.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>password for the web administrator, this is needed delete a REST mapping.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

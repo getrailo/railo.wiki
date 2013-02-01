@@ -1,0 +1,36 @@
+= filecopy =
+__TOC__
+== Description ==
+<nowiki>Copies the specified on-disk or in-memory source file to the specified destination file.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>path to copy.</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>Pathname of the destination file.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

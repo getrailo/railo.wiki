@@ -1,0 +1,32 @@
+= exp =
+__TOC__
+== Description ==
+<nowiki>Calculates the exponent whose base is e that represents number.
+        The constant e equals 2.71828182845904, the base of the natural
+        logarithm. This function is the inverse of Log, the natural
+        logarithm of number.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>Exponent to apply to the base e</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,43 @@
+= cacheget =
+__TOC__
+== Description ==
+<nowiki>Gets an object that is stored in the cache.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the element to return</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>define if the functions throws a exception when the element does not exist (default is false).</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>definition of the cache used by name, when not set the "default Object Cache" defined in Railo Administrator is used instead.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,36 @@
+= rematchnocase =
+__TOC__
+== Description ==
+<nowiki>Uses a regular expression (RE) to search a string for a pattern, starting from a specified position.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Regular expression for which to search. Case-insensitive.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>String in which to search.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,46 @@
+= getsoaprequestheader =
+__TOC__
+== Description ==
+<nowiki>Obtains a SOAP request header. Call only from within
+        a CFC web service function that is processing a request
+        as a SOAP web service.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A String that is the namespace for the header.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A String that is the name of the header</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If True, the header is returned as a XML object;
+        if false (default), the header is returned as a Java object.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

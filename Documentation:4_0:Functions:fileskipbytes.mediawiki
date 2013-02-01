@@ -1,0 +1,36 @@
+= fileskipbytes =
+__TOC__
+== Description ==
+<nowiki>Shifts the file pointer by the given number of bytes.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The file object.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The number of bytes that must be skipped before the next file operation.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

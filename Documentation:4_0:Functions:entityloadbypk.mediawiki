@@ -1,0 +1,45 @@
+= entityloadbypk =
+__TOC__
+== Description ==
+<nowiki>Loads and returns an array of objects for given primary key.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Name of the entity to be loaded.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>The primary key value of the entity that must be loaded</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If unique is set to true, then the entity is returned.
+If you are sure that only one record exists that matches this filtercriteria, then you can specify unique=true, so that a single entity is returned instead of an array.
+If you set unique=true and multiple records are returned, then an exception occurs.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

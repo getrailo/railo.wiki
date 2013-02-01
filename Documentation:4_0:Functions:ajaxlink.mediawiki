@@ -1,0 +1,29 @@
+= ajaxlink =
+__TOC__
+== Description ==
+<nowiki>Causes an HTML href attribute to display link results in the current Ajax container.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>The URL of the link.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

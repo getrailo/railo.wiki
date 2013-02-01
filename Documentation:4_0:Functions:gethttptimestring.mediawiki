@@ -1,0 +1,29 @@
+= gethttptimestring =
+__TOC__
+== Description ==
+<nowiki>Gets the current time, in the Universal Time code (UTC).</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| datetime
+| false
+| <nowiki>A date-time value</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

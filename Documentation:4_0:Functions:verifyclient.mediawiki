@@ -1,0 +1,22 @@
+= verifyclient =
+__TOC__
+== Description ==
+<nowiki>Verifies whether request is from valid client or not</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,44 @@
+= ormevictcollection =
+__TOC__
+== Description ==
+<nowiki>This will remove all the entries with the specified relation/collection name in the specified component. 
+ormEvictCollection(componentName,relationName,[id])</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| String
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| String
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| String
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,46 @@
+= canonicalize =
+__TOC__
+== Description ==
+<nowiki>Canonicalization is simply the operation of reducing a possibly encoded string down to its simplest form. 
+		This is important, because attackers frequently use encoding to change their input in a way that will bypass validation filters, 
+		but still be interpreted properly by the target of the attack. 
+		Note that data encoded more than once is not something that a normal user would generate and should be regarded as an attack.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>the input string to encode</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| true
+| <nowiki>true if checking for multiple encoding is desired, false otherwise.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| true
+| <nowiki>true if checking for mixed encoding is desired, false otherwise</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

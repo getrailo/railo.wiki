@@ -1,0 +1,22 @@
+= getcontextroot =
+__TOC__
+== Description ==
+<nowiki>Returns path to the J2EE server context root for the current request.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

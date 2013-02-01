@@ -1,0 +1,22 @@
+= sessioninvalidate =
+__TOC__
+== Description ==
+<nowiki>Invalidates or cleans up the current session.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

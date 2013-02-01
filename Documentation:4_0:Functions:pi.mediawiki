@@ -1,0 +1,23 @@
+= pi =
+__TOC__
+== Description ==
+<nowiki>Gets the mathematical constant p, accurate to 15 digits.
+        The number 3.14159265358979.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= fileclose =
+__TOC__
+== Description ==
+<nowiki>Closes an file that is open.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The file to close.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

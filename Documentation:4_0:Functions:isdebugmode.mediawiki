@@ -1,0 +1,22 @@
+= isdebugmode =
+__TOC__
+== Description ==
+<nowiki>Determines whether debugging output is enabled.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

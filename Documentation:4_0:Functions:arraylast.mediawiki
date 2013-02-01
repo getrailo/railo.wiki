@@ -1,0 +1,29 @@
+= arraylast =
+__TOC__
+== Description ==
+<nowiki>Returns the last element of an array</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>a array</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

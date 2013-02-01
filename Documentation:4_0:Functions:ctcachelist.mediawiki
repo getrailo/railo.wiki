@@ -1,0 +1,22 @@
+= ctcachelist =
+__TOC__
+== Description ==
+<nowiki>list elements in the customtag path cache</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,22 @@
+= struct =
+__TOC__
+== Description ==
+<nowiki>used to create and populate a struct at the same time, example struct(key1:1,key2:2)</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

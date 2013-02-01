@@ -1,0 +1,29 @@
+= arraynew =
+__TOC__
+== Description ==
+<nowiki>create a new array</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| false
+| <nowiki>Number of dimensions in new array: 1, 2, or 3</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

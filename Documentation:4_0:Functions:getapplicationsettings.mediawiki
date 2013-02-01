@@ -1,0 +1,29 @@
+= getapplicationsettings =
+__TOC__
+== Description ==
+<nowiki>return all data from this scope, when using a application.cfc or all setting defined in tag cfapplication</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if true only data members from this scope are returned (no functions), default is false</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

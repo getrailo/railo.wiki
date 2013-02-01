@@ -1,0 +1,29 @@
+= decimalformat =
+__TOC__
+== Description ==
+<nowiki>Converts a number to a decimal-formatted string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Number to format</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,43 @@
+= arrayslice =
+__TOC__
+== Description ==
+<nowiki>Returns a new array, from the start position up to the count of elements</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>array to slice</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>start position in the original array to slice</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>maximal elements to slice from offset</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

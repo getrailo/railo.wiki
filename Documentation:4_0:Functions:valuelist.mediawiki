@@ -1,0 +1,38 @@
+= valuelist =
+__TOC__
+== Description ==
+<nowiki>Returns a list of all the values, for a given column within the query, delimited by the value given.
+		this function is deprecated, use instead the function queryColumnData</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| queryColumn
+| true
+| <nowiki>Name of an executed query and column. Separate query name and column name with a period.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>A delimiter character to separate column data items.
+            Default: comma (,).</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

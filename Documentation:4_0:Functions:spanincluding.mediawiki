@@ -1,0 +1,39 @@
+= spanincluding =
+__TOC__
+== Description ==
+<nowiki>Gets characters from a string, from the beginning to a
+        character that is not in a specified set of characters. The
+        search is case-sensitive.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains the search string.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains a set of characters.
+            Must contain one or more characters</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

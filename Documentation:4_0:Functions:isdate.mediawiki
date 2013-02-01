@@ -1,0 +1,30 @@
+= isdate =
+__TOC__
+== Description ==
+<nowiki>Determines whether a string or Java object can be converted
+        to a date/time value.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>A string or a variable that contains one.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

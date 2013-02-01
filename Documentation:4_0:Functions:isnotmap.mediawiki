@@ -1,0 +1,29 @@
+= isnotmap =
+__TOC__
+== Description ==
+<nowiki>return true if the given Object is not of Type java.util.Map</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>object to check</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

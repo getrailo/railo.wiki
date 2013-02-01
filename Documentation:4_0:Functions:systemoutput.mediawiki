@@ -1,0 +1,43 @@
+= systemoutput =
+__TOC__
+== Description ==
+<nowiki>writes the given string to the output stream</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| Object
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

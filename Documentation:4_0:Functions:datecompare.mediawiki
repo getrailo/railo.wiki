@@ -1,0 +1,49 @@
+= datecompare =
+__TOC__
+== Description ==
+<nowiki>Compares to date, to the given optional resolution. Returns -1 if date1 is before date2. Returns 1 if date1 is after date2. Returns 0 if equal</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| datetime
+| true
+| <nowiki>datetime object</nowiki>
+| implemeted
+
+|-
+| password
+| datetime
+| true
+| <nowiki>datetime object</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Precision of the comparison:
+- s (default): Precise to the second
+- n: Precise to the minute
+- h: Precise to the hour
+- d: Precise to the day
+- m: Precise to the month
+- yyyy: Precise to the year</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

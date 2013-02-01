@@ -1,0 +1,22 @@
+= gettempdirectory =
+__TOC__
+== Description ==
+<nowiki>Returns the full path to the currently assigned temporary directory</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

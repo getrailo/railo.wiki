@@ -1,0 +1,29 @@
+= asc =
+__TOC__
+== Description ==
+<nowiki>Determines the value of a character.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,57 @@
+= compress =
+__TOC__
+== Description ==
+<nowiki>Compress given source to different formats.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Format to compress (bzip,gzip,tar,tbz (tar bzip),tgz (tar gzip) and zip)</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>source file or directory to compress</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the target compressed file</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>take the folder or only content of folder</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>mode of the values</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

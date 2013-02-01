@@ -1,0 +1,29 @@
+= unserializejava =
+__TOC__
+== Description ==
+<nowiki>literal defintion of a serialized Java Object by function serialize</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

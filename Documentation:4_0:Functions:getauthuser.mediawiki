@@ -1,0 +1,22 @@
+= getauthuser =
+__TOC__
+== Description ==
+<nowiki>Gets the name of an authenticated user.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

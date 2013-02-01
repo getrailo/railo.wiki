@@ -1,0 +1,39 @@
+= isarray =
+__TOC__
+== Description ==
+<nowiki>Determines whether a value is an array.
+        True, if value is an array, a query column object, or xml.
+        also number = Dimension; function tests whether the array has
+        exactly this dimension</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Variable or array name</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>function tests whether the array has exactly this dimension.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

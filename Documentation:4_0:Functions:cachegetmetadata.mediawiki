@@ -1,0 +1,36 @@
+= cachegetmetadata =
+__TOC__
+== Description ==
+<nowiki>returns a structure with some Metadata regarding the cache elements (keys returned depends on the Cache type used).</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the element you need metadat for</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>definition of the cache used by name, when not set the "default Object Cache" defined in Railo Administrator is used instead.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

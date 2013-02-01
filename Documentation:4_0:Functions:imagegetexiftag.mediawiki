@@ -1,0 +1,36 @@
+= imagegetexiftag =
+__TOC__
+== Description ==
+<nowiki>Retrieves the specified EXIF tag in an image.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>The EXIF tag name to be returned.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

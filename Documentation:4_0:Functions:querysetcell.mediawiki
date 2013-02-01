@@ -1,0 +1,51 @@
+= querysetcell =
+__TOC__
+== Description ==
+<nowiki>Sets a cell to a value. If no row number is specified,
+        the cell on the last row is set.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki>Name of an executed query.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

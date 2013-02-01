@@ -1,0 +1,22 @@
+= getbasetemplatepath =
+__TOC__
+== Description ==
+<nowiki>Gets the absolute path of an application's base page.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

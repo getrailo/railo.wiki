@@ -1,0 +1,36 @@
+= cachekeyexists =
+__TOC__
+== Description ==
+<nowiki>Returns true/false whether the cache contains an element with the certain keyname.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>key to check</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>definition of the cache used by name, when not set the "default Object Cache" defined in Railo Administrator is used instead.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

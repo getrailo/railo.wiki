@@ -1,0 +1,23 @@
+= getclientvariableslist =
+__TOC__
+== Description ==
+<nowiki>Finds the client variables to which a page has write access.
+        Comma-delimited list of non-read-only client variables</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

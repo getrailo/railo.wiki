@@ -1,0 +1,24 @@
+= gettemplatepath =
+__TOC__
+== Description ==
+<nowiki>This function is deprecated.
+        
+        Use the GetBaseTemplatePath function instead.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

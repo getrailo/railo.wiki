@@ -1,0 +1,22 @@
+= transactioncommit =
+__TOC__
+== Description ==
+<nowiki>commits a pending transaction</nowiki>
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

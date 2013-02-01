@@ -1,0 +1,29 @@
+= evaluatejava =
+__TOC__
+== Description ==
+<nowiki>literal representation of a serializable Java Object, used by the serialize method.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

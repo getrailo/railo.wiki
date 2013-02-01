@@ -1,0 +1,36 @@
+= imagegetiptctag =
+__TOC__
+== Description ==
+<nowiki>Retrieves the value of the IPTC tag for a image.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>The IPTC tag name whose value is returned.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

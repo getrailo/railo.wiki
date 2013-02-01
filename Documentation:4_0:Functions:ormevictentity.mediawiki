@@ -1,0 +1,37 @@
+= ormevictentity =
+__TOC__
+== Description ==
+<nowiki>This will remove all the entries for the specified component name from the entity cache.
+ormEvictEntity(componentName,[id])</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| String
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| String
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

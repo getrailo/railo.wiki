@@ -1,0 +1,32 @@
+= gettickcount =
+__TOC__
+== Description ==
+<nowiki>Returns the number of milliseconds since the start of the application server</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| false
+| <nowiki>base unit for the function, valid values are:
+- nano: nano seconds
+- milli (default): milli seconds
+- second: seconds</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

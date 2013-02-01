@@ -1,0 +1,52 @@
+= listchangedelims =
+__TOC__
+== Description ==
+<nowiki>Changes a list delimiter.
+        Returns a copy of the list, with each delimiter character
+        replaced by new_delimiter.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>a string list</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>new delimiter to set. a delimiter is a characters that separate list elements.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>existing delimiter to replace. a delimiter is a characters that separate list elements. The default value is comma.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if set to true, empty values are included as well</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

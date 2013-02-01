@@ -1,0 +1,119 @@
+= dump =
+__TOC__
+== Description ==
+<nowiki>Outputs the elements, variables and values of most kinds of CFML objects. Useful for debugging. You can display the contents of simple and complex variables, objects, components, user-defined functions, and other elements.</nowiki>
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| object
+| false
+| <nowiki>Variable to display.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>expands views</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>specify the output format of the dump, the following formats are supported:
+- simple: - a simple html output (no javascript or css)
+- text (default output="console"): plain text output (no html)
+- html (default output="browser"): regular output with html/css/javascript
+- classic: classic view with html/css/javascript</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>hide column or keys.</nowiki>
+| implemeted
+
+|-
+| password
+| numeric
+| false
+| <nowiki>For a structure, number of keys to display.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>header for the dump output.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>Includes information about the query in the cfdump results.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Where to send the results:
+- console: the result is written to the console (System.out).
+- browser (default): the result is written the the browser response stream.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>show column or keys.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>show UDFs in cfdump output.</nowiki>
+| implemeted
+
+|-
+| password
+| numeric
+| false
+| <nowiki>The number of rows to display.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>stops further processing of the request.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>name of the variable to display, also used as label, when no label defined.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

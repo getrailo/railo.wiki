@@ -1,0 +1,30 @@
+= encodeforldap =
+__TOC__
+== Description ==
+<nowiki>Encodes the given string for safe output in LDAP queries.
+		this function is deprecated, use function ESAPIEncode('ldap',...) instead.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>string to encode</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

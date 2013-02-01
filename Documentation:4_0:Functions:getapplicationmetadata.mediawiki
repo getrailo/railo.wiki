@@ -1,0 +1,22 @@
+= getapplicationmetadata =
+__TOC__
+== Description ==
+<nowiki>return all data from this scope, when using a application.cfc or all setting defined in tag cfapplication</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,22 @@
+= callstackget =
+__TOC__
+== Description ==
+<nowiki>return the context (stacktrace) of the current position.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

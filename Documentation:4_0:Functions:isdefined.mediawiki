@@ -1,0 +1,30 @@
+= isdefined =
+__TOC__
+== Description ==
+<nowiki>Evaluates a string value to determine whether the variable
+        named in it exists.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>String, enclosed in quotation marks. Name of variable to test for.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= releasecomobject =
+__TOC__
+== Description ==
+<nowiki>Releases a COM Object and frees up resources that it used.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Variable name of a COM object that was created using the function or tag.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

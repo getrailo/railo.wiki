@@ -1,0 +1,32 @@
+= beat =
+__TOC__
+== Description ==
+<nowiki>Outputs the actuell swatch time.
+		It is a new system of time developed by Swatch, the Swiss watch maker.  
+		It involves setting the current day into 1000 "beats" instead of 24 hours.  
+		Internet Time eliminates the need for geographical time zones, perfect for the internet.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| false
+| <nowiki>the local time to geat beat time from</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

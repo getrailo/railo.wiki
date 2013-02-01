@@ -1,0 +1,30 @@
+= isxmlroot =
+__TOC__
+== Description ==
+<nowiki>Determines whether a function parameter is the root element of
+        an Extended Markup language (XML) document object.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Name of an XML document object</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

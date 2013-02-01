@@ -1,0 +1,30 @@
+= isuserinrole =
+__TOC__
+== Description ==
+<nowiki>Determines whether an authenticated user belongs to the
+        specified Role.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Name of a security role</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

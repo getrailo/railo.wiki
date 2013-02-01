@@ -1,0 +1,53 @@
+= queryaddcolumn =
+__TOC__
+== Description ==
+<nowiki>Adds a column to a query and populates its rows with the
+        contents of a one-dimensional array. Pads query columns,
+        if necessary, to ensure that all columns have the same number
+        of rows.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki>Name of a query object.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| any
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| any
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

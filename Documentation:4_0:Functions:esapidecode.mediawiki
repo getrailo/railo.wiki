@@ -1,0 +1,37 @@
+= esapidecode =
+__TOC__
+== Description ==
+<nowiki>Decodes a string that has been encoded with ESAPIEncode.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>given value is encoded as:
+- url</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>string to encode</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

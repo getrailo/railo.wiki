@@ -1,0 +1,29 @@
+= sqr =
+__TOC__
+== Description ==
+<nowiki>Calculates the square root of a number.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>A positive integer. Number whose square root to get.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

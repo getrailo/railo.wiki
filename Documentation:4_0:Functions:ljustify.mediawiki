@@ -1,0 +1,36 @@
+= ljustify =
+__TOC__
+== Description ==
+<nowiki>Left justifies characters in a string of a specified length.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains one</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Length of field in which to justify string</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,36 @@
+= entitynew =
+__TOC__
+== Description ==
+<nowiki>Creates a new instance of the persistent CFC with the entity name that you provide.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Name of the instance being created.</nowiki>
+| implemeted
+
+|-
+| password
+| struct
+| false
+| <nowiki>a struct containing data to populate the entity properties.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,36 @@
+= tonumeric =
+__TOC__
+== Description ==
+<nowiki>Converts given value to a number</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>value that should be translated to a numeric value</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| false
+| <nowiki>the base for tranlation of the given value, default is 10, possible values are [2-36,bin,oct,dec,hex]</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,59 @@
+= createtimespan =
+__TOC__
+== Description ==
+<nowiki>Creates a date/time object that defines a time period. You
+        can add or subtract it from other date/time objects and use
+        it with the cachedWithin attribute of cfquery.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>number of days in time period</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>number of hours in time period</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>number of minutes in time period</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>number of seconds in time period</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>number of milliseconds in time period</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

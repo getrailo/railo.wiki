@@ -1,0 +1,37 @@
+= formatbasen =
+__TOC__
+== Description ==
+<nowiki>String Converts number to a string, in the base specified by
+        radix. For example: #FormatBaseN(1024,16)#</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>Number to convert</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Base of the result</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

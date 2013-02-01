@@ -1,0 +1,50 @@
+= bitmaskset =
+__TOC__
+== Description ==
+<nowiki>Performs a bitwise mask set operation.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>a integer</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>integer mask</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Integer, in the range 0-31, inclusive; start bit for mask</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Integer, in the range 0-31, inclusive; length of mask</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

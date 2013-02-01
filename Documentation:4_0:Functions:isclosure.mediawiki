@@ -1,0 +1,29 @@
+= isclosure =
+__TOC__
+== Description ==
+<nowiki>checks if given Object is a closure or not.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The object that is checked.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

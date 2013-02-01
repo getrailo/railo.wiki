@@ -1,0 +1,29 @@
+= isimagefile =
+__TOC__
+== Description ==
+<nowiki>Verifies whether an image file is valid.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>The pathname of the file to be checked. The pathname can be absolute or relative to the CFM page and must be enclosed in quotation marks.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

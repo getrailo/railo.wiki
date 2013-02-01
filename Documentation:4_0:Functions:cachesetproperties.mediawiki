@@ -1,0 +1,30 @@
+= cachesetproperties =
+__TOC__
+== Description ==
+<nowiki>This function is not supported by Railo, because we see this as a security risk, you can modifie cache configuration without a password,
+you can use tag cfadmin instead. we will add support for this function in a future release, but then you can enable,disable this  function in admin for every single cache instance.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>A structure specifying the cache properties plus identifying information</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

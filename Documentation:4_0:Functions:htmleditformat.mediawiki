@@ -1,0 +1,46 @@
+= htmleditformat =
+__TOC__
+== Description ==
+<nowiki>Replaces special characters in a string with their
+        HTML-escaped equivalents.
+        [version]
+            HTML version to use. currently ignored.
+            -1: The latest implementation of HTML
+            2.0: HTML 2.0 (Default)
+            3.2: HTML 3.2
+            4.0: HTML 4.0</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains one.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>HTML version to use:
+-1: The latest implementation of HTML
+2.0: HTML 2.0 (default)
+3.2: HTML 3.2</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

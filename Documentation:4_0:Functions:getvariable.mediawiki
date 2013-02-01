@@ -1,0 +1,29 @@
+= getvariable =
+__TOC__
+== Description ==
+<nowiki>Gets the variable referenced by the given parameter; may be fully qualified</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the variable to return</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

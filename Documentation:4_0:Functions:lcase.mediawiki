@@ -1,0 +1,29 @@
+= lcase =
+__TOC__
+== Description ==
+<nowiki>Converts the alphabetic characters in a string to lowercase.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains one</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

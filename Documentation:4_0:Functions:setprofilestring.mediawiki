@@ -1,0 +1,51 @@
+= setprofilestring =
+__TOC__
+== Description ==
+<nowiki>Sets the value of a profile entry in an initialization file.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Absolute path of initialization file</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Section of the initialization file in which the entry is
+            to be set</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Name of the entry to set</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Value to which to set the entry</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

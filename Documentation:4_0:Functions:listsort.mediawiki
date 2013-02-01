@@ -1,0 +1,62 @@
+= listsort =
+__TOC__
+== Description ==
+<nowiki>Sorts list elements according to a sort type and sort order.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>a string list</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>there are different sort types:
+			- numeric (sort by number)
+			- text (sorts text alphabetically and case sensitive)
+			- textnocase (sorts text alphabetically and ignore case sensitivity)</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>sort direction:
+			- asc(default): ascending sort order
+			- desc: descending sort order</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Characters that separate list elements. The default value is comma.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if set to true, empty values are included as well</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,36 @@
+= structkeyexists =
+__TOC__
+== Description ==
+<nowiki>Determines whether a specific key is present in a structure.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>Name of structure to test</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Key to test</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

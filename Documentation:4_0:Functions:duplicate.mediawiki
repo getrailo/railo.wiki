@@ -1,0 +1,36 @@
+= duplicate =
+__TOC__
+== Description ==
+<nowiki>Returns a new duplicated version of the given object, removing all references to the old one</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Name of a variable to duplicate</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if set to true (default) also the child elements are cloned, otherwise the child elements are still the same as in the original object</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,51 @@
+= listvaluecountnocase =
+__TOC__
+== Description ==
+<nowiki>Counts instances of a specified value in a list. The search is
+        case-insensitive.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>a string list</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Item for which to search</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Characters that separate list elements. The default value is comma.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if set to true, empty values are included as well</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

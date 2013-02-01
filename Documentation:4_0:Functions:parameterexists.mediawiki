@@ -1,0 +1,29 @@
+= parameterexists =
+__TOC__
+== Description ==
+<nowiki>Determines if the parameter exists</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| variable_string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

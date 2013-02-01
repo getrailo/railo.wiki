@@ -1,0 +1,43 @@
+= location =
+__TOC__
+== Description ==
+<nowiki>Stops execution of the current request and rdirect to a other location.</nowiki>
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>URL where the call should redirect</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>appends client variable information to URL (true|false)</nowiki>
+| implemeted
+
+|-
+| password
+| numeric
+| false
+| <nowiki>The HTTP status code (301,302(default), 303, 304, 305, 307)</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

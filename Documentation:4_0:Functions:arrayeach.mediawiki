@@ -1,0 +1,36 @@
+= arrayeach =
+__TOC__
+== Description ==
+<nowiki>call the given UDF/Closure with every value in the array.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>array to take values from</nowiki>
+| implemeted
+
+|-
+| password
+| function
+| true
+| <nowiki>UDF/Closure that call with the values from array</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

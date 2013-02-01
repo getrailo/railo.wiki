@@ -1,0 +1,36 @@
+= imagesetdrawingalpha =
+__TOC__
+== Description ==
+<nowiki>Sets the current drawing alpha for images. All subsequent graphics operations use the specified alpha.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>a floating point number in range 0-1</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

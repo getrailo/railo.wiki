@@ -1,0 +1,30 @@
+= reverse =
+__TOC__
+== Description ==
+<nowiki>Reverses the order of items, such as the characters in a
+        string, the digits in a number, or the elements in an array.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains one</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,22 @@
+= getcurrenttemplatepath =
+__TOC__
+== Description ==
+<nowiki>Gets the absolute path of the page that calls this function.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

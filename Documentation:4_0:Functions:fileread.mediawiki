@@ -1,0 +1,36 @@
+= fileread =
+__TOC__
+== Description ==
+<nowiki>Reads an on-disk or in-memory text file or a file object created with the FileOpen function.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>file path or object</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| false
+| <nowiki>the charset used or the size of the buffer.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

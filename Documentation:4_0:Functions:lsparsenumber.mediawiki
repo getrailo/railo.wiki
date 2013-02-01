@@ -1,0 +1,37 @@
+= lsparsenumber =
+__TOC__
+== Description ==
+<nowiki>Converts a string that is a valid numeric representation in
+        the current locale into a formatted number.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains one</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Locale to use instead of the locale of the page when processing the function</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

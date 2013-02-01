@@ -1,0 +1,36 @@
+= monthasstring =
+__TOC__
+== Description ==
+<nowiki>Returns the string label for the given month</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>a number between 1 and 12</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Locale to use instead of the locale of the page when processing the function</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

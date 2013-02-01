@@ -1,0 +1,36 @@
+= tostring =
+__TOC__
+== Description ==
+<nowiki>Converts a value to a string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| false
+| <nowiki>Value to convert to a string; can be a simple value such as an integer, a binary object, or an XML document object.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The character encoding (character set) of the string.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

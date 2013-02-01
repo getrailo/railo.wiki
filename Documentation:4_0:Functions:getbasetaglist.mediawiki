@@ -1,0 +1,29 @@
+= getbasetaglist =
+__TOC__
+== Description ==
+<nowiki>Gets ancestor tag names, starting with the parent tag.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| false
+| <nowiki>delimiter used for the list</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

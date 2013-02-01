@@ -1,0 +1,29 @@
+= acos =
+__TOC__
+== Description ==
+<nowiki>Returns the angle whose cosine is the value passed as the argument.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>The value to be converted into an angle. Must be between -1 and 1.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

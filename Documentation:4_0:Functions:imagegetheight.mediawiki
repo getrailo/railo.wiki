@@ -1,0 +1,29 @@
+= imagegetheight =
+__TOC__
+== Description ==
+<nowiki>Retrieves the height of the image in pixels.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= isvideofile =
+__TOC__
+== Description ==
+<nowiki>Check if a String is a Video file</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>file to check</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

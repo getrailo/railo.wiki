@@ -1,0 +1,36 @@
+= dayofweekshortasstring =
+__TOC__
+== Description ==
+<nowiki>Returns the string representation of the given day index in short form</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>Integer, in the range 1 (Sunday) - 7 (Saturday).</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Locale to use instead of the locale of the page when processing the function</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= arrayreverse =
+__TOC__
+== Description ==
+<nowiki>Returns a new array, with all the elements reversed</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>the array to reverse</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

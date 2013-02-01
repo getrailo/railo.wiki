@@ -1,0 +1,22 @@
+= gettaglist =
+__TOC__
+== Description ==
+<nowiki>returns information to a tag as struct</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

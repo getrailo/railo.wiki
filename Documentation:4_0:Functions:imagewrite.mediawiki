@@ -1,0 +1,53 @@
+= imagewrite =
+__TOC__
+== Description ==
+<nowiki>Writes a image to the specified filename or destination.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The path to write the file.
+
+If you create the image with the ImageNew function or another operation where you do not specify the filename, specify the destination parameter.
+The file format is derived from the extension of the filename. The default value for this parameter is the filename of the original image source.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>Defines the JPEG quality used to encode the image. This parameter applies only to destination files with an extension of JPG or JPEG. Valid values are fractions that range from 0 through 1 (the lower the number, the lower the quality). The default value is 0.75.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If set to true (default), overwrites the destination file.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

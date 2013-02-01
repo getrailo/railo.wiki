@@ -1,0 +1,30 @@
+= isxmlnode =
+__TOC__
+== Description ==
+<nowiki>Determines whether the function parameter is
+        an XML document object node.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Name of an XML document object node.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

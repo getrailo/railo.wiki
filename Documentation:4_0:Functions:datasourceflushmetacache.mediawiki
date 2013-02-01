@@ -1,0 +1,29 @@
+= datasourceflushmetacache =
+__TOC__
+== Description ==
+<nowiki>Flush the meta data stored for a certain datasource used for stored procedures, this is only supported for Oracle datasources</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| false
+| <nowiki>name of the datasource to flush, when not defined all caches are flushed</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

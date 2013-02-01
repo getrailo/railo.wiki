@@ -1,0 +1,29 @@
+= getmetricdata =
+__TOC__
+== Description ==
+<nowiki>Gets server performance metrics.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the monitor</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

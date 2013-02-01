@@ -1,0 +1,29 @@
+= bitnot =
+__TOC__
+== Description ==
+<nowiki>Performs a bitwise logical NOT operation.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>a integer</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,39 @@
+= xmlvalidate =
+__TOC__
+== Description ==
+<nowiki>Uses a Document Type Definition (DTD) or XML Schema to validate an XML text document or an XML document object.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>The XML to validate</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Any of the following:
+ - A string containing a DTD or Schema.
+ - The name of a DTD or Schema file.
+ - The URL of a DTD or Schema file; valid protocol identifiers include http, https, ftp, and file.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

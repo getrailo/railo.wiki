@@ -1,0 +1,36 @@
+= listavg =
+__TOC__
+== Description ==
+<nowiki></nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>a string list</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Characters that separate list elements. The default value is comma.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

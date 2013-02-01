@@ -1,0 +1,22 @@
+= getfunctionlist =
+__TOC__
+== Description ==
+<nowiki>Returns all the currently registered functions</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,22 @@
+= ormclosesession =
+__TOC__
+== Description ==
+<nowiki>Closes the current ORM session.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

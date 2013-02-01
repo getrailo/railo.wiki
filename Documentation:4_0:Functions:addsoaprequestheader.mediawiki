@@ -1,0 +1,57 @@
+= addsoaprequestheader =
+__TOC__
+== Description ==
+<nowiki>Adds a SOAP header to a web service request before making the request.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| object
+| true
+| <nowiki>A web service object as returned from the cfobject tag or the CreateObject function.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A String that is the namespace for the header.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A String that is the name of the header</nowiki>
+| implemeted
+
+|-
+| password
+| object
+| true
+| <nowiki>the value for the SOAP header; this can be a CFML XML value.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>Sets the SOAP mustunderstand value for this header.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

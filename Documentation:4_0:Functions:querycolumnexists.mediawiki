@@ -1,0 +1,36 @@
+= querycolumnexists =
+__TOC__
+== Description ==
+<nowiki>Determines whether a specific column is present in a query.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,36 @@
+= directoryexists =
+__TOC__
+== Description ==
+<nowiki>Determines whether a directory exists.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>An absolute path. Alternatively, you can specify IP address as in the following example: DirectoryExists(\"//12.3.123.123/c_drive/test\");</nowiki>
+| implemeted
+
+|-
+| password
+| object
+| false
+| <nowiki>boolean that defines if relative paths are interpreted or not</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

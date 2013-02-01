@@ -1,0 +1,50 @@
+= imagerotatedrawingaxis =
+__TOC__
+== Description ==
+<nowiki>Rotates all subsequent drawing on a image at a specified point by a specified angle.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The rotation angle in degrees.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The x coordinate for the point of rotation. The default value is 0.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The y coordinate for the point of rotation. The default value is 0.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

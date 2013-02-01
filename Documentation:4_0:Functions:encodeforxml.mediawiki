@@ -1,0 +1,30 @@
+= encodeforxml =
+__TOC__
+== Description ==
+<nowiki>Encodes the given string for safe output in XML to stop Cross Site Scripting attacks.
+		this function is deprecated, use function ESAPIEncode('xml',...) instead.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>string to encode</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

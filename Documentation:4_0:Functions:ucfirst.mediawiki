@@ -1,0 +1,29 @@
+= ucfirst =
+__TOC__
+== Description ==
+<nowiki>does the first character of the given string upper case.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

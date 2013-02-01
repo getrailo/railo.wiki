@@ -1,0 +1,36 @@
+= urldecode =
+__TOC__
+== Description ==
+<nowiki>Decodes a URL-encoded string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>URL-encoded string.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The character encoding in which the string is encoded.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

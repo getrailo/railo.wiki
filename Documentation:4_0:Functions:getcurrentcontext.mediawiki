@@ -1,0 +1,22 @@
+= getcurrentcontext =
+__TOC__
+== Description ==
+<nowiki>this function is deprecated, use function CallStackGet instead.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

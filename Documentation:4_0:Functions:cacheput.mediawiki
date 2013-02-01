@@ -1,0 +1,57 @@
+= cacheput =
+__TOC__
+== Description ==
+<nowiki>Stores an object in the cache, with a life time and a idle time.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>The id for the cache object.</nowiki>
+| implemeted
+
+|-
+| password
+| object
+| true
+| <nowiki>The value of the object.</nowiki>
+| implemeted
+
+|-
+| password
+| timespan
+| false
+| <nowiki>The interval until the object is flushed from the cache, as a decimal number of days. One way to set the value is to use the return value from the CreateTimeSpan function. The default is to not time out the object.</nowiki>
+| implemeted
+
+|-
+| password
+| timespan
+| false
+| <nowiki>A decimal number of days after which the object is flushed from the cache if it is not accessed during that time. One way to set the value is to use the return value from the CreateTimeSpan function.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>definition of the cache used by name, when not set the "default Object Cache" defined in Railo Administrator is used instead.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

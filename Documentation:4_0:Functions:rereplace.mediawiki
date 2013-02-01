@@ -1,0 +1,53 @@
+= rereplace =
+__TOC__
+== Description ==
+<nowiki>Uses a regular expression (RE) to search a string for a string
+        pattern and replace it with another. The search is
+        case-sensitive.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>String within which to search.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Regular expression to replace.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>replacement</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>- one (default): Replace the first occurrence of the regular expression.
+- all: Replace all occurrences of the regular expression.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

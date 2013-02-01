@@ -1,0 +1,29 @@
+= filedelete =
+__TOC__
+== Description ==
+<nowiki>Deletes the specified file on the server.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>file to delete.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

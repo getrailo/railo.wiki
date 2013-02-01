@@ -1,0 +1,22 @@
+= getuserroles =
+__TOC__
+== Description ==
+<nowiki>Retrieves the list of roles for the current user.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

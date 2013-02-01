@@ -1,0 +1,57 @@
+= structsort =
+__TOC__
+== Description ==
+<nowiki>Returns a sorted array of the top level keys in a structure.
+        Sorts using alphabetic or numeric sorting, and can sort based
+        on the values of any structure element.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>A structure with one field (an associative array).</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>define one of the following:
+- numeric: sorts numbers
+- text: sorts text alphabetically, taking case into account (case sensitive)
+- textnocase: sorts text alphabetically, without regard to case (case insensitive)</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>sort direction:
+_- asc (default): ascending (a to z) sort order
+- desc: descending (z to a) sort order</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>String or a variable that contains one</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

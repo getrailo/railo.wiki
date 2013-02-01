@@ -1,0 +1,53 @@
+= javacast =
+__TOC__
+== Description ==
+<nowiki>Converts the data type of a CFML variable to pass as an
+        argument to an overloaded method of a Java object. Use only
+        for scalar and string arguments.
+        [type - quicky]
+        boolean,int,long,float,double,string</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Data type to which to convert variable:
+		bigdecimal (converts to java.math.BigDecimal)
+- boolean
+- byte
+- char
+- int
+- long
+- float
+- double
+- short
+- string
+- null
+- xxx[] where xxx is one of the following: any of the preceding types, except for null
+- a Java class name</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>the object to cast</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

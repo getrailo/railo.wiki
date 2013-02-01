@@ -1,0 +1,63 @@
+= refindnocase =
+__TOC__
+== Description ==
+<nowiki>Uses a regular expression (RE) to search a string for a pattern,
+         starting from a specified position. The search is
+         case-insensitive.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Regular expression for which to search. Case-insensitive.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>String in which
+            to search.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>True: if the regular expression is found, the first array
+                element contains the length and position, respectively,
+                of the first match.
+                If the regular expression contains parentheses that
+                    group subexpressions, each subsequent array element
+                    contains the length and position, respectively, of
+                    the first occurrence of each group.
+                If the regular expression is not found, the arrays each
+                    contain one element with the value 0.
+            False: the function returns the position in the string
+                where the match begins. Default.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

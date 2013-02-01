@@ -1,0 +1,36 @@
+= arraytolist =
+__TOC__
+== Description ==
+<nowiki>Transform the array to a list of elements delimiter by the given string</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>Name of array</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Character or multicharacter string to separate list elements. The default value is comma.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

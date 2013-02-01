@@ -1,0 +1,37 @@
+= entitysave =
+__TOC__
+== Description ==
+<nowiki>Saves or updates data of the entity and all related entities to the database.
+EntitySave(entity, [forceinsert])</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| object
+| true
+| <nowiki>Name of the entity that must be saved in the database.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If true, then Railo always tries to insert the entity as a new record.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

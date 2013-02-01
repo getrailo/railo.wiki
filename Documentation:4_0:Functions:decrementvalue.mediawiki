@@ -1,0 +1,29 @@
+= decrementvalue =
+__TOC__
+== Description ==
+<nowiki>this function is deprecated, use instead the -- operator;Decrements the current number by one</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>Number to decrement</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

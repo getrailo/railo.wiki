@@ -1,0 +1,29 @@
+= storegetacl =
+__TOC__
+== Description ==
+<nowiki>returns an array of struct where each struct represents an ACL grant</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Amazon S3 URL</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

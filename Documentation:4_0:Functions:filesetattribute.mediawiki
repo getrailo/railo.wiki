@@ -1,0 +1,40 @@
+= filesetattribute =
+__TOC__
+== Description ==
+<nowiki>For the given path, sets the file attributes.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>file path</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>One of the following:
+- readOnly
+- hidden
+- normal
+Set the attribute to normal to make a file not read-only and not hidden.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

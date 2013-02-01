@@ -1,0 +1,59 @@
+= listqualify =
+__TOC__
+== Description ==
+<nowiki>Inserts a string at the beginning and end of list elements.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>a string list</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>string to insert before and after the list elements specified in the elements parameter.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Characters that separate list elements. The default value is comma.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>which type of element are qualified
+			 - all (default): all elements
+			 - char: elements that are composed of alphabetic characters</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if set to true, empty values are included as well</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

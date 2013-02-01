@@ -1,0 +1,29 @@
+= deleteclientvariable =
+__TOC__
+== Description ==
+<nowiki>Removes the element represented by the key from the [client] scope</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Name of a client variable to delete, surrounded by double-quotation marks</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,36 @@
+= structeach =
+__TOC__
+== Description ==
+<nowiki>call the given UDF/Closure with every entry (key/value) in the struct.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>struct to take values from</nowiki>
+| implemeted
+
+|-
+| password
+| function
+| true
+| <nowiki>UDF/Closure that call with the entries from struct</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

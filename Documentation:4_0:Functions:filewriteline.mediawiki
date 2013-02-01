@@ -1,0 +1,36 @@
+= filewriteline =
+__TOC__
+== Description ==
+<nowiki>Opens up the file (or uses the existing file object) and appends the given line of text</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>the file object to which to write the line.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>data to add to the file object.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,22 @@
+= componentcachelist =
+__TOC__
+== Description ==
+<nowiki>list elements in the component path cache</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

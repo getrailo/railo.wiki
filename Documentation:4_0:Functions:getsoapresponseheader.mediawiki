@@ -1,0 +1,53 @@
+= getsoapresponseheader =
+__TOC__
+== Description ==
+<nowiki>Returns a SOAP response header. Call this function
+        from within code that is invoking a web service after
+        making a web service request.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>A webservice object as returned from the cfobject tag or the CreateObject function.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A String that is the namespace for the header.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A String that is the name of the SOAP header.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If True, the header is returned as a XML object;
+            if false (default), the header is returned as a Java object.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

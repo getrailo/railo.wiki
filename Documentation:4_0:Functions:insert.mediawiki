@@ -1,0 +1,45 @@
+= insert =
+__TOC__
+== Description ==
+<nowiki>Inserts a substring in a string after a specified character
+        position. If position = 0, prefixes the substring to the
+        string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>String to insert.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>String into which to insert substring.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>position in string after which to insert substring.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

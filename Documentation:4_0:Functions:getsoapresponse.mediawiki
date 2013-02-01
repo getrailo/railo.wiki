@@ -1,0 +1,30 @@
+= getsoapresponse =
+__TOC__
+== Description ==
+<nowiki>Returns an XML object that contains the entire
+        SOAP response after invoking a web service.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>A webservice object as returned from the cfobject tag or the CreateObject function.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

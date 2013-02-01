@@ -1,0 +1,29 @@
+= stripcr =
+__TOC__
+== Description ==
+<nowiki>Deletes return characters from a string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string or a variable that contains one</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

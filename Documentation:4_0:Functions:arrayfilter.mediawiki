@@ -1,0 +1,36 @@
+= arrayfilter =
+__TOC__
+== Description ==
+<nowiki>This function creates a new Array that returns all the values from an array that match the given filter.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>array to filter values from</nowiki>
+| implemeted
+
+|-
+| password
+| function
+| true
+| <nowiki>filter can be a function/closure that implements the following constructor [function(any arg):boolean].</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

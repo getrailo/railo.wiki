@@ -1,0 +1,36 @@
+= structfind =
+__TOC__
+== Description ==
+<nowiki>Determines the value associated with a key in a structure.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>Structure that contains the value to return</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Key whose value to return</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= querycolumnarray =
+__TOC__
+== Description ==
+<nowiki>return the column names as array</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,45 @@
+= findoneof =
+__TOC__
+== Description ==
+<nowiki>Finds the first occurrence of any one of a set of characters
+        in a string, from a specified start position. The search is
+        case-sensitive.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>String that contains one or more characters to search for.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>String in which to search.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>Start position of search.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

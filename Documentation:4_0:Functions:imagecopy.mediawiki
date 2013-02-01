@@ -1,0 +1,71 @@
+= imagecopy =
+__TOC__
+== Description ==
+<nowiki>Copies a rectangular area of an image.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The x coordinate of the source rectangle.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The y coordinate of the source rectangle.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The width of the source rectangle.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The height of the source rectangle.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The x coordinate of the destination rectangle.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| false
+| <nowiki>The y coordinate of the destination rectangle.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

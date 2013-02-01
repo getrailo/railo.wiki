@@ -1,0 +1,46 @@
+= structfindkey =
+__TOC__
+== Description ==
+<nowiki>Searches recursively through a substructure of nested arrays,
+        structures, and other elements, for structures whose values
+        match the search key in the value parameter.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>object from which to start search. This parameter requires an object, not a name of an object.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>- one (default): returns one matching key.
+- all: returns all matching keys</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

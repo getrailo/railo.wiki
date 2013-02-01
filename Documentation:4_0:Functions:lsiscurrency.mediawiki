@@ -1,0 +1,37 @@
+= lsiscurrency =
+__TOC__
+== Description ==
+<nowiki>Determines whether a string is a valid representation of a
+        currency amount in the current locale.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A currency string</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

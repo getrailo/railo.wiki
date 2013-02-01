@@ -1,0 +1,49 @@
+= randrange =
+__TOC__
+== Description ==
+<nowiki>Generates a random integer between two specified numbers.
+        Requests for random integers that are greater than 100,000,000
+        result in non-random numbers, to prevent overflow during
+        internal computations.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>smaller number</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>bigger number</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The algorithm to use to generate the random number.
+			- CFMX_COMPAT (very simple and not very secure algorithm (default)).
+            - SHA1PRNG (generates a number using the Sun Java SHA1PRNG algorithm. This algorithm provides greater randomness than the default algorithm)
+            - IBMSecureRandom (IBM JVM does not support the SHA1PRNG algorithm)</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

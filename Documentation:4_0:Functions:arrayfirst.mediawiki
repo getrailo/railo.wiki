@@ -1,0 +1,29 @@
+= arrayfirst =
+__TOC__
+== Description ==
+<nowiki>Returns the first item from an array. Throws an error if the array is empty.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>The array to obtain the first Item from</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

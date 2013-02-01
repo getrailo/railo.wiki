@@ -1,0 +1,50 @@
+= evaluatecomponent =
+__TOC__
+== Description ==
+<nowiki>literal representation of a component, used by the serialize method.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| struct
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| struct
+| false
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

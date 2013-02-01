@@ -1,0 +1,57 @@
+= imagedrawline =
+__TOC__
+== Description ==
+<nowiki>Draws a single line defined by two sets of x and y coordinates on a image.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>The image on which this operation is performed.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The x coordinate for the start point of the line.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The y coordinate for the start point of the line.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The x coordinate for the end point of the line.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The y coordinate for the end point of the line.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

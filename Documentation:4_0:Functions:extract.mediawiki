@@ -1,0 +1,43 @@
+= extract =
+__TOC__
+== Description ==
+<nowiki>extract data out of a compressed file</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Format to extract (bzip,gzip,tar,tbz (tar bzip),tgz (tar gzip) and zip)</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>source file or directory with zip files to extract</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>name of the target directory</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= arrayclear =
+__TOC__
+== Description ==
+<nowiki>Removes all elements from an array.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>Name of an array</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

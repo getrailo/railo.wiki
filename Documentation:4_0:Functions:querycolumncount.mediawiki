@@ -1,0 +1,29 @@
+= querycolumncount =
+__TOC__
+== Description ==
+<nowiki>column count of given query</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

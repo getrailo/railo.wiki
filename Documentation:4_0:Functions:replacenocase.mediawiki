@@ -1,0 +1,53 @@
+= replacenocase =
+__TOC__
+== Description ==
+<nowiki>Replaces occurrences of substring1 with substring2, in the
+        specified scope. The search is case-insensitive.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>A string (or variable that contains one) within which to replace substring.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>scope for the execution:
+- one (default): Replace the first occurrence
+- all: Replace all occurrences</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

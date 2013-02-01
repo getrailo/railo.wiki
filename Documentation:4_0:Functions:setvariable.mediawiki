@@ -1,0 +1,36 @@
+= setvariable =
+__TOC__
+== Description ==
+<nowiki>Sets the value</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>Variable name, can be contain "." for structures.</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>the value to set</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

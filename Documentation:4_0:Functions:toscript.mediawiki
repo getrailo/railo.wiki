@@ -1,0 +1,57 @@
+= toscript =
+__TOC__
+== Description ==
+<nowiki>Creates a JavaScript expression that assigns the value of a variable to a JavaScript variable. 
+		This function can convert strings, numbers, arrays, structures, and queries to JavaScript syntax that defines equivalent variables and values.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>A variable.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>A string that specifies the name of the JavaScript variable
+            that the ToScript function creates.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>A Boolean value that determines whether to create
+            WDDX (JavaScript) or ActionScript style output for
+            structures and queries.
+            Default: true</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>A Boolean value that specifies whether to use
+            ActionScript shortcuts in the script.
+            Default: false</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,43 @@
+= structupdate =
+__TOC__
+== Description ==
+<nowiki>Updates a key with a value.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki>Structure to update</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>Key, the value of which to update</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>New value</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

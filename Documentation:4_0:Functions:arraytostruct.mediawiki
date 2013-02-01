@@ -1,0 +1,29 @@
+= arraytostruct =
+__TOC__
+== Description ==
+<nowiki>Transform the array to a struct, the index of the array is the key of the struct</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>array to translate</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

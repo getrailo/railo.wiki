@@ -1,0 +1,29 @@
+= settimezone =
+__TOC__
+== Description ==
+<nowiki>change the timezone defintion for the current request.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>the timezone to be set.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,43 @@
+= removechars =
+__TOC__
+== Description ==
+<nowiki>Removes characters from a string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>String in which to search.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

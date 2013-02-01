@@ -1,0 +1,29 @@
+= trim =
+__TOC__
+== Description ==
+<nowiki>Removes leading and trailing spaces from a string.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>the string to trim</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

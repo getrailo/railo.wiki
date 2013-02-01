@@ -1,0 +1,29 @@
+= urlsessionformat =
+__TOC__
+== Description ==
+<nowiki>Encodes the URL with the CFTOKEN/CFID/JSESSIONID</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>URL of a cfml template</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

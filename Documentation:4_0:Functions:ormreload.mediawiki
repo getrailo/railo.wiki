@@ -1,0 +1,22 @@
+= ormreload =
+__TOC__
+== Description ==
+<nowiki>Returns ORM session factory instance</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

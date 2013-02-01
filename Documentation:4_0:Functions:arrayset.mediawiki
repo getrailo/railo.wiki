@@ -1,0 +1,52 @@
+= arrayset =
+__TOC__
+== Description ==
+<nowiki>In a one-dimensional array, sets the elements in a specified
+        index range to a value. Useful for initializing an array after
+        a call to ArrayNew.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>Name of an array.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Starting index position of range to set.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Ending index position of range to set. If this value is greater than array length, Railo adds elements to array.</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>Value to which to set each element in the range.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

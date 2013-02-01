@@ -1,0 +1,22 @@
+= sessionrotate =
+__TOC__
+== Description ==
+<nowiki>invalidate current session, creates a new session and migrate the data from the old session to the new.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|}
+
+== Example Usage ==

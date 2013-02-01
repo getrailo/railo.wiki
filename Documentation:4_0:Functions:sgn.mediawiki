@@ -1,0 +1,29 @@
+= sgn =
+__TOC__
+== Description ==
+<nowiki>Determines the sign of a number.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>A number</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

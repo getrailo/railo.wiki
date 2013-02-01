@@ -1,0 +1,36 @@
+= cfusion_encrypt =
+__TOC__
+== Description ==
+<nowiki>Encrypts the given string, alias for function call encrypt(string,key,"cfmx_compat","hex")</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki>string to encrypt</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>key to use for encryption</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

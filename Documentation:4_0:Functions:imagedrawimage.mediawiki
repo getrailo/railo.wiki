@@ -1,0 +1,50 @@
+= imagedrawimage =
+__TOC__
+== Description ==
+<nowiki>this function is deprecated, use ImagePaste instead. Draws a image on a image with the baseline of the first character positioned at (x,y) in the image.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>the image to draw on it</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>the image to draw</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The x coordinate of the of the top left corner of the image to draw.</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>The y coordinate of the of the top left corner of the image to draw.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

@@ -1,0 +1,29 @@
+= issimplevalue =
+__TOC__
+== Description ==
+<nowiki>Determines if the object represents a simple value like a string, number, boolean etc</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Variable or expression</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

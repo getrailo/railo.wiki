@@ -1,0 +1,36 @@
+= bitor =
+__TOC__
+== Description ==
+<nowiki>Performs a bitwise logical OR operation.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| number
+| true
+| <nowiki>a integer</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>a integer</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

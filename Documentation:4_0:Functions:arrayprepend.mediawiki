@@ -1,0 +1,38 @@
+= arrayprepend =
+__TOC__
+== Description ==
+<nowiki>Inserts an array element at the beginning of an array
+        and shifts the positions of the existing elements to
+        make room.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| array
+| true
+| <nowiki>Name of an array</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>value to prepend</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

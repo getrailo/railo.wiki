@@ -1,0 +1,36 @@
+= querycolumnlist =
+__TOC__
+== Description ==
+<nowiki>return the column names as list</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| query
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>delimiter used to separate elements in list</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

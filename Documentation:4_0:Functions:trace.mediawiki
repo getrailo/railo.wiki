@@ -1,0 +1,84 @@
+= trace =
+__TOC__
+== Description ==
+<nowiki>Displays and logs debugging data about the state of an application at the time this function executes. 
+Tracks runtime logic flow, variable values, and execution time. Displays output at the end of the request or in the debugging section at the end of the request.</nowiki>
+== Type ==
+cfml
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| struct
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>The name of a simple or complex variable to display. Useful for displaying a temporary value, or a value that does not display on any CFM page.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>string, which can include simple variable, but not complex variables such as arrays.</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>Corresponds to the cflog type attribute:
+- Information
+- Warning
+- Error
+- Fatal Information</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| false
+| <nowiki>string name for identifying trace groups</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>if true displays trace code in line on the page in the location of the trace function, 
+addition to the debugging information output.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>stops further processing of the request.</nowiki>
+| implemeted
+
+|-
+| password
+| boolean
+| false
+| <nowiki>If true, Railo follows the variable defined in the [var] attribute and will log any changes to it. Ignored when attribute [var] is not defined.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

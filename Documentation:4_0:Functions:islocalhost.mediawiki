@@ -1,0 +1,29 @@
+= islocalhost =
+__TOC__
+== Description ==
+<nowiki>Determines whether the specified IP address is the localhost.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| String
+| true
+| <nowiki>Valid IP address.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

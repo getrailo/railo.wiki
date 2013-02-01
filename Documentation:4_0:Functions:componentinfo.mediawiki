@@ -1,0 +1,29 @@
+= componentinfo =
+__TOC__
+== Description ==
+<nowiki>this function is deprecated, use function getMetadata instead.</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| component
+| true
+| <nowiki>component to return info for it</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

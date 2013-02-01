@@ -1,0 +1,29 @@
+= stringlen =
+__TOC__
+== Description ==
+<nowiki>returns the len of a string</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| string
+| true
+| <nowiki></nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

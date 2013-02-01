@@ -1,0 +1,29 @@
+= iscustomfunction =
+__TOC__
+== Description ==
+<nowiki>Determines whether a name represents a custom function</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>Name of a custom function. Must not be in quotation marks. If not a defined variable or function name, Railo generates an error.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

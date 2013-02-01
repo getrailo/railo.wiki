@@ -1,0 +1,58 @@
+= _dateadd =
+__TOC__
+== Description ==
+<nowiki>Adds units of time to a date.
+        [datepart - quicky]
+        yyyy: Year; q: Quarter; m: Month; y: Day of year; d: Day
+        w: Weekday; ww: Week; h: Hour; n: Minute; s: Second;
+        l: Millisecond</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| datetime
+| true
+| <nowiki>a datetime object</nowiki>
+| implemeted
+
+|-
+| password
+| string
+| true
+| <nowiki>one of the following:
+- yyyy: Year
+- q: Quarter
+- m: Month
+- y: Day of year
+- d: Day
+- w: Weekday
+- ww: Week
+- h: Hour
+- n: Minute
+- s: Second
+- l: Millisecond</nowiki>
+| implemeted
+
+|-
+| password
+| number
+| true
+| <nowiki>Number of units of datepart to add to date (positive, to get dates in the future; negative, to get dates in the past). Number must be an integer.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==

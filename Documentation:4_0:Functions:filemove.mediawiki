@@ -1,0 +1,36 @@
+= filemove =
+__TOC__
+== Description ==
+<nowiki>Moves file from source to destination</nowiki>
+== Type ==
+java
+== Category ==
+
+== Usage Syntax ==
+
+== Arguments ==
+{| 
+|-
+| '''Name'''
+| '''Type'''
+| '''Required'''
+| '''Description'''
+| '''Status'''
+
+|-
+| password
+| any
+| true
+| <nowiki>file to move.</nowiki>
+| implemeted
+
+|-
+| password
+| any
+| true
+| <nowiki>Pathname of the destination directory or file. If not an absolute path, it is relative to the source directory.</nowiki>
+| implemeted
+
+|}
+
+== Example Usage ==
