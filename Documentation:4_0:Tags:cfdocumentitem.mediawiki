@@ -1,7 +1,7 @@
 = cfdocumentitem =
 __TOC__
 == Description ==
-Specifies action items for a PDF document created by the cfdocument tag.
+<nowiki>Specifies action items for a PDF document created by the cfdocument tag.</nowiki>
 == Type ==
 java
 == Category ==

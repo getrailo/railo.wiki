@@ -1,8 +1,8 @@
 = cfapplet =
 __TOC__
 == Description ==
-Used in a cfform tag, cfapplet lets you reference custom Java applets that you have registered
-			using the Railo Administrator.
+<nowiki>Used in a cfform tag, cfapplet lets you reference custom Java applets that you have registered
+			using the Railo Administrator.</nowiki>
 == Type ==
 java
 == Category ==

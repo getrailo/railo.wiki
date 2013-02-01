@@ -1,8 +1,8 @@
 = cfinclude =
 __TOC__
 == Description ==
-Lets you embed references to pages in CFML. You can embed cfinclude tags recursively.
-  For an additional method of encapsulating CFML
+<nowiki>Lets you embed references to pages in CFML. You can embed cfinclude tags recursively.
+  For an additional method of encapsulating CFML</nowiki>
 == Type ==
 java
 == Category ==

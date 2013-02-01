@@ -1,7 +1,7 @@
 = cfpdf =
 __TOC__
 == Description ==
-Manipulates existing PDF documents. The following list describes some of the tasks you can perform with the cfpdf tag:
+<nowiki>Manipulates existing PDF documents. The following list describes some of the tasks you can perform with the cfpdf tag:
 - Merge several PDF documents into one PDF document.
 - Delete pages from a PDF document.
 - Merge pages from one or more PDF documents and generate a new PDF document.
@@ -13,7 +13,7 @@ Manipulates existing PDF documents. The following list describes some of the tas
 - Retrieve information associated with a PDF document, such as the software used to generate the file or the author, and set information for a PDF document, such as the title, author and keywords.
 - Create PDF portfolios
 - Add and remove header/footer from PDF documents
-- Optimize PDF documents
+- Optimize PDF documents</nowiki>
 == Type ==
 java
 == Category ==

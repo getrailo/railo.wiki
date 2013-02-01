@@ -1,7 +1,7 @@
 = cfsleep =
 __TOC__
 == Description ==
-Pauses the execution of the page for a given interval
+<nowiki>Pauses the execution of the page for a given interval</nowiki>
 == Type ==
 java
 == Category ==

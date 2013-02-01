@@ -1,7 +1,7 @@
 = cflog =
 __TOC__
 == Description ==
-Writes a message to a log file.
+<nowiki>Writes a message to a log file.</nowiki>
 == Type ==
 java
 == Category ==

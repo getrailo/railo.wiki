@@ -1,7 +1,7 @@
 = cfobject =
 __TOC__
 == Description ==
-Lets you call methods in COM, CORBA, and JAVA objects.
+<nowiki>Lets you call methods in COM, CORBA, and JAVA objects.</nowiki>
 == Type ==
 java
 == Category ==

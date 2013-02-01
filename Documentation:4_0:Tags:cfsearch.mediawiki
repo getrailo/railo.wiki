@@ -1,7 +1,7 @@
 = cfsearch =
 __TOC__
 == Description ==
-Executes searches against data indexed
+<nowiki>Executes searches against data indexed</nowiki>
 == Type ==
 java
 == Category ==

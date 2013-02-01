@@ -1,8 +1,8 @@
 = cfelse =
 __TOC__
 == Description ==
-Used with cfelse and cfelseif, cfif lets you create simple and compound conditional statements
-	 in CFML. The value in the cfif tag can be any expression.
+<nowiki>Used with cfelse and cfelseif, cfif lets you create simple and compound conditional statements
+	 in CFML. The value in the cfif tag can be any expression.</nowiki>
 == Type ==
 java
 == Category ==

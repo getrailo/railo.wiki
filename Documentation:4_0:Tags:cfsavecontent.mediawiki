@@ -1,7 +1,7 @@
 = cfsavecontent =
 __TOC__
 == Description ==
-Saves the generated content inside the tag body in a variable.
+<nowiki>Saves the generated content inside the tag body in a variable.</nowiki>
 == Type ==
 java
 == Category ==

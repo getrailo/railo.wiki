@@ -1,7 +1,7 @@
 = cfvideoplayerparam =
 __TOC__
 == Description ==
-play a video
+<nowiki>play a video</nowiki>
 == Type ==
 java
 == Category ==

@@ -1,7 +1,7 @@
 = cfimage =
 __TOC__
 == Description ==
-Lets you resize and add labels to GIF and JPEG format images.
+<nowiki>Lets you resize and add labels to GIF and JPEG format images.</nowiki>
 == Type ==
 java
 == Category ==

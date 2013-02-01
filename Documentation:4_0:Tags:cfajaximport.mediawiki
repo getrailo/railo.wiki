@@ -1,7 +1,7 @@
 = cfAjaxImport =
 __TOC__
 == Description ==
-Controls the JavaScript files that are imported for use on pages that use Railox AJAX tags and features.
+<nowiki>Controls the JavaScript files that are imported for use on pages that use Railox AJAX tags and features.</nowiki>
 == Type ==
 cfml
 == Category ==

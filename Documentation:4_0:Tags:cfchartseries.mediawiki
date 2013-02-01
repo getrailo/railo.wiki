@@ -1,7 +1,7 @@
 = cfchartseries =
 __TOC__
 == Description ==
-Used with the cfchart and cfchartseries tags. This tag defines chart data points. Its data is submitted to the cfchartseries tag.
+<nowiki>Used with the cfchart and cfchartseries tags. This tag defines chart data points. Its data is submitted to the cfchartseries tag.</nowiki>
 == Type ==
 java
 == Category ==

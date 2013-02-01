@@ -1,7 +1,7 @@
 = cfcase =
 __TOC__
 == Description ==
-Handle one case of a cfswicth
+<nowiki>Handle one case of a cfswicth</nowiki>
 == Type ==
 java
 == Category ==

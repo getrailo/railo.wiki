@@ -1,8 +1,8 @@
 = cfform =
 __TOC__
 == Description ==
-Builds a form with CFML custom control tags that provide more functionality than standard
-  HTML form input elements (XML and Flash type not supported).
+<nowiki>Builds a form with CFML custom control tags that provide more functionality than standard
+  HTML form input elements (XML and Flash type not supported).</nowiki>
 == Type ==
 java
 == Category ==

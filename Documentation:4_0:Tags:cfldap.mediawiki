@@ -1,8 +1,8 @@
 = cfldap =
 __TOC__
 == Description ==
-Provides an interface to LDAP Lightweight Directory Access Protocol
-  directory servers like the Netscape Directory Server.
+<nowiki>Provides an interface to LDAP Lightweight Directory Access Protocol
+  directory servers like the Netscape Directory Server.</nowiki>
 == Type ==
 java
 == Category ==

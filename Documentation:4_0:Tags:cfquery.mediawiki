@@ -1,7 +1,7 @@
 = cfquery =
 __TOC__
 == Description ==
-Passes SQL statements to a data source. Not limited to queries.
+<nowiki>Passes SQL statements to a data source. Not limited to queries.</nowiki>
 == Type ==
 java
 == Category ==

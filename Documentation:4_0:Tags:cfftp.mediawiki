@@ -1,7 +1,7 @@
 = cfftp =
 __TOC__
 == Description ==
-Lets users implement File Transfer Protocol (FTP) operations.
+<nowiki>Lets users implement File Transfer Protocol (FTP) operations.</nowiki>
 == Type ==
 java
 == Category ==

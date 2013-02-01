@@ -1,8 +1,8 @@
 = cfprocparam =
 __TOC__
 == Description ==
-Specifies parameter information, including type, name, value, and length. The cfprocparam tag
-  is nested within a cfstoredproc tag.
+<nowiki>Specifies parameter information, including type, name, value, and length. The cfprocparam tag
+  is nested within a cfstoredproc tag.</nowiki>
 == Type ==
 java
 == Category ==

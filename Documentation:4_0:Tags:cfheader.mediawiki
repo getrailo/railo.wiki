@@ -1,7 +1,7 @@
 = cfheader =
 __TOC__
 == Description ==
-Generates custom HTTP response headers to return to the client.
+<nowiki>Generates custom HTTP response headers to return to the client.</nowiki>
 == Type ==
 java
 == Category ==

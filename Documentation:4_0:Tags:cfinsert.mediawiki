@@ -1,7 +1,7 @@
 = cfinsert =
 __TOC__
 == Description ==
-Inserts records in data sources.
+<nowiki>Inserts records in data sources.</nowiki>
 == Type ==
 java
 == Category ==

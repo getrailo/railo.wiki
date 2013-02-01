@@ -1,8 +1,8 @@
 = cftimer =
 __TOC__
 == Description ==
-Displays execution time for a specified section of CFML code.
-		Railo displays the timing information along with any output produced by the timed code.
+<nowiki>Displays execution time for a specified section of CFML code.
+		Railo displays the timing information along with any output produced by the timed code.</nowiki>
 == Type ==
 java
 == Category ==

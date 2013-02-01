@@ -1,7 +1,7 @@
 = cfgraphdata =
 __TOC__
 == Description ==
-Specifies a data point to be displayed by a cfgraph tag.
+<nowiki>Specifies a data point to be displayed by a cfgraph tag.</nowiki>
 == Type ==
 java
 == Category ==

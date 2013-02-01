@@ -1,7 +1,7 @@
 = cfexecute =
 __TOC__
 == Description ==
-Enables developers to execute a process on a server computer.
+<nowiki>Enables developers to execute a process on a server computer.</nowiki>
 == Type ==
 java
 == Category ==

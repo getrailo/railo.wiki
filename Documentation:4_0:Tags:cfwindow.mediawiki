@@ -1,7 +1,7 @@
 = cfWindow =
 __TOC__
 == Description ==
-Creates a pop-up window in the browser. Does not create a separate browser pop-up instance. 
+<nowiki>Creates a pop-up window in the browser. Does not create a separate browser pop-up instance. </nowiki>
 == Type ==
 cfml
 == Category ==

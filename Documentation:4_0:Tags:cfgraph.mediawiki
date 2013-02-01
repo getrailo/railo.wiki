@@ -1,7 +1,7 @@
 = cfgraph =
 __TOC__
 == Description ==
-Displays a graphical representation of data.
+<nowiki>Displays a graphical representation of data.</nowiki>
 == Type ==
 java
 == Category ==

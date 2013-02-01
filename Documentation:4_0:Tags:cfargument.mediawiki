@@ -1,7 +1,7 @@
 = cfargument =
 __TOC__
 == Description ==
-Allows subtag data to be saved with the base tag. Applies only to custom tags.
+<nowiki>Allows subtag data to be saved with the base tag. Applies only to custom tags.</nowiki>
 == Type ==
 java
 == Category ==

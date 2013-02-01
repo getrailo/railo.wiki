@@ -1,7 +1,7 @@
 = cfstopwatch =
 __TOC__
 == Description ==
-Stops the time from starttag to endtag
+<nowiki>Stops the time from starttag to endtag</nowiki>
 == Type ==
 java
 == Category ==

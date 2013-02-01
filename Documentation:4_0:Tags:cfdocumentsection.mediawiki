@@ -1,8 +1,8 @@
 = cfdocumentsection =
 __TOC__
 == Description ==
-Divides a PDF document into sections.
-		By using this tag in conjunction with a cfdocumentitem tag, each section can have unique headers, footers, and page numbers.
+<nowiki>Divides a PDF document into sections.
+		By using this tag in conjunction with a cfdocumentitem tag, each section can have unique headers, footers, and page numbers.</nowiki>
 == Type ==
 java
 == Category ==

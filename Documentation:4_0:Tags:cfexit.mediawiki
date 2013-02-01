@@ -1,9 +1,9 @@
 = cfexit =
 __TOC__
 == Description ==
-Used to: Abort the processing of the currently executing CFML custom tag, exit the template
+<nowiki>Used to: Abort the processing of the currently executing CFML custom tag, exit the template
 	within the currently executing CFML custom tag and reexecute a section of code within the currently
-	executing CFML custom tag
+	executing CFML custom tag</nowiki>
 == Type ==
 java
 == Category ==

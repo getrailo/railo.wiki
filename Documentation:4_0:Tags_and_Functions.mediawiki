@@ -650,20 +650,8 @@
 == Functions ==
 
 	
-
-* [[Documentation:4_0:Functions:_dateadd|_dateadd]] 
-
-
 	
-
-* [[Documentation:4_0:Functions:_datediff|_datediff]] 
-
-
 	
-
-* [[Documentation:4_0:Functions:_datepart|_datepart]] 
-
-
 	
 
 * [[Documentation:4_0:Functions:abs|abs]] 

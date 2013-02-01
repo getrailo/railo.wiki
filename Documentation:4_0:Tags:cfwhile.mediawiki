@@ -1,7 +1,7 @@
 = cfwhile =
 __TOC__
 == Description ==
-Simplification of the tag cfloop-condition, analog to the cfscript "while" loop.
+<nowiki>Simplification of the tag cfloop-condition, analog to the cfscript "while" loop.</nowiki>
 == Type ==
 java
 == Category ==

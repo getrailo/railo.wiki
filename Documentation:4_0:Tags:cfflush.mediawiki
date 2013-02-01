@@ -1,7 +1,7 @@
 = cfflush =
 __TOC__
 == Description ==
-Flushes currently available data to the client.
+<nowiki>Flushes currently available data to the client.</nowiki>
 == Type ==
 java
 == Category ==

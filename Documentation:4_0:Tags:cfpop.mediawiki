@@ -1,7 +1,7 @@
 = cfpop =
 __TOC__
 == Description ==
-Retrieves and deletes e-mail messages from a POP mail server.
+<nowiki>Retrieves and deletes e-mail messages from a POP mail server.</nowiki>
 == Type ==
 java
 == Category ==

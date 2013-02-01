@@ -1,7 +1,7 @@
 = cftrace =
 __TOC__
 == Description ==
-Displays and logs debugging data about the state of an application at the time the cftrace tag executes.
+<nowiki>Displays and logs debugging data about the state of an application at the time the cftrace tag executes.</nowiki>
 == Type ==
 java
 == Category ==

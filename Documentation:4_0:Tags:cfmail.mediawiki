@@ -1,7 +1,7 @@
 = cfmail =
 __TOC__
 == Description ==
-Sends e-mail messages by an SMTP server.
+<nowiki>Sends e-mail messages by an SMTP server.</nowiki>
 == Type ==
 java
 == Category ==

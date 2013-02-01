@@ -1,7 +1,7 @@
 = cfreturn =
 __TOC__
 == Description ==
-Returns result values from a component method. Contains an expression returned as result of the function.
+<nowiki>Returns result values from a component method. Contains an expression returned as result of the function.</nowiki>
 == Type ==
 java
 == Category ==

@@ -1,8 +1,8 @@
 = cftransaction =
 __TOC__
 == Description ==
-Groups multiple queries into a single unit. The cftransaction
-  tag provides commit and rollback processing.
+<nowiki>Groups multiple queries into a single unit. The cftransaction
+  tag provides commit and rollback processing.</nowiki>
 == Type ==
 java
 == Category ==

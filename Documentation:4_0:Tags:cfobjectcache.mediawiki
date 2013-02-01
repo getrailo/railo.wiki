@@ -1,7 +1,7 @@
 = cfobjectcache =
 __TOC__
 == Description ==
-Flushes the query cache
+<nowiki>Flushes the query cache</nowiki>
 == Type ==
 java
 == Category ==

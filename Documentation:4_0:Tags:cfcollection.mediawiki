@@ -1,7 +1,7 @@
 = cfcollection =
 __TOC__
 == Description ==
-Allows you to create and administer Search collections.
+<nowiki>Allows you to create and administer Search collections.</nowiki>
 == Type ==
 java
 == Category ==

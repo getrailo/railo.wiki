@@ -1,7 +1,7 @@
 = cfdefaultcase =
 __TOC__
 == Description ==
-Handles interactions with directories.
+<nowiki>Handles interactions with directories.</nowiki>
 == Type ==
 java
 == Category ==

@@ -1,8 +1,8 @@
 = cfauthenticate =
 __TOC__
 == Description ==
-Authenticates a user, setting a security context for the application.
-			For more information, see the descriptions of IsAuthenticated and AuthenticatedContext.
+<nowiki>Authenticates a user, setting a security context for the application.
+			For more information, see the descriptions of IsAuthenticated and AuthenticatedContext.</nowiki>
 == Type ==
 java
 == Category ==

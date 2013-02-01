@@ -1,7 +1,7 @@
 = cfbreak =
 __TOC__
 == Description ==
-Used to break out of a cfloop,cfwhile or cfforeach.
+<nowiki>Used to break out of a cfloop,cfwhile or cfforeach.</nowiki>
 == Type ==
 java
 == Category ==

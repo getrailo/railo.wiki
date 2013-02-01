@@ -1,7 +1,7 @@
 = cfscriptjava =
 __TOC__
 == Description ==
-Encloses a code segment containing cfscript.
+<nowiki>Encloses a code segment containing cfscript.</nowiki>
 == Type ==
 java
 == Category ==

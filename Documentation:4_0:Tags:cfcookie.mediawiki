@@ -1,7 +1,7 @@
 = cfcookie =
 __TOC__
 == Description ==
-Defines cookie variables, including expiration and security options.
+<nowiki>Defines cookie variables, including expiration and security options.</nowiki>
 == Type ==
 java
 == Category ==

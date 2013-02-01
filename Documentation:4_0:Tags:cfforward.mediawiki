@@ -1,8 +1,8 @@
 = cfforward =
 __TOC__
 == Description ==
-Leads the request to a different page.
-		This tag acts like the tag cflocation except that the relocation is done directly on the server.
+<nowiki>Leads the request to a different page.
+		This tag acts like the tag cflocation except that the relocation is done directly on the server.</nowiki>
 == Type ==
 java
 == Category ==

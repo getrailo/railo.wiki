@@ -1,7 +1,7 @@
 = cfprocessingdirective =
 __TOC__
 == Description ==
-Suppresses extra white space and other output, produced by CFML within the tag's scope.
+<nowiki>Suppresses extra white space and other output, produced by CFML within the tag's scope.</nowiki>
 == Type ==
 java
 == Category ==

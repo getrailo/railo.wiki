@@ -1,7 +1,7 @@
 = cfDiv =
 __TOC__
 == Description ==
-Creates an HTML tag with specified contents and lets you to use bind expressions to dynamically control the tag contents.
+<nowiki>Creates an HTML tag with specified contents and lets you to use bind expressions to dynamically control the tag contents.</nowiki>
 == Type ==
 cfml
 == Category ==

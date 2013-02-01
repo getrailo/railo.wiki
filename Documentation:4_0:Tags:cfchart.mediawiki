@@ -1,7 +1,7 @@
 = cfchart =
 __TOC__
 == Description ==
-Generates and displays a chart.
+<nowiki>Generates and displays a chart.</nowiki>
 == Type ==
 java
 == Category ==

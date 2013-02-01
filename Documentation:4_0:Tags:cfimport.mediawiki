@@ -1,7 +1,7 @@
 = cfimport =
 __TOC__
 == Description ==
-To import a JSP Taglibrary or a CFML Custom Tag Directory
+<nowiki>To import a JSP Taglibrary or a CFML Custom Tag Directory</nowiki>
 == Type ==
 java
 == Category ==

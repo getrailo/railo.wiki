@@ -1,7 +1,7 @@
 = cfcatch =
 __TOC__
 == Description ==
-Defines table column header, width, alignment, and text. Used only inside a cftable.
+<nowiki>Defines table column header, width, alignment, and text. Used only inside a cftable.</nowiki>
 == Type ==
 java
 == Category ==

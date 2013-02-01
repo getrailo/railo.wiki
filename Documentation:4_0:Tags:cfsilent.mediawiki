@@ -1,7 +1,7 @@
 = cfsilent =
 __TOC__
 == Description ==
-Suppresses all output that is produced by the CFML within the tag's scope.
+<nowiki>Suppresses all output that is produced by the CFML within the tag's scope.</nowiki>
 == Type ==
 java
 == Category ==
