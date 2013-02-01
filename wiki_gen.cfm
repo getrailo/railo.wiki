@@ -31,7 +31,7 @@ We have to make all tags and functions on this page alphabetical
 
 <cfsavecontent variable="maindoc" trim="true">
 = Documentation: #version_Text# Tags_and_Functions=
-Below is the documentation for the tags and functions in Railo <cfoutput>#version_text#</cfoutput>. This documentation has been automatically generated with the folllowing script [[wiki_gen.cfm]]
+Below is the documentation for the tags and functions in Railo <cfoutput>#version_text#</cfoutput>. This documentation has been automatically generated with the script in wiki_gen.cfm (which is stored in the wiki's repository)
 == Tags ==
 
 <cfloop array="#sortedTags#" index="tag"><cfif tag EQ "x_" or tag EQ "_"><cfcontinue></cfif>

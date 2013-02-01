@@ -1,5 +1,5 @@
 = Documentation: #version_Text# Tags_and_Functions=
-Below is the documentation for the tags and functions in Railo 4_0. This documentation has been automatically generated with the folllowing script [[wiki_gen.cfm]]
+Below is the documentation for the tags and functions in Railo 4_0. This documentation has been automatically generated with the script in wiki_gen.cfm (which is stored in the wiki's repository)
 == Tags ==
 * [[Documentation:4_0:Tags:cfabort|cfabort]]
 * [[Documentation:4_0:Tags:cfadmin|cfadmin]]
