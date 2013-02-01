@@ -7,3 +7,6 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
 * Exemplar CFCs, setting out best practices with regard to scopes, types, return types, access, etc. with brief commenting
 * CFSCRIPT: Add how to use closures and filters in tags
 * CFSCRIPT: Add how to use Object Reference (array.*, Struct.* etc) 
+* Implicit Accessors and constructors
+
+
