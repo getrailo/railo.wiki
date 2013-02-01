@@ -4,3 +4,4 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
 * CFSCRIPT: how to create a loop
 * CFSCRIPT: different functions to output 
 * CFSCRIPT: how to use tags in CFSCRIPT
+* Exemplar CFCs, setting out best practices with regard to scopes, types, return types, access, etc. with brief commenting
