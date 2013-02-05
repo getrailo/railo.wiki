@@ -1,44 +1,55 @@
-In order to make configuring Railo a little easier, there are several constants, we call directory placeholders, that contain a certain value which might depend on either the system, the environment or the context. Here are the available placeholders in Railo.
+= Directory Placeholders =
+
+In order to make configuring Railo a little easier, there are several constants (we call them "directory placeholders") that contain a certain value which might change depending on the system, the environment or the context.
+
+== Available Directory Placeholders ==
+
+Here are the available placeholders in Railo:
 
 {| class="tablelisting"
-|'''Placeholder name'''
+|'''Directory Placeholder'''
 |'''Description'''
 |-
 |{railo-web}
-|path to the railo web directory typical "{web-root}/WEB-INF/railo"
+|Path to the Railo web directory, usually ''{web-root}/WEB-INF/railo''.
 |-
 |{railo-server}
-|path to the railo server directory typical where the railo.jar is located
+|Path to the Railo server directory, usually where the ''railo.jar'' is located.
 |-
 |{railo-config}
-|same as {railo-server} in server context and same as {railo-web} in web context}
+|This is the same as {railo-server} in server context and the same as {railo-web} in web context.
 |-
 |{temp-directory}
-|path to the temp directory of the current user of the system
+|Path to the temp directory of the current user of the system.
 |-
 |{home-directory}
-|path to the home directory of the current user of the system
+|Path to the home directory of the current user of the system.
 |-
 |{web-root-directory}
-|path to the web root
+|Path to the web root.
 |-
 |{system-directory}
-|path to thesystem directory
+|Path to the system directory.
 |-
 |{web-context-hash}
-|hash of the web context
+|Hash of the web context.
 |-
 |{web-context-label}
-|a label that you can define in every railo-web.xml.cfm file
+|A label for the web context. See '''A note on {web-context-label}''' below.
 |}
 
-Placeholders can be used in CFML als well like the following example shows:
+== Directory Placeholders in CFML ==
+
+You can reference the directory placeholders in your CFML code like this:
 
 ```cfml
 <cfdump var="#expandPath('{railo-web-root}')#">
 ```
 
+== A note on {web-context-label} ==
 
-==== History ====
-'''Railo 3.3''': If you have configured Railo to place the configuration directories with the placeholder {web-context-has}, you may have wished that the resulting hashed directories would be a little more readable. You end up with a list of directories (each one a hash value of 32 bytes) which can be confusing.
-Therefore we have introduced the new placeholder {web-context-label}. Now you have the possibility to use this label as a path to the configuration files for each web context. In order to use this label you need to define it in every of the railo-web.xml.cfm configuration files. This is a chicken / egg problem, but it helps getting some order in the naming of the configuration directories.
+If you have configured Railo to generate the configuration directories using the {web-context-hash}, you may have wished that the resulting hashed directories were a little more readable. You'll end up with a list of directories named with a hash value that is 32 bytes long. This is far from readable.
+
+Therefore, in Railo 3.3, we introduced a new directory placeholder: {web-context-label}. Now you have the opportunity to use a label as a path to the configuration files for each web context. In order to use this label, you need to define it in every '''railo-web.xml.cfm''' in every configuration directory.
+
+As of Railo 4.0.2.002 final, you can update the {web-context-label} through the Server Administrator. After you've logged in to '''[domain name]/railo-context/admin/server.cfm''', you will see a section marked "Web Contexts" at the bottom of the page. Here you can modify your labels and click the '''update''' button to save the changes.
