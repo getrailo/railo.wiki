@@ -34,7 +34,9 @@ In order to make configuring Railo a little easier, there are several constants,
 
 Placeholders can be used in CFML als well like the following example shows:
 
-<source lang="coldfusion"><cfdump var="#expandPath('{railo-web-root}')#"></source>
+```cfml
+<cfdump var="#expandPath('{railo-web-root}')#">
+```
 
 
 ==== History ====
