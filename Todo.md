@@ -21,7 +21,7 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
 
 ## Ideas for a Railo documentation structure
 1. Welcome to Railo
-1. What is Railo
+1. What is Railo?
     1. Why Railo's great!
         * Quick enough for prototyping
         * Robust enough for deployment
