@@ -18,3 +18,55 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
 * Higher priority documentation for Railo exclusive features and compatibility differences.
 * Consider integrating a comments widget that is unique for each documentation page
 * Consider integrating links to the online documentation, google groups and railo blog in railo admin
+
+## Ideas for a Railo documentation structure
+1. Welcome to Railo
+1. What is Railo
+    1. Why Railo's great!
+        * Quick enough for prototyping
+        * Robust enough for deployment
+        * Free
+        * Object-oriented
+        * Cross-platform
+        * Extendible
+        * Support
+            * Paid support
+            * Community support
+            * Bug tracking
+        * Open-source
+        * Stable future
+    1. About ColdFusion
+        * A quick summary of ACF
+        * How the language developed
+    1. Quick history of Railo
+        * How Railo came to be
+        * How the company came about
+        * The recent investment & the solid future
+1. Getting started with Railo
+    1. Downloading the non-installed version
+    1. Your first Railo template
+1. Installation
+    1. Basic installation guides
+    1. Advanced installations
+    1. Testing your installation
+    1. Installation troubleshooting
+1. Railo versions
+    1. Version history (latest first)
+    1. Upcoming versions
+    1. How does Railo vX compare with ACF vX? 
+    1. What new features do I need to learn in Railo vX?
+    1. Railo compatibility in general
+        * Probably needs a statement from Railo.
+1. Developing with Railo
+    * Haven't thought about this section yet.
+1. Deploying Railo apps
+    1. Securing Railo
+    1. Ways to deploy apps
+    1. Making friendly URLs / removing index.cfm
+        * Variety of methods to achieve the above, e.g. 
+            * Apache 
+            * IIS
+    1. Tips & tricks for getting your app production-ready.
+1. Managing Railo apps
+    1. Railo Administrator
+    1. Diagnostics & system management tips
