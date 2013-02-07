@@ -57,10 +57,17 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
     1. Upcoming versions
     1. How does Railo vX compare with ACF vX? 
     1. What new features do I need to learn in Railo vX?
-    1. Railo compatibility in general
+        * Things that are in the equivalent ACF version
+        * Special enhancements to Railo in this version
+    1. Railo compatibility aims
         * Probably needs a statement from Railo.
 1. Developing with Railo
     * Haven't thought about this section yet.
+    * Random notes to self:
+        * Extending Railo
+        * Development environments
+        * Editors / IDEs
+        * Testing
 1. Deploying Railo apps
     1. Securing Railo
     1. Ways to deploy apps
