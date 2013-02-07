@@ -27,6 +27,7 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
         * Robust enough for deployment
         * Free
         * Object-oriented
+        * Fast
         * Cross-platform
         * Extendible
         * Support
