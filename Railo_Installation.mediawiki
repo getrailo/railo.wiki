@@ -17,6 +17,7 @@ As of version 3.2, the Railo installers are now officially part of Railo.
 
 === By Operating System ===
 * [[Installation:Windows|Windows]]
+** [[Installation:InstallerDocumentation:MSCommonProblems|Common Problems]]
 * [[Installation:OSX|OSX]]
 * [[Installation:Linux|Linux]]
 * [[Installation:Solaris|Solaris]]
