@@ -24,6 +24,7 @@ When you attempt to run the Tomcat Service Controls you get a "Permission Denied
 * Add your User Account to the Administrators group (recommended)
 * Right-click the link and select "Run as Administrator"
 * Log in as the Administrator user in order to manage Railo/Tomcat
+* IIS7+ Enable Anonymous Authentication and edit the setting so that Anonymous user identity: is using "Application Pool identity"
 
 == IIS7 Error: LoadLibraryEx on ISAPI filter ==
 '''''NOTE: This solution is only relevant for Railo 3.3.2 and BELOW, and is not relevant in newer releases of the Railo Installer.'''''
