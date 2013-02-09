@@ -49,7 +49,7 @@ Add servlet for cfm inside the webapp section:
               <servlet-class>railo.loader.servlet.CFMLServlet</servlet-class>
               <init-param>
             <param-name>configuration</param-name>
-            <param-value>/WEB-INF/railo</param-value>
+            <param-value>/usr/share/tomcat7/railo</param-value>
             <description>Configuraton directory</description>
           </init-param>
             <init-param>
