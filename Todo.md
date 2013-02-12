@@ -81,3 +81,6 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
     1. Railo administrator
     1. Customising the Railo startup parameters
     1. Diagnostics & system management tips
+1. Useful resources & further reading
+    1. Blogs
+    1. Books
