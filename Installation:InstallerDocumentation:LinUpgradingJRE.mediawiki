@@ -6,6 +6,8 @@
 
 == Upgrading The JRE ==
 
+'''IMPORTANT:''' ''Even though the documentation below contains images and text on JRE 6, these exact same methods can be used to upgrade JRE 7. There is no difference in the upgrade process between JRE 6 and JRE 7.''
+
 The Java Runtime Environment (JRE) is the environment that your CFML code runs inside of. The Railo installer ships with a default JRE, but over time this JRE will need to be updated in order to remain stable, secure, and bug free. The following is meant to guide users through the relatively simple process of upgrading the JRE that is running on your Linux Server. Keep in mind that these instructions were written using Ubuntu 64-bit, and may need to be adapted slightly to your own system. For example, if you're running CentOS Linux, you will not need to use "sudo" in front of your commands.
 
 === STEP 1 - Shut Down Railo/Tomcat ===
