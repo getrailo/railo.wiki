@@ -32,8 +32,8 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
         * Extendible
         * Support
             * Paid support
-            * Community support
-            * Bug tracking
+            * Active community support
+            * Open bug tracking
         * Open-source
         * Stable future
     1. About ColdFusion
