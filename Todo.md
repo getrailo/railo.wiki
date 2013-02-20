@@ -52,6 +52,7 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
     1. Testing your installation
     1. Installation troubleshooting
     1. Contexts, domains & aliases
+    1. Upgrading from Railo 3 to Railo 4
 1. Railo versions
     1. Version history (latest first)
     1. Upcoming versions
@@ -64,10 +65,24 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
 1. Developing with Railo
     * Haven't thought about this section yet.
     * Random notes to self:
-        * Extending Railo
+        * General differences between ACF & Railo
+        * Railo-only concepts
+            * Railo resource bundles
+            * Directory placeholders
+        * Enhancing Railo
+            * Creating built-in tags
+            * Creating built-in functions
+            * Extending Railo with Java
+            * Extending Railo with CFXs
+            * Railo Extensions
         * Development environments
+        * Secure development
         * Editors / IDEs
         * Testing
+        * Debugging
+        * How to get help
+            * Mailing lists
+            * Reporting bugs
 1. Deploying Railo apps
     1. Securing Railo
     1. Ways to deploy apps
@@ -81,6 +96,18 @@ Here is a list of requested pages/articles/tasks to add to the wiki:
     1. Railo administrator
     1. Customising the Railo startup parameters
     1. Diagnostics & system management tips
+    1. Admin plugins
 1. Useful resources & further reading
+    1. Official Railo sites
+    1. Mailing lists
     1. Blogs
     1. Books
+1. Developing & debugging Railo
+    1. Developing Railo FAQs
+    1. Railo source code
+    1. Building Railo from source
+    1. Railo Bug Tracker
+    1. Railo Feature Request Tracker
+    1. Contributor's Agreement
+1. Non-technical FAQs
+    1. Railo licensing
