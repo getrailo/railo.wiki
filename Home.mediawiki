@@ -4,19 +4,19 @@ Welcome to the official Railo Documentation. This wiki is designed to help you g
 * [[Railo_Installation|Railo Installation]]
 
 == Railo Resources ==
-=== The Source ===
-* [http://github.com/getrailo/railo Railo source code] - Provided by github.com
 ===Websites:===
 * [http://getrailo.com/ getRailo.com] -- Home of Railo Technologies GmbH, the folks responsible for making Railo Open Source possible.
 * [http://www.getrailo.org/ getRailo.org] - The open source project website.
+* [http://github.com/getrailo/railo Source Code] - The source repository at GitHub.
+* [https://jira.jboss.org/jira/browse/RAILO Issue Tracker] - The issue tracker at Jboss.org
+* [http://www.youtube.com/getrailo YouTube Channel] - Railo video tutorials and hangouts.
+* [http://www.google.com/cse/home?cx=008286055597328033440:3fq4tbznrjo Railo Custom Search Engine] - A custom search engine looking at Railo websites only.
 ===Mailing List:===
 * [http://groups.google.com/group/railo/ Railo Open Source Community Mailing List]
 * [http://groups.google.com/group/railo-beta/ Railo Open Source Community - Beta Mailing List]
 * [http://groups.google.com/group/railo-prerelease Railo Open Source Community - Prerelease Mailing List]
 * [[Mailing_List_Rules|Mailing List Rules]]
 ===Misc:===
-* [https://jira.jboss.org/jira/browse/RAILO Railo Bug Tracker] - Provided by the JBoss community
-* [http://railo.uservoice.com/ Railo Feature Request Tracker] - Provided by Uservoice.com
 * [[FAQS|FAQs]]
 * [[Tips_And_Tricks|Tips and Tricks]]
 * [[Security|Security]]
