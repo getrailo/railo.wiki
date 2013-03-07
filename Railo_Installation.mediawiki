@@ -77,7 +77,8 @@ Blog Posts, Walkthroughs, etc
 
 ==== Cloud Deployment ====
 * [http://wiki.stax.net/w/index.php/GettingStarted/Railo Deploying Railo on Stax.net]
-* [http://developer.amazonwebservices.com/connect/entry!default.jspa?categoryID=101&externalID=1716&fromSearchPage=true Amazon EC2 AMI]
+* [http://developer.amazonwebservices.com/connect/entry!default.jspa?categoryID=101&externalID=1716&fromSearchPage=true {{strikethrough|Amazon EC2 AMI}}]
+* [http://blog.nictunney.com/2012/03/railo-tomcat-and-apache-on-amazon-ec2.html Amazon EC2 AMI]
 * [http://www.markdrew.co.uk/blog/post.cfm/running-railo-in-cloudbees Deploying Railo on CloudBees]
 
 
