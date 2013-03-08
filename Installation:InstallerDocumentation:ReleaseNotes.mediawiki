@@ -3,6 +3,14 @@
 |-
 | __TOC__
 |}
+== Railo 4.0.4.001 pl0 ==
+Railo 4.0.4.001 pl0 was released...
+
+* [UPDATE] All: Railo has been upgraded to version 4.0.4.001 (jordan)
+* [UPDATE] All: The JRE has been upgraded to version 1.7.0_17 (jordan)
+* [FIX] ALL: Language Selection should now display alphabetically [https://github.com/utdream/CFML-Installers/issues/42 Issue 42] (jordan)
+* [FIX] Linux: Run level 2 is now included in service_config.sh [https://github.com/utdream/CFML-Installers/issues/43 Issue 43] (jordan)
+
 == Railo 4.0.3.006 pl0 ==
 Railo 4.0.3.006 pl0 was released February 22, 2013
 
