@@ -64,6 +64,7 @@ Blog Posts, Walkthroughs, etc
 * Suse
 ** Gary Gilbert's blog: [http://www.garyrgilbert.com/blog/index.cfm/2009/2/14/Installing-Railo-3-on-SUSE-10-with-Apache2-and-Tomcat-Part-1 Installing Railo 3 on SUSE 10 with Apache2 and Tomcat]
 * Ubuntu
+** [https://github.com/getrailo/railo/wiki/Ubuntu-12.04-Railo-4-with-Tomcat7-multi-instance Ubuntu 12.04 Railo 4 with Tomcat7 multi instance]
 ** Mark Mandel's blog: [http://www.compoundtheory.com/?action=displayPost&ID=393 Installing Railo with Resin and Apache on Ubuntu Server]
 ** James R J Constable: [http://www.jamesconstable.co.uk/web-development/installing-railo-3-on-tomcat-6-via-apache-2-on-ubuntu-804 Installing Railo 3 on Tomcat 6 via Apache 2 on Ubuntu 804]
 ** Jamie Krug: [http://jamiekrug.com/blog/index.cfm/2009/3/3/Railo-30-on-JBoss-AS-42-via-Apache-22-with-Root-Context-and-No-Proxy Railo 3 on JBoss AS 42 via Apache 22 with Root Context and No Proxy]
