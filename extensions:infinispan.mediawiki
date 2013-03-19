@@ -3,20 +3,13 @@
 The [http://www.jboss.org/infinispan Infinispan] extension allows you to create Infinispan caches, and acces remote caches via the Hot Rod Protocol (which is compatible with Java, Python, PHP, Ruby, etc. as well).
 
 === Installation ===
- 
-1. Go to the server administrator of your railo installation, for example: http://localhost/railo-context/admin/server.cfm
+# Go to the server administrator of your railo installation, for example: http://localhost/railo-context/admin/server.cfm
+# Under Extension/Applications you should see that under the &quot;Not Installed&quot; extensions there is &quot;Infinispan Cache&quot;
+ 	[[contentimages/extensions_infinispan_1_app_listing.png]]
 
- 
-2. Under Extension/Applications you should see that under the &quot;Not Installed&quot; extensions there is &quot;Infinispan Cache&quot;
- 
-[[contentimages/extensions_infinispan_1_app_listing.png]]
-
-3. Select &quot;Infinispan Cache&quot; and click the &quot;Install&quot; Button.
- 
-4. In the next screen, you will get (currently) a blank screen with an &quot;Install&quot; button, click this button.
-
-
-5. You will get a &quot;Infinispan Cache is now successfully installed&quot; message. 
+# Select &quot;Infinispan Cache&quot; and click the &quot;Install&quot; Button.
+# In the next screen, you will get (currently) a blank screen with an &quot;Install&quot; button, click this button.
+# You will get a &quot;Infinispan Cache is now successfully installed&quot; message. 
 
 == Running Infinispan ==
 
