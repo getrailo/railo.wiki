@@ -72,8 +72,19 @@ Visit our language documentation viewers:
 
 == Extensions ==
 Extensions are a common way to add features to Railo Server. They are not part of the core of Railo Server, and some of them are maintained by external authors. 
-* [[Extensions:WebSockets_Gateway|WebSockets Gateway]] 
-
+* [[extensions:websockets_gateway|WebSockets Gateway]] 
+* [[extensions:couchdb.mediawiki|CouchDB]]
+* [[extensions:extension-cfc-matrix.mediawiki]]
+* [[extensions:extension-config-xml-matrix.mediawiki]]
+* [[extensions:extension-consumer.mediawiki]]
+* [[extensions:extension-dynamic-content.mediawiki]]
+* [[extensions:extension-provider.mediawiki]]
+* [[extensions:extension-structure.mediawiki]]
+* [[extensions:infinispan.mediawiki]]
+* [[extensions:membase.mediawiki]]
+* [[extensions:mongodb.mediawiki]]
+* [[extensions:overview.mediawiki]]
+* [[extensions:support-components.mediawiki]]
 
 == Supporting Projects ==
 Documentation for projects created to enhance or support Railo Server:
