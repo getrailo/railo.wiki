@@ -7,14 +7,14 @@
 ==== Step 1 ====
 Start up your Cherokee web admin, by logging into your linux terminal and starting up the ''cherokee-admin -b''. If you leave off the ''-b'' you can only access the admin via http://localhost/.
 
-[[Image:contentimages/step0.gif]]
+[[contentimages/step0.gif]]
 
 Then go to http://{yourdomain}:9090/ and login using the credentials above.
 
 {{{Messagebox message="Please Note: Each time you run 'chrokee-admin -b' the password changes." type="info"}}}
 
 ==== Step 2 ====
-[[Image:contentimages/step1.gif]]
+[[contentimages/step1.gif]]
 
 # Go to the '''Source''' at the top right
 # Click on the '''"+" button''' to add a new source. 
@@ -23,7 +23,7 @@ Then go to http://{yourdomain}:9090/ and login using the credentials above.
 # At the top left of the admin, click '''"Save"'''
 
 ==== Step 3 ====
-[[Image:contentimages/step2.gif]]
+[[contentimages/step2.gif]]
 
 # Go to the '''vServers''' tab at the top of the window
 # Select your website
@@ -31,7 +31,7 @@ Then go to http://{yourdomain}:9090/ and login using the credentials above.
 # Click on Rules Management
 
 ==== Step 4 ====
-[[Image:contentimages/step3.gif]]
+[[contentimages/step3.gif]]
 
 # Click on the '''"+" button'''
 # Select '''Manual'''
@@ -40,7 +40,7 @@ Then go to http://{yourdomain}:9090/ and login using the credentials above.
 # Click '''"Add"'''
 
 ==== Step 5 ====
-[[Image:contentimages/step4.gif]]
+[[contentimages/step4.gif]]
 
 # You'll be presented with a list of extensions for that domain, choose the one you just added (cfm,cfc)
 # Select the '''Handler''' tab
@@ -48,12 +48,12 @@ Then go to http://{yourdomain}:9090/ and login using the credentials above.
 # Scroll to the bottom of that window (proceed to step 6)
 
 ==== Step 6 ====
-[[Image:contentimages/step5.gif]]
+[[contentimages/step5.gif]]
 # Choose '''"Round Robin"'''
 # Choose '''"Railo"'''
 
 And, I cannot stress this enough, don't forget to push this button when you're done:
 
-[[Image:contentimages/step6.gif]]
+[[contentimages/step6.gif]]
 
 {{{Messagebox message="Clustering is as easy as adding additional information sources in step 2 and then choosing additional railo servers in step 6." type="info"}}}
