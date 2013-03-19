@@ -1,16 +1,14 @@
-==== This Extension is to be considered in Alpha stage and is under heavy deployment. Api could be changed in the next release. This wiki page has to be considered as an intro and can be sometime obsolete ====
 == WebSockets Gateway Extension ==
 This extension enables you to launch a server that is capable to manage messaging from HTML [http://dev.w3.org/html5/websockets/ WebSockets]. The server runs on a dedicated port. Railo will receive notifications when a connection is opened, closed and any time a message is sent invoking a cfc listener class. The gateway can also being invoked via SendGatewayMessage so to allow your app to push message to all the connected clients.
 
-{{{Messagebox message="The gateway is in alpha state. Use it with caution and please report any bugs in the Railo Jira bugtracker" type="info"}}}
 
 == Installing the Extension ==
 You can install the extension by adding the provider http://preview.getrailo.org/ExtensionProvider.cfc to your Providers section in the Railo Web administration panel (not the Server administration panel). Then select the Websocket Gateway Extension app and simply click on the Install button.
-[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_install.png]]
+[[File:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_install.png]]
 
 == Create the gateway instance ==
 Go into the '''Event Gateway''' section of your Railo admin panel. Create a new gateway instance of type '''WebSocket'''. Choose a name that make sense and is unique into your Railo context. Click Create.
-[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_create_gateway.png]]
+[[File:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_create_gateway.png]]
 
 == Configure the gateway ==
 You can configure many aspect of your gateway.
@@ -19,13 +17,13 @@ You can configure many aspect of your gateway.
 * '''CFC Listener''' : this is the cfc invoked by the websocket server and provides the hooks that you can use to manage the connections and the messages that arrive on the server. This can be any CFC. It must expose the functions defined in the configuration. A dummy example is provided with the extension in the location specified in the CFC listener field.
 When you are done click submit.
 
-[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_configure_gateway.png]]
+[[File:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_configure_gateway.png]]
 == Usage ==
 
 === Start and Stop the Gateway ===
 Start and stop the gateway is easier as per any other gateway in Railo. Access the Gateway section in the railo admin and and you will a set to start/stop, restart , edit and delete the gateway instances.
 Please note that stopping the gateway will also stop the websocket server and will destroy any actual connection.
-[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_start_stop.png]]
+[[File:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_start_stop.png]]
 
 === Interact using the gateway listener ===
 You can use the interception provided by the gateway listener to change the default behaviour of the websocket gateway.
