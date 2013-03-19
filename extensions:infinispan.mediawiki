@@ -63,3 +63,4 @@ Add the following code to cachetest.cfm to allow you to test the connection
 		dump(var=cacheGet("myElvis"), label="From Cache");
 
 	</cfscript>  
+
