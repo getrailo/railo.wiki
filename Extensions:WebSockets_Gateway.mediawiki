@@ -6,11 +6,11 @@ This extension enables you to launch a server that is capable to manage messagin
 
 == Installing the Extension ==
 You can install the extension by adding the provider http://preview.getrailo.org/ExtensionProvider.cfc to your Providers section in the Railo Web administration panel (not the Server administration panel). Then select the Websocket Gateway Extension app and simply click on the Install button.
-[[Image:contentimages/websocket_install.png]]
+[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_install.png]]
 
 == Create the gateway instance ==
 Go into the '''Event Gateway''' section of your Railo admin panel. Create a new gateway instance of type '''WebSocket'''. Choose a name that make sense and is unique into your Railo context. Click Create.
-[[Image:contentimages/websocket_create_gateway.png]]
+[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_create_gateway.png]]
 
 == Configure the gateway ==
 You can configure many aspect of your gateway.
@@ -19,13 +19,13 @@ You can configure many aspect of your gateway.
 * '''CFC Listener''' : this is the cfc invoked by the websocket server and provides the hooks that you can use to manage the connections and the messages that arrive on the server. This can be any CFC. It must expose the functions defined in the configuration. A dummy example is provided with the extension in the location specified in the CFC listener field.
 When you are done click submit.
 
-[[Image:contentimages/websocket_configure_gateway.png]]
+[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_configure_gateway.png]]
 == Usage ==
 
 === Start and Stop the Gateway ===
 Start and stop the gateway is easier as per any other gateway in Railo. Access the Gateway section in the railo admin and and you will a set to start/stop, restart , edit and delete the gateway instances.
 Please note that stopping the gateway will also stop the websocket server and will destroy any actual connection.
-[[Image:contentimages/websocket_start_stop.png]]
+[[Image:http://assets.railowiki.s3.amazonaws.com/contentimages/websocket_start_stop.png]]
 
 === Interact using the gateway listener ===
 You can use the interception provided by the gateway listener to change the default behaviour of the websocket gateway.
