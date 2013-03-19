@@ -51,16 +51,14 @@ Create a page under your webroot called cachetest.cfm
 
 Add the following code to cachetest.cfm to allow you to test the connection
 
-	<cfscript>
 
-		stItem = {
-		   name: "Elvis",
-		   age: "36"
-		 };
-		dump(var=stItem, label="Sending to Cache");
-
-		cachePut("myElvis",stItem);
-		dump(var=cacheGet("myElvis"), label="From Cache");
-
-	</cfscript>  
+ <cfscript>
+ stItem = {
+  name: "Elvis",
+  age: "36"
+  };
+ dump(var=stItem, label="Sending to Cache");
+ cachePut("myElvis",stItem);
+ dump(var=cacheGet("myElvis"), label="From Cache");
+ </cfscript>  
 
