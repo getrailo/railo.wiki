@@ -70,6 +70,11 @@ Visit our language documentation viewers:
 * [[Contributing:DevelopingRailo|Developing / Debugging Railo]]
 * [[Contributing:AdminPlugins| Web and Server Administrator Plugins]]
 
+== Extensions ==
+Extensions are a common way to add features to Railo Server. They are not part of the core of Railo Server, and some of them are maintained by external authors. 
+* [[Extensions:WebSockets_Gateway|WebSockets Gateway]] 
+
+
 == Supporting Projects ==
 Documentation for projects created to enhance or support Railo Server:
 * [[Installation:InstallerDocumentation| Railo Installer Documentation]]
