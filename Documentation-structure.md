@@ -43,7 +43,6 @@
         * Probably needs a statement from Railo.
 1. Developing with Railo Server
     * _Please see section below_
-
 1. Deploying Railo Server apps
     1. Securing Railo Server 
     1. Ways to deploy apps
@@ -78,6 +77,10 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
+    * Integration with other systems, e.g. message queues & search engines
+    * Design patterns in Railo Server
+    * Sample applications
+    * Description of Railo Server language features
     * General differences between ACF & Railo Server
     * Railo-Server-only concepts
         * Railo Server resource bundles
