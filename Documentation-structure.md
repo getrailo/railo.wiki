@@ -78,21 +78,21 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
-        * General differences between ACF & Railo Server
-        * Railo-Server-only concepts
-            * Railo Server resource bundles
-            * Directory placeholders
-        * Enhancing Railo Server 
-            * Creating built-in tags
-            * Creating built-in functions
-            * Extending Railo Server with Java
-            * Extending Railo Server with CFXs
-            * Railo Server Extensions
-        * Development environments
-        * Secure development
-        * Editors / IDEs
-        * Testing
-        * Debugging
-        * How to get help
-            * Mailing lists
-            * Reporting bugs
+    * General differences between ACF & Railo Server
+    * Railo-Server-only concepts
+        * Railo Server resource bundles
+        * Directory placeholders
+    * Enhancing Railo Server 
+        * Creating built-in tags
+        * Creating built-in functions
+        * Extending Railo Server with Java
+        * Extending Railo Server with CFXs
+        * Railo Server Extensions
+    * Development environments
+    * Secure development
+    * Editors / IDEs
+    * Testing
+    * Debugging
+    * How to get help
+        * Mailing lists
+        * Reporting bugs
