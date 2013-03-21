@@ -76,7 +76,8 @@
 ## Developing applications with Railo Server
 
 Please feel free to add ideas and comments to this section.
-    * Random notes 
+
+* Notes & ideas for the developing applications section
         * General differences between ACF & Railo Server
         * Railo-Server-only concepts
             * Railo Server resource bundles
