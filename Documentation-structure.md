@@ -39,7 +39,11 @@
     1. Your first Railo Server template
 1. Installation
     1. Basic installation guides
+        * Express version
+        * Tomcat installer
     1. Advanced installations
+        * WAR deployment
+        * JAR deployment
     1. Testing your installation
     1. Installation troubleshooting
     1. Contexts, domains & aliases
@@ -107,7 +111,8 @@ Please feel free to add ideas and comments to this section.
         * Creating built-in tags
         * Creating built-in functions
         * Extending Railo Server with Java
-        * Extending Railo Server with CFXs (depricated really?) 
+            * Where to install external libraries
+        * Extending Railo Server with CFXs (deprecated really?) 
         * Railo Server Extensions - Extension Builder
     * Development environments
     * Secure development
