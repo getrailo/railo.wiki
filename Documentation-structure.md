@@ -94,6 +94,11 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
+    * Tag reference
+    * Function reference
+    * Application.cfc & application settings
+    * CGI scope reference
+    * Reserved words
     * Integration with other systems, e.g. databases, message queues & search engines
     * Design patterns in Railo Server
     * Sample applications
