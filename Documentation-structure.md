@@ -16,12 +16,24 @@
         * Open-source
         * Stable future
     1. About ColdFusion
-        * A quick summary of ACF
+        * A quick summary of ColdFusion
         * How the language developed
+    1. Railo Server & ColdFusion compared with...
+        * Comparisons between ColdFusion and other languages 
+        * Comparisons between Railo Server, Open BD & ACF
     1. Quick history of Railo Server
         * How Railo Servercame to be
         * How the company came about
         * The recent investment & the solid future
+    1. What do you get with Railo Server?
+1. Railo Server features & specifications
+    * General features
+    * Specifications
+    * Platform support
+    * System requirements
+    * Database support
+    * Built-in services, e.g. support for S3, caching, etc.
+    * Fashion features
 1. Getting started with Railo Server
     1. Downloading the non-installed version
     1. Your first Railo Server template
@@ -52,6 +64,7 @@
             * IIS
     1. Tips & tricks for getting your app production-ready.
     1. Customising error pages, startup pages, 404 pages, etc. 
+    1. Using Railo Server without a web server
 1. Managing Railo Server apps
     1. Railo Server administrator
     1. Customising the Railo Server startup parameters
@@ -77,7 +90,7 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
-    * Integration with other systems, e.g. message queues & search engines
+    * Integration with other systems, e.g. databases, message queues & search engines
     * Design patterns in Railo Server
     * Sample applications
     * Description of Railo Server language features
@@ -99,7 +112,7 @@ Please feel free to add ideas and comments to this section.
     * Development environments
     * Secure development
     * Editors / IDEs
-    * Testing
+    * Unit testing & continuous integration with Railo Server
     * Debugging
     * How to get help
         * Mailing lists
