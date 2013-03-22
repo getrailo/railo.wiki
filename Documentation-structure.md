@@ -103,7 +103,7 @@ Please feel free to add ideas and comments to this section.
     * Design patterns in Railo Server
     * Sample applications
         * This could be examplar code samples
-    * Best practices / Railo Server patterns
+    * Best practices / Railo Server architectural patterns
     * Description of Railo Server language features
     * General differences between ACF & Railo Server
     * Railo-Server-only concepts
