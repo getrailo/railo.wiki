@@ -85,12 +85,17 @@ Please feel free to add ideas and comments to this section.
     * Railo-Server-only concepts
         * Railo Server resource bundles
         * Directory placeholders
+        * Working with Caches
+        * Working with Datasources
+        * Working with Resources (and Mappings)
+        * Writing CFSCRIPT vs Tags
+          * CFSCRIPT based tags
     * Enhancing Railo Server 
         * Creating built-in tags
         * Creating built-in functions
         * Extending Railo Server with Java
-        * Extending Railo Server with CFXs
-        * Railo Server Extensions
+        * Extending Railo Server with CFXs (depricated really?) 
+        * Railo Server Extensions - Extension Builder
     * Development environments
     * Secure development
     * Editors / IDEs
