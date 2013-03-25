@@ -130,6 +130,7 @@ Please feel free to add ideas and comments to this section.
             * Where to install external libraries
         * Extending Railo Server with CFXs (deprecated really?) 
         * Railo Server Extensions - Extension Builder
+        * Creating your own Event Gateway types
     * Development environments
     * Secure development
     * Editors / IDEs
