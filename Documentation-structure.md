@@ -37,7 +37,7 @@
 1. Getting started with Railo Server
     1. Downloading the non-installed version
     1. Your first Railo Server template
-1. Installation
+1. Installation & configuration
     1. Basic installation guides
         * Express version
         * Tomcat installer
@@ -48,6 +48,7 @@
     1. Installation troubleshooting
     1. Contexts, domains & aliases
     1. Upgrading from Railo Server 3 to Railo Server 4
+    1. Third-party libraries in Railo Server
 1. Railo Server versions
     1. Version history (latest first)
     1. Upcoming versions
@@ -78,7 +79,6 @@
     1. Admin plugins
     1. Railo Server folders & files
     1. Administrating Railo Server with CFADMIN
-    1. Third-party libraries in Railo Server
 1. Useful resources & further reading
     1. Official Railo sites
     1. Mailing lists
