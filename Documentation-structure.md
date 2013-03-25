@@ -5,6 +5,7 @@
         * Quick enough for prototyping
         * Robust enough for deployment
         * Free
+        * Open-source
         * Object-oriented
         * Fast
         * Cross-platform
@@ -13,7 +14,6 @@
             * Paid support
             * Active community support
             * Open bug tracking
-        * Open-source
         * Stable future
     1. About ColdFusion
         * A quick summary of ColdFusion
