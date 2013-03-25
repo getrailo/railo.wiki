@@ -70,6 +70,7 @@
     1. Tips & tricks for getting your app production-ready.
     1. Customising error pages, startup pages, 404 pages, etc. 
     1. Using Railo Server without a web server
+    1. Using Railo Server's CLI
 1. Managing Railo Server apps
     1. Railo Server administrator
     1. Customising the Railo Server startup parameters
@@ -77,6 +78,7 @@
     1. Admin plugins
     1. Railo Server folders & files
     1. Administrating Railo Server with CFADMIN
+    1. Third-party libraries in Railo Server
 1. Useful resources & further reading
     1. Official Railo sites
     1. Mailing lists
@@ -97,6 +99,9 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
+    * Compatibility
+        * Unsupported functions
+        * Enhanced functions
     * Tag reference
     * Function reference
     * Application.cfc & application settings
