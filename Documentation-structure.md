@@ -57,6 +57,7 @@
         * Special enhancements to Railo Server in this version
     1. Railo Server compatibility aims
         * Probably needs a statement from Railo.
+    1. Compatibility with apps & frameworks
 1. Developing with Railo Server
     * _Please see section below_
 1. Deploying Railo Server apps
