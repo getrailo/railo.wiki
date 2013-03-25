@@ -49,6 +49,7 @@
     1. Contexts, domains & aliases
     1. Upgrading from Railo Server 3 to Railo Server 4
     1. Third-party libraries in Railo Server
+    1. About web.xml
 1. Railo Server versions
     1. Version history (latest first)
     1. Upcoming versions
