@@ -106,6 +106,8 @@ Please feel free to add ideas and comments to this section.
     * Tags and functions
     * Practices
 
+    * Object-oriented CFML
+        * Railo Server magic functions
     * ORM
     * Event gateways
     * Compatibility with CFML
