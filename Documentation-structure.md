@@ -105,6 +105,7 @@ Please feel free to add ideas and comments to this section.
     * Tags and functions
     * Practices
 
+    * ORM
     * Event gateways
     * Compatibility with CFML
         * Unsupported functions
@@ -149,7 +150,6 @@ Please feel free to add ideas and comments to this section.
                 * etc
             * Building your own extensions
         * Creating your own Event Gateway types
-    * Development environments
     * Secure development
     * Editors / IDEs
     * Unit testing & continuous integration with Railo Server
