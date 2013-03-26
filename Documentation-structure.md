@@ -15,14 +15,13 @@
             * Active community support
             * Open bug tracking
         * Stable future
-    1. About ColdFusion
-        * A quick summary of ColdFusion
+    1. About CFML
+        * A quick summary of CFML
         * How the language developed
-    1. Railo Server & ColdFusion compared with...
-        * Comparisons between ColdFusion and other languages 
-        * Comparisons between Railo Server, Open BD & ACF
+    1. Railo Server & CFML compared with...
+        * Comparisons between CFML and other languages 
     1. Quick history of Railo Server
-        * How Railo Servercame to be
+        * How Railo Server came to be
         * How the company came about
         * The recent investment & the solid future
     1. What do you get with Railo Server?
@@ -53,6 +52,7 @@
 1. Railo Server versions
     1. Version history (latest first)
     1. Upcoming versions
+    1. Release notes
     1. How does Railo Sever vX compare with ACF vX? 
     1. What new features do I need to learn in Railo Server vX?
         * Things that are in the equivalent ACF version
