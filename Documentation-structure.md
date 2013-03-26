@@ -101,12 +101,17 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
+    * Concepts
+    * Tags and functions
+    * Practices
+
     * Event gateways
     * Compatibility with CFML
         * Unsupported functions
         * Enhanced functions
         * General deviations
         * Language & syntax differences
+    * New tags in Railo
     * Tag reference
     * Function reference
     * Application.cfc & application settings
