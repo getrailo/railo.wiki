@@ -81,6 +81,7 @@
     1. Admin plugins
     1. Railo Server folders & files
     1. Administrating Railo Server with CFADMIN
+    1. Upgrading your Railo Server version
 1. Useful resources & further reading
     1. Official Railo sites
     1. Mailing lists
