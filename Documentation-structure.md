@@ -155,6 +155,7 @@ Please feel free to add ideas and comments to this section.
     * Editors / IDEs
     * Unit testing & continuous integration with Railo Server
     * Debugging
+        * Changing dump template
     * How to get help
         * Mailing lists
         * Reporting bugs
