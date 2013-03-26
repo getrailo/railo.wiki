@@ -106,6 +106,7 @@ Please feel free to add ideas and comments to this section.
         * Unsupported functions
         * Enhanced functions
         * General deviations
+        * Language & syntax differences
     * Tag reference
     * Function reference
     * Application.cfc & application settings
