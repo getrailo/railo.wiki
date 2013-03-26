@@ -101,9 +101,10 @@ Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
     * Event gateways
-    * Compatibility
+    * Compatibility with CFML
         * Unsupported functions
         * Enhanced functions
+        * General deviations
     * Tag reference
     * Function reference
     * Application.cfc & application settings
