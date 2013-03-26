@@ -73,6 +73,7 @@
     1. Customising error pages, startup pages, 404 pages, etc. 
     1. Using Railo Server without a web server
     1. Using Railo Server's CLI
+    1. Deploying apps to Amazon's AWS Elastic Beanstalk service
 1. Managing Railo Server apps
     1. Railo Server administrator
     1. Customising the Railo Server startup parameters
