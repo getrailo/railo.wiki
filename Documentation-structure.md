@@ -100,6 +100,7 @@
 Please feel free to add ideas and comments to this section.
 
 * Notes & ideas for the developing applications section
+    * Event gateways
     * Compatibility
         * Unsupported functions
         * Enhanced functions
@@ -116,6 +117,7 @@ Please feel free to add ideas and comments to this section.
     * Description of Railo Server language features
     * General differences between ACF & Railo Server
     * Railo-Server-only concepts
+        * File system types
         * Railo Server resource bundles
         * Directory placeholders
         * Working with Caches
