@@ -131,7 +131,15 @@ Please feel free to add ideas and comments to this section.
         * Extending Railo Server with Java
             * Where to install external libraries
         * Extending Railo Server with CFXs (deprecated really?) 
-        * Railo Server Extensions - Extension Builder
+        * Railo Server Extensions
+            * Using Railo Server Extensions
+            * Available extensions
+                * CouchDB
+                * Membase
+                * MongoDB
+                * Infinispan
+                * etc
+            * Building your own extensions
         * Creating your own Event Gateway types
     * Development environments
     * Secure development
