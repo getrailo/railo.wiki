@@ -74,6 +74,7 @@
     1. Using Railo Server without a web server
     1. Using Railo Server's CLI
     1. Deploying apps to Amazon's AWS Elastic Beanstalk service
+    1. Creating and using Railo archives
 1. Managing Railo Server apps
     1. Railo Server administrator
     1. Customising the Railo Server startup parameters
@@ -108,6 +109,7 @@ Please feel free to add ideas and comments to this section.
 
     * Object-oriented CFML
         * Railo Server magic functions
+        * Implicity conversions
     * ORM
     * Event gateways
     * Compatibility with CFML
