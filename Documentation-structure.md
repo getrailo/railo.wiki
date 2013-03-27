@@ -74,6 +74,8 @@
     1. Using Railo Server without a web server
     1. Using Railo Server's CLI
     1. Deploying apps to Amazon's AWS Elastic Beanstalk service
+    1. Using Railo Server in Java
+    1. Compiling your application
     1. Creating and using Railo archives
 1. Managing Railo Server apps
     1. Railo Server administrator
@@ -83,6 +85,7 @@
     1. Railo Server folders & files
     1. Administrating Railo Server with CFADMIN
     1. Upgrading your Railo Server version
+        * Patching Railo Server behind a proxy
 1. Useful resources & further reading
     1. Official Railo sites
     1. Mailing lists
@@ -106,6 +109,8 @@ Please feel free to add ideas and comments to this section.
     * Concepts
     * Tags and functions
     * Practices
+    * Tutorials
+        * Using Java libraries in Railo Server
 
     * Serialising data with Railo Server
     * Object-oriented CFML
