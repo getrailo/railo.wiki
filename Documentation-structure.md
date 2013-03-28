@@ -1,6 +1,9 @@
-## Railo Server documentation
-1. [[Welcome-to-Railo-Server|Welcome to Railo Server]]
-1. What is Railo Server?
+# Railo Server documentation
+## Welcome to Railo Server
+
+Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use web application server.  It will get you up and running in minutes, and with it you can deploy powerful CFML web applications across many platforms.
+
+1. [[What is Railo Server?]]
     1. Why Railo Server's great!
         * Quick enough for prototyping
         * Robust enough for deployment
