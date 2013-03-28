@@ -20,11 +20,20 @@ Performance is at the heart of what we do.  Railo has built the highest performi
 
 Railo server uses CFML & CFScript - the familiar tag-based language & its scripted counterpart - meaning that you can prototype applications really quickly.  Whether you're from a tag or script background, you can produce code in the way that suits you best.
 
+## Robust deployment
+
+Some development tools are great for development... but Railo Server's all about stability.  It's robust Java-based architecture means that you can have the confidence to deploy mission-critical applications and know they're just going to work.  
+
+## Cross-platform
+
+Deploy on to a variety of local and cloud platforms - including Microsoft Windows, Linux, and Amazon Elastic Beanstalk services.  Because Railo's built with Java, you can deploy to your Java platform of choice.  
+
+And to get started, there's no need even to install Railo.  You can download our standalone version and be up and running in minutes.  
+
+## Scalable
+
 ## Why Railo Server's great!
-    * Robust enough for deployment
     * Object-oriented
-    * Cross-platform
-    * Scaleable
     * Extendible
     * Support
         * Paid support
