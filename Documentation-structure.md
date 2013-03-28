@@ -1,24 +1,26 @@
-# Railo Server documentation
-## Welcome to Railo Server
+# Welcome to Railo Server
 
-Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use web application server.  It will get you up and running in minutes, and with it you can deploy powerful CFML web applications across many platforms.
+Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use open-source web application server.  It will get you up and running in minutes, and with it you can deploy powerful CFML web applications across many platforms.
 
-1. [[What is Railo Server?]]
-    1. Why Railo Server's great!
-        * Quick enough for prototyping
-        * Robust enough for deployment
-        * Free
-        * Open-source
-        * Object-oriented
-        * Fast
-        * Cross-platform
-        * Scaleable
-        * Extendible
-        * Support
-            * Paid support
-            * Active community support
-            * Open bug tracking
-        * Stable future
+## Why Railo Server's great!
+    * Quick enough for prototyping
+    * Robust enough for deployment
+    * Free
+    * Open-source
+    * Object-oriented
+    * Fast
+    * Cross-platform
+    * Scaleable
+    * Extendible
+    * Support
+        * Paid support
+        * Active community support
+        * Open bug tracking
+    * Stable future
+
+## Railo Server documentation
+1. [[Getting to know Railo Server?]]
+    1. What do you get with Railo Server?
     1. About CFML
         * A quick summary of CFML
         * How the language developed
@@ -28,8 +30,7 @@ Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use web applicat
         * How Railo Server came to be
         * How the company came about
         * The recent investment & the solid future
-    1. What do you get with Railo Server?
-1. Railo Server features & specifications
+1. [[Railo Server features & specifications]]
     * General features
     * Specifications
     * Platform support
@@ -37,10 +38,10 @@ Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use web applicat
     * Database support
     * Built-in services, e.g. support for S3, caching, etc.
     * Fashion features
-1. Getting started with Railo Server
+1. [[Getting started with Railo Server]]
     1. Downloading the non-installed version
     1. Your first Railo Server template
-1. Installation & configuration
+1. [[Installation & configuration]]
     1. Basic installation guides
         * Express version
         * Tomcat installer
@@ -53,7 +54,7 @@ Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use web applicat
     1. Upgrading from Railo Server 3 to Railo Server 4
     1. Third-party libraries in Railo Server
     1. About web.xml
-1. Railo Server versions
+1. [[Railo Server versions]]
     1. Version history (latest first)
     1. Upcoming versions
     1. Release notes
@@ -64,9 +65,9 @@ Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use web applicat
     1. Railo Server compatibility aims
         * Probably needs a statement from Railo.
     1. Compatibility with apps & frameworks
-1. Developing with Railo Server
+1. [[Developing with Railo Server]]
     * _Please see section below_
-1. Deploying Railo Server apps
+1. [[Deploying Railo Server apps]]
     1. Securing Railo Server 
     1. Ways to deploy apps
     1. Making friendly URLs / removing index.cfm
