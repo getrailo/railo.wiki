@@ -1,4 +1,4 @@
-We all think Railo Server's great... and hopefully you will too.  Don't just take our word for it though.  Join our community of Railo Server developers and administrators to learn more at any time. 
+We all think Railo Server's great... and hopefully you will too.  Don't just take our word for it though.  Join our community of Railo Server developers and administrators to learn more at any time - see the section [[How to get help]] to find out more.
 
 ## Free and open-source
 
@@ -30,4 +30,3 @@ Railo server uses CFML & CFScript - the familiar tag-based language & its script
         * Paid support
         * Active community support
         * Open bug tracking
-
