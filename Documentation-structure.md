@@ -1,4 +1,4 @@
-## Ideas for a Railo documentation structure
+## Railo Server documentation
 1. Welcome to Railo Server
 1. What is Railo Server?
     1. Why Railo Server's great!
