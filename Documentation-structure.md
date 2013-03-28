@@ -1,5 +1,5 @@
 ## Railo Server documentation
-1. Welcome to Railo Server
+1. [[Welcome-to-Railo-Server|Welcome to Railo Server]]
 1. What is Railo Server?
     1. Why Railo Server's great!
         * Quick enough for prototyping
