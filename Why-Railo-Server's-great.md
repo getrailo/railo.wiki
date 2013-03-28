@@ -4,7 +4,7 @@ We all think Railo Server's great... and hopefully you will too.  Don't just tak
 
 It's free to use, and open source.  Whether you're working on a small personal project or a massive corporate business, you can benefit from Railo Server's low cost of ownership.  Better yet, if you're not happy with the way Railo Server works, or need to incorporate specific functionality, you can change it! 
 
-Railo Server is released under the GNU Lesser General Public License, version 2.1. If you want to read more about the licence just visit the GNU homepage.
+Railo Server is released under the [GNU Lesser General Public License, version 2.1](http://www.gnu.org/licenses/lgpl-2.1.html).
 
 ### Stable future
 
