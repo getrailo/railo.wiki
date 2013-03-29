@@ -20,7 +20,7 @@ Here's an example of both:
 
 CFML code usually goes into files with a .cfm extension. 
 
-This fragment outputs some employee details: 
+This fragment outputs some employee details from an employee object, or bean.  As you can see, CFML slots right into your presentation format.  It's HTML in this case, but could just as easily be used to make RSS, XML, or indeed any data type you like.  
 
 ```cfm
 <cfoutput>
@@ -38,9 +38,9 @@ This fragment outputs some employee details:
 
 ### CFScript
 
-CFML code usually goes into files with a .cfc extension.
+CFScript code usually goes into files with a .cfc extension.
 
-This fragment gets a record out a database and populates a bean:
+This fragment gets a record from a database and populates an object, or bean.
 
 ```java
 var getEmployee = new Query();
@@ -64,21 +64,22 @@ It's good practice to keep business logic and presentation separate, but if you 
     select name, dob from employee where id = <cfqueryparam type="cf_sql_integer" value="#url.id#">
 </cfquery>
 
-<cfoutput>
+<cfoutput query="getEmployee">
 <h1>Employee details</h1>
 <div>
     <dl>
         <dt>Name</dt>
-        <dd>#getEmployee.name()#</dd>
+        <dd>#name#</dd>
         <dt>Date of birth</dt>
-        <dd>#DateFormat(getEmployee.dob(), "dd/mm/yyyy")#</dd>
+        <dd>#DateFormat(dob, "dd/mm/yyyy")#</dd>
     </dl>
 </div>
 </cfoutput>
 ```
 
-* A quick summary of CFML
-* How the language developed
+### How CFML developed
+
+CFML was invented by the Allaire brothers, back in 1995.  Web pioneers, they had a vision of a language that would free developers from the complexities of web development.  
 
 ## Railo Server & CFML compared with...
         * Comparisons between CFML and other languages 
