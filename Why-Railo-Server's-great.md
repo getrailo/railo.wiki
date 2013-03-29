@@ -42,7 +42,7 @@ You might want to start with the single machine non-installed version, but, when
 
 ## Extendible
 
-Railo Server does most things you'll need already... but if there's anything missing, you can extend it!  
+Railo Server does most of what you'll need already... but if there's anything missing, you can extend it!  
 
 * Add built-in tags, functions & event gateways with CFML & CFScript
 * Extend Railo Server with Java classes & libraries
