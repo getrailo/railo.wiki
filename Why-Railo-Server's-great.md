@@ -50,19 +50,18 @@ Railo Server does most things you'll need already... but if there's anything mis
 
 ## Supported
 
-There's a great community behind Railo Server - an active group that will help you with installation, configuration, architecting and coding - but if your project needs more, Railo is here to help.  
+### Railo mailing list
+
+Our Railo mailing list has members from around the globe - including members of our development team - and will be happy to help you with any aspect of using Railo Server, whether that's installation, configuration, architecting or coding.  [Head over](http://groups.google.com/group/railo) and say hello!
 
 ### Support, training & consulting
+
+There's a great community behind Railo Server, but if your project needs more, Railo is here to help.  
 
 We offer a range of training, support packages & consultancy services to get your project on track and keep it there.  Whether you need up-front consultancy about the best way to design your project, or ongoing support for your developers, we can help.  
 
 Check out our [support](http://www.getrailo.com/index.cfm/support/), [training](http://www.getrailo.com/index.cfm/training/) and [consulting](http://www.getrailo.com/index.cfm/consulting/) pages for details.  
 
-### Railo group
-
-Our Railo group has members from around the globe - including members of our development team - and will be happy to help you with any aspect of using Railo Server.  [Head over](http://groups.google.com/group/railo) and say hello!
-
 ### Open bug tracking
 
 If you want to request a feature or discover a bug, you'll find our open bug tracking server on [JBoss](http://issues.jboss.org/browse/RAILO).  
-
