@@ -6,7 +6,7 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 
 
 ## Railo Server documentation
-1. [[Getting to know Railo Server?]]
+1. [[Getting to know Railo Server]]
     1. What do you get with Railo Server?
     1. About CFML
         * A quick summary of CFML
