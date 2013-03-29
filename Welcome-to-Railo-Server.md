@@ -32,11 +32,11 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 ### [[Installation & configuration]]
 
 1. Basic installation guides
-	* Express version
-	* Tomcat installer
+    *  Express version
+    * Tomcat installer
 1. Advanced installations
-	* WAR deployment
-	* JAR deployment
+    * WAR deployment
+    * JAR deployment
 1. Testing your installation
 1. Installation troubleshooting
 1. Contexts, domains & aliases
