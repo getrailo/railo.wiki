@@ -6,7 +6,9 @@ Railo Server is written in Java and runs in a Java Servlet Container.  When you 
 
 Railo Server comes bundled with a lot of services that you'll find useful in building your apps - database drivers, ORM, search engine, mail, fast caches, subsystems for accessing disks, remote servers, Amazon services, and much more.  At the core of Railo Server is the Railo Server Administrator - a web application that lets you configure and maintain your own Railo applications.
 
-You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.  Just write CFML files - one per page - and then request them through the browser.  Railo Server will compile your work the first time you request that page.
+You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.  
+
+Just write CFML files - typically one per page on your site - and then request them through the browser.  Railo Server will compile your work the first time you request that page.  
 
 ## About CFML
 
@@ -104,15 +106,15 @@ var getEmployee = getEmployeeQuery.getResult();
 
 ### How CFML developed
 
-ColdFusion and CFML were invented by the Allaire brothers, back in 1995.  Web pioneers, they had a vision of a language and platform that would allow easy connection of web pages to databases, freeing developers from the complexities of web development.  
+CFML was invented by the Allaire brothers, back in 1995.  Web pioneers, they had a vision of a language and platform that would allow easy connections between web pages and databases, freeing developers from the complexities of web development.  
 
-They came up with a tag-based syntax with would be familiar to those with HTML experience.  
+They came up with a tag-based syntax with would be familiar to those with HTML experience, and produced ColdFusion, their CFML server.  
 
 Before long, ColdFusion had been ported so that it worked on Windows & Unix platforms, and by 1999 had gained the ability to work with Java objects.  
 
-Perhaps ColdFusion's biggest changed happened in 2002, when it was released rewritten in Java and with support for object-oriented programming.  
+Perhaps ColdFusion's biggest changed happened in 2002, when it was released rewritten in Java and with support for object-oriented programming in CFML.  
 
-Since then, the language has been enhanced over successive versions, helped by the introduction of the former CFML Advisory Committee, and the development of products like Railo Server.
+Since then, CFML has been enhanced over successive versions, helped by the introduction of the former CFML Advisory Committee, and the development of products like Railo Server.
 
 ## Railo Server & CFML compared with...
 * Comparisons between CFML and other languages 
