@@ -6,13 +6,13 @@ Railo Server is written in Java and runs in a Java Servlet Container.  When you 
 
 Railo Server comes bundled with a lot of services that you'll find useful in building your apps - database drivers, ORM, search engine, mail, fast caches, subsystems for accessing disks, remote servers, Amazon services, and much more.  At the core of Railo Server is the Railo Server Administrator - a web application that lets you configure and maintain your own Railo applications.
 
-You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.
+You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.  Just write CFML files - one per page - and then request them through the browser.  Railo Server will compile your work the first time you request that page.
 
 ## About CFML
 
 CFML, or ColdFusion Markup Language is a catch-all term for a tag-based markup language (CFML) and its scripting counterpart (CFScript).  It's an easy-to-learn language that abstracts away unnecessary complexity, leaving you to focus on building functionality.  
 
-Typically, you write CFML to write output templates, and use CFScript to write business logic, though that's not set in stone -- you can mix and match as you wish.
+Typically, you use CFML to write output templates, and CFScript to write business logic, though that's not set in stone -- you can mix and match as you wish.
 
 Here's an example of both: 
 
