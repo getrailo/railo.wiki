@@ -43,26 +43,51 @@ CFScript code usually goes into files with a .cfc extension.
 This fragment gets a record from a database and populates an object, or bean.
 
 ```java
-var getEmployee = new Query();
-getEmployee.setSQL("select name, dob from employee where id = :id");
-getEmployee.addParam(name="id", cfsqltype="cf_sql_integer", value="#url.id#");
-companyQuery.execute();
+var employeeQuery = new Query();
+employeeQuery.setSQL("select name, dob from employee where id = :id");
+employeeQuery.addParam(name="id", cfsqltype="cf_sql_integer", value="#url.id#");
+employeeQuery.execute();
 
-var dbResult = companyQuery.getResult();
+var getEmployee = employeeQuery.getResult();
 
 var employee = new Employee();
-employee.setName(dbResult.name);
-employee.setDOB(dbResult.dob);
+employee.setName(getEmployee.name);
+employee.setDOB(getEmployee.dob);
 ```
 
 ### Mixed mode
 
-It's good practice to keep business logic and presentation separate, but if you want to prototype something quickly, you can mix and match.
+It's good practice to keep business logic and presentation separate, but if you want to prototype something quickly, you can bundle them together... 
 
 ```cfm
 <cfquery name="getEmployee">
     select name, dob from employee where id = <cfqueryparam type="cf_sql_integer" value="#url.id#">
 </cfquery>
+
+<cfoutput query="getEmployee">
+<h1>Employee details</h1>
+<div>
+    <dl>
+        <dt>Name</dt>
+        <dd>#name#</dd>
+        <dt>Date of birth</dt>
+        <dd>#DateFormat(dob, "dd/mm/yyyy")#</dd>
+    </dl>
+</div>
+</cfoutput>
+```
+
+... or mix and match CFML & CFScript like this: 
+
+```cfm
+<cfscript>
+var getEmployeeQuery = new Query();
+getEmployeeQuery.setSQL("select name, dob from employee where id = :id");
+getEmployeeQuery.addParam(name="id", cfsqltype="cf_sql_integer", value="#url.id#");
+getEmployeeQuery.execute();
+
+var getEmployee = getEmployeeQuery.getResult();
+</cfscript>
 
 <cfoutput query="getEmployee">
 <h1>Employee details</h1>
