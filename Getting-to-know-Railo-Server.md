@@ -1,7 +1,56 @@
 ## What do you get with Railo Server?
+
+Railo Server is a CFML server.  It allows you to write powerful web-based systems and deploy them to a variety of platforms.  
+
+Railo Server is written in Java and runs in a Java Servlet Container.  When you download and install Railo Server, you get a Servlet Container plus the Railo code.  
+
+Railo Server comes bundled with a lot of services that you'll find useful in building your apps - database drivers, ORM, search engine, mail, fast caches, subsystems for accessing disks, remote servers, Amazon services, and much more.  At the core of Railo Server is the Railo Server Administrator - a web application that lets you configure and maintain your own Railo applications.
+
+You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.
+
 ## About CFML
-        * A quick summary of CFML
-        * How the language developed
+
+CFML, or ColdFusion Markup Language is a catch-all term for a tag-based markup language (CFML) and its scripting counterpart (CFScript).  It's an easy-to-learn language that abstracts away unnecessary complexity, leaving you to focus on building functionality.  
+
+Typically, you write CFML to write output templates, and use CFScript to write business logic, though that's not set in stone -- you can mix and match as you wish.
+
+Here's an example of both: 
+
+### CFML
+
+This fragment outputs some employee details: 
+
+<cfoutput>
+<h1>Employee details</h1>
+<div>
+    <dl>
+        <dt>Name</dt>
+        <dd>#employee.getName()#</dd>
+        <dt>Date of birth</dt>
+        <dd>#DateFormat(employee.getDOB(), "dd/mm/yyyy")#</dd>
+    </dl>
+</div>
+</cfoutput>
+
+### CFScript
+
+This fragment gets a record out a database and populates a bean:
+
+```cfm
+var getEmployee = new Query();
+getEmployee.setSQL("select name, dob from employee where id = :id");
+getEmployee.addParam(name="id", cfsqltype="cf_sql_integer", value="#url.id#");
+companyQuery.execute();
+
+var dbResult = companyQuery.getResult();
+
+var employee = new Employee();
+employee.setName(dbResult.name);
+employee.setDOB(dbResult.dob);
+```
+
+    * A quick summary of CFML
+    * How the language developed
 ## Railo Server & CFML compared with...
         * Comparisons between CFML and other languages 
 ## Quick history of Railo Server
