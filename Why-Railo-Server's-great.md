@@ -44,9 +44,11 @@ You might want to start with the single machine non-installed version, but, when
 
 Railo Server does most things you'll need already... but if there's anything missing, you can extend it!  
 
-* Its Java architecture means you can easily extend Railo Server with Java classes & libraries, and our extension 
-* Our built-in extension system lets you download in seconds extensions built by Railo and others
-* Railo Server's source is available for you to download, modify & build
+* Add built-in tags, functions & event gateways with CFML & CFScript
+* Extend Railo Server with Java classes & libraries
+* Get extensions built by Railo and others with our built-in extension library
+* Download, modify & build Railo Server's source
+* Build admin plugins to extend the Railo Server administrator functions
 
 ## Supported
 
