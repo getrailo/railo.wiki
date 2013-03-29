@@ -112,9 +112,12 @@ Before long, ColdFusion had been ported so that it worked on Windows & Unix plat
 
 Perhaps ColdFusion's biggest changed happened in 2002, when it was released rewritten in Java and with support for object-oriented programming.  
 
+Since then, the language has been enhanced over successive versions, helped by the introduction of the former CFML Advisory Committee, and the development of products like Railo Server.
+
 ## Railo Server & CFML compared with...
-        * Comparisons between CFML and other languages 
+* Comparisons between CFML and other languages 
+
 ## Quick history of Railo Server
-        * How Railo Server came to be
-        * How the company came about
+* How Railo Server came to be
+* How the company came about
         * The recent investment & the solid future
