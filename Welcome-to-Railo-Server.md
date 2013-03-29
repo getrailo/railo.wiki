@@ -16,8 +16,8 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 
 ### [[Railo Server features & specifications]]
 
-* General features
-* Specifications
+1. General features
+1. Specifications
 * Platform support
 * System requirements
 * Database support
