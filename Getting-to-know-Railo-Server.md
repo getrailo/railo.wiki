@@ -20,6 +20,7 @@ Here's an example of both:
 
 This fragment outputs some employee details: 
 
+```cfm
 <cfoutput>
 <h1>Employee details</h1>
 <div>
@@ -31,6 +32,7 @@ This fragment outputs some employee details:
     </dl>
 </div>
 </cfoutput>
+```
 
 ### CFScript
 
