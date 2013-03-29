@@ -55,8 +55,31 @@ employee.setName(dbResult.name);
 employee.setDOB(dbResult.dob);
 ```
 
-    * A quick summary of CFML
-    * How the language developed
+### Mixed mode
+
+It's good practice to keep business logic and presentation separate, but if you want to prototype something quickly, you can mix and match.
+
+```cfm
+<cfquery name="getEmployee">
+    select name, dob from employee where id = <cfqueryparam type="cf_sql_integer" value="#url.id#">
+</cfquery>
+
+<cfoutput>
+<h1>Employee details</h1>
+<div>
+    <dl>
+        <dt>Name</dt>
+        <dd>#getEmployee.name()#</dd>
+        <dt>Date of birth</dt>
+        <dd>#DateFormat(getEmployee.dob(), "dd/mm/yyyy")#</dd>
+    </dl>
+</div>
+</cfoutput>
+```
+
+* A quick summary of CFML
+* How the language developed
+
 ## Railo Server & CFML compared with...
         * Comparisons between CFML and other languages 
 ## Quick history of Railo Server
