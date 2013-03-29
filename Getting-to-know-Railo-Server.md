@@ -42,7 +42,7 @@ CFML code usually goes into files with a .cfc extension.
 
 This fragment gets a record out a database and populates a bean:
 
-```cs
+```java
 var getEmployee = new Query();
 getEmployee.setSQL("select name, dob from employee where id = :id");
 getEmployee.addParam(name="id", cfsqltype="cf_sql_integer", value="#url.id#");
