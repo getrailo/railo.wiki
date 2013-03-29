@@ -10,14 +10,8 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 1. [[Getting to know Railo Server]]
     1. What do you get with Railo Server?
     1. About CFML
-        * A quick summary of CFML
-        * How the language developed
     1. Railo Server & CFML compared with...
-        * Comparisons between CFML and other languages 
     1. Quick history of Railo Server
-        * How Railo Server came to be
-        * How the company came about
-        * The recent investment & the solid future
 1. [[Railo Server features & specifications]]
     * General features
     * Specifications
