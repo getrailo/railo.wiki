@@ -1,10 +1,10 @@
 ## What do you get with Railo Server?
 
-Railo Server is a CFML server.  It allows you to write powerful web-based systems and deploy them to a variety of platforms.  
+Railo Server is a CFML server.  It allows you to write powerful web-based systems and deploy them to a variety of platforms.
 
 Railo Server is written in Java and runs in a Java Servlet Container.  When you download and install Railo Server, you get a Servlet Container plus the Railo code.  
 
-Railo Server comes bundled with a lot of services that you'll find useful in building your apps - database drivers, ORM, search engine, mail, fast caches, subsystems for accessing disks, remote servers, Amazon services, and much more.  At the core of Railo Server is the Railo Server Administrator - a web application that lets you configure and maintain your own Railo applications.
+Railo Server comes bundled with a lot of services that you'll find useful in building your apps - session management, database connectivity, ORM, search engine, mail, fast caches, subsystems for accessing disks, remote servers, Amazon services, support for REST, XML, JSON and much more.  At the core of Railo Server is the Railo Server Administrator - a web application that lets you configure and maintain your own Railo applications.
 
 You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.  
 
