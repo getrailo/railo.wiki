@@ -104,7 +104,13 @@ var getEmployee = getEmployeeQuery.getResult();
 
 ### How CFML developed
 
-CFML was invented by the Allaire brothers, back in 1995.  Web pioneers, they had a vision of a language that would free developers from the complexities of web development.  
+ColdFusion and CFML were invented by the Allaire brothers, back in 1995.  Web pioneers, they had a vision of a language and platform that would allow easy connection of web pages to databases, freeing developers from the complexities of web development.  
+
+They came up with a tag-based syntax with would be familiar to those with HTML experience.  
+
+Before long, ColdFusion had been ported so that it worked on Windows & Unix platforms, and by 1999 had gained the ability to work with Java objects.  
+
+Perhaps ColdFusion's biggest changed happened in 2002, when it was released rewritten in Java and with support for object-oriented programming.  
 
 ## Railo Server & CFML compared with...
         * Comparisons between CFML and other languages 
