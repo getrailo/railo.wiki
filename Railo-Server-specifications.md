@@ -3,7 +3,18 @@
 * Windows
 * Linux
 
-### System requirements
+### Supported Servlet containers
+* Any Servlet container that supports WAR deployments (e.g. Jetty, Tomcat, JBoss, Resin, etc)
+* Supplied with Tomcat (installed version) or Jetty (express version)
+
+### Supported web servers
+* Microsoft IIS
+* Apache HTTP server
+* Jetty 
+
+### Clustering & failover
+* Included
+
 ### Database support
 * DB2
 * Firebird
@@ -18,7 +29,41 @@
 * Sybase
 
 ### Virtual file systems supported
-### Built-in services, e.g. support for S3, caching, etc.
+* Local hard disk
+* RAM
+* HTTP
+* DB
+* FTP
+* SFTP
+* ZIP
+* TAR
+* Amazon AWS S3
+
+### Mail protocols supported
+* POP
+* SMTP
+* IMAP
+
+### Language
+#### CFML compatibility
+* Version 10
+
+#### OOP features
+* interfaces
+* implicit accessors / mutators
+* implicit constructors
+* ORM (object-relational mapping)
+
+### Caching
+#### Supported caches
+* RamCache
+* EHCache Lite
+* EHCache
+* Memcached
+* Infinispan
+* Membase
+* CouchDB
+
 ### Fashion features
 ### Deployment
 * Railo archives
