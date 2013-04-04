@@ -3,6 +3,11 @@
 |-
 | __TOC__
 |}
+== Railo 4.0.4.001 pl1 ==
+Railo 4.0.4.001 pl1 was released April 3rd, 2013
+
+* [UPDATE] All: Railo servlet definitions have been updated to be more uniform [https://github.com/utdream/CFML-Installers/issues/45 Issue 45] (jordan)
+
 == Railo 4.0.4.001 pl0 ==
 Railo 4.0.4.001 pl0 was released March 14th, 2013
 
