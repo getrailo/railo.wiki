@@ -14,15 +14,12 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 1. Railo Server & CFML compared with...
 1. Quick history of Railo Server
 
-### [[Railo Server features & specifications]]
+### [[Railo Server specifications]]
 
-1. General features
-1. Specifications
 * Platform support
 * System requirements
 * Database support
-* Built-in services, e.g. support for S3, caching, etc.
-* Fashion features
+* Built-in services, cloud services, caching, etc.
 
 ### [[Getting started with Railo Server]]
 
