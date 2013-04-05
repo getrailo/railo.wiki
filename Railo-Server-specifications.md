@@ -1,6 +1,7 @@
 ## Specifications
 ### Platform support
 * Windows
+* OS X
 * Linux
 
 ### Supported Servlet containers
