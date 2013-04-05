@@ -2,9 +2,9 @@
 
 Railo Server is a CFML server.  It allows you to write powerful web-based systems and deploy them to a variety of platforms.
 
-Railo Server is written in Java and runs in a Java Servlet Container.  When you download and install Railo Server, you get a Servlet Container plus the Railo code.  
+Railo Server is written in Java and runs in a Java Servlet Container.  When you download and install Railo Server, you get a Servlet Container plus the Railo code.
 
-You access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.  
+But you don't need to worry about that: you access Railo Server features using CFML, a fast, easy-to-use language that you'll learn in no time at all.  
 
 Just write CFML files - typically one per page on your site - and then request them through the browser.  Railo Server will compile your work the first time you request that page.  
 
