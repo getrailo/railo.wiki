@@ -56,18 +56,28 @@
 * ORM (object-relational mapping)
 
 ### Caching
-#### Supported caches
+#### Caching types
+* Database caching
+* Template caching
+* Partial template caching
+* Function caching
+* User caches
+
+#### Supported user cache types
 * RamCache
 * EHCache Lite
-* EHCache
-* Memcached
-* Infinispan
-* Membase
-* CouchDB
+* EHCache *
+* Memcached *
+* Infinispan *
+* Membase *
+* CouchDB *
+
+\* downloadable via the administrator pages after installation.
 
 ### Fashion features
 ### Deployment
 * Railo archives
+* Secure Railo archives
 
 ### Debugging
 ### Benchmarking and profiling tools
