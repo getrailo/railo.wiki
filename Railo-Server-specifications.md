@@ -1,7 +1,6 @@
 ## Specifications
 ### Platform support
 * Windows
-* OS X
 * Linux
 
 ### Supported Servlet containers
@@ -56,28 +55,24 @@
 * ORM (object-relational mapping)
 
 ### Caching
-#### Caching types
-* Database caching
-* Template caching
-* Partial template caching
-* Function caching
-* User caches
-
-#### Supported user cache types
+#### Cache types
+* Template cache
+* Partial template cache
+* Database query cache
+* Function cache
+#### Supported user caches
 * RamCache
 * EHCache Lite
-* EHCache *
-* Memcached *
-* Infinispan *
-* Membase *
-* CouchDB *
-
-\* downloadable via the administrator pages after installation.
+* EHCache
+* Memcached
+* Infinispan
+* Membase
+* CouchDB
 
 ### Fashion features
 ### Deployment
 * Railo archives
-* Secure Railo archives
+* Secure Railo archive
 
 ### Debugging
 ### Benchmarking and profiling tools
