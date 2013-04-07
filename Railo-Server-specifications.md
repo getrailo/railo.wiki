@@ -12,6 +12,11 @@
 * Apache HTTP server
 * Jetty 
 
+### Supported Java versions
+
+* JRE 6
+* JRE 7
+
 ### Clustering & failover
 * Included
 
