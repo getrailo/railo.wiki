@@ -65,6 +65,7 @@
 * Partial template cache
 * Database query cache
 * Function cache
+
 #### Supported user caches
 * RamCache
 * EHCache Lite
@@ -81,7 +82,6 @@
 ### Debugging
 ### Benchmarking and profiling tools
 ### Monitoring support
-### Supported JRE versions
 ### Supported cloud systems
 (Beanstalk, Amazon EC2, Cloudbees, Jelastic etc.)
 
