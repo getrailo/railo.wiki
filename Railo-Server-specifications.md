@@ -69,7 +69,6 @@
 * Membase
 * CouchDB
 
-### Fashion features
 ### Deployment
 * Railo archives
 * Secure Railo archive
@@ -86,3 +85,4 @@
 * CFBuilder
 * Notepad++
 * Sublime
+
