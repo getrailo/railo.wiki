@@ -126,5 +126,10 @@ Railo started life in 2002 as a student project, which had to compile CFML code 
 The decision was taken to move to Java, and before long it was clear that the performance was so much better than other CFML engines! So, it was decided to continue the project and produce a brand new server product.  
 
 ### The Railo Company
-For many companies, open-source projects aren't suitable perhaps because of lack of support, training or consulting services available.  The Railo Company decided to offer these commercial services to make sure that companies could rely on Railo Server. 
+For many companies, open-source projects aren't suitable perhaps because of lack of support, training or consulting services available.  Railo Technologies, the company originally behind the development of Railo Server, decided to offer these commercial services to make sure that companies could rely on Railo Server. 
 
+In 2012, at cf.Objective(), the largest conference dedicated to the CFML community, it was announced that a new company, The Railo Company Ltd was to be launched.  Railo's CEO & CIO both said that the venture would focus on delivering the Railo Server platform for the foreseeable future. 
+
+The Railo Company was formed by investors from leading CFML users in the US and Europe.  Together, the investors will ensure that Railo Server is expanded, with an emphases on training, documentation, new licensing options, support and consultancy. 
+
+Read more about this in the [press announcement](http://www.getrailo.com/index.cfm/about-us/news/railo-announces-launch-of-investor-backed-global-venture/) by Railo's CEO, Gert Franz.
