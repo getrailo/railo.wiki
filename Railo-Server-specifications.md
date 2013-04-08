@@ -71,10 +71,11 @@
 * RamCache
 * EHCache Lite
 * EHCache
+* CouchDB
+* MongoDB
 * Memcached
 * Infinispan
 * Membase
-* CouchDB
 
 ### Deployment
 * Railo archives
