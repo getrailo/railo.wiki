@@ -22,7 +22,7 @@ Installers provided for
 * JRE 7
 
 ### Clustering & failover
-* Included
+* Included in all versions
 
 ### Database support
 * DB2
