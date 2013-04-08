@@ -1,4 +1,4 @@
-There are a variety of ways to get help - including free community-driven and commercial options. 
+There are a variety of ways to get help - including free community-driven options and commercial options provided by The Railo Company
 
 ## Community support options
 ### Railo mailing list
@@ -7,7 +7,7 @@ Our Railo mailing list has members from around the globe - including members of 
 ### Documentation
 The Railo Server documentation is a project not only of The Railo Company, but also of the Railo Server community.  Please feel free to [contribute to the wiki](http://github.com/getrailo/railo/wiki) with any information you think will be useful - even if it's just a few lines.  Every Railo Server user has something useful to add!
 
-## Commercial options
+## Commercial support options
 ### Support, training & consulting
 
 There's a great community behind Railo Server, but if your project needs more, Railo is here to help.  
