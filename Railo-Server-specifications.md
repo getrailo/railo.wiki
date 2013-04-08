@@ -1,4 +1,4 @@
-## Specifications
+## Platform
 ### Platform support
 Supported on any Java platform.
 
@@ -21,6 +21,8 @@ Installers provided for
 * JRE 6
 * JRE 7
 
+
+##Server features
 ### Clustering & failover
 * Included in all versions
 
@@ -53,16 +55,6 @@ Installers provided for
 * SMTP
 * IMAP
 
-### Language
-#### CFML compatibility
-* Version 10
-
-#### OOP features
-* interfaces
-* implicit accessors / mutators
-* implicit constructors
-* ORM (object-relational mapping)
-
 ### Caching
 #### Cache types
 * Template cache
@@ -81,9 +73,15 @@ Installers provided for
 * Infinispan
 * Membase
 
-### Deployment
-* Railo archives
-* Secure Railo archive
+## Language features
+### CFML compatibility
+* Version 10
+
+### OOP features
+* interfaces
+* implicit accessors / mutators
+* implicit constructors
+* ORM (object-relational mapping)
 
 ### Debugging
 * Integrated debugging templates
@@ -95,12 +93,17 @@ Installers provided for
 ### Benchmarking and profiling tools
 * FusionAnalytics compatible
 
+### Editor / IDE support 
+Supported by various popular editors and IDEs.  See [[Railo editors & IDEs]] page.
+
+## Deployment & hosting features
+### Deployment
+* Railo archives
+* Secure Railo archive
+
 ### Monitoring support
 * FusionReactor compatible
 
 ### Supported cloud systems
 (Beanstalk, Amazon EC2, Cloudbees, Jelastic etc.)
 
-### Editor / IDE support 
-
-Supported by various popular editors and IDEs.  See [[Railo editors & IDEs]] page.
