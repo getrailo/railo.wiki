@@ -117,6 +117,7 @@ Support for transactions, query caching, stored procedures, etc.
 ### Security features
 * Support for NTLM
 * HTTPS
+* login, logout and role management 
 
 ### Data format support
 * XML
