@@ -17,10 +17,8 @@ Installers provided for
 * Jetty 
 
 ### Supported Java versions
-
 * JRE 6
 * JRE 7
-
 
 ##Server features
 ### Clustering & failover
@@ -39,6 +37,8 @@ Installers provided for
 * PostgreSQL
 * Sybase
 
+Support for transactions, query caching, stored procedures, etc.
+
 ### Virtual file systems supported
 * Local hard disk
 * RAM
@@ -54,6 +54,12 @@ Installers provided for
 * POP
 * SMTP
 * IMAP
+
+### Remote comms support
+* HTTP
+* HTTPS
+* FTP
+* SFTP
 
 ### Caching
 #### Cache types
@@ -73,6 +79,21 @@ Installers provided for
 * Infinispan
 * Membase
 
+### Charting, document creation & other media
+* Charting engine included
+* PDF creation included
+* Image creation & manipulation included
+* Video conversion & playback support
+
+### Extensibility features
+* Java objects
+* web services
+
+### Scheduling
+* Scheduler available programatically or via administrator
+* Failed schedules monitored
+* Schedule logging
+
 ## Language features
 ### CFML compatibility
 * Version 10
@@ -82,6 +103,25 @@ Installers provided for
 * implicit accessors / mutators
 * implicit constructors
 * ORM (object-relational mapping)
+
+### Error handling
+* Robust exception handling including
+    * try / catch
+    * throwing 
+    * rethrowing
+    * finally
+    * catch-all error handling in code
+    * site-wide error handling temlates
+
+### Security features
+* Support for NTLM
+* HTTPS
+
+### Data format support
+* XML
+* JSON
+* WDDX
+* RSS
 
 ### Debugging
 * Integrated debugging templates
