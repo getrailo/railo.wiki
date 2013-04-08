@@ -14,7 +14,7 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 1. Railo Server & CFML compared with...
 1. Quick history of Railo Server
 
-### [[Railo Server specifications]]
+### [[Railo Server features & specifications]]
 
 * Platform support
 * System requirements
