@@ -97,8 +97,6 @@
 ### Supported cloud systems
 (Beanstalk, Amazon EC2, Cloudbees, Jelastic etc.)
 
-### Supported editors
-* Eclipse with CFEclipse
-* CFBuilder
-* Notepad++
-* Sublime
+### Editor / IDE support 
+
+Supported by various popular editors and IDEs.  See [[Railo editors & IDEs]] page.
