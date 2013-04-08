@@ -120,6 +120,11 @@ Since then, CFML has been enhanced over successive versions, helped by the intro
 * Comparisons between CFML and other languages 
 
 ## Quick history of Railo Server
-* How Railo Server came to be
-* How the company came about
-        * The recent investment & the solid future
+### How Railo Server came to be
+Railo started life in 2002 as a student project, which had to compile CFML code into something else.  The original choice was that it should convert from CFML to PHP, but the result proved not to be stable or fast enough. 
+
+The decision was taken to move to Java, and before long it was clear that the performance was so much better than other CFML engines! So, it was decided to continue the project and produce a brand new server product.  
+
+### The Railo Company
+For many companies, open-source projects aren't suitable perhaps because of lack of support, training or consulting services available.  The Railo Company decided to offer these commercial services to make sure that companies could rely on Railo Server. 
+
