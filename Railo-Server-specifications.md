@@ -86,14 +86,12 @@
     * Contents of debug output selectable
     * Determine unused query columns and unscoped variables
 * FusionDebug compatible
-* IntelliJ Version 13 compatible (under development)
 
 ### Benchmarking and profiling tools
 * FusionAnalytics compatible
 
 ### Monitoring support
 * FusionReactor compatible
-* CodeMetrix compatible (due for release Q2 2013)
 
 ### Supported cloud systems
 (Beanstalk, Amazon EC2, Cloudbees, Jelastic etc.)
