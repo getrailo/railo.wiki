@@ -1,6 +1,10 @@
 ## Specifications
 ### Platform support
+Supported on any Java platform.
+
+Installers provided for
 * Windows
+* OS X
 * Linux
 
 ### Supported Servlet containers
