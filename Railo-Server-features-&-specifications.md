@@ -83,11 +83,12 @@ Support for transactions, query caching, stored procedures, etc.
 * Charting engine included
 * PDF creation included
 * Image creation & manipulation included
-* Video conversion & playback support
+* Video conversion & playback included
 
 ### Extensibility features
 * Java objects
 * web services
+* COM
 
 ### Scheduling
 * Scheduler available programatically or via administrator
