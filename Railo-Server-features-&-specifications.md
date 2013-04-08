@@ -1,5 +1,5 @@
-## Platform
-### Platform support
+## Platform support
+### OS support
 Supported on any Java platform.
 
 Installers provided for
