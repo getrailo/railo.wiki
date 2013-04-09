@@ -20,7 +20,7 @@ You can configure Railo Express with the web/server administrator pages, you can
 
 === Creating a new web context ===
 
-You can create a new web context by adding another corresponding XML file to the /contexts folder. In there you'll find a file named www.xml
+You can create a new web context by adding another corresponding XML file to the /contexts folder. In there you'll find a file named "www.xml"
 
 Let's assume you want to create a host (context) called "mycontext".  Copy this file into mycontext.xml and change it like follows:
 
