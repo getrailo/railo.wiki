@@ -81,6 +81,9 @@ Support for transactions, query caching, stored procedures, etc.
 * Infinispan
 * Membase
 
+### Search
+* Apache Lucene included
+
 ### Charting, document creation & other media
 * Charting engine included
 * PDF creation included
