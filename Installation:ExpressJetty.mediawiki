@@ -2,25 +2,27 @@
 
 === Background Information ===
 
-Railo Express is a live version, which means that it does not need to be installed. Just copy it onto your computer and without further installation you can start. This is especially interesting if for example you would like to get to know Railo better first, test your applications under Railo, or simply use it as a development environment. 
+Railo Express is a live version, which means that it does not need to be installed. Just copy it onto your computer and without further installation you can start. This is useful if, for example, you would like to get to know Railo better, test your applications under Railo, or simply use it as a development environment. 
 
-Railo Express can also be useful for testing advanced features such as clustering, where you need multiple instances running.  
+Railo Express can also be especially useful for testing advanced features such as clustering, where you need multiple instances running.  
 
 === Installation ===
 In order to get Railo Express running just follow these steps: 
 # [http://www.getrailo.org/index.cfm/download/ Download Railo Express] Version (Zip File)
-# Unpack the zip file somewhere onto your local file system e.g. under c:/railo-express/
-# Start the start.bat (Linux start.sh) in the  Railo directory
+# Unpack the zip file somewhere onto your local file system e.g. c:/railo-express-x.x.x.xxx-jre-win64/  (the name of the directory in the zip file normally contains the version number, etc.)
+# Start the start.bat (Linux start.sh) in the Railo directory
 # Now you can contact  the CFML data located under {railo-express}/webroot on the browser (http:/localhost:8888)
 
 To stop Railo Express again just use the command: ''{railo-express}/stop.bat, bzw. {railo-express}/stop.sh'' .
 === Configuration ===
 
-Next to the possibility of configurating Railo with the Web/server administrator, you can adminstrate the application and Webserver of Railo Express under {railo-express-install-dir}/server.xml
+You can configure Railo Express with the web/server administrator pages, you can administrate the application and webserver of Railo Express under {railo-express-install-dir}\lib\ext\railo-server\context\railo-server.xml
 
 === Creating a new web context ===
 
-You can create a new web context by adding another corresponding xml file to the /contexts folder In there you'll find a file named railo.xml. Copy this file into mycontext.xml and change it like follows (let's assume you want to create a host (context) called "mycontext"):
+You can create a new web context by adding another corresponding XML file to the /contexts folder. In there you'll find a file named www.xml.
+
+Let's assume you want to create a host (context) called "mycontext".  Copy this file into mycontext.xml and change it like follows:
 
 <source lang="xml">
 
