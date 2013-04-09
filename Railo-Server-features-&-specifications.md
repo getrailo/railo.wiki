@@ -92,6 +92,8 @@ Support for transactions, query caching, stored procedures, etc.
 * web services
 * COM
 
+Additional language extensions, frameworks, additional features, drivers, etc. available for automatic download and installation via the Extension Manager. 
+
 ### Scheduling
 * Scheduler available programatically or via administrator
 * Failed schedules monitored
