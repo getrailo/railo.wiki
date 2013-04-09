@@ -119,6 +119,19 @@ Support for transactions, query caching, stored procedures, etc.
 * HTTPS
 * login, logout and role management 
 
+### Encryption features
+Support for various encryption standards: 
+* CFML specific algorithm
+* AES
+* BLOWFISH
+* DES
+* Triple DES
+
+Encodings available: 
+* Base64
+* Hex
+* UU
+
 ### Data format support
 * XML
 * JSON
@@ -148,4 +161,3 @@ Supported by various popular editors and IDEs.  See [[Railo editors & IDEs]] pag
 
 ### Supported cloud systems
 (Beanstalk, Amazon EC2, Cloudbees, Jelastic etc.)
-
