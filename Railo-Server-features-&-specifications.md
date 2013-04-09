@@ -7,8 +7,10 @@ Installers provided for
 * OS X
 * Linux
 
+* WAR deployment
+
 ### Supported servlet containers
-* Any servlet container that supports WAR deployments (e.g. Jetty, Tomcat, JBoss, Resin, etc)
+* Any servlet container (e.g. Jetty, Tomcat, Glassfish, JBoss, Resin, etc)
 * Supplied with Tomcat (installed version) or Jetty (express version)
 
 ### Supported web servers
