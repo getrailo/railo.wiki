@@ -46,4 +46,4 @@ The things you won't recognise are `<cfoutput>` and `#now()#` because these are 
 
 `<cfoutput>` is a command that tells Railo Express that it should look out for functions.  Like HTML, it has a corresponding closing `</cfoutput>`.  
 
-`#Now()#` is a CFML function call.  When Railo Express is inside a `<cfoutput>` block and sees a `#` sign, it knows it should expect a function call - it will run the function and put the results right into the page. 
+`#now()#` is a CFML function call.  When Railo Express is inside a `<cfoutput>` block and sees a `#` sign, it knows it should expect a function call - it will run the function and put the results right into the page. As you've no doubt guessed, `#now()#` returns the current date and time.
