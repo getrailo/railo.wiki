@@ -17,9 +17,9 @@ If you're new to Railo Server, you might want to read a bit more about [[why Rai
 ### [[Railo Server features & specifications]]
 
 * Platform support
-* System requirements
-* Database support
-* Built-in services, cloud services, caching, etc.
+* Server features 
+* Language features
+* Deployment features
 
 ### [[Getting started with Railo Server]]
 
