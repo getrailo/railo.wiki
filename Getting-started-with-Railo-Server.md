@@ -5,7 +5,6 @@ The best way to get started is to use Railo Express - you can run it on Windows,
 ## Download & run
 
 1. The first step is to head over to the [downloads page](http://www.getrailo.org/index.cfm/download/) and choose one of the Railo Express versions. 
-1. Follow the install instructions [here][Installation:ExpressJetty]
-
+1. Follow the install instructions ([[Installation:ExpressJetty]])
 
 ## Your first CFML templates
