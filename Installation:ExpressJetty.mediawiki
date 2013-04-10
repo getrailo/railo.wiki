@@ -11,7 +11,7 @@ In order to get Railo Express running just follow these steps:
 # [http://www.getrailo.org/index.cfm/download/ Download Railo Express] Version (Zip File)
 # Unpack the zip file somewhere onto your local file system e.g. c:/railo-express-x.x.x.xxx-jre-win64/  (the name of the directory in the zip file normally contains the version number, etc.)
 # Start the start.bat (Linux start.sh) in the Railo directory
-# Now you can test Railo Express by browsing to [[http:/localhost:8888]] and you should see the page that is located in {railo-express}/webapps/www
+# Now you can test Railo Express by browsing to http:/localhost:8888 and you should see the page that is located in {railo-express}/webapps/www
 
 To stop Railo Express again just use the command: ''{railo-express}/stop.bat, bzw. {railo-express}/stop.sh'' .
 === Configuration ===
