@@ -9,7 +9,7 @@ The best way to get started is to use Railo Express - you can run it on Windows,
 
 The Railo Express installation instructions will guide you through unpacking, starting and testing Railo Express.
 
-## Your first CFML template
+## Your first Railo Server template
 
 Most people will end up going to http://localhost:8888 after they've installed Railo Express, and if it's all gone well, you'll see the **"Welcome to the Railo World!"** page.  If not, now's a good time to find out [[how to get help]]. 
 
