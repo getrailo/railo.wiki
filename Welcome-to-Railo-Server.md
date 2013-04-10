@@ -1,6 +1,6 @@
 # Welcome to Railo Server
 
-Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use open-source web application server.  It will get you up and running in minutes, and with it you can deploy powerful CFML web applications across many platforms.
+**Welcome to Railo Server!  Railo Server is a fast, free, easy-to-use open-source web application server.  It will get you up and running in minutes, and with it you can deploy powerful CFML web applications across many platforms.**
 
 Want to get started with Railo Server straight away?  Our [[Getting started with Railo Server]] page will show you how to download our standalone version, and guide you through your first code.
 
