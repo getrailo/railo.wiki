@@ -15,7 +15,7 @@ Most people will end up going to http://localhost:8888 after they've installed R
 
 The "Welcome to the Railo World!" page is very helpful, because it tells us a lot of information about the Railo Server - the Railo version, the Java version, and lots more besides - including the path where CFML files are served from.  You'll find the website's folder under "Important Notes". 
 
-If you've read the page about [[Getting to know Railo Server]], you'll know that Railo Server uses CFML files, and we'll create our first CFML file (or template) now. 
+If you've read the page about [[getting to know Railo Server]], you'll know that Railo Server uses CFML files, and we'll create our first CFML file (or template) now. 
 
 In your file explorer, find the website folder, create a file called `myFirstPage.cfm` and add the following to it: 
 
