@@ -8,6 +8,7 @@ Installers provided for
 * Linux
 
 * WAR deployment
+* JAR deployment
 
 ### Supported servlet containers
 * Any servlet container (e.g. Jetty, Tomcat, Glassfish, JBoss, Resin, etc)
