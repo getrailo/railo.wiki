@@ -17,3 +17,24 @@ The "Welcome to the Railo World!" page is very helpful, because it tells us a lo
 
 If you've read the page about [[Getting to know Railo Server]], you'll know that Railo Server uses CFML files, and we'll create our first CFML file (or template) now. 
 
+In your file explorer, find the website folder, create a file called `myFirstPage.cfm` and add the following to it: 
+
+	<!DOCTYPE html>
+	<html>
+		<head>
+			<title>My first page</title>
+		</head>
+		<body>
+			<h1>Hello World!</h1>
+			<cfoutput>
+			<p>The time is #now()#</p>
+			</cfoutput>
+		</body>
+	</html>
+
+Save the file, then head to http://localhost:8888/myFirstPage.cfm
+
+You should see something like the following: 
+
+**Hello World!**
+The time is {ts '2013-04-10 01:30:37'}.
