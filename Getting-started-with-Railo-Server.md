@@ -49,7 +49,7 @@ The things you won't recognise are `<cfoutput>` and `#now()#` because these are 
 `#now()#` is a CFML function call.  When Railo Express is inside a `<cfoutput>` block and sees a pair of `#` signs, it knows it should expect a function call - it will run the function and put the results right into the page. As you've no doubt guessed, `#now()#` returns the current date and time.
 
 ## Conclusion
-Okay, this template isn't particularly useful... but it does show you how easy it to start working with Railo Server.  You don't need to worry about builds, compilation, deployments if you don't want to.  You can just start writing CFML code.  
+Okay, this template isn't particularly useful... but it does show you how easy it to start working with Railo Server.  You don't need to worry about builds, compilation or deployments if you don't want to.  You can just start writing CFML code.  
 
 ### What now? 
 As you may have already read in [[Getting to know Railo Server]], you can write in script or tag formats.  Railo Server will let you build complex, object-oriented applications, or else just write a quick template to output some data.
