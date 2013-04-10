@@ -7,8 +7,7 @@ Installers provided for
 * OS X
 * Linux
 
-* WAR deployment
-* JAR deployment
+WAR file & JAR file deployment versions also available. 
 
 ### Supported servlet containers
 * Any servlet container (e.g. Jetty, Tomcat, Glassfish, JBoss, Resin, etc)
