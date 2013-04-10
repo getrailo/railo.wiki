@@ -16,10 +16,10 @@ If you're new to Railo Server, you might want to read a bit more about [[why Rai
 
 ### [[Railo Server features & specifications]]
 
-* Platform support
-* Server features 
-* Language features
-* Deployment & hosting features
+1. Platform support
+1. Server features 
+1. Language features
+1. Deployment & hosting features
 
 ### [[Getting started with Railo Server]]
 
