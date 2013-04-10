@@ -16,7 +16,7 @@ In order to get Railo Express running just follow these steps:
 To stop Railo Express again just use the command: ''{railo-express}/stop.bat, bzw. {railo-express}/stop.sh'' .
 === Configuration ===
 
-You can configure Railo Express with the web/server administrator pages, or you can administrate the application and webserver of Railo Express under {railo-express-install-dir}\lib\ext\railo-server\context\railo-server.xml
+You can configure Railo Express with the web/server administrator pages, or you can edit {railo-express-install-dir}\lib\ext\railo-server\context\railo-server.xml
 
 === Creating a new web context ===
 
