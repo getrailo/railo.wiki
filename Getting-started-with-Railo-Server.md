@@ -11,7 +11,7 @@ The Railo Express installation instructions will guide you through unpacking, st
 
 ## Your first Railo Server template
 
-Most people will end up going to http://localhost:8888 after they've installed Railo Express, and if it's all gone well, you'll see the **"Welcome to the Railo World!"** page.  If not, now's a good time to find out [[how to get help]]. 
+Most people will end up going to [http://localhost:8888](http://localhost:8888) after they've installed Railo Express, and if it's all gone well, you'll see the **"Welcome to the Railo World!"** page.  If not, now's a good time to find out [[how to get help]]. 
 
 The "Welcome to the Railo World!" page is very helpful, because it tells us a lot of information about the Railo Server - the Railo version, the Java version, and lots more besides - including the path where CFML files are served from.  You'll find the website's folder under "Important Notes". 
 
