@@ -36,5 +36,14 @@ Save the file, then head to http://localhost:8888/myFirstPage.cfm
 
 You should see something like the following: 
 
-**Hello World!**
-The time is {ts '2013-04-10 01:30:37'}.
+> **Hello World!**
+
+> The time is {ts '2013-04-10 01:30:37'}.
+
+If you did, congratulations!  You've written your first CFML template.  What's going on though?  Well, if you know HTML, the template will be mostly familiar.  Railo Express has output the HTML as you wrote it.  Unless you tell it otherwise, Railo Express will always output whatever's written in your template.  
+
+The things you won't recognise are `<cfoutput>` and `#now()#` because these are instructions to Railo Express.  When it encounters these, it interprets them and replaces them in the page with some output.  
+
+`<cfoutput>` is a command that tells Railo Express that it should look out for functions.  Like HTML, it has a corresponding closing `</cfoutput>`.  
+
+`#Now()#` is a CFML function call.  When Railo Express is inside a `<cfoutput>` block and sees a `#` sign, it knows it should expect a function call - it will run the function and put the results right into the page. 
