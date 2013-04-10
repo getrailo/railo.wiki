@@ -63,6 +63,8 @@ Support for transactions, query caching, stored procedures, etc.
 * FTP
 * SFTP
 
+Built-in GZIP support for HTTP responses
+
 ### Caching
 #### Cache types
 * Template cache
@@ -144,6 +146,11 @@ Encodings available:
 * JSON
 * WDDX
 * RSS
+
+### Compression algorithms supported
+* ZIP
+* TAR
+* TGZ
 
 ### Debugging
 * Integrated debugging templates
