@@ -23,7 +23,7 @@ If you're new to Railo Server, you might want to read a bit more about [[Why Rai
 
 ### [[Getting started with Railo Server]]
 
-1. Downloading the non-installed version
+1. Downloading Railo Express
 1. Your first Railo Server template
 
 ### [[Installation & configuration]]
