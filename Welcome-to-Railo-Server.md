@@ -19,7 +19,7 @@ If you're new to Railo Server, you might want to read a bit more about [[why Rai
 * Platform support
 * Server features 
 * Language features
-* Deployment features
+* Deployment & hosting features
 
 ### [[Getting started with Railo Server]]
 
