@@ -1,13 +1,15 @@
 = cfassociate =
 __TOC__
 == Description ==
-<nowiki>Allows subtag data to be saved with the base tag. Applies only to custom tags.</nowiki>
+<nowiki>Applies to custom tags. Associates a subtag to specific named parent tags, enabling the attribute values of the subtag to become available to the parent tag after execution of the subtag. If multiple subtags target the same parent and the same datacollection the values are appended in an ordered array. If no datacollection attribute is defined values are stored in 'AssocAttr'.</nowiki>
 == Type ==
 java
 == Category ==
-
+:Custom Tags
 == Usage Syntax ==
-
+&lt;cfassociate
+:basetag='Name of the target parent tag'
+:datacollection='Optional: Name of the struct in the parent tags scope to save this subtags data.' /&gt;
 == Attributes ==
 {| 
 |-
@@ -21,14 +23,14 @@ java
 | basetag
 | string
 | true
-| <nowiki>The name of the base tag.</nowiki>
+| <nowiki>The name of the target base tag.</nowiki>
 | implemeted
 
 |-
 | datacollection
 | string
 | false
-| <nowiki>The name of the structure in which the base tag stores subtag data.</nowiki>
+| <nowiki>The name of the structure in which the base tag stores subtag data. Default: 'AssocAttr' if multiple subtags exists the datacollection will contain an array of structs with one entry per subtag.</nowiki>
 | implemeted
 
 |}
