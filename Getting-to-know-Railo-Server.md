@@ -119,7 +119,9 @@ Since then, CFML has been enhanced over successive versions, helped by the intro
 ## Railo Server & CFML compared with...
 
 [[Railo Server compared with .NET]]
+
 [[Railo Server compared with Java]]
+
 [[Railo Server compared with PHP]]
 
 ## Quick history of Railo Server
