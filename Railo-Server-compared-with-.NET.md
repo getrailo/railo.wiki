@@ -1,0 +1,36 @@
+##Structure
+
+### Webforms
+
+There is no direct equivalent between ASP.NET Webforms and Railo Server.  ASP.NET Webforms offers the capability of managing state between forms, though this approach has fallen out of favour of late, with developers preferring .NET MVC instead.
+
+### .NET MVC
+
+.NET MVC has some parallels with Railo Server & CFML.  
+
+Controllers and classes written in C# are comparable to CFCs.  
+
+Views, either in ASPX or Razor are comparable to CFMs.  
+
+##Server
+
+Changes to Railo Server are made with the Railo Server administrator.  Comparable changes would be made directly into web.config in .NET
+
+##Pros & cons
+### Pros of Railo
+CFML enables very fast prototyping.
+
+CFML typically allows for faster development
+
+CFML does not have strong typing, which some developers may prefer
+
+CFML simplifies coding by abstracting away many details from developers
+
+### Cons of Railo
+CFML does not have strong typing, whereas developers may prefer .NET's strong typing
+
+Clients may be resistant to change to Railo Server
+
+Railo Server & CFML do not enforce practices whereas .NET does
+
+CFML may not be as flexible as .NET because options are abstracted away
