@@ -10,7 +10,7 @@ There is no direct equivalent between ASP.NET Webforms and Railo Server.  ASP.NE
 
 Controllers and classes written in C# are comparable to CFCs.  
 
-Views, either in ASPX or Razor are comparable to CFMs.  
+Views, either in .ASPX or Razor, are comparable to CFMs.
 
 ##Server
 
