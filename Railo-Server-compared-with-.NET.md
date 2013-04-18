@@ -42,3 +42,5 @@ Railo Server & CFML do not enforce practices whereas .NET does
 CFML may not be as flexible as .NET because options are abstracted away
 
 IDEs and editors are not as fully featured as .NET environments
+
+Railo Server does not support .NET libraries (except via web service calls)
