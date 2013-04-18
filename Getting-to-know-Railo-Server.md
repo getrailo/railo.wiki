@@ -117,7 +117,10 @@ Perhaps ColdFusion's biggest changed happened in 2002, when it was released rewr
 Since then, CFML has been enhanced over successive versions, helped by the introduction of the former CFML Advisory Committee, and the development of products like Railo Server.
 
 ## Railo Server & CFML compared with...
-* Comparisons between CFML and other languages 
+
+[[Railo Server compared with .NET]]
+[[Railo Server compared with Java]]
+[[Railo Server compared with PHP]]
 
 ## Quick history of Railo Server
 ### How Railo Server came to be
