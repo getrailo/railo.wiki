@@ -24,6 +24,8 @@ CFML typically allows for faster development
 
 CFML does not have strong typing, which some developers may prefer
 
+CFML uses a fraction of the amount of code lines .NET does
+
 CFML simplifies coding by abstracting away many details from developers
 
 Railo Server can be extended with Java classes and libraries, whereas .NET can't
