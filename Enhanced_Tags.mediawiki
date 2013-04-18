@@ -37,7 +37,7 @@ This caches the output of the file header.cfm for 15 minutes. It will be stored 
 
 ==== cfdocument ====
 The popular tag <CFDOCUMENT> (<CFDOCUMENTSECTION> and <CFDOCUMETITEM>) is available since Railo 2.0 and offers some improvements to the well known features. Next to the possibility to define a proxyserver and a corresponding proxyport, there are other attributes, which boost the flexibility of the tag.
-The attribute "src" and "srcfile" can not only convert text based contents into PDF, but even images and existing PDF documents. Converting PDF's into PDF's might at first glance not make a lot of sence, but the following example should show the options you have using this feature:
+The attribute "src" and "srcfile" can not only convert text based contents into PDF, but even images and existing PDF documents. Converting PDF's into PDF's might at first glance not make a lot of sense, but the following example should show the options you have using this feature:
 
 Example:
 <source lang="coldfusion">
