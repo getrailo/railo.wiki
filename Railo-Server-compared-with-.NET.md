@@ -26,6 +26,12 @@ CFML does not have strong typing, which some developers may prefer
 
 CFML simplifies coding by abstracting away many details from developers
 
+Railo Server can be extended with Java classes and libraries, whereas .NET can't
+
+Training staff to use Railo Server will take a lot less time than .NET
+
+IDEs and editors can be much simpler
+
 ### Cons of Railo
 CFML does not have strong typing, whereas developers may prefer .NET's strong typing
 
@@ -34,3 +40,5 @@ Clients may be resistant to change to Railo Server
 Railo Server & CFML do not enforce practices whereas .NET does
 
 CFML may not be as flexible as .NET because options are abstracted away
+
+IDEs and editors are not as fully featured as .NET environments
