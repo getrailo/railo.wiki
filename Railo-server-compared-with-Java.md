@@ -6,6 +6,10 @@ Servlets and POJOs written in Java are comparable to CFCs.
 
 JSPs are comparable to CFMs.
 
+### EJB
+
+Various EJB services are available in Railo Server, e.g. persistence, scheduling, security
+
 ##Server
 
 Changes to Railo Server are made with the Railo Server administrator.  In Java projects, comparable changes, especially relating to injectable resources, are often made in the Java container in use.
