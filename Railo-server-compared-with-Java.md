@@ -26,11 +26,19 @@ CFML simplifies coding by abstracting away many details from developers
 
 Railo Server can be extended with Java classes and libraries
 
+Railo Server can access a service layer written in Java
+
+No external libraries required for datasources, Amazon, zipping and many other functions
+
 Because Railo Server can be deployed onto any servlet container, clients may be more likely to accept Railo Server than a non-Java product
 
 Training staff to use Railo Server will take a lot less time than Java
 
 IDEs and editors can be much simpler
+
+Existing taglibs can be used in CFML pages
+
+No need to build as this is done when the code is run for the first time
 
 ### Cons of Railo
 CFML does not have strong typing, whereas developers may prefer Java's strong typing
