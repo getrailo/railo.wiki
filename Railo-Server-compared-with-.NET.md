@@ -34,6 +34,8 @@ Training staff to use Railo Server will take a lot less time than .NET
 
 IDEs and editors can be much simpler
 
+No need to build as this is done when the code is run for the first time
+
 ### Cons of Railo
 CFML does not have strong typing, whereas developers may prefer .NET's strong typing
 
