@@ -8,7 +8,7 @@ JSPs are comparable to CFMs.
 
 ##Server
 
-Changes to Railo Server are made with the Railo Server administrator.  In Java projects, comparable changes, especially relating to injectable resources, are often made into the Java container in use.
+Changes to Railo Server are made with the Railo Server administrator.  In Java projects, comparable changes, especially relating to injectable resources, are often made in the Java container in use.
 
 ##Pros & cons
 ### Pros of Railo
