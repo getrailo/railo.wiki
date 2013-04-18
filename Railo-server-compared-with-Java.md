@@ -8,7 +8,7 @@ JSPs are comparable to CFMs.
 
 ### EJB
 
-Various EJB services are available in Railo Server, e.g. persistence, scheduling, security
+Various EJB services are available in Railo Server, e.g. persistence, event-driven programming, scheduling, security
 
 ##Server
 
