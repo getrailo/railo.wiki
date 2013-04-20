@@ -18,15 +18,13 @@ Tomcat 7.0.39 and Railo 4.0.4.001
 
 4. Rename the 'Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39' folder to 'railo' and delete the zip file.
 
-5. You have to use the Terminal application to start and stop Railo Express Tomcat on Mac OSX.
-
-In your Applications folder, scroll down to the Utilities folder and open the application Terminal.app.
+5. You have to use the Terminal application to start and stop Railo Express Tomcat on Mac OSX. In your Applications folder, scroll down to the Utilities folder and open the application Terminal.app.
 
 6. Now to get to the right directory to start Railo Express, you will use the change directory command by typing it as 'cd'.
 
 From here I assume you've installed the Railo Express package into /Applications/railo.
 
-So let's first get into the Railo directory by typing 'cd /Applications/railo' in the Terminal window.
+Let's first get into the Railo directory by typing 'cd /Applications/railo' in the Terminal window.
 
 Then press the enter/return button on your keyboard. If you see the word 'railo' in the new line in the Terminal window, you are now in the right directory. You can also always check where you are using the 'pwd' command.
 
