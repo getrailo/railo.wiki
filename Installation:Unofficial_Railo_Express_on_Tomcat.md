@@ -2,7 +2,7 @@
 
 Railo is a high speed open source CFML engine with a very intuitive admin interface to manage all your settings. You can test it in minutes on your Mac OS X desktop with the following install.
 
-Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's provided by Kai Koenig (bloginblack.de) and updated whenever deemed necessary. Feel free to use and provide feedback.
+Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's provided by Kai Koenig ([bloginblack.de](http://bloginblack.de), [@AgentK](http://twitter.com/AgentK)) and updated whenever deemed necessary. Feel free to use and provide feedback.
 
 Current version:
 
