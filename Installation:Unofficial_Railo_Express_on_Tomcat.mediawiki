@@ -2,19 +2,19 @@
 
 Railo is a high speed open source CFML engine with a very intuitive admin interface to manage all your settings. You can test it in minutes on your Mac OS X desktop with the following install.
 
-Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's provided by Kai Koenig ([bloginblack.de](http://bloginblack.de), [@AgentK](http://twitter.com/AgentK)) and updated whenever deemed necessary. Feel free to use and provide feedback.
+Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's provided by Kai Koenig ([http://bloginblack.de], [http://twitter.com/AgentK]) and updated whenever deemed necessary. Feel free to use and provide feedback.
 
-Note: You need to have a working installation of Java 6 or Java 7 on your machine. On OS X that would _usually_ be the case.
+Note: You need to have a working installation of Java 6 or Java 7 on your machine. On OS X that would ''usually'' be the case.
 
 Current version:
 
-Tomcat 7.0.39 and Railo 4.0.4.001
+'''Tomcat 7.0.39 and Railo 4.0.4.001'''
 
-1. Go to [https://mega.co.nz/#!m0IUhYDR!abAZeAh-dukXRw8EpMHV8lWAhGpyXuiyHhpvrNouaKw] (best experience with Chrome) and download the following file: Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39.zip
+1. Go to [https://mega.co.nz/#!m0IUhYDR!abAZeAh-dukXRw8EpMHV8lWAhGpyXuiyHhpvrNouaKw] and download the following file: Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39.zip
 
 2. Move the downloaded Railo Express zip file to a folder of your choice (I usually use /Applications) and unzip it.
 
-3. You should have a folder now titled 'Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39'
+3. You should now have a folder titled 'Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39'
 
 4. Rename the 'Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39' folder to 'railo' and delete the zip file.
 
@@ -30,19 +30,19 @@ Then press the enter/return button on your keyboard. If you see the word 'railo'
 
 And finally to start Railo Express on Tomcat, type 'bin/catalina.sh start' in the Terminal window and press enter to get a result similar to below, showing Railo Express has been started.
 
-Using CATALINA_BASE:   /Applications/railo
-Using CATALINA_HOME:   /Applications/railo
-Using CATALINA_TMPDIR: /Applications/railo/temp
-Using JRE_HOME:        /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
-Using CLASSPATH:       /Applications/railo/bin/bootstrap.jar:/Applications/railo/bin/tomcat-juli.jar
+ Using CATALINA_BASE:   /Applications/railo
+ Using CATALINA_HOME:   /Applications/railo
+ Using CATALINA_TMPDIR: /Applications/railo/temp
+ Using JRE_HOME:        /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
+ Using CLASSPATH:       /Applications/railo/bin/bootstrap.jar:/Applications/railo/bin/tomcat-juli.jar
 
 7. Now open your web browser and enter the following address:
 
 [http://localhost:8080/]
 
-This should render the "Welcome to Railo 4.0" (with working styles and images on the page).
+This should render the "Welcome to Railo 4.0" page (with working styles and images on the page).
 
-That will automatically redirect you to the Railo admin login at:
+The Railo admin (web context) login can be found at:
 
 [http://localhost:8080/railo-context/admin/web.cfm]
 
@@ -56,9 +56,9 @@ You can now manage your datasources, mail server settings, cfx tags, etc.
 
 [[http://www.getrailo.com/help/wiki/images/install_osx_jetty_express_admin.jpg]]
 
-9. The root of your website is in the 'webapps/ROOT' directory within the 'railo' directory on your Desktop.
+9. The root of your website is in the 'webapps/ROOT' directory within the 'railo' directory in your Applications folder.
 
-10. To close the Railo Express server, simply return to your Terminal application window, and type 'bin/catalina.sh stop'
+10. To stop and shutdown the Railo Express server, simply return to your Terminal application window, and type 'bin/catalina.sh stop'
 
 If it hangs for any reason, you can just close the Terminal window with your mouse.
 
