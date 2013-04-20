@@ -10,9 +10,9 @@ Current version:
 
 Tomcat 7.0.39 and Railo 4.0.4.001
 
-1. Go to [https://mega.co.nz/#!m0IUhYDR!abAZeAh-dukXRw8EpMHV8lWAhGpyXuiyHhpvrNouaKw] and download the following file:
+1. Go to [https://mega.co.nz/#!m0IUhYDR!abAZeAh-dukXRw8EpMHV8lWAhGpyXuiyHhpvrNouaKw] (best experience with Chrome) and download the following file:
 
-'''Mac OSX''' Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39.zip
+Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39.zip
 
 2. Move the downloaded Railo Express zip file to a folder of your choice (I usually use /Applications) and unzip it.
 
