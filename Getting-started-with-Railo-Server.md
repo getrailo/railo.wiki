@@ -54,4 +54,4 @@ Okay, this template isn't particularly useful... but it does show you how easy i
 ### What now? 
 As you may have already read in [[Getting to know Railo Server]], you can write in script or tag formats.  Railo Server will let you build complex, object-oriented applications, or else just write a quick template to output some data.
 
-Now would be a great time to start exploring the rest Railo Server documentation for your areas of interest. 
+Now would be a great time to start exploring the rest of the Railo Server documentation for your areas of interest. 
