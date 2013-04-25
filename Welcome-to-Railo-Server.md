@@ -88,7 +88,7 @@ The [[Developing with Railo Server]] section is currently being developed. Pleas
 1. Upgrading your Railo Server version
 	* Patching Railo Server behind a proxy
 	
-### Useful resources & further reading
+### [[Useful resources & further reading]]
 
 1. Official Railo sites
 1. Mailing lists
