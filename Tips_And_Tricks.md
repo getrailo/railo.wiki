@@ -61,12 +61,10 @@ Sometimes you want to hide from users of your site, what underlying technology y
 1. Change all existing servlet-mappings from servlet "CFMLServlet" as follows
 1. Replace cfm with asp and cfc with php or whatever you want. 
 
-For example:
-
-    <servlet-mapping>
-        <servlet-name>CFMLServlet</servlet-name>
-        <url-pattern>*.asp</url-pattern>
-    </servlet-mapping>
+        <servlet-mapping>
+            <servlet-name>CFMLServlet</servlet-name>
+            <url-pattern>*.asp</url-pattern>
+        </servlet-mapping>
 
 1. Go to existing application.cfc or create one, if there is more than one, do this for every application.cfc or extend a cfc in every application.cfc with the following function: 
 
