@@ -1,4 +1,4 @@
-## New Tags in Railo ==
+## New Tags in Railo
 Below you will find a list of tags that are only available in Railo and are not part of the CMFL standard.
 
 ### cfadmin 
