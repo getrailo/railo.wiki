@@ -54,12 +54,12 @@ etc.
 
 Sometimes you want to hide from users of your site, what underlying technology you are using. This takes a few steps:
 
-1. Go to railo admin settings/error and replace error template with a custom error template that is plain or looks like an ASP or PHP error page, or of course, whatever template you want.
-1. Add <cfsetting showdebugoutput="no"> at the top of this template.
-1. Go to railo admin settings/output and remove flag "Output Railo version"
+1. Go to Railo admin settings/error and replace error template with a custom error template that is plain or looks like an ASP or PHP error page, or of course, whatever template you want.
+1. Add `<cfsetting showdebugoutput="no">` at the top of this template.
+1. Go to Railo admin settings/output and remove flag "Output Railo version"
 1. Go to WEB-INF/web.xml or etc/webdefault.xml or config/appdefault.xml depending on which servlet container you are running
 1. Change all existing servlet-mappings from servlet "CFMLServlet" as follows
-1. Replace  cfm, with asp and cfc with php or whatever you want. e.g: 
+1. Replace cfm with asp and cfc with php or whatever you want. e.g: 
 
     <servlet-mapping>
         <servlet-name>CFMLServlet</servlet-name>
