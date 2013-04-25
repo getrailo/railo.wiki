@@ -59,7 +59,9 @@ Sometimes you want to hide from users of your site, what underlying technology y
 1. Go to Railo admin settings/output and remove flag "Output Railo version"
 1. Go to WEB-INF/web.xml or etc/webdefault.xml or config/appdefault.xml depending on which servlet container you are running
 1. Change all existing servlet-mappings from servlet "CFMLServlet" as follows
-1. Replace cfm with asp and cfc with php or whatever you want. e.g: 
+1. Replace cfm with asp and cfc with php or whatever you want. 
+
+For example:
 
     <servlet-mapping>
         <servlet-name>CFMLServlet</servlet-name>
