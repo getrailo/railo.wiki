@@ -10,18 +10,14 @@ If you are using the query cache and you would like to flush the cache you can a
 
 The attributes filer and filterignorecase allow you to flush objects from the cache that match the filter. The filter gets applied like the sql statement like. So if you use the following tag:
 
-<code>
-
-  <cfobjectcache action="clear" filter="susi">
-
-</code>
-
+    <cfobjectcache action="clear" filter="susi">
 
 Then all elements in the query cache that are containing the string susi are flushed from the cache. This means you can easily remove all queries for a certain table if a table is updated on the database. The attribute filterignorecase does the same without obeying the case.
 
 The next new attribute Railo has introduced is result which can be used with the new action size. If you execute the following tag:
 
-<source lang="coldfusion"><cfobjectcache action="size" result="cachesize"></source>
+    <cfobjectcache action="size" result="cachesize">
+
 the variable cachesize will contain the number of elements in the cache.
 
 ## Using gmail as a mail provider
@@ -37,12 +33,10 @@ Additional resource: http://jamiekrug.com/blog/index.cfm/2009/2/13/cfmail-using-
 
 if you create a directory inside the Resin root called hosts and you create different directories in there named like the host name you expect, you just need to place a host.xml file in there that contains the following:
 
-<source lang="xml"><host xmlns="http://caucho.com/ns/resin">
-     <host-alias>www.client.com</host-alias>
-     <web-app id="/" root-directory="D:/sites/someclient"/>
-</host>
-</source>
- 
+    <host xmlns="http://caucho.com/ns/resin">
+        <host-alias>www.client.com</host-alias>
+        <web-app id="/" root-directory="D:/sites/someclient"/>
+    </host>
 
 And then the context is available at runtime without having to restart the engine. So if you add a new website to the server then you just need to complete the above steps and then you can access the site.
 
@@ -65,13 +59,15 @@ Sometimes you want to hide from users of your site, what underlying technology y
 1. Go to railo admin settings/output and remove flag "Output Railo version"
 1. Go to WEB-INF/web.xml or etc/webdefault.xml or config/appdefault.xml depending on which servlet container you are running
 1. Change all existing servlet-mappings from servlet "CFMLServlet" as follows
-1. Replace  cfm, with asp and cfc with php or whatever you want. e.g: <source lang="xml">
+1. Replace  cfm, with asp and cfc with php or whatever you want. e.g: 
+
     <servlet-mapping>
         <servlet-name>CFMLServlet</servlet-name>
         <url-pattern>*.asp</url-pattern>
     </servlet-mapping>
-</source>
-1. Go to existing application.cfc or create one, if there is more than one, do this for every application.cfc or extend a cfc in every application.cfc with the following function: <source lang="coldfusion">
+
+1. Go to existing application.cfc or create one, if there is more than one, do this for every application.cfc or extend a cfc in every application.cfc with the following function: 
+
     <cffunction name="onRequest" output="yes">
         <cfargument name="path">
         <cfset var local.ext=mid(arguments.path,len(arguments.path)-2,3)>
@@ -88,14 +84,14 @@ Sometimes you want to hide from users of your site, what underlying technology y
         <cfinclude template="#local.pathmod#">
         <cfreturn true>
     </cffunction>
-</source>
+
 1. Restart Railo 
 
 ## Getting the column list of a query object, case-sensitive! 
 It's really simple:
-<source lang="coldfusion">
-<cfset caseSensitiveColumnList = queryObject.getColumnlist(false) />
-</source>
+
+    <cfset caseSensitiveColumnList = queryObject.getColumnlist(false) />
+
 Note: if you typed the actual column names in your SELECT statement, like in "SELECT userID, userName from users", then the exact column names you used there will be returned. But if you use "SELECT * from users", then the actual table column names are returned. See [http://www.railodeveloper.com/post.cfm/railo-tip-get-a-query-s-columnlist-case-sensitive this blog post] for more info.
 
 ## Use a custom function for the cfdirectory "filter" attribute 
