@@ -1,15 +1,11 @@
-{|align="right"
-|-
-| __TOC__
-|}
-= Tips and Tricks =
+# Tips and Tricks
 If you have any tips that you would like to share, sent them to contact@getrailo.org
-== Page pool ==
+# Page pool
 When you call a template in Railo, the template lands in the page pool for reuse. The pages in the page pool are refreshed depending on the settings you have made in the Performance/Caching area of the Railo administrator. Now if you want to make use of the setting "never" which will never look for changed templates during the lifetime of a server instance, you should use the built in function pagePoolClear() in order to flush the template cache (page pool).
 
 If you want to see what pages are inside the page pool you can use the built in function pagePoolList(). The function returns an array with all the pages in the page pool
 
-== Query cache ==
+## Query cache 
 If you are using the query cache and you would like to flush the cache you can always use the tag <cfobjectcache action = "clear"> in order to do so. The problem hereby is that this call flushes the complete cache which is a waste. In Railo you can use some additional attributes like filter, filterignorecase and result.
 
 The attributes filer and filterignorecase allow you to flush objects from the cache that match the filter. The filter gets applied like the sql statement like. So if you use the following tag:
@@ -28,7 +24,7 @@ The next new attribute Railo has introduced is result which can be used with the
 <source lang="coldfusion"><cfobjectcache action="size" result="cachesize"></source>
 the variable cachesize will contain the number of elements in the cache.
 
-== Using gmail as a mail provider ==
+## Using gmail as a mail provider
 
 	smtp.gmail.com (use authentication)
 	Use Authentication: Yes
@@ -37,7 +33,7 @@ the variable cachesize will contain the number of elements in the cache.
 
 Additional resource: http://jamiekrug.com/blog/index.cfm/2009/2/13/cfmail-using-Gmail-SMTP
 
-== Adding contexts in Resin 3.1.9 (without restart) == 
+## Adding contexts in Resin 3.1.9 (without restart)  
 
 if you create a directory inside the Resin root called hosts and you create different directories in there named like the host name you expect, you just need to place a host.xml file in there that contains the following:
 
@@ -60,7 +56,7 @@ So my Resin directory looks like this:
 **** host.xml
 etc.
 
-== Hide the fact you are running Railo from users == 
+## Hide the fact you are running Railo from users  
 
 Sometimes you want to hide from users of your site, what underlying technology you are using. This takes a few steps:
 # Go to railo admin settings/error and replace error template with a custom error template that is plain or looks like an ASP or PHP error page, or of course, whatever template you want.
@@ -94,20 +90,20 @@ Sometimes you want to hide from users of your site, what underlying technology y
 </source>
 # Restart railo 
 
-== Getting the column list of a query object, case-sensitive! ==
+## Getting the column list of a query object, case-sensitive! 
 It's really simple:
 <source lang="coldfusion">
 <cfset caseSensitiveColumnList = queryObject.getColumnlist(false) />
 </source>
 Note: if you typed the actual column names in your SELECT statement, like in "SELECT userID, userName from users", then the exact column names you used there will be returned. But if you use "SELECT * from users", then the actual table column names are returned. See [http://www.railodeveloper.com/post.cfm/railo-tip-get-a-query-s-columnlist-case-sensitive this blog post] for more info.
 
-== Use a custom function for the cfdirectory "filter" attribute ==
+## Use a custom function for the cfdirectory "filter" attribute 
 Read more about this in the [[3-1-Tags:CFDirectory|Railo CFDirectory documentation]].
 
-== URL Rewriting ==
+## URL Rewriting 
 * See [[Installation:URLRewriting]]
 
-== Other Tips ==
+## Other Tips 
 * [[TIPS:Implicit_Conversions|Implicit Conversions]]
 * [[TIPS:Magic_Functions|Magic Functions]]
 * [[TIPS:Serialize_all_types_of_data_by_using_serialize(data)|Serialize all kinds of data by using serialize(data)]]
