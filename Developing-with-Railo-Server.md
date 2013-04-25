@@ -13,7 +13,7 @@ Please feel free to add ideas and comments to this section, which will be create
         * Query caching
         * Page pool 
 
-        _Both currently on tips and tricks page. _
+        Both currently on tips and tricks page.
 
     * Serialising data with Railo Server
     * Object-oriented CFML
