@@ -68,22 +68,22 @@ Sometimes you want to hide from users of your site, what underlying technology y
 
 1. Go to existing application.cfc or create one, if there is more than one, do this for every application.cfc or extend a cfc in every application.cfc with the following function: 
 
-    <cffunction name="onRequest" output="yes">
-        <cfargument name="path">
-        <cfset var local.ext=mid(arguments.path,len(arguments.path)-2,3)>
-        <!--- extension asp is used for cfm calls --->
-        <cfif local.ext EQ "asp">
-            <cfset var local.pathmod=mid(arguments.path,1,len(arguments.path)-3)&"cfm">
-        <!--- extension php is used for cfc calls --->
-        <cfelseif local.ext EQ "php">
-            <cfset var local.pathmod=mid(arguments.path,1,len(arguments.path)-3)&"cfc">
-        <cfelse>
-            <cfset local.pathmod=arguments.path>
-        </cfif>
-        <cfsetting showdebugoutput="no">
-        <cfinclude template="#local.pathmod#">
-        <cfreturn true>
-    </cffunction>
+        <cffunction name="onRequest" output="yes">
+            <cfargument name="path">
+            <cfset var local.ext=mid(arguments.path,len(arguments.path)-2,3)>
+            <!--- extension asp is used for cfm calls --->
+            <cfif local.ext EQ "asp">
+                <cfset var local.pathmod=mid(arguments.path,1,len(arguments.path)-3)&"cfm">
+            <!--- extension php is used for cfc calls --->
+            <cfelseif local.ext EQ "php">
+                <cfset var local.pathmod=mid(arguments.path,1,len(arguments.path)-3)&"cfc">
+            <cfelse>
+                <cfset local.pathmod=arguments.path>
+            </cfif>
+            <cfsetting showdebugoutput="no">
+            <cfinclude template="#local.pathmod#">
+            <cfreturn true>
+        </cffunction>
 
 1. Restart Railo 
 
