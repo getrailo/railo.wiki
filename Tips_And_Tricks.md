@@ -42,12 +42,13 @@ And then the context is available at runtime without having to restart the engin
 
 So my Resin directory looks like this:
  
-* resin
-** hosts
-*** Client1
-**** host.xml
-*** Client2
-**** host.xml
+    resin
+        hosts
+            Client1
+                host.xml
+            Client2
+                host.xml
+
 etc.
 
 ## Hide the fact you are running Railo from users  
