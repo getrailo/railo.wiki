@@ -1,11 +1,11 @@
-## New Tags in Railo
-Below you will find a list of tags that are only available in Railo and are not part of the CMFL standard.
+## New Tags in Railo Server
+Below you will find a list of tags that are only available in Railo and are not part of the CFML standard.
 
 ### cfadmin 
-The tag cfadmin is used in the web and server administrator to manage and edit Railo settings. Further <cfadmin> [http://wiki.getrailo.org/wiki/3-1-Tags:CFAdmin documentation] is available.
+The tag `cfadmin` is used in the web and server administrator to manage and edit Railo Server settings. Further <cfadmin> [http://wiki.getrailo.org/wiki/3-1-Tags:CFAdmin documentation] is available.
 
 ### cfimap 
-This works exactly the same way as the cfmail tag. It has the same attributes.
+This works exactly the same way as the `cfmail` tag. It has the same attributes.
 
 The Internet Message Access Protocol or IMAP is one of two of the most prevalent Internet standard protocols for e-mail retrieval, the other being POP3. Virtually all modern e-mail clients and servers support both protocols as a means of transferring e-mail messages from a server, such as those used by Gmail, to a client, such as Mozilla Thunderbird and Microsoft Outlook.
 
@@ -18,7 +18,7 @@ Analog to the method `getPageContext().forward()` (Java-Doc PageContext). Leads 
 The tag `cffinally` inside a cftry/cfcatch block will always be executed, no matter whether an error occurred or not. It is used in the following way:
 
     <cftry>
-	    code that might produce an error
+        code that might produce an error
         <cfcatch>
             catch a certain error
         </cfcatch>
@@ -27,13 +27,13 @@ The tag `cffinally` inside a cftry/cfcatch block will always be executed, no mat
         </cffinally>
     </cftry>
 
-It can be used in order to close a file for example.
+It can be used in order to close a file, for example.
 
 ### cfvideoplayer 
-The tag `cfvideoplayer` allows you to display a video in flash (flv) format. It includes the complete functionality to display the player with the necessary html code. Read more on the multimedia functionality.
+The tag `cfvideoplayer` allows you to display a video in Flash (FLV) format. It includes the complete functionality to display the player with the necessary HTML code. Read more on the multimedia functionality.
 
 #### cfvideoplayerparam 
-The tag `cfvideoplayerparam` is needed when you want to display a playlist in your flash player. Read more on the multimedia functionality.
+The tag `cfvideoplayerparam` is needed when you want to display a playlist in your Flash player. Read more on the multimedia functionality.
 
 ### cfwhile 
 Simplification of the tag `<cfloop contition="cont">`, analog to the CFScript `while` loop.
