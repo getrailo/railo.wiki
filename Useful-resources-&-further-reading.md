@@ -1,6 +1,6 @@
 ## Websites
 
-[getRailo.com](http://getrailo.com) -Home of Railo Technologies GmbH, the folks responsible for making Railo Open Source possible.
+[getRailo.com](http://getrailo.com) - Home of Railo Technologies GmbH, the folks responsible for making Railo Open Source possible.
 
 [getRailo.org](http://www.getrailo.org/) - The open source project website.
 
@@ -23,5 +23,7 @@
 [Mailing List Rules](Mailing_List_Rules)
 
 ## Blogs
+
+[Official Railo blog](http://blog.getrailo.com/)
 
 ## Books
