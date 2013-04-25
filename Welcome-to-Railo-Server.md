@@ -106,4 +106,4 @@ The [[Developing with Railo Server]] section is currently being developed. Pleas
 
 ### Non-technical FAQs
 
-1. Railo Server licensing
+1. [[Railo Server licensing]]
