@@ -56,7 +56,7 @@ If you're new to Railo Server, you might want to read a bit more about [[why Rai
 
 ### [[Developing with Railo Server]]
 
-* _Please see section below_
+The [[Developing with Railo Server]] section is currently being developed. Please add your ideas and topics to the page.
 
 ### [[Deploying Railo Server apps]]
 
