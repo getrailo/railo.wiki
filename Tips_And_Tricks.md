@@ -59,18 +59,19 @@ etc.
 ## Hide the fact you are running Railo from users  
 
 Sometimes you want to hide from users of your site, what underlying technology you are using. This takes a few steps:
-# Go to railo admin settings/error and replace error template with a custom error template that is plain or looks like an ASP or PHP error page, or of course, whatever template you want.
-# Add <cfsetting showdebugoutput="no"> at the top of this template.
-# Go to railo admin settings/output and remove flag "Output Railo version"
-# Go to WEB-INF/web.xml or etc/webdefault.xml or config/appdefault.xml depending on which servlet container you are running
-# Change all existing servlet-mappings from servlet "CFMLServlet" as follows
-# Replace  cfm, with asp and cfc with php or whatever you want. e.g: <source lang="xml">
+
+1. Go to railo admin settings/error and replace error template with a custom error template that is plain or looks like an ASP or PHP error page, or of course, whatever template you want.
+1. Add <cfsetting showdebugoutput="no"> at the top of this template.
+1. Go to railo admin settings/output and remove flag "Output Railo version"
+1. Go to WEB-INF/web.xml or etc/webdefault.xml or config/appdefault.xml depending on which servlet container you are running
+1. Change all existing servlet-mappings from servlet "CFMLServlet" as follows
+1. Replace  cfm, with asp and cfc with php or whatever you want. e.g: <source lang="xml">
     <servlet-mapping>
         <servlet-name>CFMLServlet</servlet-name>
         <url-pattern>*.asp</url-pattern>
     </servlet-mapping>
 </source>
-# Go to existing application.cfc or create one, if there is more than one, do this for every application.cfc or extend a cfc in every application.cfc with the following function: <source lang="coldfusion">
+1. Go to existing application.cfc or create one, if there is more than one, do this for every application.cfc or extend a cfc in every application.cfc with the following function: <source lang="coldfusion">
     <cffunction name="onRequest" output="yes">
         <cfargument name="path">
         <cfset var local.ext=mid(arguments.path,len(arguments.path)-2,3)>
@@ -88,7 +89,7 @@ Sometimes you want to hide from users of your site, what underlying technology y
         <cfreturn true>
     </cffunction>
 </source>
-# Restart railo 
+1. Restart Railo 
 
 ## Getting the column list of a query object, case-sensitive! 
 It's really simple:
