@@ -1,6 +1,8 @@
 == Non-Technical FAQ ==
 
-* [Railo Server licensing](RailoLicense)
+=== How is Railo Server licenced? ===
+
+Please see the section on [Railo Server licensing](RailoLicense) for all licensing information.
 
 * [[Help:ReportIt|Q: How do I report a bug?]]
 === Why are there 2 domains for Railo ( getrailo.com & getrailo.org )? What purpose does it serve other than to confuse us? ===
