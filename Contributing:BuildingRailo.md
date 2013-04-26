@@ -1,8 +1,8 @@
-=Building from source=
+#Building from source=
 
 This is documentation supplied by the community - the official build documentation can be found at - https://github.com/getrailo/railo"
 
-== Before you get started ==
+## Before you get started 
 
 Before you start building Railo from source, you are going to need a few things installed on your machine:
 
@@ -11,7 +11,7 @@ Before you start building Railo from source, you are going to need a few things 
 # A Git client, any client will do. The demo here will be using the command line client to keep it simple http://git-scm.com/. There is also the EGit plugin for Eclipse for you to commit your changes locally and create patch files for submission http://www.eclipse.org/egit/
 # A running Railo installation in which to test your new patch file http://www.getrailo.org/index.cfm/download/
 
-=== Get the source code from git://github.com/getrailo/railo.git ===
+### Get the source code from git://github.com/getrailo/railo.git 
 
 The main way to get the code for Railo is to clone it with git. So at a command line (or using your favourite client) clone the source of the project into a folder on your computer:
 
@@ -27,7 +27,8 @@ after a little while you should see something like:
 	Resolving deltas: 100% (7162/7162), done.
 
 That's it! you have downloaded all the source code for Railo!
-=== Setup Eclipse for JVM JDK5 ===
+
+### Setup Eclipse for JVM JDK5 
 
 Currently we build Railo with JDK5, so you need to setup Eclipse to use that JVM as default.  You can do this by going to:
 
@@ -37,7 +38,7 @@ Here you can click "Add..." to add the JRE 5 and select the checkbox to make it 
 
 Note: On OSX this will be under "/System/Library/Frameworks/JavaVM.framework/Versions/1.5.0/Home"
 
-=== Import the code into Eclipse ===
+### Import the code into Eclipse 
 
 Start up Eclipse, if you haven't already, and go to the menu
 
@@ -52,7 +53,8 @@ Select the root folder where you cloned the source and Eclipse should find the f
 	Railo-Loader
 
 Click finish and you now should have all your projects nicely imported into your Eclipse workspace.
-=== Fixing the build paths ===
+
+### Fixing the build paths 
 
 Now that you have imported the projects you will see some exclamation marks next to each project, we shall go and fix those as follows:
 
@@ -62,7 +64,8 @@ Now that you have imported the projects you will see some exclamation marks next
 # Repeat the process above for the Railo-Loader project
 
 There might also be under "Libraries" an entry that says 'JRE System Library [1.5.0] unbound' which you will need to remove and click "Add Library..." select a JRE System Library and select the "Workspace default JRE (JVM 1.50)" which we added in step 3.
-=== Setting your build version ===
+
+### Setting your build version 
 
 Now that we have the projects imported we need to set the build version for our brand new version of Railo. To do this you need to edit the following file in the Railo-Core project:
 
@@ -83,7 +86,8 @@ So for this example, we are going to change the number entry to:
 	number=3.1.2.118
 
 As you create new builds of Railo you will want to be increase the version number so you can see which patches you have applied.
-=== Setting up the Compile server ===
+
+### Setting up the Compile server 
 
 As part of the build process we need to setup an instance of Railo (as mentioned previously in the requirements). This example uses the railo-3.1.2.001-railo-express-macosx.zip that you can obtain from http://www.getrailo.org/index.cfm/download/ which is using the Jetty server. You can use the appropriate express version for your OS.
 
@@ -96,7 +100,8 @@ to point to the directory where the Railo-CFML project is, for example:
 # Log into the Railo Administrator by going to: http://localhost:8888/railo-context/admin/web.cfm and set a password
 # Edit /Railo-Core/build.properties to add the URL of our compile script:
 	railo.url=http://localhost:8888/compileAdmin.cfm
-=== Building Railo ===
+	
+### Building Railo 
 Open up the Railo Source project and right click on "build.xml" and select:
 	Run As > Ant Build
 This will kick of the process of building your patch file and will take a few seconds, if all goes well you will get something like:
@@ -106,7 +111,7 @@ This will kick of the process of building your patch file and will take a few se
 
 Right-click on the Railo-Core project and select "Refresh", you should now see a new folder called "dist" with file inside called "3.1.2.118.rc" (or whatever the version number you setup in Info.ini). Well done! This is your patch file that you can apply to your server!
 
-=== Deploying your new build ===
+### Deploying your new build 
 
 Now that you have your patch file, all you have to do is copy it from the "railo/railo-java/railo-core/dist" folder to your current running Railo server, to the folder "your-railo-server/lib/railo-server/patches" and restart the server.
 
@@ -116,7 +121,7 @@ Version Railo 3.1.2.118 final
 
 Well done!  You have now built Railo!
 
-=== Posting patches and fixes ===
+### Posting patches and fixes 
 
 If you have modified the code and want to submit a patch, you should post your issues at the JIRA bug tracker: https://jira.jboss.org/browse/RAILO
 
@@ -124,12 +129,12 @@ If you have modified the code and want to submit a patch, you should post your i
 
 There are some problems on OS X Snow Leopard, especially when dealing with the fact that you don't actually have Java 1.5.0 which is required to build the source, there are work rounds for this, see: http://chxor.chxo.com/post/183013153/installing-java-1-5-on-snow-leopard
 
-    Download the official Java package from Apple, ?Java for Mac OS X 10.5 Update 7� dated May 18, 2010.
+    Download the official Java package from Apple, ?Java for Mac OS X 10.5 Update 7? dated May 18, 2010.
 
     Then use the excellent shareware utility Pacifist to open the downloaded JavaForMacOSX10.5Update4.pkg file.
 
     How to install
-# First use Finder to go to System > Library > Frameworks > JavaVM.framework > Versions and delete the two aliases (symlinks) >�1.5� and �1.5.0�. Don�t skip this step, because otherwise the extraction will follow the symlinks and overwrite the contents of the 1.6.0 folder, oops.
+# First use Finder to go to System > Library > Frameworks > JavaVM.framework > Versions and delete the two aliases (symlinks) >?1.5? and ?1.5.0?. Don?t skip this step, because otherwise the extraction will follow the symlinks and overwrite the contents of the 1.6.0 folder, oops.
 # In Pacifist, drill down into Contents > System > Library > Frameworks > JavaVM.framework > Versions.
 # In Pacifist, select 1.5 and 1.5.0, right-click, and chose Install to Default Location
 
