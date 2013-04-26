@@ -58,10 +58,10 @@ Click finish and you now should have all your projects nicely imported into your
 
 Now that you have imported the projects you will see some exclamation marks next to each project, we shall go and fix those as follows:
 
-# Right click on Railo-Core -> Build Path -> Configure Build Path... you should see a number of errors in the Libraries tab
-# Select all the erroneous paths (about 92) since they are missing, and Remove them. Making sure not to remove the JRE System Library
-# We shall now re-add the Jars. Click on Add External Jars... and select the path to /railo-java/libs and select all the jar files click ok, and click ok again.
-# Repeat the process above for the Railo-Loader project
+* Right click on Railo-Core -> Build Path -> Configure Build Path... you should see a number of errors in the Libraries tab
+* Select all the erroneous paths (about 92) since they are missing, and Remove them. Making sure not to remove the JRE System Library
+* We shall now re-add the Jars. Click on Add External Jars... and select the path to /railo-java/libs and select all the jar files click ok, and click ok again.
+* Repeat the process above for the Railo-Loader project
 
 There might also be under "Libraries" an entry that says 'JRE System Library [1.5.0] unbound' which you will need to remove and click "Add Library..." select a JRE System Library and select the "Workspace default JRE (JVM 1.50)" which we added in step 3.
 
@@ -91,14 +91,14 @@ As you create new builds of Railo you will want to be increase the version numbe
 
 As part of the build process we need to setup an instance of Railo (as mentioned previously in the requirements). This example uses the railo-3.1.2.001-railo-express-macosx.zip that you can obtain from http://www.getrailo.org/index.cfm/download/ which is using the Jetty server. You can use the appropriate express version for your OS.
 
-# Once unzipped, open "/railo-3.1.2.001-railo-express-macosx/contexts/railo.xml" and change:
+* Once unzipped, open "/railo-3.1.2.001-railo-express-macosx/contexts/railo.xml" and change:
 	<Set name="resourceBase"><SystemProperty name="jetty.home" default="."/>/webroot/</Set>
 to point to the directory where the Railo-CFML project is, for example:
 	<Set name="resourceBase">/Users/markdrew/Projects/railo/railo-cfml/</Set>
 
-# Start the server by either double clicking on start or start.bat files.
-# Log into the Railo Administrator by going to: http://localhost:8888/railo-context/admin/web.cfm and set a password
-# Edit /Railo-Core/build.properties to add the URL of our compile script:
+* Start the server by either double clicking on start or start.bat files.
+* Log into the Railo Administrator by going to: http://localhost:8888/railo-context/admin/web.cfm and set a password
+* Edit /Railo-Core/build.properties to add the URL of our compile script:
 	railo.url=http://localhost:8888/compileAdmin.cfm
 	
 ### Building Railo 
@@ -134,9 +134,9 @@ There are some problems on OS X Snow Leopard, especially when dealing with the f
     Then use the excellent shareware utility Pacifist to open the downloaded JavaForMacOSX10.5Update4.pkg file.
 
     How to install
-# First use Finder to go to System > Library > Frameworks > JavaVM.framework > Versions and delete the two aliases (symlinks) >?1.5? and ?1.5.0?. Don?t skip this step, because otherwise the extraction will follow the symlinks and overwrite the contents of the 1.6.0 folder, oops.
-# In Pacifist, drill down into Contents > System > Library > Frameworks > JavaVM.framework > Versions.
-# In Pacifist, select 1.5 and 1.5.0, right-click, and chose Install to Default Location
+* First use Finder to go to System > Library > Frameworks > JavaVM.framework > Versions and delete the two aliases (symlinks) >?1.5? and ?1.5.0?. Don?t skip this step, because otherwise the extraction will follow the symlinks and overwrite the contents of the 1.6.0 folder, oops.
+* In Pacifist, drill down into Contents > System > Library > Frameworks > JavaVM.framework > Versions.
+* In Pacifist, select 1.5 and 1.5.0, right-click, and chose Install to Default Location
 
 Also if you get an error like:
 	java.lang.UnsatisfiedLinkError: Cannot load 32-bit SWT libraries on 64-bit JVM
