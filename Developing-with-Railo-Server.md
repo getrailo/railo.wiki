@@ -3,6 +3,8 @@
 ### CFML tags
 [CFML tags](Documentation:4_0:Tags_and_Functions#tags)
 
+[New tags](New-tags-in-Railo)
+
 [Enhanced tags](Enhanced_Tags)
 
 [Unsupported tags / tags with limited support](CFML-Tags-that-are-not-supported)
