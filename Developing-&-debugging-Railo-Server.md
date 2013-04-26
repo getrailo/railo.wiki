@@ -1,8 +1,8 @@
-[Contributor's Agreement][[Contributing:Contributor's-Agreement]]
+[Contributor's Agreement](Contributing%3AContributor's-Agreement)
 
-[Building Railo from Source](Contributing:BuildingRailo)
+[Building Railo from Source](Contributing%3ABuildingRailo)
 
-[Developing / Debugging Railo](Contributing:DevelopingRailo)
+[Developing / Debugging Railo](Contributing%3ADevelopingRailo)
 
 ## Developing Railo Server FAQs
 ## Railo Server source code
