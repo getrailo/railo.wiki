@@ -7,6 +7,9 @@ Want to get started with Railo Server straight away?  Our [[Getting started with
 If you're new to Railo Server, you might want to read a bit more about [[why Railo Server's great]], otherwise feel free to get stuck into the documentation.  Remember, there's always help available -- see the section [[How to get help]] to find out more.
 
 ## Railo Server documentation
+
+If you see any errors and omissions, please let us know via the Railo Server mailing list.  If you think the documentation's missing something, just add your ideas to the documentation [[Todo]] page... or feel free to contribute some documentation!
+
 ### [[Getting to know Railo Server]]
 
 1. What do you get with Railo Server?
