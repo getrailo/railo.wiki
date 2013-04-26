@@ -1,6 +1,6 @@
 =Building from source=
 
-{{{Messagebox message="This is documentation supplied by the community - the official build documentation can be found at - https://github.com/getrailo/railo" type="info"}}}
+This is documentation supplied by the community - the official build documentation can be found at - https://github.com/getrailo/railo"
 
 == Before you get started ==
 
@@ -124,12 +124,12 @@ If you have modified the code and want to submit a patch, you should post your i
 
 There are some problems on OS X Snow Leopard, especially when dealing with the fact that you don't actually have Java 1.5.0 which is required to build the source, there are work rounds for this, see: http://chxor.chxo.com/post/183013153/installing-java-1-5-on-snow-leopard
 
-    Download the official Java package from Apple, ?Java for Mac OS X 10.5 Update 7” dated May 18, 2010.
+    Download the official Java package from Apple, ?Java for Mac OS X 10.5 Update 7ï¿½ dated May 18, 2010.
 
     Then use the excellent shareware utility Pacifist to open the downloaded JavaForMacOSX10.5Update4.pkg file.
 
     How to install
-# First use Finder to go to System > Library > Frameworks > JavaVM.framework > Versions and delete the two aliases (symlinks) >“1.5” and “1.5.0”. Don’t skip this step, because otherwise the extraction will follow the symlinks and overwrite the contents of the 1.6.0 folder, oops.
+# First use Finder to go to System > Library > Frameworks > JavaVM.framework > Versions and delete the two aliases (symlinks) >ï¿½1.5ï¿½ and ï¿½1.5.0ï¿½. Donï¿½t skip this step, because otherwise the extraction will follow the symlinks and overwrite the contents of the 1.6.0 folder, oops.
 # In Pacifist, drill down into Contents > System > Library > Frameworks > JavaVM.framework > Versions.
 # In Pacifist, select 1.5 and 1.5.0, right-click, and chose Install to Default Location
 
