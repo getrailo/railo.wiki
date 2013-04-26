@@ -1,4 +1,4 @@
-Here follows a description of all Railo functions that do not exist in or differ from the CFML standard (ACF 8).
+Here is a description of all Railo functions that do not exist in or differ from the CFML standard.
 
 == Unsupported functions ==
 The following functions are currently not supported under Railo:
