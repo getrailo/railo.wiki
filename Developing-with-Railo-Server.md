@@ -8,6 +8,8 @@
 
 [General deviations from CFML](General_Deviations)
 
+[Directory placeholders & how to use them](Configuration:directory_placeholders)
+
 ### CFML tags
 [CFML tags](Documentation:4_0:Tags_and_Functions#tags)
 
