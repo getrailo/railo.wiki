@@ -15,6 +15,7 @@ Please feel free to add ideas and comments to this section, which will be create
 
         Both currently on tips and tricks page.
 
+    * Locking
     * Serialising data with Railo Server
     * Object-oriented CFML
         * Railo Server magic functions
