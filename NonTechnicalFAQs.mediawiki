@@ -1,4 +1,4 @@
-== Non-Technical FAQ ==
+== Non-Technical FAQs ==
 
 === How is Railo Server licensed? ===
 
