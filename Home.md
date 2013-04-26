@@ -115,6 +115,4 @@ Information currently on the page:
 1. Web & Server Administrator Plugins
 1. Developing Railo Server FAQs
 
-### Non-technical FAQs
-
-1. [Railo Server licensing](RailoLicense)
+### [Non-technical FAQs](NonTechnicalFAQs)
