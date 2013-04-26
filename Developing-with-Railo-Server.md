@@ -1,6 +1,6 @@
-## Tags & functions
+## CFML language in Railo Server
 
-### CFML language in Railo Server
+### CFML language & syntax
 
 [Language & syntax differences](Language_And_Syntax_Differences)
 
