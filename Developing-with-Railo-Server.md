@@ -52,14 +52,7 @@ Please feel free to add ideas and comments to this section, which will be create
         * Implicity conversions
     * ORM
     * Event gateways
-    * Compatibility with CFML
-        * Unsupported functions
-        * Enhanced functions
-        * General deviations
-        * Language & syntax differences
-    * New tags in Railo
-    * Tag reference
-    * Function reference
+
     * Application.cfc & application settings
     * CGI scope reference
     * Reserved words
@@ -100,6 +93,3 @@ Please feel free to add ideas and comments to this section, which will be create
     * Unit testing & continuous integration with Railo Server
     * Debugging
         * Changing dump template
-    * How to get help
-        * Mailing lists
-        * Reporting bugs
