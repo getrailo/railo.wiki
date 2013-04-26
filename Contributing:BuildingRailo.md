@@ -1,4 +1,4 @@
-#Building from source=
+#Building from source
 
 This is documentation supplied by the community - the official build documentation can be found at - https://github.com/getrailo/railo"
 
@@ -125,7 +125,7 @@ Well done!  You have now built Railo!
 
 If you have modified the code and want to submit a patch, you should post your issues at the JIRA bug tracker: https://jira.jboss.org/browse/RAILO
 
-== Problems on OS X Snow Leopard ==
+## Problems on OS X Snow Leopard
 
 There are some problems on OS X Snow Leopard, especially when dealing with the fact that you don't actually have Java 1.5.0 which is required to build the source, there are work rounds for this, see: http://chxor.chxo.com/post/183013153/installing-java-1-5-on-snow-leopard
 
