@@ -100,12 +100,12 @@ The [[Developing with Railo Server]] section is currently being developed. Pleas
 
 ### [[Developing & debugging Railo Server]]
 
-1. Developing Railo Server FAQs
-1. Railo Server source code
-1. Building Railo Server from source
-1. Railo Server Bug Tracker
-1. Railo Server Feature Request Tracker
 1. Contributor's Agreement
+1. Building Railo Server from source
+1. Developing / debugging Railo
+1. Railo Server Issue Tracker
+1. Web & Server Administrator Plugins
+1. Developing Railo Server FAQs
 
 ### Non-technical FAQs
 
