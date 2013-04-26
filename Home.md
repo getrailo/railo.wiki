@@ -61,6 +61,14 @@ If you spot any errors, please let the team know via the [Railo Server Mailing L
 
 The [[Developing with Railo Server]] section is currently being developed. Please add your ideas and topics to the page.
 
+Information currently on the page: 
+
+* CFML tags
+* CFML functions
+* Enhanced tags & functions
+* Unsupported tags & functions
+
+
 ### [[Deploying Railo Server apps]]
 
 1. Securing Railo Server 
