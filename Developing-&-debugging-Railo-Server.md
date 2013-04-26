@@ -7,6 +7,8 @@
 ## Developing Railo Server FAQs
 ## Railo Server source code
 ## Railo Server Bug Tracker
+[Railo Server Bug Tracker](https://issues.jboss.org/browse/RAILO)
+
 ## Railo Server Feature Request Tracker
 
 * [[Contributing:AdminPlugins| Web and Server Administrator Plugins]]
