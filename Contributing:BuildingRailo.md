@@ -145,7 +145,7 @@ Also if you get an error like:
 
 see http://www.agynamix.de/blog/run-32bit-swt-apps-from-eclipse-in-snow-leopard/
 
-== Installing Java 1.5 on recent releases of Ubuntu ==
+## Installing Java 1.5 on recent releases of Ubuntu 
 Users of Ubuntu (and likely other Linux distros) will likely need to work around the fact that the Ubuntu repositories no longer contain Java 5 AKA 1.5, only Java 6.  One such workaround (from http://leonardo-pinho.blogspot.com/2010/11/java-15-no-ubuntu-1010.html):
 
     # add the Hardy repositories
