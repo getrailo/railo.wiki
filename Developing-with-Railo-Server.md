@@ -5,14 +5,14 @@
 
 [Enhanced tags](Enhanced_Tags)
 
-Unsupported tags
+[Unsupported tags / tags with limited support](CFML-Tags-that-are-not-supported)
 
 ### CFML functions
 [CFML functions](Documentation:4_0:Tags_and_Functions#functions)
 
 Enhanced functions
 
-Unsupported functions
+[Unsupported functions / functions with limited support](CFML-Functions-that-are-NOT-supported)
 
 ##  Ideas for this page
 
