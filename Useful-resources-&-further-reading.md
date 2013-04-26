@@ -8,6 +8,8 @@
 
 [Issue Tracker](https://jira.jboss.org/jira/browse/RAILO) - The issue tracker at Jboss.org
 
+Before you post issues, please read up on [reporting bugs](Tutorial:Reporting_Bugs)
+
 [YouTube Channel](http://www.youtube.com/getrailo) - Railo video tutorials and hangouts.
 
 [Railo Custom Search Engine](http://www.google.com/cse/home?cx=008286055597328033440:3fq4tbznrjo) - A custom search engine looking at Railo websites only.
