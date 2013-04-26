@@ -1,4 +1,3 @@
-## New Tags in Railo Server
 Below you will find a list of tags that are only available in Railo and are not part of the CFML standard.
 
 ### cfadmin 
