@@ -4,10 +4,8 @@
 
 [Developing / Debugging Railo](Contributing%3ADevelopingRailo)
 
-## Railo Server source code
-
 [Railo Server Issue Tracker](https://issues.jboss.org/browse/RAILO)
 
-* [[Contributing:AdminPlugins| Web and Server Administrator Plugins]]
+[Web and Server Administrator Plugins](Contributing%3AAdminPlugins)
 
-## Developing Railo Server FAQs
+[[Developing Railo Server FAQs]]
