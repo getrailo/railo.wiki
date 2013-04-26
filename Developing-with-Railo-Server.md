@@ -1,3 +1,21 @@
+## Tags & functions
+
+### CFML tags
+[CFML tags](Documentation:4_0:Tags_and_Functions#tags)
+
+[Enhanced tags](Enhanced_Tags)
+
+Unsupported tags
+
+### CFML functions
+[CFML functions](Documentation:4_0:Tags_and_Functions#functions)
+
+Enhanced functions
+
+Unsupported functions
+
+##  Ideas for this page
+
 Please feel free to add ideas and comments to this section, which will be created when the structure has been defined.
 
 * Notes & ideas for the developing applications section
