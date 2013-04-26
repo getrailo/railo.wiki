@@ -1,5 +1,9 @@
 ## Tags & functions
 
+### CFML language differences
+
+[Language & syntax differences](Language_And_Syntax_Differences)
+
 ### CFML tags
 [CFML tags](Documentation:4_0:Tags_and_Functions#tags)
 
@@ -12,7 +16,7 @@
 ### CFML functions
 [CFML functions](Documentation:4_0:Tags_and_Functions#functions)
 
-Enhanced functions
+[Enhanced functions](Enhanced-Functions)
 
 [Unsupported functions / functions with limited support](CFML-Functions-that-are-NOT-supported)
 
