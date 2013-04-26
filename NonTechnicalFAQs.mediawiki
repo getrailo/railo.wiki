@@ -2,7 +2,7 @@
 
 === How is Railo Server licensed? ===
 
-Please see the section on [[Railo Server licensing|RailoLicense]] for all licensing information.
+Please see the section on [[RailoLicense|Railo Server licensing]] for all licensing information.
 
 === Why are there 2 domains for Railo ( getrailo.com & getrailo.org )? What purpose does it serve other than to confuse us? ===
 We're certainly not trying to confuse anyone, but there is an important distinction between the two domains.  Railo Technologies follows the same model that JBoss offers. JBoss.com is the commercial side of JBoss; it offers products and support.  JBoss.org is the community side of JBoss, and is where the open source lives.
