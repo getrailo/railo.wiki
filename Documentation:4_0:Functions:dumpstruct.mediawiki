@@ -1,7 +1,7 @@
 = dumpstruct =
 __TOC__
 == Description ==
-<nowiki>creates out of given object dump infomration as struct</nowiki>
+<nowiki>creates out of given object dump information as struct</nowiki>
 == Type ==
 java
 == Category ==
