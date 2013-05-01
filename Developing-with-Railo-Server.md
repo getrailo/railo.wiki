@@ -31,42 +31,51 @@
 Please feel free to add ideas and comments to this section, which will be created when the structure has been defined.
 
 * Notes & ideas for the developing applications section
+    * Reference
+        * Tags
+        * Functions
+        * Reserved words
+        * General differences between ACF & Railo Server
+        * Application.cfc & application settings
+        * Scopes
+            * Available scopes
+            * CGI scope reference
+
     * Concepts
-    * Tags and functions
+        * Mail (i.e. cfmail)
+        * Caching
+            * Query caching
+            * Page pool 
+
+            Both currently on tips and tricks page.
+ 
+        * Locking
+        * Serialising data with Railo Server
+        * Object-oriented CFML
+            * Railo Server magic functions
+            * Implicit conversions
+        * ORM
+        * Event gateways
+
     * Practices
+        * Integration with other systems, e.g. databases, message queues & search engines
+        * Design patterns in Railo Server
+        * Best practices / Railo Server architectural patterns
+        * Secure development
+        * Unit testing & continuous integration with Railo Server
+        * Debugging
+            * Changing dump template
 
     * Tutorials
         * Using Java libraries in Railo Server
 
-    * Mail (i.e. cfmail)
-    * Caching
-        * Query caching
-        * Page pool 
-
-        Both currently on tips and tricks page.
-
-    * Locking
-    * Serialising data with Railo Server
-    * Object-oriented CFML
-        * Railo Server magic functions
-        * Implicity conversions
-    * ORM
-    * Event gateways
-
-    * Application.cfc & application settings
-    * CGI scope reference
-    * Reserved words
-    * Integration with other systems, e.g. databases, message queues & search engines
-    * Design patterns in Railo Server
     * Sample applications
         * This could be examplar code samples
-    * Best practices / Railo Server architectural patterns
+
     * Description of Railo Server language features
-    * General differences between ACF & Railo Server
     * Railo-Server-only concepts
         * File system types
         * Railo Server resource bundles
-        * Directory placeholders
         * Working with Caches
         * Working with Datasources
         * Working with Resources (and Mappings)
@@ -88,8 +97,4 @@ Please feel free to add ideas and comments to this section, which will be create
                 * etc
             * Building your own extensions
         * Creating your own Event Gateway types
-    * Secure development
     * Editors / IDEs
-    * Unit testing & continuous integration with Railo Server
-    * Debugging
-        * Changing dump template
