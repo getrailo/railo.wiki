@@ -11,4 +11,3 @@
 * [[TIPS:BuildRailoFromSource | Q: How can I build Railo from the source?]]
 * [[TIPS:TemplateCache | Q: Why isn't the template cache being cleared like it should?]]
 * Where are the Railo Javadocs? [http://getrailo.org/javadoc getrailo.org/javadoc]
-* What license does Railo use? [[RailoLicense|LGPL v.2.1]]
