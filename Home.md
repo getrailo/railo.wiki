@@ -116,7 +116,7 @@ Information currently on the page:
 1. Web & Server Administrator Plugins
 1. Developing Railo Server FAQs
 
-### [FAQs](FAQs)
+### [[FAQs]]
 
 1. Technical FAQs
 1. Non-technical FAQs
