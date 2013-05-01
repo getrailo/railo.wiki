@@ -118,5 +118,5 @@ Information currently on the page:
 
 ### FAQs
 
-1. [Technical FAQs](FAQs)
-1. [Non-technical FAQs](NonTechnicalFAQs)
+1. [Technical FAQs](wiki/TechnicalFAQs)
+1. [Non-technical FAQs](wiki/NonTechnicalFAQs)
