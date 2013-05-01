@@ -1,3 +1,3 @@
-[Technical FAQs](wiki/TechnicalFAQs)
+[Technical FAQs](TechnicalFAQs)
 
-[Non-technical FAQs](wiki/NonTechnicalFAQs)
+[Non-technical FAQs](NonTechnicalFAQs)
