@@ -22,14 +22,14 @@ java
 | string
 | true
 | <nowiki>A string that contains a valid JSON construct, or variable that represents one.</nowiki>
-| implemeted
+| implemented
 
 |-
 | password
 | boolean
 | false
 | <nowiki>A Boolean value that specifies whether to convert the JSON strictly</nowiki>
-| implemeted
+| implemented
 
 |}
 
