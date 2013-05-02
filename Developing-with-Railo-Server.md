@@ -43,6 +43,7 @@ Please feel free to add ideas and comments to this section, which will be create
         * Description of Railo Server language features
 
     * Concepts
+        * Application lifecycle
         * Mail (i.e. cfmail)
         * Caching
             * Query caching
