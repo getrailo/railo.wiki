@@ -1,6 +1,6 @@
 ## CFML language in Railo Server
 
-### CFML language & syntax
+### CFML language & environment reference
 
 [Language & syntax differences](Language_And_Syntax_Differences)
 
@@ -31,7 +31,7 @@
 Please feel free to add ideas and comments to this section, which will be created when the structure has been defined.
 
 * Notes & ideas for the developing applications section
-    * Reference
+    * Language & environment reference
         * Tags
         * Functions
         * Reserved words
@@ -40,6 +40,7 @@ Please feel free to add ideas and comments to this section, which will be create
         * Scopes
             * Available scopes
             * CGI scope reference
+        * Description of Railo Server language features
 
     * Concepts
         * Mail (i.e. cfmail)
@@ -50,51 +51,49 @@ Please feel free to add ideas and comments to this section, which will be create
             Both currently on tips and tricks page.
  
         * Locking
-        * Serialising data with Railo Server
+        * Serialising data
         * Object-oriented CFML
             * Railo Server magic functions
             * Implicit conversions
         * ORM
         * Event gateways
+        * Railo-Server-only concepts
+            * File system types
+            * Railo Server resource bundles
+            * Working with Caches
+            * Working with Datasources
+            * Working with Resources (and Mappings)
+            * Writing CFSCRIPT vs Tags
+              * CFSCRIPT based tags
+        * Enhancing Railo Server 
+            * Creating built-in tags
+            * Creating built-in functions
+            * Extending Railo Server with Java
+                * Where to install external libraries
+            * Extending Railo Server with CFXs (deprecated really?) 
+            * Railo Server Extensions
+                * Using Railo Server Extensions
+                * Available extensions
+                    * CouchDB
+                    * Membase
+                    * MongoDB
+                    * Infinispan
+                    * etc
+                * Building your own extensions
+            * Creating your own Event Gateway types
 
     * Practices
         * Integration with other systems, e.g. databases, message queues & search engines
-        * Design patterns in Railo Server
-        * Best practices / Railo Server architectural patterns
+        * Design patterns
+        * Best practices / architectural patterns
         * Secure development
-        * Unit testing & continuous integration with Railo Server
+        * Unit testing & continuous integration
         * Debugging
             * Changing dump template
+        * Editors / IDEs
 
-    * Tutorials
+    * Tutorials & samples
         * Using Java libraries in Railo Server
+        * Sample applications
+        * Examplar code samples
 
-    * Sample applications
-        * This could be examplar code samples
-
-    * Description of Railo Server language features
-    * Railo-Server-only concepts
-        * File system types
-        * Railo Server resource bundles
-        * Working with Caches
-        * Working with Datasources
-        * Working with Resources (and Mappings)
-        * Writing CFSCRIPT vs Tags
-          * CFSCRIPT based tags
-    * Enhancing Railo Server 
-        * Creating built-in tags
-        * Creating built-in functions
-        * Extending Railo Server with Java
-            * Where to install external libraries
-        * Extending Railo Server with CFXs (deprecated really?) 
-        * Railo Server Extensions
-            * Using Railo Server Extensions
-            * Available extensions
-                * CouchDB
-                * Membase
-                * MongoDB
-                * Infinispan
-                * etc
-            * Building your own extensions
-        * Creating your own Event Gateway types
-    * Editors / IDEs
