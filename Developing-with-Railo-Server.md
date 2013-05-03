@@ -43,7 +43,7 @@ Please feel free to add ideas and comments to this section, which will be create
         * Description of Railo Server language features
 
     * Concepts
-        * Application lifecycle
+        * [Application Lifecycle](Application-Lifecycle)
         * Mail (i.e. cfmail)
         * Caching
             * Query caching
@@ -60,10 +60,10 @@ Please feel free to add ideas and comments to this section, which will be create
             * Implicit conversions
         * ORM
         * Event gateways
-        * Using Railo Server virtual filesystems
+        * [Using Railo Server virtual filesystems](File-System-Types)
         * Railo-Server-only concepts
             * Railo Server resource bundles
-            * Working with Resources (and Mappings)
+            * [Working with Resources and Mappings](Railo-Resources)
         * Writing CFScript vs Tags
             * CFScript based tags
         * Enhancing Railo Server 
