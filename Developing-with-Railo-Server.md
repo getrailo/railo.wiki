@@ -43,12 +43,17 @@ Please feel free to add ideas and comments to this section, which will be create
 
 * Concepts
     * [Application Lifecycle](Application-Lifecycle)
-    * Mail (i.e. cfmail)
+    * Mail (i.e. cfmail, cfpop, cfimap, mail-related tips)
     * Caching
+        * Template caching
+        * Partial template caching
+        * User caches
+
         * Query caching
         * Page pool 
 
         Both currently on tips and tricks page.
+
     * Database access & datasources        
     * Locking
     * Threading
