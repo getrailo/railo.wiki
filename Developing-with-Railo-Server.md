@@ -30,70 +30,69 @@
 
 Please feel free to add ideas and comments to this section, which will be created when the structure has been defined.
 
-* Notes & ideas for the developing applications section
-    * Language & environment reference
-        * Tags
-        * Functions
-        * Reserved words
-        * General differences between ACF & Railo Server
-        * Application.cfc & application settings
-        * Scopes
-            * Available scopes
-            * CGI scope reference
-        * Description of Railo Server language features
+* Railo Server language & environment reference
+    * Tags
+    * Functions
+    * Reserved words
+    * General differences between ACF & Railo Server
+    * Application.cfc & application settings
+    * Scopes
+        * Available scopes
+        * CGI scope reference
+    * Description of Railo Server language features
 
-    * Concepts
-        * [Application Lifecycle](Application-Lifecycle)
-        * Mail (i.e. cfmail)
-        * Caching
-            * Query caching
-            * Page pool 
+* Concepts
+    * [Application Lifecycle](Application-Lifecycle)
+    * Mail (i.e. cfmail)
+    * Caching
+        * Query caching
+        * Page pool 
 
-            Both currently on tips and tricks page.
-        * Database access & datasources        
-        * Locking
-        * Threading
-        * Scheduling
-        * Serialising data
-        * Object-oriented CFML
-            * Railo Server magic functions
-            * Implicit conversions
-        * ORM
-        * Event gateways
-        * [Using Railo Server virtual filesystems](File-System-Types)
-        * Railo-Server-only concepts
-            * Railo Server resource bundles
-            * [Working with Resources and Mappings](Railo-Resources)
-        * Writing CFScript vs Tags
-            * CFScript based tags
-        * Enhancing Railo Server 
-            * Creating built-in tags
-            * Creating built-in functions
-            * Extending Railo Server with Java
-                * Where to install external libraries
-            * Extending Railo Server with CFXs (deprecated really?) 
-            * Railo Server Extensions
-                * Using Railo Server Extensions
-                * Available extensions
-                    * CouchDB
-                    * Membase
-                    * MongoDB
-                    * Infinispan
-                    * etc
-                * Building your own extensions
-            * Creating your own Event Gateway types
+        Both currently on tips and tricks page.
+    * Database access & datasources        
+    * Locking
+    * Threading
+    * Scheduling
+    * Serialising data
+    * Object-oriented CFML
+        * Railo Server magic functions
+        * Implicit conversions
+    * ORM
+    * Event gateways
+    * [Using Railo Server virtual filesystems](File-System-Types)
+    * Railo-Server-only concepts
+        * Railo Server resource bundles
+        * [Working with Resources and Mappings](Railo-Resources)
+    * Writing CFScript vs Tags
+        * CFScript based tags
+    * Enhancing Railo Server 
+        * Creating built-in tags
+        * Creating built-in functions
+        * Extending Railo Server with Java
+            * Where to install external libraries
+        * Extending Railo Server with CFXs (deprecated really?) 
+        * Railo Server Extensions
+            * Using Railo Server Extensions
+            * Available extensions
+                * CouchDB
+                * Membase
+                * MongoDB
+                * Infinispan
+                * etc
+            * Building your own extensions
+        * Creating your own Event Gateway types
 
-    * Practices
-        * Integration with other systems, e.g. databases, message queues & search engines
-        * Design patterns
-        * Best practices / architectural patterns
-        * Secure development
-        * Unit testing & continuous integration
-        * Debugging
-            * Changing dump template
-        * Editors / IDEs
+* Practices
+    * Integration with other systems, e.g. databases, message queues & search engines
+    * Design patterns
+    * Best practices / architectural patterns
+    * Secure development
+    * Unit testing & continuous integration
+    * Debugging
+        * Changing dump template
+    * Editors / IDEs
 
-    * Tutorials & samples
-        * Using Java libraries in Railo Server
-        * Sample applications
-        * Examplar code samples
+* Tutorials & samples
+    * Using Java libraries in Railo Server
+    * Sample applications
+    * Examplar code samples
