@@ -4,6 +4,8 @@
 
 [Language & syntax differences](Language_And_Syntax_Differences)
 
+[[Member functions]]
+
 [Reserved words](Reserved-Words)
 
 [General deviations from CFML](General_Deviations)
@@ -70,7 +72,12 @@ Please feel free to add ideas and comments to this section, which will be create
         * [Working with Resources and Mappings](Railo-Resources)
     * Writing CFScript vs Tags
         * CFScript based tags
+    * Closures
+    * Member functions
     * Enhancing Railo Server 
+        * Writing custom tags
+            * in CFML 
+            * in CFScript
         * Creating built-in tags
         * Creating built-in functions
         * Extending Railo Server with Java
