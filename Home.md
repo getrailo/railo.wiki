@@ -8,7 +8,7 @@ If you're new to Railo Server, you might want to read a bit more about [[why Rai
 
 ## Railo Server documentation
 
-If you spot any errors, please let the team know via the [Railo Server Mailing List](http://groups.google.com/group/railo/).  If you think the documentation's missing something, just add your ideas to the [documentation todo](todo) page... or feel free to contribute some documentation!
+If you spot any errors, please let the team know via the [Railo Server Mailing List](http://groups.google.com/group/railo/).  If you think the documentation's missing something, just add your ideas to the [documentation todo](wiki/todo) page... or feel free to contribute some documentation!
 
 ### [[Getting to know Railo Server]]
 
