@@ -1,6 +1,6 @@
-## CFML language in Railo Server
+## Railo Server language & environment reference
 
-### CFML language & environment reference
+### CFML language in Railo Server
 
 [Language & syntax differences](Language_And_Syntax_Differences)
 
