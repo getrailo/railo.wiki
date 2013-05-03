@@ -50,22 +50,22 @@ Please feel free to add ideas and comments to this section, which will be create
             * Page pool 
 
             Both currently on tips and tricks page.
- 
+        * Database access & datasources        
         * Locking
+        * Threading
+        * Scheduling
         * Serialising data
         * Object-oriented CFML
             * Railo Server magic functions
             * Implicit conversions
         * ORM
         * Event gateways
+        * Using Railo Server virtual filesystems
         * Railo-Server-only concepts
-            * File system types
             * Railo Server resource bundles
-            * Working with Caches
-            * Working with Datasources
             * Working with Resources (and Mappings)
-            * Writing CFSCRIPT vs Tags
-              * CFSCRIPT based tags
+        * Writing CFScript vs Tags
+            * CFScript based tags
         * Enhancing Railo Server 
             * Creating built-in tags
             * Creating built-in functions
@@ -97,4 +97,3 @@ Please feel free to add ideas and comments to this section, which will be create
         * Using Java libraries in Railo Server
         * Sample applications
         * Examplar code samples
-
