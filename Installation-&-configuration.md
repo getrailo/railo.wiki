@@ -5,7 +5,7 @@
 Express version
 Tomcat installer
 ### Advanced installations
-[WAR deployment](Installation:WARFileDeployment)
+[WAR deployment](wiki/Installation:WARFileDeployment)
 
 JAR deployment
 
@@ -15,7 +15,7 @@ JAR deployment
 ### Upgrading from Railo Server 3 to Railo Server 4
 ### Third-party libraries in Railo Server
 ### Translations
-Can you help translate the installer's prompts into other languages?  If you'd like to contribute, please check our [open languages](Installation:installerdocumentation:translationteam) and get started... it won't take long!
+Can you help translate the installer's prompts into other languages?  If you'd like to contribute, please check our [open languages](wiki/Installation:installerdocumentation:translationteam) and get started... it won't take long!
 
 ## Configuration
 ### [About web.xml](Configuration:web.xml)
