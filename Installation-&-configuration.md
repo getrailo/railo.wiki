@@ -18,6 +18,7 @@ JAR deployment
 ### Installation troubleshooting
 
 [Railo Server installer release notes](Installation%3aInstallerDocumentation%3aReleaseNotes)
+[Reporting problems & suggesting features](Installation%3AInstallerDocumentation%3ADevContact)
 
 ### Contexts, domains & aliases
 
@@ -36,4 +37,3 @@ Can you help translate the installer's prompts into other languages?  If you'd l
 [About web.xml](Configuration%3Aweb.xml)
 
 ### Third-party libraries in Railo Server
-
