@@ -3,11 +3,10 @@
 
 If you want to know more about using Railo Server without a web server, find out more about it in our [[Railo Server & web servers]] page.
 
+### Basic installations
+[Railo Express](Installation%3AExpressJetty) - a simple download-unpack-and-go version of Railo Server
 
-### Basic installation guides
-[Express version](Installation%3AExpressJetty) - a simple download-unpack-and-go version of Railo Server
-
-Tomcat installer - the most common Railo Server installation, supplied with Apache Tomcat
+Railo Server installer - the most common Railo Server installation, supplied with Apache Tomcat
 
 ### Advanced installations
 [WAR deployment](Installation%3AWARFileDeployment) - a simple way of deploying Railo Server to a servlet container of your choice that supports WAR files.
@@ -17,6 +16,8 @@ JAR deployment
 ### Testing your installation
 
 ### Installation troubleshooting
+
+[Railo Server installer release notes](Installation%3aInstallerDocumentation%3aReleaseNotes)
 
 ### Contexts, domains & aliases
 
