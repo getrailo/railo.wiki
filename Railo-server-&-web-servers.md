@@ -1,4 +1,4 @@
-## How Railo Server works with web servers
+## How Railo Server works with web servers 
 
 We think of web servers as simply serving up HTML and graphics, and application servers as doing all the "complex stuff"... but the distinction between what application servers do and what web servers do can be blurred.  In many ways, they can do elements of each others' work. 
 
