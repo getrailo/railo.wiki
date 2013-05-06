@@ -60,7 +60,7 @@ Blog Posts, Walkthroughs, etc
 
 ==== Linux ====
 * CentOS
-** Railo blog: [http://www.railo.ch/blog/index.cfm/2008/11/12/Installing-ResinRailo-on-CentOS Installing Resin/Railo on CentOS]
+** Railo blog: [http://www.railo.ch/blog/index.cfm/2008/11/12/Installing-ResinRailo-on-CentOS Installing Resin/Railo on CentOS] DEAD LINK
 ** Gary Gilbert's blog: [http://www.garyrgilbert.com/blog/index.cfm/2008/11/5/Installing-Railo-3-on-Linux-CentOS-Part-1 Installing Railo 3 on Linux (CentOS)]
 * Suse
 ** Gary Gilbert's blog: [http://www.garyrgilbert.com/blog/index.cfm/2009/2/14/Installing-Railo-3-on-SUSE-10-with-Apache2-and-Tomcat-Part-1 Installing Railo 3 on SUSE 10 with Apache2 and Tomcat]
