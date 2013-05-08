@@ -56,7 +56,8 @@ Please feel free to add ideas and comments to this section, which will be create
 
         Both currently on tips and tricks page.
 
-    * Database access & datasources        
+    * Database access & datasources
+    * Exception handling 
     * Locking
     * Threading
     * Scheduling
@@ -108,3 +109,4 @@ Please feel free to add ideas and comments to this section, which will be create
     * Using Java libraries in Railo Server
     * Sample applications
     * Examplar code samples
+
