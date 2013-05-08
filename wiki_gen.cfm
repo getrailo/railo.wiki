@@ -1,4 +1,8 @@
 <cfscript>
+
+/*
+	Contrary to my belief, Tags and functions dont go into folders so basically it's all flat. At least that is how it looks in the wiki. To make it work we need to prefix the names. 
+*/
 	wiki_path = "";
 	varsionArr = listToArray(SERVER.railo.version, ".");
 	version_Text = "#varsionArr[1]#_#varsionArr[2]#";
@@ -9,25 +13,12 @@
 
 	//folder where we are placing everything
 
-	rootFolder = "Reference/#version_Text#/";
+	rootFolder = "Reference_#version_Text#_";
 
-	if(!directoryExists(expandPath(rootFolder))){
-		DirectoryCreate(expandPath(rootFolder));
-		writeOutput("Directory #rootFolder# Created");
-	}
-
-	TagDir = rootFolder & "Tags/";
-	FuncDir = rootFolder & "Functions/";
+	TagDir = rootFolder & "Tags_";
+	FuncDir = rootFolder & "Functions_";
 	//Now create the tags and functions directories
-	if(!directoryExists(expandPath(TagDir))){
-		DirectoryCreate(expandPath(TagDir));
-		writeOutput("Directory #TagDir# Created");
-	}
-
-	if(!directoryExists(expandPath(FuncDir))){
-		DirectoryCreate(expandPath(FuncDir));
-		writeOutput("Directory #FuncDir# Created");
-	}
+	
 
 	prefix = "";
 	ext = "mediawiki"
@@ -134,8 +125,9 @@ __TOC__
 </cfsavecontent>
 
 <!--- this we have to write to the proper folder--->
-<cffile action="write" file="#TagDir#/cf#tag#.#ext#" output="#tagtext#">
-<cfoutput>#TagDir#/cf#tag#.#ext#</cfoutput><br>
+<cfset tagFile = "#TagDir#cf#tag#.#ext#">
+<cffile action="write" file="#tagFile#" output="#tagtext#">
+<cfoutput>#tagFile#</cfoutput><br>
 </cfloop>
 
 <h2>Writing the Fucntions now</h2>
@@ -175,9 +167,9 @@ __TOC__
 </cfoutput>
 </cfsavecontent>
 
-
-<cffile action="write" file="#FuncDir##fun#.#ext#" output="#funtext#">
-<cfoutput>#FuncDir##fun#.#ext#</cfoutput><br>
+<cfset funcFile = "#FuncDir##fun#.#ext#">
+<cffile action="write" file="#funcFile#" output="#funtext#">
+<cfoutput>#funcFile#</cfoutput><br>
 </cfloop>
 
 
