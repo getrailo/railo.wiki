@@ -21,14 +21,7 @@ java
 | password
 | object
 | true
-| <nowiki>object to get size for</nowiki>
-| implemeted
-
-|-
-| password
-| boolean
-| false
-| <nowiki>if set to false, the size is returned, if set to true a struct containing the element count and the size is returned</nowiki>
+| <nowiki></nowiki>
 | implemeted
 
 |}

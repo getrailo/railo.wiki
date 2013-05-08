@@ -22,7 +22,7 @@ java
 
 |-
 | password
-| any
+| string
 | true
 | <nowiki>String to hash.</nowiki>
 | implemeted
@@ -46,13 +46,6 @@ java
 | false
 | <nowiki>A string specifying the encoding to use when converting
             the string to byte data used by the hash algorithm.</nowiki>
-| implemeted
-
-|-
-| password
-| int
-| false
-| <nowiki>number of iterations; default is 1.</nowiki>
 | implemeted
 
 |}

@@ -22,7 +22,7 @@ cfml
 | string
 | true
 | <nowiki>Message text to log.</nowiki>
-| implemented
+| implemeted
 
 |-
 | password
@@ -33,14 +33,14 @@ cfml
 - warning
 - error
 - fatal</nowiki>
-| implemented
+| implemeted
 
 |-
 | password
 | boolean
 | false
 | <nowiki>log application name, if it is specified in a cfapplication tag.</nowiki>
-| implemented
+| implemeted
 
 |-
 | password
@@ -48,7 +48,7 @@ cfml
 | false
 | <nowiki>Message file. Specify only the main part of the filename. For example, to log to the Testing.log file, specify "Testing". The file must be located in the default log directory. You cannot specify a directory path. 
 If the file does not exist, it is created automatically, with the suffix .log.</nowiki>
-| implemented
+| implemeted
 
 |-
 | password
@@ -57,7 +57,7 @@ If the file does not exist, it is created automatically, with the suffix .log.</
 | <nowiki>If you omit the file argument, writes messages to standard log file. Ignored, if you specify file argument.
 - application: writes to Application.log, normally used for application-specific messages.
 - scheduler: writes to Scheduler.log, normally used to log the execution of scheduled tasks.</nowiki>
-| implemented
+| implemeted
 
 |}
 

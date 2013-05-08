@@ -26,7 +26,7 @@ java
 
 |-
 | password
-| object
+| string
 | true
 | <nowiki>The item that we are looking for in the array</nowiki>
 | implemeted

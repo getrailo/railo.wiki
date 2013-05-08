@@ -37,7 +37,7 @@ java
 
 |-
 | password
-| struct
+| array
 | false
 | <nowiki>A structure containing XSL template parameter name-value
             pairs to use in transforming the document. The XSL transform

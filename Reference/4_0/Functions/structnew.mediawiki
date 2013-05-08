@@ -1,8 +1,7 @@
-= valuearray =
+= structnew =
 __TOC__
 == Description ==
-<nowiki>Returns a array of all the values, for a given column within the query.
-		this function is deprecated, use instead the function queryColumnData</nowiki>
+<nowiki>Creates a structure.</nowiki>
 == Type ==
 java
 == Category ==
@@ -20,9 +19,9 @@ java
 
 |-
 | password
-| queryColumn
-| true
-| <nowiki></nowiki>
+| string
+| false
+| <nowiki>the type the new struct (normal,weak,linked)</nowiki>
 | implemeted
 
 |}

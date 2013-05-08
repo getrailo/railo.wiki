@@ -30,13 +30,6 @@ java
 | implemeted
 
 |-
-| authtype
-| string
-| false
-| <nowiki>authentication type for a request with username and password, valid values are "BASIC" (default) and "NTLM"</nowiki>
-| implemeted
-
-|-
 | result
 | string
 | false
@@ -108,13 +101,6 @@ java
 | string
 | false
 | <nowiki>The name to assign to a query if the a query is constructed from a file.</nowiki>
-| implemeted
-
-|-
-| domain
-| string
-| false
-| <nowiki>The domain to authenticate within. this attribute is only used when authenication type is "NTLM"</nowiki>
 | implemeted
 
 |-
@@ -191,13 +177,6 @@ java
 | <nowiki>Full URL of the host name or IP address of the server on which the file resides. The URL must be
 	an absolute URL, including the protocol (http or https) and hostname. It may optionally contain a port
 	number. Port numbers specified in the url attribute override the port attribute.</nowiki>
-| implemeted
-
-|-
-| workstation
-| string
-| false
-| <nowiki>The workstation the authentication request is originating from. Essentially, the computer name for this machine. this attribute is only used when authenication type is "NTLM"</nowiki>
 | implemeted
 
 |-

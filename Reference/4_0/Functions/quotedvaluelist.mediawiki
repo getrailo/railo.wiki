@@ -1,8 +1,7 @@
 = quotedvaluelist =
 __TOC__
 == Description ==
-<nowiki>Returns a quoted list of all the values, for a given column within the query, delimited by the value given.
-		this function is deprecated, use instead the function queryColumnData</nowiki>
+<nowiki>Returns a quoted list of all the values, for a given column within the query, delimited by the value given</nowiki>
 == Type ==
 java
 == Category ==
@@ -20,7 +19,7 @@ java
 
 |-
 | password
-| queryColumn
+| variable_string
 | true
 | <nowiki>Name of an executed query and column. Separate query name and column name with a period.</nowiki>
 | implemeted

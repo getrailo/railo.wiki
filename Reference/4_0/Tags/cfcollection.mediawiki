@@ -35,7 +35,7 @@ java
 | path
 | string
 | false
-| <nowiki>Absolute path to a Lucene collection.</nowiki>
+| <nowiki>Absolute path to a Verity/Lucene/SOLR collection.</nowiki>
 | implemeted
 
 |-
@@ -56,8 +56,9 @@ java
 | language
 | string
 | false
-| <nowiki>language the collection is based on: possible values are:
-		english,german,russian,dutch,french,italian,norwegian,portuguese,spanish,brazilian,chinese,greek,thai,danish,japanese,norwegian,korean</nowiki>
+| <nowiki>Options are listed in Usage section. Requires the
+            appropriate (European or Asian) Verity Locales language
+            pack.</nowiki>
 | implemeted
 
 |-

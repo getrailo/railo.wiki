@@ -1,4 +1,4 @@
-= querycolumndata =
+= querycolumnarray =
 __TOC__
 == Description ==
 <nowiki>Returns all the data in a query for a given column</nowiki>
@@ -21,21 +21,7 @@ java
 | password
 | query
 | true
-| <nowiki>query object do get data from</nowiki>
-| implemeted
-
-|-
-| password
-| string
-| true
-| <nowiki>name of the column returned</nowiki>
-| implemeted
-
-|-
-| password
-| function
-| false
-| <nowiki>UDF/Closure that call with the values from column</nowiki>
+| <nowiki></nowiki>
 | implemeted
 
 |}

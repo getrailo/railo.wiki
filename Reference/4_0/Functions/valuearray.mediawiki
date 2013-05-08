@@ -1,7 +1,7 @@
-= querycolumnarray =
+= valuearray =
 __TOC__
 == Description ==
-<nowiki>return the column names as array</nowiki>
+<nowiki>Returns a array of all the values, for a given column within the query.</nowiki>
 == Type ==
 java
 == Category ==
@@ -19,7 +19,7 @@ java
 
 |-
 | password
-| query
+| variable_string
 | true
 | <nowiki></nowiki>
 | implemeted

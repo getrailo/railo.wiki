@@ -44,7 +44,7 @@ java
 | contextbytes
 | number
 | false
-| <nowiki>The maximum number of bytes Lucene returns in the
+| <nowiki>The maximum number of bytes Verity returns in the
             context summary.
             Default: 300</nowiki>
 | implemeted
@@ -90,7 +90,7 @@ java
 | suggestions
 | string
 | false
-| <nowiki>Specifies whether Lucene returns spelling suggestions
+| <nowiki>Specifies whether Verity/SOLR returns spelling suggestions
             for possibly misspelled words.</nowiki>
 | implemeted
 
@@ -116,7 +116,7 @@ java
 | contextpassages
 | number
 | false
-| <nowiki>The number of passages/sentences Lucene returns in
+| <nowiki>The number of passages/sentences Verity returns in
             the context summary (that is, the context column of
             the results).
             Default: 3</nowiki>
@@ -160,7 +160,7 @@ java
 | string
 | false
 | <nowiki>The name of a result set from an existing set of search
-            results. Lucene searches the result set for criteria
+            results. Verity searches the result set for criteria
             without regard to the previous search score or rank.
             Use this attribute to implement searching within result
             sets.</nowiki>

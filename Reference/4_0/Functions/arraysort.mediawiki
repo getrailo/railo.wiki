@@ -50,13 +50,6 @@ if you define a closure/function, the closure/function must accept 2 parameters 
 - desc: descending sort order.</nowiki>
 | implemeted
 
-|-
-| password
-| boolean
-| false
-| <nowiki>if true it does a locale sensitive sorting.</nowiki>
-| implemeted
-
 |}
 
 == Example Usage ==
