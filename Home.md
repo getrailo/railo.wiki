@@ -65,8 +65,7 @@ The [[Developing with Railo Server]] section is currently being developed. Pleas
 Information currently on the page: 
 
 * CFML syntax differences, reserved words, etc. 
-* CFML tags
-* CFML functions
+* [CFML tags & functions](Tags_and_Functions)
 * Enhanced tags & functions
 * Unsupported tags & functions
 
@@ -100,6 +99,10 @@ Information currently on the page:
 1. Administrating Railo Server with CFADMIN
 1. Upgrading your Railo Server version
 	* Patching Railo Server behind a proxy
+
+### [Railo Server Extensions](extensions:overview)
+1.	Writing Extensions
+1. 	Current Extensions
 	
 ### [[Useful resources & further reading]]
 
