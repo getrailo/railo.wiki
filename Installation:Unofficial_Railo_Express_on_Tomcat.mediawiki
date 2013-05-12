@@ -1,10 +1,12 @@
-== RAILO EXPRESS (TOMCAT) MAC OS X INSTALL (Unofficial) ==
+== Railo Express (Apache Tomcat) Mac OS X Install (Unofficial) ==
 
 Railo is a high speed open source CFML engine with a very intuitive admin interface to manage all your settings. You can test it in minutes on your Mac OS X desktop with the following install.
 
 Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's provided by Kai Koenig ([http://bloginblack.de], [http://twitter.com/AgentK]) and updated whenever deemed necessary. Feel free to use and provide feedback.
 
 Note: You need to have a working installation of Java 6 or Java 7 on your machine. On OS X that would ''usually'' be the case.
+
+Note: Those bundles will most likely also work on Linux and Windows - the only reason I'm calling them "...for OS X" is because that's the only platform I'm testing them on at this stage.
 
 Versions available:
 
