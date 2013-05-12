@@ -6,17 +6,27 @@ Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's prov
 
 Note: You need to have a working installation of Java 6 or Java 7 on your machine. On OS X that would ''usually'' be the case.
 
-Current version:
+Versions available:
 
 '''Tomcat 7.0.39 and Railo 4.0.4.001'''
+[https://mega.co.nz/#!m0IUhYDR!abAZeAh-dukXRw8EpMHV8lWAhGpyXuiyHhpvrNouaKw]
 
-1. Go to [https://mega.co.nz/#!m0IUhYDR!abAZeAh-dukXRw8EpMHV8lWAhGpyXuiyHhpvrNouaKw] and download the following file: Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39.zip
+'''Tomcat 7.0.40 and Railo 4.0.4.001'''
+[https://mega.co.nz/#!6sx3GIrT!LJRexzWxkbQItSg_PdaRaEgsSDhzNzglO6y-Sjz__tk]
+
+'''Tomcat 7.0.40 and Railo 4.1.0.004'''
+[https://mega.co.nz/#!25ZiFZaL!Q-RzyFRjWz43Xdy7senMmSHHi1wNFgj2cywGyv9X1Tk]
+
+'''Tomcat 7.0.40 and Railo 4.1.0.009'''
+[https://mega.co.nz/#!f94nnI7a!MuHpoltxQANMISy6l7b8Gx_iZJw8hTf-e5wZ4s4QLrg]
+
+1. Go to the download URL of your choice from the above list and download the respective file. You will end up with something along the lines of railo_Express_{railo_version}_Apache_Tomcat_{tomcat_version}.zip
 
 2. Move the downloaded Railo Express zip file to a folder of your choice (I usually use /Applications) and unzip it.
 
-3. You should now have a folder titled 'Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39'
+3. You should now have a folder titled 'railo_Express_{railo_version}_Apache_Tomcat_{tomcat_version}'
 
-4. Rename the 'Railo_Express_4.0.4.001_Apache_Tomcat_7.0.39' folder to 'railo' and delete the zip file.
+4. Rename the 'railo_Express_{railo_version}_Apache_Tomcat_{tomcat_version}' folder to 'railo' and delete the zip file.
 
 5. You have to use the Terminal application to start and stop Railo Express Tomcat on Mac OSX. In your Applications folder, scroll down to the Utilities folder and open the application Terminal.app.
 
