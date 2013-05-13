@@ -65,7 +65,7 @@ The [[Developing with Railo Server]] section is currently being developed. Pleas
 Information currently on the page: 
 
 * CFML syntax differences, reserved words, etc. 
-* [CFML tags & functions](wiki/Tags_and_Functions)
+* CFML tags & functions
 * Enhanced tags & functions
 * Unsupported tags & functions
 
