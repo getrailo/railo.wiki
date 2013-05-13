@@ -22,9 +22,11 @@ In the CFML standard a boolean will be converted into the above values only in c
 * false into "No"
 
 '''Example:'''
-	<cfoutput>#true#</cfoutput>
-Output Railo and CFML Standard: ''true''
-	<cfoutput>#1 EQ 1#</cfoutput>
-Output Railo: ''true''
+<cfoutput>#true#</cfoutput>
 
-Output CFML Standard: ''Yes''
+* Output Railo and CFML Standard: ''true''
+
+<cfoutput>#1 EQ 1#</cfoutput>
+
+* Output Railo: ''true''
+* Output CFML Standard: ''Yes''
