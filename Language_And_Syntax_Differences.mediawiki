@@ -22,6 +22,7 @@ In the CFML standard a boolean will be converted into the above values only in c
 * false into "No"
 
 '''Example:'''
+
 <cfoutput>#true#</cfoutput>
 
 * Output Railo and CFML Standard: ''true''
