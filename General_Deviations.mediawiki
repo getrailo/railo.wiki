@@ -14,3 +14,6 @@ It is also possible to set custom tag directories and component directories to b
 
 === Railo Archive ===
 Railo cannot read files that were encrypted by other CFML Engines. In order to nevertheless protect the own Codes Railo Archive (.ra) can be used. These make it possible to deploy codes ready compiled and in the case of RAS without the initial Source-Code. The only disadvantage of this method is in this case (.ras) errors which showed up during exploration no longer include source information. 
+
+=== SOAP WebServices ===
+Railo 4 uses Apache Axis [http://axis.apache.org/axis/] to consume and generate webservices. Adobe CF uses Axis1 up to version 9, and starting with version 10 it uses both Axis1 and Axis2 [http://axis.apache.org/axis2/java/core/]. Therefore consuming SOAP webservices that rely on features supported only by Axis2 will not work.
