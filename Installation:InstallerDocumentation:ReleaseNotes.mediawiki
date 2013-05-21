@@ -3,6 +3,11 @@
 |-
 | __TOC__
 |}
+== Railo 4.0.4.001 pl2 ==
+Railo 4.0.4.001 pl2 was released May 21st, 2013
+
+* [UPDATE] Linux: Implemented fix for "Error in math expression" error: [https://github.com/utdream/CFML-Installers/issues/48 Issue 48] (jordan)
+
 == Railo 4.0.4.001 pl1 ==
 Railo 4.0.4.001 pl1 was released April 3rd, 2013
 
