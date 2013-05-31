@@ -4,7 +4,7 @@
 | __TOC__
 |}
 
-== Windows 2008 / IIS7 ==
+== Adding Sites to Windows/IIS7 ==
 
 As of Railo 3.3.2, the Railo Installers come bundled with the BonCode Connector for IIS and mod_cfml. These two modules together automate the process of configuring Tomcat. Configuring Tomcat manually is still possible, but no longer required.
 
