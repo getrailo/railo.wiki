@@ -4,7 +4,7 @@
 | __TOC__
 |}
 
-== Adding Sites ==
+== Adding Sites to Linux/Apache ==
 Adding sites to Linux when working with the installer can be summarized in two quick steps:<br />
 # Add site to Apache
 # Add site to Tomcat server.xml
