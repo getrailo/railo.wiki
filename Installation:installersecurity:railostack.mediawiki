@@ -29,6 +29,9 @@ If assets in the railo-context are not needed (ie: if you're not using cfform or
 === Ensure the JVM is up to Date ===
 Always ensure that your JVM is up to date to the latest JVM security baseline. Instructions for upgrading your JVM are available for both [https://github.com/getrailo/railo/wiki/Installation%3AInstallerDocumentation%3AMSUpgradingJRE Windows] and [https://github.com/getrailo/railo/wiki/Installation%3AInstallerDocumentation%3ALinUpgradingJRE Linux]
 
+You can subscribe to get email alerts for Java Security releases by following the instructions found here:
+http://www.oracle.com/technetwork/topics/security/securityemail-090378.html
+
 === Ensure Tomcat is up to Date ===
 Tomcat is the servlet engine that the Railo Installers use by default. From time to time, security issues are discovered and fixed within Tomcat. Therefore, it is a good idea to keep an eye on the Security Releases for Tomcat and apply them when needed.
 
