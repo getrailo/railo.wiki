@@ -40,7 +40,7 @@ If you do not find the answers you are looking for here, we encourage you to pos
 * [[Installation:InstallerDocumentation:LinSESURL| Configuring SES URL's]]
 
 === Railo Security Best Practices ===
-The following sections are intended for system administrators who want to deploy Railo, via the Railo Installer, in a secure but easy-to-follow way. This document is not intended to '''guarantee''' foolproof security, but rather serve as a set of guidelines for common security-minded best practices. It is important for the reader to understand that no system, no matter how well protected, will ever be 100% guaranteed secure; however, by following these simple guidelines the reader can ensure that their systems will deter the vast majority of common intrusion techniques.
+The following sections are intended for system administrators who want to deploy Railo, via the Railo Installer, in a secure but easy-to-follow way. This document is not intended to guarantee foolproof security, but rather serve as a set of guidelines for common security-minded best practices. It is important for the reader to understand that no system, no matter how well protected, will ever be 100% guaranteed secure; however, by following these simple guidelines the reader can ensure that their systems will deter the vast majority of common intrusion techniques.
 
 * [[Installation:InstallerSecurity:LinuxPrep| Preparing Your Server - Linux]]
 * [[Installation:InstallerSecurity:TheInstaller| Using the Railo Installer]]
