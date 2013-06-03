@@ -1,0 +1,16 @@
+
+
+== Credits and Contributors ==
+
+Authors:
+* Gert Franz (gert@getrailo.com)
+* Jordan Michaels (jordan@viviotech.net)
+
+Contributors:
+* Pete Freitag (pete@foundeo.com)
+* Matt Levine (matt@blueriver.com)
+* Luke Blodgett (luke@viviotech.net)
+* Brad Vogt (brad@viviotech.net)
+* Scott Noel-Hemming (scott@viviotech.net)
+* Brenton Maine (brenton@viviotech.net)
+* Jason Seerengan (jason@viviotech.net)
