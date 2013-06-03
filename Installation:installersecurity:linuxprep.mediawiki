@@ -1,0 +1,28 @@
+[[Installation:InstallerDocumentation| Documentation Home]]
+
+== Preparing Your Server - Linux ==
+The following guide is written with examples based on CentOS 6, but these examples and guidelines can and should be applied to your specific Operating System.
+
+=== Start with a "Blank Slate" ===
+It is recommended that your begin by installing a fresh copy of your Linux OS on to your server. The fresh copy of the Operating System will ensure that there are no lingering abnormalities in the system you'll be installing your Railo stack on to.
+
+It is also recommended that you perform a “minimal” install of your OS, as it will mean that only the bare minimum will be installed initially. Anything that you need to add you can add manually. This also means that you won't have any superfluous programs running or even available on the server itself, and again it will minimize the initial attack vectors available on your server.
+
+=== Start With a Very Minimal and Restrictive Firewall ===
+During most Linux installation processes, the installer will prompt you if you want to configure any initial firewall rules. It is recommended that you both enable the firewall, and only allow the most basic firewall exceptions, such as SSH access (port 21), HTTP access (port 80), and HTTPS access (443). Again, this will minimize the attack vectors that an attacker could exploit.
+
+Once the initial minimal firewall is configured by the installation process, you should only add rules as absolutely necessary and if you can, add incoming IP Address restrictions on them so that only connections coming from approved ranges will be able to connect. For example, the following rule (added by editing the /etc/sysconfig/iptables file which was created by the install process on CentOS 6) would restrict who can connect to your SSH port to only a specific Class-C range of IP Addresses:
+
+ -A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 22 -s 192.168.254.0/24 -j ACCEPT
+
+Note the line above, the “dport” or “Destination Port” is port 22, which is the default SSH port. Next, note the IP range we used as an example here, which is 192.168.254.0 – a very common internal network range. Please adjust the allowed IP ranges as necessary for your network.
+
+Once you've added or edited the line for the SSH port 22, don't forget to restart the iptables firewall with the following command (Again, using CentOS 6 as an example):
+
+ # /etc/init.d/iptables restart
+
+or...
+
+ # service iptables restart
+
+Whichever you prefer.
