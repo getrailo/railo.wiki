@@ -6,13 +6,19 @@
 
 To disable detailed error messages in Railo, log in to the Railo server administrator and go to Settings → Error → and select “error-public.cfm” from the drop down options. This will only display an extremely generic and uninformative error message to the end-users.
 
+[[http://img827.imageshack.us/img827/7108/railoerrormin.png|alt=minimal railo error messages]]
+
 === Ensure All Administrators for All Contexts Have Passwords Assigned and Use Captcha ===
 
 In the Railo Server Administrator, go to Security  → Password. From this screen you can set the passwords of all existing web contexts and enable captcha’s to prevent brute-forcing password breaking attempts on your Railo Server & Web Administrators
 
+[[http://img203.imageshack.us/img203/7388/railosetwebpass.png|alt=set railo admin passwords]]
+
 === Reduce Request Timeouts as Low as Possible ===
 
 To change the Request Timeout value, log in to the Railo server administrator and go to Settings → Application → Request Timout. It is recommended you change it from 50 seconds to about 10 or so. Experiment with this to make sure the request timeouts do not effect needed functionality that may exist in your application.
+
+[[http://img547.imageshack.us/img547/3927/requesttimeout.png|alt=reset request timeout]]
 
 === Ensure Railo's “Script-Protect” feature is enabled ===
 
@@ -28,11 +34,18 @@ Instead, try to keep as many variables as possible session-based, so they expire
 
 === Set Session Timeouts to as Low as Possible ===
 
-This helps free up RAM and prevents some forms of DoS attacks. You can configure session timeout values globally in the Railo Server Administrator  → Settings  → Application screen.
+This helps free up RAM and prevents some forms of DoS attacks. You can configure session timeout values globally in the Railo Server Administrator → Settings  → Scope screen.
+
+[[http://img9.imageshack.us/img9/6734/scopetimeouts.png|alt=scope timeout]]
+
+Setting all the available scopes to a value as low as possible is a good idea.
 
 === Keep Datasource Permissions Simple ===
 
 If you can, only enable SELECT, INSERT, UPDATE, and DELETE permissions. This will almost nullify SQL injection attacks. What commands are accepted by Railo is configurable for each DSN, and is controlled when you create or edit a DSN.
+
+[[http://img713.imageshack.us/img713/9346/minimaldbpermissions.png|alt=minimal database permissions]]
+
 
 === Use a Separate DB User for Each DSN ===
 
