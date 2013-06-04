@@ -23,12 +23,6 @@ Once you've added or edited the line for the SSH port 22, don't forget to restar
 
  # /etc/init.d/iptables restart
 
-or in Ubuntu:
-
- $ sudo service iptables restart
-
-Ubuntu will prompt you for your password, but Ubuntu usually does when you're performing a privileged task.
-
 === Install All Available Patches ===
 
 It is important to install all available patches as soon as possible on your new system. You can patch the system manually with the following commands if you're using CentOS:
