@@ -8,6 +8,8 @@ It is recommended that your begin by installing a fresh copy of your Linux OS on
 
 It is also recommended that you perform a “minimal” install of your OS, as it will mean that only the bare minimum will be installed initially. Anything that you need to add you can add manually. This also means that you won't have any superfluous programs running or even available on the server itself, and again it will minimize the initial attack vectors available on your server.
 
+[[http://img600.imageshack.us/img600/4236/centos6minimal.png|alt=centos 6 minimal]]
+
 === Start With a Very Minimal and Restrictive Firewall ===
 During most Linux installation processes, the installer will prompt you if you want to configure any initial firewall rules. It is recommended that you both enable the firewall, and only allow the most basic firewall exceptions, such as SSH access (port 21), HTTP access (port 80), and HTTPS access (443). Again, this will minimize the attack vectors that an attacker could exploit.
 
