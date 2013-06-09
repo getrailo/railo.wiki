@@ -47,7 +47,7 @@ If you spot any errors, please let the team know via the [Railo Server Mailing L
 
 ### [[Railo Server versions]]
 
-1. Version history (latest first)
+1. [Version History](http://www.getrailo.org/index.cfm/download/history/) (latest first)
 1. Upcoming versions
 1. Release notes
 1. How does Railo Sever vX compare with ACF vX? 
