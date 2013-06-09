@@ -45,7 +45,7 @@ If you spot any errors, please let the team know via the [Railo Server Mailing L
 1. Third-party libraries in Railo Server
 1. About web.xml
 
-### [[Railo Server versions]]
+### Railo Server Versions
 
 1. [Version History](http://www.getrailo.org/index.cfm/download/history/) (latest first)
 1. Upcoming versions
