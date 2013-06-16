@@ -6,7 +6,7 @@ Railo Express (Tomcat) on Mac OS X is currently an unofficial bundle that's prov
 
 Note: You need to have a working installation of Java 6 or Java 7 on your machine. On OS X that would ''usually'' be the case.
 
-Note: Those bundles will most likely also work on Linux and Windows - the only reason the refer to OS Xis because that's the only platform I'm testing them on at this stage. Reports from both Linux and Windows users of the bundles are very positive.
+Note: Those bundles will most likely also work on Linux and Windows - the only reason the pages heavily refers to OS X is because this is the only platform I'm fully testing them on at this stage. Reports from both Linux and Windows users are that the bundles work very well on both platforms, too.
 
 Versions available:
 
