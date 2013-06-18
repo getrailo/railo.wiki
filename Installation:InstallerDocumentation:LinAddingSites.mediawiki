@@ -4,12 +4,37 @@
 | __TOC__
 |}
 
-== Adding Sites to Linux/Apache ==
-Adding sites to Linux when working with the installer can be summarized in two quick steps:<br />
-# Add site to Apache
-# Add site to Tomcat server.xml
-The "Add site to Apache" part is usually taken care of by your control panel (since most linux hosting account use them), but it can be added manually. Adding a site to Tomcat's server.xml file is a little more tricky, but can be done relatively easy once you're familiar with it.<br .>
+== Adding Sites to Linux ==
+The Linux Railo Installer for Linux is designed to make it easy to add new sites to your system and have them function relatively well "out of the box". The following documentation describes the recommended steps for adding new sites to Linux systems using the Railo 4 Installers. Please check this documentation after major point releases as the process for adding may change as technology advances.
 
+=== Supported OS's ===
+The Railo Linux Installer fully supports modern and supported releases of Debian/Ubuntu and RHEL/CentOS installations in their native formats. If an OS is no longer supported by it's publishing organization, the Railo Distribution Team does not guarantee that it will be supported by our team. Some derivatives, or services that alter the base release of OS's (like Amazon Linux) and customize the kernel and/or included programs such as BASH, may not be supported, but we will make an effort to support them if there are several users attempting to use a specific OS version (like Amazon Linux) or release.
+
+=== Assumptions ===
+These instructions are going to assume that you're running Railo in a production environment under the "railo" user. Note that this is DIFFERENT then the default "root" user. If you're using the default "root" user, then many of the permissions we review below will not apply to you, as root has access to everything on a Linux system.
+
+Last, I'm going to assume we're running under Ubuntu in these examples. If you're running RHEL/CentOS, you do not need to "sudo" like many of the examples below show. Just leave that part off of your commands and you'll be fine.
+
+== Manually Adding Sites to Apache ==
+Adding a new site to Apache can be as easy as adding a new site to your control panel (Like [http://www.virtualmin.com/ VirtualMin]), or new sites can be added manually. The following documentation reviews the recommended process of manually adding a new site to Apache.
+
+=== Create a Directory ===
+The first thing you need to do to create a new site on your system is to create a directory where your files will be stored. There are many conventions you can follow, but for the purpose of being easy to integrate into other services, we recommend you follow the user-based method for creating sites. This method is useful if you need to integrate other user-based services, such as FTP or SSH. Using the method below, isolating services based on user accounts would be simple to do.
+
+Open a command-line window to your server and run the following commands (this is in Ubuntu):
+ $ sudo useradd -k getrailo
+ $ sudo mkdir -p /home/getrailo/public_html/WEB-INF
+ $ sudo chmod 755 /home/
+ $ sudo chmod 755 /home/getrailo
+ $ sudo chmod 755 /home/getrailo/public_html
+ $ sudo chown railo:railo /home/getrailo/public_html/WEB-INF/
+
+The first command creates the user and group (both named "getrailo") and creates the home directory in /home/getrailo/. The second command ensures that the skeleton home directory includes a public_html directory and the WEB-INF directory under it. Your site files would be stored in the public_html directory, and the WEB-INF directory is where Railo will store it's files for this site. Last, the "chmod" commands set the permissions to the site so that the ''railo'' user that Railo Server is running as will have access to it and will be able to write to the WEB-INF directory like it needs to.
+
+:::need to add paragraphs about railo/getrailo user and group permissions here:::
+
+
+old stuff that needs to be re-written is below... will try to finish tomorrow. -JM
 
 === Apache Configuration ===
 
@@ -103,5 +128,7 @@ Once you've updated your server.xml file, restart Tomcat/Railo and you should be
 <pre>
  sudo /etc/init.d/railo_ctl restart
 </pre>
+
+[[http://img607.imageshack.us/img607/5164/0iof.png|thumb]]
 
 [[Installation:InstallerDocumentation| Documentation Home]]
