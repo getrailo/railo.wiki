@@ -21,31 +21,109 @@ Adding a new site to Apache can be as easy as adding a new site to your control 
 === Create a Directory ===
 The first thing you need to do to create a new site on your system is to create a directory where your files will be stored. There are many conventions you can follow, but for the purpose of being easy to integrate into other services, we recommend you follow the user-based method for creating sites. This method is useful if you need to integrate other user-based services, such as FTP or SSH. Using the method below, isolating services based on user accounts would be simple to do.
 
+In the example below, I'm going to add a website called "utdream.org", with a user account ironically named "utdream". You will need to customize the username and the site name to the site that you're adding.
+
 Open a command-line window to your server and run the following commands (this is in Ubuntu):
- $ sudo useradd -k getrailo
- $ sudo mkdir -p /home/getrailo/public_html/WEB-INF
+ $ sudo useradd -k utdream
+
+The above command creates the user and group (both named "utdream") and creates the home directory in /home/utdream/.
+
+ $ sudo mkdir -p /home/utdream/public_html/WEB-INF
+
+This command ensures that the skeleton home directory includes a public_html directory and the WEB-INF directory under it. Your site files would be stored in the public_html directory, and the WEB-INF directory is where Railo will store it's files for this site.
+
  $ sudo chmod 755 /home/
- $ sudo chmod 755 /home/getrailo
- $ sudo chmod 755 /home/getrailo/public_html
- $ sudo chown railo:railo /home/getrailo/public_html/WEB-INF/
+ $ sudo chmod 755 /home/utdream
+ $ sudo chmod 755 /home/utdream/public_html
+ $ sudo chown railo:railo /home/utdream/public_html/WEB-INF/
 
-The first command creates the user and group (both named "getrailo") and creates the home directory in /home/getrailo/. The second command ensures that the skeleton home directory includes a public_html directory and the WEB-INF directory under it. Your site files would be stored in the public_html directory, and the WEB-INF directory is where Railo will store it's files for this site. Last, the "chmod" commands set the permissions to the site so that the ''railo'' user that Railo Server is running as will have access to it and will be able to write to the WEB-INF directory like it needs to.
+These "chmod" commands set the permissions to the new directories so that the ''railo'' user that Railo Server is using as will be able to write to the WEB-INF directory like it needs to, as well as read what's in the public_html directory.
 
-:::need to add paragraphs about railo/getrailo user and group permissions here:::
+ $ gpasswd -a railo utdream
+ $ gpasswd -a utdream railo
 
+Last, we need to update group permissions. The above two commands add the "railo" user to the "utdream" group, and the "utdream" user to the "railo" group. This method ensures that if we maintain group write permissions on our files, that both our "railo" user and our "utdream" user will always be able to edit the files they need to.
 
-old stuff that needs to be re-written is below... will try to finish tomorrow. -JM
+For example, if you upload a file using FTP it will have the user and group of "utdream:utdream", but if that file has group write permissions and the "railo" user is a member of the "utdream" group, then Railo server will have the ability to edit that file as well.
 
-=== Apache Configuration ===
+Conversely, if you create a webapp that has a file upload process, and use that to upload a file, it will be owned by the user and group of "railo:railo", because it was uploaded through Railo Server. So, if you want to then manage that file through FTP with the "utdream" user, you can as long as that file has group write permissions.
 
-The installer should configure a pretty well-rounded default Apache install. The installer works by directly modifying the main Apache configuration file (usually httpd.conf or apache2.conf), and adds the mod_jk configuration to the end of that document. This configuration is required.<br />
-<br/>
-With Linux installations that contain a control panel, such as VirtualMin, cPanel, or Kloxo, for example, this is usually alright as adding new sites to your server using these control panels will NOT update the main Apache config file. Instead, these control panels simply put an include into the main Apache config file, and add their configs via their included files. However, in some cases, like adding a new processing module to Apache in cPanel for example, cPanel will recompile Apache and rewrite the main Apache config file. In those circumstances, the Apache configuration will need to be added to the main Apache config file again.<br />
-<br />
-So, should that kind of a situation happen to you, here is the current (as of 3.2.2.000 Pl0) default Apache configuration - be sure to note the places where [module directory] and [log directory] are stated. You will need to place the correct directory locations there:<br />
-<pre>
+Using this method, if you ever find you don't have permission to do what you need to, just run the following command to add group write permissions and you should be all set!
+
+ $ sudo chmod g+w myfile.cfm
+
+This will allow anyone who is a member of the file's group to be able to write to it.
+
+=== Add Your Host to Apache ===
+
+Now that we have the directory that we'll be putting our site in all sorted, let's create a new site in Apache. This will tell Apache where it can find the files for a particular site whenever it gets a request for that site.
+
+To create a new site, or "VirtualHost", in Apache, we need to add some lines to the Apache configuration. In Debian/Ubuntu systems, this is /etc/apache2/apache2.conf. In RHEL/CentOS systems, this file is in /etc/httpd/conf/httpd.conf. You will need to be comfortable updating files with a text editor on Linux. I like VIM. Since we're using Ubuntu here in our example, I'll use vim on my Apache config:
+
+ $ sudo vim /etc/apache2/apache2.conf
+
+Next I'm just going to scroll to the bottom and add the following:
+
+ <VirtualHost *:80>
+  ServerAdmin jordan@utdream.org
+  DocumentRoot /home/utdream/public_html/
+  ServerName utdream.org
+  ServerAlias www.utdream.org
+ </VirtualHost>
+
+=== Connecting with mod_proxy ===
+Next we need to tell Apache what to do when it gets a request for a CFM file. The simplest way to configure a CFML "handler" is with mod_proxy - which means that Apache will just act as a tunnel (proxy) between the user and Tomcat when a CFML request comes in.
+
+Start out by making sure mod_proxy is installed on to our Ubuntu system:
+ $ sudo apt-get install libapache2-mod-proxy-html
+
+Next we need to enable our newly installed mod_proxy module:
+ $ sudo a2enmod proxy_http
+
+Now we can add out proxy config to Apache:
+ $ sudo vim /etc/apache2/apache2.conf
+
+Then add the following:
+ <IfModule mod_proxy.c>
+        <Proxy *>
+        Allow from 127.0.0.1
+        </Proxy>
+        ProxyPreserveHost On
+        ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ http://127.0.0.1:8888/$1$2
+        ProxyPassMatch ^/(.+\.cfchart)(/.*)?$ http://127.0.0.1:8888/$1$2
+        ProxyPassMatch ^/(.+\.cfml)(/.*)?$ http://127.0.0.1:8888/$1$2
+        # optional mappings
+        #ProxyPassMatch ^/flex2gateway/(.*)$ http://127.0.0.1:8888/flex2gateway/$1
+        #ProxyPassMatch ^/messagebroker/(.*)$ http://127.0.0.1:8888/messagebroker/$1
+        #ProxyPassMatch ^/flashservices/gateway(.*)$ http://127.0.0.1:8888/flashservices/gateway$1
+        #ProxyPassMatch ^/openamf/gateway/(.*)$ http://127.0.0.1:8888/openamf/gateway/$1
+        #ProxyPassMatch ^/rest/(.*)$ http://127.0.0.1:8888/rest/$1
+        ProxyPassReverse / http://127.0.0.1:8888/
+ </IfModule>
+
+Now just restart Apache and you should be all set!
+
+ $ sudo /etc/init.d/apache2 restart
+
+=== Connecting with mod_proxy_ajp ===
+mod_proxy_ajp is another proxy method that, instead of proxying the request over HTTP, will proxy the request over AJP. There are some advantages to this, such as HTTPS detection and other built-in features. If you're able to get mod_proxy_ajp installed into Apache, then you can update the statements made above and point them to the AJP port using the AJP protocol, like so:
+
+ <Proxy *>
+ Allow from 127.0.0.1
+ </Proxy>
+ ProxyPreserveHost On
+ ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ ajp://127.0.0.1:8009/$1$2
+ ProxyPassMatch ^/(.+\.cfchart)(/.*)?$ ajp://127.0.0.1:8009/$1$2
+ ProxyPassMatch ^/(.+\.cfml)(/.*)?$ ajp://127.0.0.1:8009/$1$2
+ ProxyPassReverse / ajp://127.0.0.1:8009/
+
+Notice the "ajp://" and port "8009".
+
+=== Connecting with mod_jk ===
+The Apache Foundation no longer offers pre-compiled binaries for mod_jk, but if you're comfortable compiling things or if you can find mod_jk in your distributions repository, then you can connect Apache to Railo's instance of TOmcat with a config like this:
+
  <IfModule !mod_jk.c>
-    LoadModule jk_module [modules directory]/mod_jk.so
+    LoadModule jk_module [path to]/mod_jk.so
  </IfModule>
 
  <IfModule mod_jk.c>
@@ -61,25 +139,26 @@ So, should that kind of a situation happen to you, here is the current (as of 3.
     # JkMount /flashservices/gateway/* ajp13
     # JkMount /messagebroker/* ajp13
     JkMountCopy all
-    JkLogFile [log directory]/mod_jk.log
+    JkLogFile [path to]/mod_jk.log
  </IfModule>
-</pre>
 
-=== Apache Default Document ===
+Be sure to update [path to] to something that actually exists.
 
-The Apache version of mod_jk is quite nice because default documents work without any additional configuration. With the above configuration in place, you can set your default document, in any directory, as index.cfm and Apache will properly pas off the request to Tomcat because of the Above config that maps anything ending in ".cfm" off to Tomcat ("ajp13").<br />
-<br />
-For those of you who want to set the default document by hand, here's an example directive:<br />
-<pre>
+=== Setting the Default Document ===
+
+With one of the above configurations in place, you can set your default document, in any directory, as index.cfm and Apache will properly pas off the request to Tomcat.
+
+For those of you who want to set the default document by hand, here's an example directive:
+
  DirectoryIndex index.cfm index.cfml index.html index.php index.xhtml index.htm default.htm
-</pre>
+
 
 === Tomcat Configuration ===
 
-Configuring Tomcat is nearly identical to configuring Apache, but since not as many folks use Tomcat, there's generally no control panel support for adding hosts to Tomcat. So, we're down to configuring Tomcat by hand.<br />
-<br />
-The default location of the server.xml file is /opt/railo/tomcat/conf/server.xml. The file has been commented (look near the bottom) and read the comments carefully. You should see something like this:<br />
-<pre><nowiki>
+Configuring Tomcat is nearly identical to configuring Apache, you just have to edit Tomcat's server.xml file instead of the Apache config file.
+
+The default location of the server.xml file is /opt/railo/tomcat/conf/server.xml. The file has been commented (look near the bottom) and read the comments carefully. You should see something like this:
+
       < !-- Define the default virtual host
            Note: XML Schema validation will not work with Xerces 2.2.
        -->
@@ -87,7 +166,6 @@ The default location of the server.xml file is /opt/railo/tomcat/conf/server.xml
             unpackWARs="true" autoDeploy="true"
             xmlValidation="false" xmlNamespaceAware="false">
       </Host>
-
       < !--
         Add additional VIRTUALHOSTS by copying the following example config:
         REPLACE:
@@ -103,19 +181,16 @@ The default location of the server.xml file is /opt/railo/tomcat/conf/server.xml
              <Alias>[ALTERNATE DOMAIN NAME]</Alias>
         </Host>
       -->
-
      </Engine>
    </Service>
  </Server>
 
-</nowiki></pre>
-
 So, adding a new host would look something like this (we're going to get rid of all the superfluous stuff):
 
 <pre>
-       <Host name="getrailo.org" appBase="webapps">
-             <Context path="" docBase="/home/admin/getrailo.org" />
-	     <Alias>www.getrailo.org</Alias>
+       <Host name="utdream.org" appBase="webapps">
+             <Context path="" docBase="/home/utdream/public_html" />
+	     <Alias>www.utdream.org</Alias>
        </Host>
 
      </Engine>
@@ -125,9 +200,14 @@ So, adding a new host would look something like this (we're going to get rid of 
 
 Once you've updated your server.xml file, restart Tomcat/Railo and you should be all set!
 
-<pre>
- sudo /etc/init.d/railo_ctl restart
-</pre>
+ $ sudo /etc/init.d/railo_ctl restart
+
+=== Automatically Configure Hosts with mod_cfml ===
+If you don't want to add every host you're serving to Tomcat, you can utilize mod_cfml to have each host created automatically for you at run time. I won't go into detail about mod_cfml here since it is very well documented on the mod_cfml site:
+
+[http://www.modcfml.org]
+
+The following graph gives an overview of how mod_cfml works in conjunction with mod_proxy (or whatever connector you happen to be using).
 
 [[http://img607.imageshack.us/img607/5164/0iof.png|thumb]]
 
