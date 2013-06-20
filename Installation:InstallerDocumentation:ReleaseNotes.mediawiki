@@ -6,6 +6,7 @@ Railo 4.1.0.011 pl0 is not yet released...
 * [UPDATE] All: Railo has been upgraded to version 4.1.0.011 (jordan)
 * [UPDATE] All: The JRE has been upgraded to version 1.7.0_25 (jordan)
 * [UPDATE] All: Tomcat has been upgraded to 7.0.41 (jordan)
+* [UPDATE] All: 32-bit JRE on 64-bit OS is no longer supported. [https://github.com/utdream/CFML-Installers/issues/52 Issue 52] (jordan)
 * [UPDATE] Windows: BonCode Connector has been upgraded to 1.0.15 (bilal)
 * [FIX] All: Fixed encoding error during read of tomcat-users.xml file during tomcat boot [https://github.com/utdream/CFML-Installers/issues/51 Issue 51] (jordan)
 * [FIX] All: Removed unused JRE folders after successful install [https://github.com/utdream/CFML-Installers/issues/47 Issue 47] (jordan)
