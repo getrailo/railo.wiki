@@ -6,9 +6,12 @@
 == Railo 4.1.0.004 pl0 ==
 Railo 4.1.0.004 pl0 is not yet released...
 
-* [UPDATE] All: Railo has been upgraded to version 4.1.0.004 (jordan)
-* [UPDATE] All: The JRE has been upgraded to version 1.7.0_21 (jordan)
-* [UPDATE] All: Tomcat has been upgraded to 7.0.40 (jordan)
+* [UPDATE] All: Railo has been upgraded to version 4.1.0.011 (jordan)
+* [UPDATE] All: The JRE has been upgraded to version 1.7.0_25 (jordan)
+* [UPDATE] All: Tomcat has been upgraded to 7.0.41 (jordan)
+* [FIX] All: Fixed encoding error during read of tomcat-users.xml file during tomcat boot [https://github.com/utdream/CFML-Installers/issues/51 Issue 51] (jordan)
+* [FIX] All: Removed unused JRE folders after successful install [https://github.com/utdream/CFML-Installers/issues/47 Issue 47] (jordan)
+* [FIX] All: Changed Railo/Tomcat Admin Password text to be more clear [https://github.com/utdream/CFML-Installers/issues/40 Issue 40] (jordan)
 
 == Railo 4.0.4.001 pl2 ==
 Railo 4.0.4.001 pl2 was released May 21st, 2013
