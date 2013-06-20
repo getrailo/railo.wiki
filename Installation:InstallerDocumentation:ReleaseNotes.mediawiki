@@ -1,8 +1,5 @@
 [[Installation:InstallerDocumentation| Documentation Home]]
-{|align="right"
-|-
-| __TOC__
-|}
+
 == Railo 4.1.0.011 pl0 ==
 Railo 4.1.0.011 pl0 is not yet released...
 
