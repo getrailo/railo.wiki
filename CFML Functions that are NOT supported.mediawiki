@@ -24,3 +24,5 @@ These functions are supported by Railo, but differ in their function from the CF
 ** no support for "IBMSecureRandom" algorithm
 * xmlTransform
 ** no support for argument parameters
+* cfsearch
+** Only type="simple" supported, explicit, internet, internet_basic, natural unsupported.
