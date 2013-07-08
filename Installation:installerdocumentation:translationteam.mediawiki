@@ -43,11 +43,11 @@ If you would like to help, please contact jordan (at) getrailo [dot] ORG.
 * Traditional Chinese - Li, Da
 * Simplified Chinese - Li, Da
 * Valencian - [Open!]
-* Welsh - [Open!]
+* Welsh - Owen Dods
 * Czech - [Open!]
 
 = How to Translate =
-The process of creating a translation for the Railo Installers is quite simple. You will be emailed a file called messages.en.txt. This is the English Translation of every message that's used in the Railo Installers. The structure of the file is just a bunch of variable name->value pairs. In each translation the variable name will be the same, but the value will need to be translated to your language.
+The process of creating a translation for the Railo Installers is quite simple. You will be given access to a file called messages.en.txt. This is the English Translation of every message that's used in the Railo Installers. The structure of the file is just a bunch of variable name->value pairs. In each translation the variable name will be the same, but the value will need to be translated to your language.
 
 The following is an example of a Variable with a Translation value:
 
@@ -68,7 +68,7 @@ The above will be displayed in the installer as:<br>
 "Installing IIS Connector<br>
 (this can take some time...)"
 
-Once you've translated the messages.en.txt, you need to save it to a specific file name and send it back. The file names for each language is outlined below:
+Once you've translated the file, you will need to save it. The file names for each language is outlined below:
 
 * English - messages.en.txt
 * Arabic - messages.ar.txt
@@ -106,7 +106,7 @@ Once you've translated the messages.en.txt, you need to save it to a specific fi
 * Welsh - messages.cy.txt
 * Czech - messages.cs.txt
 
-Once you've sent back the translated file, expect to see your translation in the next Railo Installer release! Thank you for supporting Railo and open-source!
+Once you've translated the file, expect to see your translation in the next Railo Installer release! Thank you for supporting Railo and open-source!
 
 =Changing Built-In Installer Strings=
 
