@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ====================================================================== 
+     Jan 16, 2012 7:55:23 PM                                                        
+
+     RailoWiki    
+     This build file is designed to be used to move things around once jenkins downloads it.
+                   
+     markdrew                                                                
+     ====================================================================== -->
+<project name="railowiki" default="main">
+    <description>
+        Builds the project after Jenkins downloads it. 
+    		You have to set the deploydir in the call to ant so in jenkins you can do 
+    		deploydir=C:/Inetpub/wwroot     (remember that passing windows paths, you have to make all \ to /)
+    		or from the command line ant -Ddeploydir= etc. 
+    </description>
+	
+   
+	
+	
+	<!--
+		why is it looking for ~/railodocs.properties? 
+		So that we don't have to check in public stuff! 
+		Means that file takes it over
+	-->
+	<property file="${user.home}/${ant.project.name}.properties"/>
+	<property file="build.properties"/>
+	
+	<!-- check that the properties are defined -->
+	<property name="prop.message" value="must be defined, preferably in build.properties or  ${user.home}/${ant.project.name}.properties (details at javaranch.com/props)"/>
+	<fail message="deploy.dir ${prop.message}" unless="deploy.dir"/>
+	
+
+
+
+	
+    <target name="main" depends="index" description="Builds the project after Jenkins downloads it and runs any tests we need to. ">
+        <echo>
+        	Project: 	${ant.project.name}  built
+        </echo>
+	
+    </target>
+
+
+ 
+  <!-- add a way to start the indexing process -->
+
+    <target name="index" depends="sync">
+      <get src="${indexingurl}" dest="${deploy.dir}/indexing.html" verbose="true"/>
+
+    </target>
+
+	
+
+    <target name="sync">
+    	<sync todir="${deploy.dir}" includeEmptyDirs="true">
+    		<fileset dir=".">
+          <include name="*.md" />
+          <include name="*.mediawiki" />
+           <include name="contentimages/" />
+          <exclude name="build/" />
+           <exclude name="app/" />
+          <exclude name="build.properties"/>
+          <exclude name="build.xml"/>
+    		  <exclude name="*.cfm"/>
+          <exclude name="*.cfc"/>
+    		</fileset>
+    		<preserveintarget>
+            <include name="WEB-INF/"/>
+        </preserveintarget>
+    	</sync>
+    </target>
+	
+
+	<target name="clearbuild">
+		<delete dir="${deploy.dir}" />
+	</target>
+
+</project>
