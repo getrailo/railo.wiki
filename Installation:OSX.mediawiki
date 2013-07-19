@@ -1,7 +1,0 @@
-== OS X Installation Instructions ==
-
-* [[Installation:OSX_Jetty_Express| Installing Railo Express on OS X with Jetty]]
-* [[Installation:OSX_Tomcat| Installing Railo on OS X with Apache Tomcat]]
-* [[Installation:OSXLionServer| Installing Railo on OS X Lion Server]]
-* [http://www.cjboco.com/blog.cfm/post/installing-railo-3-1-on-mac-os-x-10-6-snow-leopard Installing Railo 3.1 with Resin On Mac OS X 10.6 (Snow Leopard)]
-* [http://www.cjboco.com/blog.cfm/post/installing-railo-3-1-on-mac-os-x-10-5-leopard Installing Railo 3.1 with REsin On Mac OS X 10.5 (Leopard)]

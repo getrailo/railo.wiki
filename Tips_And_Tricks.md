@@ -99,10 +99,10 @@ Note: if you typed the actual column names in your SELECT statement, like in "SE
 Read more about this in the [[3-1-Tags:CFDirectory|Railo CFDirectory documentation]].
 
 ## URL Rewriting 
-* See [[Installation:URLRewriting]]
+* See [[Installation-URLRewriting]]
 
 ## Other Tips 
-* [[TIPS:Implicit_Conversions|Implicit Conversions]]
-* [[TIPS:Magic_Functions|Magic Functions]]
-* [[TIPS:Serialize_all_types_of_data_by_using_serialize(data)|Serialize all kinds of data by using serialize(data)]]
-* [[TIPS:Setting_Up_Secure_LDAP|Setting up secure LDAP]]
+* [[TIPS-Implicit_Conversions|Implicit Conversions]]
+* [[TIPS-Magic_Functions|Magic Functions]]
+* [[TIPS-Serialize_all_types_of_data_by_using_serialize(data)|Serialize all kinds of data by using serialize(data)]]
+* [[TIPS-Setting_Up_Secure_LDAP|Setting up secure LDAP]]

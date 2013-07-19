@@ -1,9 +1,0 @@
-== Running Railo on OSX with Jetty ==
-
-=== Running Railo Express ===
-
-{{{VideoPlayer video="http://www.getrailo.com/help/wiki/video/Railo_OSX_Jetty_Run_Install.flv" preview="http://www.getrailo.com/help/wiki/video/Railo_OSX_Jetty_Run_Install.png"}}}
-
-=== Changing the Document Root Directory ===
-{{{VideoPlayer video="http://www.getrailo.com/help/wiki/video/Railo_OSX_Jetty_Run_RootpathChange.flv" preview="http://www.getrailo.com/help/wiki/video/Railo_OSX_Jetty_Run_RootpathChange.png"}}}
-[[Installation:Videos | Back to Videos ]]

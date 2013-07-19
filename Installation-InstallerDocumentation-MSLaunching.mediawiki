@@ -1,0 +1,13 @@
+[[Installation-InstallerDocumentation| Documentation Home]]
+
+== Launching the Installer ==
+
+=== Permissions ===
+
+The installer requires Administrative rights in order to perform some of the installation tasks it needs to perform. This can result in a windows permission prompt when launching the installer, or a complete "Access Denied" message. Should that happen, you will need to either log in as a user who has access to Administrative rights, or the Administrative user directly.
+
+[[http://img517.imageshack.us/img517/3482/railopermissions.png|alt=Installer Permissions]]
+
+You will know you need to allow Administrative Access or log in as the Administrator user if your Railo installer icon has the "shield" on it like the image shows.
+
+[[Installation-InstallerDocumentation| Documentation Home]]

@@ -1,6 +1,0 @@
-
-== Category: FUNCTION ==
-
-All pages under the Category ''FUNCTION'':<br/>
-<feed url="/feed/page/listByCategory?category=FUNCTION" display="numbered" />
-		

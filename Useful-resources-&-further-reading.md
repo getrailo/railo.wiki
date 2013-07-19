@@ -6,7 +6,7 @@
 
 [Source Code](http://github.com/getrailo/railo) - The source repository at GitHub.
 
-[Issue Tracker](https://jira.jboss.org/jira/browse/RAILO) - The issue tracker at Jboss.org.  Before you post issues, please read up on [reporting bugs](Tutorial:Reporting_Bugs)
+[Issue Tracker](https://jira.jboss.org/jira/browse/RAILO) - The issue tracker at Jboss.org.  Before you post issues, please read up on [reporting bugs](Tutorial-Reporting_Bugs)
 
 [YouTube Channel](http://www.youtube.com/getrailo) - Railo video tutorials and hangouts.
 

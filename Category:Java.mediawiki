@@ -1,6 +1,0 @@
-
-== Category: Java ==
-
-All pages under the Category ''Java'':<br/>
-<feed url="/feed/page/listByCategory?category=Java" display="numbered" />
-		

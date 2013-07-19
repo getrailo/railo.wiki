@@ -11,8 +11,8 @@ Go to the download page at [getrailo.org/download](http://getrailo.org/download)
 The method for this will vary depending on how you installed Railo and what Operating System you are on.
 
 If you used the Railo Installer, details are available here:
-* [Starting and Stopping Railo on Windows](https://github.com/getrailo/railo/wiki/Installation:InstallerDocumentation:MSStartStop)
-* [Starting and Stopping Railo on Linux](https://github.com/getrailo/railo/wiki/Installation:InstallerDocumentation:LinStartStop)
+* [Starting and Stopping Railo on Windows](https://github.com/getrailo/railo/wiki/Installation-InstallerDocumentation-MSStartStop)
+* [Starting and Stopping Railo on Linux](https://github.com/getrailo/railo/wiki/Installation-InstallerDocumentation-LinStartStop)
 
 ## 3. Replace existing JAR files with new JAR files.
 To locate the directory where your existing JAR files are installed you can search for `railo.jar` within your installation dir - in most cases it will be either `{install-dir}/lib/ext` or `{install-dir}/lib` (but might be in another location if you have a non-standard install).
@@ -48,8 +48,8 @@ The `load-on-startup` value should be the same or higher as the equivalent value
 The method for this will vary depending on how you installed Railo and what Operating System you are on.
 
 If you used the Railo Installer, details are available here:
-* [Starting and Stopping Railo on Windows](https://github.com/getrailo/railo/wiki/Installation:InstallerDocumentation:MSStartStop)
-* [Starting and Stopping Railo on Linux](https://github.com/getrailo/railo/wiki/Installation:InstallerDocumentation:LinStartStop)
+* [Starting and Stopping Railo on Windows](https://github.com/getrailo/railo/wiki/Installation-InstallerDocumentation-MSStartStop)
+* [Starting and Stopping Railo on Linux](https://github.com/getrailo/railo/wiki/Installation-InstallerDocumentation-LinStartStop)
 
 ## 7. Use the Railo Update facility to ensure you have the latest patch and JARs.
 Login to your Railo Server Admin, and go to Services > Update.

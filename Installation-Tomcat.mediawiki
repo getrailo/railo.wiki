@@ -1,0 +1,33 @@
+== Railo & Tomcat Installation ==
+Apache Tomcat (or Jakarta Tomcat or Tomcat) is an open source servlet container developed by [http://www.apache.org/ Apache Software Foundation (ASF)]. Apache Tomcat is released under the [http://www.apache.org/licenses/LICENSE-2.0|Apache Software License].
+
+===Apache Tomcat Links===
+* [ http://tomcat.apache.org/ Apache Tomcat Webpage]
+* [ http://en.wikipedia.org/wiki/Apache_Tomcat Apache Tomcat - Wikipedia]
+* [ http://www.google.com/#hl=en&source=hp&q=Tomcat Apache Tomcat - Google]
+
+[[Railo_Installation|Return to Installation]]
+
+== Installation on Windows / Apache ==
+* [http://web-rat.com/blog/post.cfm/installing-railo-on-tomcat-the-windows-edition Todd Rafferty's Tomcat/Windows Installation Guide]
+* [http://web-rat.com/blog/post.cfm/hosting-railo-websites-outside-of-tomcat-s-webapps-directory-war-installation Todd Rafferty's Tomcat/Windows/WAR Installation Guide]
+
+== Installation on Windows / IIS ==
+* [http://www.dougboude.com/blog/1/2009/09/Railo-31-on-Windows-Server-2008-and-IIS7--Part-2-of-3.cfm Doug Boude's IIS7 / Railo]
+* [http://www.simianenterprises.co.uk/blog/setting-up-a-production-windows-2008-server-with-railo-96.html Gary Stanton's IIS7/Railo]
+
+== Installation on Linux ==
+* [http://tinyurl.com/tramp-vps Jamie Krug's Ubuntu/TRAM(P) Guide]
+
+== Installation on OSX ==
+* [[Installation-OSX_Tomcat| Installing Railo on OS X with Apache Tomcat]]
+* [[Installation-OSXLionServer| Installing Railo on OS X Lion Server]]
+* [http://corfield.org/blog/index.cfm/do/blog.entry/entry/Railo_on_Tomcat__multiweb Sean Corfield's Tomcat/Railo Installation Guide]
+
+== Misc ==
+* [http://www.garyrgilbert.com/blog/index.cfm/2010/1/14/Creating-a-MultiInstance-Railo-Install-with-Tomcat Gary Gilbert's Multiple Tomcat / Railo on one box] - Written for Windows, but applies to any Operating System.
+
+== SES How-to ==
+* [http://web-rat.com/blog/post.cfm/tomcat-tip-host-specific-web-xml Todd Rafferty's Tomcat Tip - SES Servlet Mapping for Mangoblog]
+
+[[Railo_Installation|Return to Installation]]

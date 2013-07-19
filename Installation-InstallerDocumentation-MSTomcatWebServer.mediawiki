@@ -1,0 +1,62 @@
+[[Installation-InstallerDocumentation| Documentation Home]]
+{|align="right"
+|-
+| __TOC__
+|}
+== Utilizing Tomcat's Built-In Web Server ==
+
+In some situations, it may be advantageous to remove Windows IIS and simply use Tomcat's built-in web server as the web server. This can eliminate bottle-necks for dynamic content and removes the need for double-configurations in each application.<br>
+<br>
+
+=== Updating the server.xml File ===
+
+On Windows, running Tomcat on port 80 (the standard web server port), is as simple as modifying the tomcat server.xml file. By default, the file is located at:
+
+<code>
+   c:\railo\tomcat\conf\server.xml
+</code>
+
+You can also access the server.xml file directly from the Start Menu:<br>
+<br>
+[[http://img204.imageshack.us/img204/8555/tchostcfg.png|alt=tomcat config]]
+<br>
+<br>
+Once you've found the file, update this section:
+
+<code>
+    <Connector port="8888" protocol="HTTP/1.1" 
+               connectionTimeout="20000" 
+               redirectPort="8443" />
+</code>
+
+to this:
+
+<code>
+    <Connector port="80" protocol="HTTP/1.1" 
+               connectionTimeout="20000" 
+               redirectPort="443" />
+</code>
+
+[[http://img72.imageshack.us/img72/6535/tchostcfgnp.png|alt=tomcat host config notepad]]
+
+=== Restart Tomcat ===
+
+You can restart Tomcat a number of ways, but the most familiar way is probably through the services applet:
+
+[[http://img691.imageshack.us/img691/4510/stoptomcatrailo.png|alt=Stop Railo/Tomcat Service]]<br>
+<br>
+
+=== Check the Port ===
+
+Next check to make sure Tomcat is listening on port 80. You can check with a browser and just open "localhost", but if you want to be absolutely sure, you can open a powershell and run the following command:
+
+<code>
+    netstat -abn -p tcp
+</code>
+
+and you should see that it's tomcat that's listening to TCP port 80:<br>
+<br>
+[[http://img193.imageshack.us/img193/8236/tc80powershell.png|alt=tomcat port 80 powershell]]
+<br>
+<br>
+[[Installation-InstallerDocumentation| Documentation Home]]

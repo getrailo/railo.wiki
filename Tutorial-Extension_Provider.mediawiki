@@ -1,0 +1,33 @@
+[[Dashboard|Back to Homepage]]
+
+== Creating an extension for Railo 3.1 ==
+For this exercise in building a Railo Extension, we're going to be building one for [http://www.mangoblog.org/ MangoBlog]. Mango Blog is a cool open source blog application written by [http://www.asfusion.com/ Laura Arguello]. This tutorial is a series of several entries since it covers a lot of ground.
+
+=== To prepare for this exercise, you will need the following: ===
+* Railo 3.1 installed. You can use the express version if you wish.
+* Mango Blog downloaded
+* A CFC named ExtensionProvider.cfc
+* A Database Server like MySQL or SQL Server
+
+{{{Messagebox message="Since Railo 3.3 (June 2011), you can use the Railo Extension Store for delivering your Extension. This saves you the trouble of creating the ExtensionProvider.cfc, and gives your Extension more exposure." type="info"}}}
+Go to the [http://www.getrailo.org/index.cfm/extensions Railo Extension Store]
+
+
+=== Background information ===
+If you want to write an application extension for Railo you need to do the following things:
+# Create a local ExtensionProvider.cfc that lists the metadata of all available applications and offers the corresponding installation archive.
+# Return a query in the ExtensionProvider.cfc:listApplications() method with your application and the necessary metadata (like blog location, forum location, support, image, video etc.)
+# Create a zip file containing the complete application files in it.
+# Create a config.xml file containing the forms that collect the data one needs to fill out upon installation.
+# Create a cfc called install.cfc containing the three methods install, uninstall and update.
+# Extend one of the available helper cfc's in order to have some additional methods for common procedures available like createMapping, createDatasource etc.
+# Write your install procedure so that the application get's installed according to its requirements.
+
+=== Tutorial Sections ===
+* [[Tutorial-Extension_Provider_Part1|Extension Provider Tutorial - Part 1]]
+* [[Tutorial-Extension_Provider_Part2|Extension Provider Tutorial - Part 2]]
+* [[Tutorial-Extension_Provider_Part3|Extension Provider Tutorial - Part 3]]
+* [[Tutorial-Extension_Provider_Part4|Extension Provider Tutorial - Part 4]]
+* [[Tutorial-Extension_Provider_Part5|Extension Provider Tutorial - Part 5 - Tips & Tricks]]
+
+[[Dashboard|Back to Homepage]]

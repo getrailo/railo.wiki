@@ -1,0 +1,43 @@
+[[Installation-InstallerDocumentation| Documentation Home]]
+{|align="right"
+|-
+| __TOC__
+|}
+
+== Starting and Stopping Railo ==
+
+There are a couple different methods that allow you to start or stop the Railo/Tomcat service on a Windows machine. We'll go over them below...
+
+=== Using Windows Service Controls ===
+
+The Railo/Tomcat service can be located in your Windows Server Service List and be stopped, started, and otherwise controlled from there:<br>
+<br>
+[[http://img691.imageshack.us/img691/4510/stoptomcatrailo.png|alt=Stop Railo/Tomcat Service]]
+<br>
+<br>
+=== Using the Tomcat Service Control Applet ===
+
+The Tomcat Service Control Applet can be found in the Windows Start Menu, and is labeled "Railo-Tomcat Service Control":<br>
+<br>
+[[http://img203.imageshack.us/img203/1852/railosvcctrl.png|alt=Railo Service Control]]
+<br>
+<br>
+Once launched the Tomcat Service Control Applet will give you the ability to Start and Stop the service, as well as customize the service settings (like JVM params).<br>
+<br>
+[[http://img155.imageshack.us/img155/6861/railosvcctrl2.png|alt=Railo Service Control Applet]]
+<br>
+<br>
+=== Using the Tomcat Service Monitor ===
+
+The Tomcat Service Monitor is an applet that runs in the Notification Are of your Windows Start Bar. You can turn it on clicking the "Railo-Tomcat Service Monitor". Once started, you'll see the Tomcat Monitor in the Notification Area like so:<br>
+<br>
+[[http://img809.imageshack.us/img809/3299/tcmon.png|alt=Tomcat Monitor]]
+<br>
+<br>
+You can right-click the service monitor and control the Railo/Tomcat service from there:<br>
+<br>
+[[http://img97.imageshack.us/img97/9959/tcmonsvc.png|alt=Tomcat Monitor Controls]]
+<br>
+<br>
+<br>
+[[Installation-InstallerDocumentation| Documentation Home]]

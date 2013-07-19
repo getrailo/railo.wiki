@@ -100,7 +100,7 @@ Information currently on the page:
 1. Upgrading your Railo Server version
 	* Patching Railo Server behind a proxy
 
-### [Railo Server Extensions](extensions:overview)
+### [Railo Server Extensions](extensions-overview)
 1.	Writing Extensions
 1. 	Current Extensions
 	

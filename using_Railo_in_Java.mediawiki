@@ -227,6 +227,6 @@ String	str =	pc.serialize( obj ); 					// same as function serialize(object)
 ```
 
 see also the tutorial: Using Java in Railo: 
-http://wiki.getrailo.org/wiki/Tutorial:using_Java_in_Railo
+http://wiki.getrailo.org/wiki/Tutorial-using_Java_in_Railo
 
-[[Category:Java]]
+[[Category-Java]]

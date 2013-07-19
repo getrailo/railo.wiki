@@ -1,6 +1,0 @@
-
-== Category: TIPS ==
-
-All pages under the Category ''TIPS'':<br/>
-<feed url="/feed/page/listByCategory?category=TIPS" display="numbered" />
-		

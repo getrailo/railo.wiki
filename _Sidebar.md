@@ -7,7 +7,7 @@
 * [[Developing with Railo Server]]
 * [[Deploying Railo Server apps]]
 * Managing Railo Server apps
-* [Railo Server Extensions](extensions:overview)
+* [Railo Server Extensions](extensions-overview)
 * [[Useful resources & further reading]]
 * [[Developing & debugging Railo Server]]
 * FAQs

@@ -2,48 +2,48 @@
 The following are links to installation guides. Some are external resources that will eventually all be integrated into the wiki. 
 
 === Video Installation Guides ===
-* [[Installation:Videos| Videos ]]
-[[Category:Installation]]
+* [[Installation-Videos| Videos ]]
+[[Category-Installation]]
 
 === Railo Installers === 
 As of version 3.2, the Railo installers are now officially part of Railo. 
-* [[Installation:InstallerDocumentation| Installer Documentation]]
+* [[Installation-InstallerDocumentation| Installer Documentation]]
 * [http://railo.viviotech.net/ Vivio Download Mirror]
 
 === Railo Express Installation ===
-* [[Installation:ExpressJetty|Railo Express - Jetty]]
-* [[Installation:OSX_Jetty_Express| Railo Express - Jetty OS X]]
-* [[Installation:ExpressResin|Railo Express - Resin]]
-* [[Installation:Unofficial_Railo_Express_on_Tomcat|Railo Express - Tomcat OS X (Unofficial)]]
+* [[Installation-ExpressJetty|Railo Express - Jetty]]
+* [[Installation-OSX_Jetty_Express| Railo Express - Jetty OS X]]
+* [[Installation-ExpressResin|Railo Express - Resin]]
+* [[Installation-Unofficial_Railo_Express_on_Tomcat|Railo Express - Tomcat OS X (Unofficial)]]
 
 === By Operating System ===
-* [[Installation:Windows|Windows]]
-** [[Installation:InstallerDocumentation:MSCommonProblems|Common Problems]]
-* [[Installation:OSX|OSX]]
-* [[Installation:Linux|Linux]]
-* [[Installation:Solaris|Solaris]]
+* [[Installation-Windows|Windows]]
+** [[Installation-InstallerDocumentation-MSCommonProblems|Common Problems]]
+* [[Installation-OSX|OSX]]
+* [[Installation-Linux|Linux]]
+* [[Installation-Solaris|Solaris]]
 
 === By J2EE Server ===
-* [[Installation:Jetty|Jetty]]
-* [[Installation:Resin|Resin]]
-* [[Installation:Tomcat|Tomcat]]
-* [[Installation:Jboss|JBoss]]
+* [[Installation-Jetty|Jetty]]
+* [[Installation-Resin|Resin]]
+* [[Installation-Tomcat|Tomcat]]
+* [[Installation-Jboss|JBoss]]
 
 === By Web Server ===
-* [[Installation:Apache|Apache Server]]
-* [[Installation:nginx|Nginx]]
-* [[Installation:cherokee|Cherokee Web Server]]
+* [[Installation-Apache|Apache Server]]
+* [[Installation-nginx|Nginx]]
+* [[Installation-cherokee|Cherokee Web Server]]
 
 === Misc ===
-* [[Installation:ServletContainers|Servlet Containers (General information)]]
-* [[Installation:ServletCustomization|Servlet Customization]]
-* [[Installation:URLRewriting|URL Rewriting]]
-* [[Installation:VirtualMachineImages|Virtual Machine Images]]
-* [[Deploy:AWSElasticBeanstalk | Deploying Railo on AWS Elastic Beanstalk]]
+* [[Installation-ServletContainers|Servlet Containers (General information)]]
+* [[Installation-ServletCustomization|Servlet Customization]]
+* [[Installation-URLRewriting|URL Rewriting]]
+* [[Installation-VirtualMachineImages|Virtual Machine Images]]
+* [[Deploy-AWSElasticBeanstalk | Deploying Railo on AWS Elastic Beanstalk]]
 
 === Context creation ===
-* [[Installation:CreateRailoContext|Creating virtual hosts]]
-* [[Installation:WARFileDeployment|WAR file deployment]]
+* [[Installation-CreateRailoContext|Creating virtual hosts]]
+* [[Installation-WARFileDeployment|WAR file deployment]]
 
 === External Resources ===
 Blog Posts, Walkthroughs, etc
