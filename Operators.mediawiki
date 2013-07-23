@@ -1,29 +1,63 @@
-Mathematical
+==Mathematical==
 {|
-|+
-|add
+| +
+| add
+| 
 |-
 | -
-|subtract
+| subtract
+| 
 |-
-|/
-|divide
+| /
+| divide
+| 
 |-
-|*
-|multiply
+| *
+| multiply
+| 
 |-
-|^
-|raise power
+| ^
+| raise power
+| 2 ^ 2 is 4
 |-
-|%
-|modulus
+| %
+| modulus
+| Returns the remainder of a number, e.g. 5 % 2 is 1
+|-
+| mod
+| modulus
+| Returns the remainder of a number, e.g. 5 mod 2 is 1
+|-
+| \
+| integer divide
+| Divides giving an integer result, e.g. 7 \ 2 is 3
+|-
+| ++
+| Increment
+| 
+|-
+| --
+| Decrement
+| 
 |}
 
-Logic
-! not
-not
+==Logic==
+{|
+| ! 
+| not
+| ! true is false
+|-
+| not
+| not
+| not true is false
+|}
 
-Conditional
+==Conditional==
+{|
+| ? :
+| ternary operator
+| 1 == 2 ? true : false is false
+|}
 
 +
 
