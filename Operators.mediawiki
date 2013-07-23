@@ -107,6 +107,12 @@
 | Returns true if the left operand does not contain the right operand, e.g. "SMILES" DOES NOT CONTAIN "RHUBARB" is true
 |}
 
+==String operators==
+{|
+| & 
+| concatenation
+| Joins two strings, e.g. The result of "Hello" & "World" is "HelloWorld"
+|}
 
 ==Ternary operator==
 The ternary operator lets you return results conditionally, in a very compact amount of code: 
