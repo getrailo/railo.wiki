@@ -1,4 +1,5 @@
-==Mathematical==
+__NOTOC__
+==Mathematical operators==
 {|
 | +
 | add
@@ -41,7 +42,7 @@
 | Decrements a number.  Can be used before or after an assignment, e.g. a = b-- would assign the value of b to a, then decrement b.  a = --b would decrement b, then assign the new value to a.  In both cases, b would be decremented.
 |}
 
-==Logic==
+==Logical operators==
 {|
 | ! 
 | logical inversion
@@ -75,30 +76,27 @@
 ==Ternary operator==
 The ternary operator lets you return results conditionally, in a very compact amount of code: 
 
-condition ? value1 : value2
+    condition ? value1 : value2
 
 This would return value1 if condition is true, otherwise it would return false.  It's comparable to the following logical structure: 
 
-<cfif condition>
-    #value1#
-<cfelse>
-    #value2#
-</cfif>
+    <cfif condition>
+        #value1#
+    <cfelse>
+        #value2#
+    </cfif>
 
 or the function:
 
-iif(condition, "value1", "value2")
+    iif(condition, "value1", "value2")
+
+For example: 
+
+    animal = "cat";
+    writeOutput(animal == "cat"? "Meow" : "Woof");
+
+would output "Meow".
 
 
-
- 
-{|
-| ? :
-| ternary operator
-| 1 == 2 ? true : false is false
-|}
-
-+
-
-Operators available only in tag
-Operators available only in script
+==Operators not available in tags==
+You can not use <nowiki>> < >= <= == or !=</nowiki> in tags.  You must use the equivalent GT, LT, GTE, LTE, EQ and NEQ operators instead.
