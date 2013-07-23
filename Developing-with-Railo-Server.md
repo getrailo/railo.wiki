@@ -8,6 +8,8 @@
 
 [Reserved words](Reserved-Words)
 
+[Operators]
+
 [General deviations from CFML](General_Deviations)
 
 [Directory placeholders & how to use them](Configuration%3Adirectory_placeholders)
