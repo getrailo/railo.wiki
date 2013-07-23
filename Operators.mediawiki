@@ -1,11 +1,22 @@
 Mathematical
 {|
-|+|add|
-|-| subtract|
-|/| divide|
-|*|multiply|
-|^|raise power|
-|%|modulus|
+|+
+|add
+|-
+| -
+|subtract
+|-
+|/
+|divide
+|-
+|*
+|multiply
+|-
+|^
+|raise power
+|-
+|%
+|modulus
 |}
 
 Logic
