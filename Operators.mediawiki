@@ -47,6 +47,14 @@
 | -=
 | Compound subtract
 | A shorthand operator for subtracting from a value, e.g. a -= b is equivalent to writing a = a - b
+|-
+| <nowiki>*=</nowiki>
+| Compound multiply
+| A shorthand operator for multiplying a value, e.g. a *= b is equivalent to writing a = a * b
+|-
+| /=
+| Compound divide
+| A shorthand operator for dividing a value, e.g. a /= b is equivalent to writing a = a / b
 |}
 
 ==Logical operators==
@@ -135,6 +143,9 @@
 | & 
 | concatenation
 | Joins two strings, e.g. The result of "Hello" & "World" is "HelloWorld"
+| &= 
+| compound concatenation
+| A shorthand operator that joins two strings, e.g. a &= b would be equivalent to writing a = a & b
 |}
 
 ==Ternary operator==
