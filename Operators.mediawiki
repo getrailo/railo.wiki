@@ -102,9 +102,9 @@
 | does not equal
 | Returns true if operands are not equal, e.g. "A" NEQ "B" is true
 |-
-| <>
+| <nowiki><></nowiki>
 | does not equal
-| Returns true if operands are not equal, e.g. "A" <> "B" is true
+| Returns true if operands are not equal, e.g. "A" <nowiki><></nowiki> "B" is true
 |-
 | !=
 | does not equal
@@ -122,9 +122,9 @@
 | less than
 | Returns true if the operand on the left has a lower value than the operand on the right, e.g. 1 LT 2 is true
 |-
-| <
+| <nowiki><</nowiki>
 | less than
-| Returns true if the operand on the left has a lower value than the operand on the right, e.g. 1 < 2 is true
+| Returns true if the operand on the left has a lower value than the operand on the right, e.g. 1 <nowiki><</nowiki> 2 is true
 |-
 | GTE 
 | greater than or equal to
@@ -138,9 +138,9 @@
 | less than or equal to
 | Returns true if the operand on the left has a value lower than or equal to the operand on the right, e.g. 2 LTE 2 is true
 |-
-| <=
+| <nowiki><=</nowiki>
 | less than or equal to
-| Returns true if the operand on the left has a value lower than or equal to the operand on the right, e.g. 2 <= 2 is true
+| Returns true if the operand on the left has a value lower than or equal to the operand on the right, e.g. 2 <nowiki><=</nowiki> 2 is true
 |-
 | CONTAINS
 | contains
