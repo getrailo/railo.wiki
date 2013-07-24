@@ -212,4 +212,14 @@ Outputs the value of "rockstar" if the variable exists, otherwise it outputs "El
 ==Operators not available in tags==
 You can use <nowiki><> > < >= and <=</nowiki> in tags, as long as they don't interfere with the tag syntax.  In that case you must use the equivalent GT, LT, etc. operators instead.
 
+==Casting==
+Note that in Railo values are cast to an appropriate type automatically, except when using the identical operators === and !==
+
+For example: 
+
+    <cfset a = "2">
+    <cfset b = a ^ 2>
+
+returns 4.  It casts the string to a number as it needs to.
+
 __NOTOC__
