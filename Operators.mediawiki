@@ -39,6 +39,14 @@
 | --
 | decrement
 | Decrements a number.  Can be used before or after an assignment, e.g. a = b-- would assign the value of b to a, then decrement b.  a = --b would decrement b, then assign the new value to a.  In both cases, b would be decremented.
+|-
+| +=
+| Compound add
+| A shorthand operator for adding to a value, e.g. a += b is equivalent to writing a = a + b
+|-
+| -=
+| Compound subtract
+| A shorthand operator for subtracting from a value, e.g. a -= b is equivalent to writing a = a - b
 |}
 
 ==Logical operators==
@@ -78,9 +86,17 @@
 | equals
 | Returns true if operands are equal, e.g. "A" EQ "A" is true
 |-
+| == 
+| equals
+| Returns true if operands are equal, e.g. "A" == "A" is true
+|-
 | NEQ 
 | does not equal
 | Returns true if operands are not equal, e.g. "A" NEQ "B" is true
+|-
+| !=
+| does not equal
+| Returns true if operands are not equal, e.g. "A" != "B" is true
 |-
 | GT 
 | greater than
@@ -102,9 +118,16 @@
 | contains
 | Returns true if the left operand contains the right operand, e.g. "SMILES" CONTAINS "MILE" is true
 |-
+| CT
+| contains
+| Returns true if the left operand contains the right operand, e.g. "SMILES" CT "MILE" is true
+|-
 | DOES NOT CONTAIN 
 | does not contain
 | Returns true if the left operand does not contain the right operand, e.g. "SMILES" DOES NOT CONTAIN "RHUBARB" is true
+| NCT
+| does not contain
+| Returns true if the left operand does not contain the right operand, e.g. "SMILES" NCT "RHUBARB" is true
 |}
 
 ==String operators==
