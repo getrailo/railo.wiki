@@ -94,7 +94,7 @@
 | equals
 | Returns true if operands are equal, e.g. "A" EQ "A" is true
 |-
-| == 
+| <nowiki>==</nowiki>
 | equals
 | Returns true if operands are equal, e.g. "A" == "A" is true
 |-
@@ -133,6 +133,7 @@
 | DOES NOT CONTAIN 
 | does not contain
 | Returns true if the left operand does not contain the right operand, e.g. "SMILES" DOES NOT CONTAIN "RHUBARB" is true
+|-
 | NCT
 | does not contain
 | Returns true if the left operand does not contain the right operand, e.g. "SMILES" NCT "RHUBARB" is true
@@ -143,6 +144,7 @@
 | & 
 | concatenation
 | Joins two strings, e.g. The result of "Hello" & "World" is "HelloWorld"
+|-
 | &= 
 | compound concatenation
 | A shorthand operator that joins two strings, e.g. a &= b would be equivalent to writing a = a & b
