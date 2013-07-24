@@ -176,6 +176,6 @@ would output "Meow".
 
 
 ==Operators not available in tags==
-You can not use <nowiki>> < >= <= == or !=</nowiki> in tags.  You must use the equivalent GT, LT, GTE, LTE, EQ and NEQ operators instead.
+You can use <nowiki>> < >= and <=</nowiki> in tags, as long as they don't interfere with the tag syntax.  In that case you must use the equivalent GT, LT, etc. operators instead.
 
 __NOTOC__
