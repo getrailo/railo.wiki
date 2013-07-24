@@ -102,6 +102,10 @@
 | does not equal
 | Returns true if operands are not equal, e.g. "A" NEQ "B" is true
 |-
+| <>
+| does not equal
+| Returns true if operands are not equal, e.g. "A" <> "B" is true
+|-
 | !=
 | does not equal
 | Returns true if operands are not equal, e.g. "A" != "B" is true
@@ -110,17 +114,33 @@
 | greater than
 | Returns true if the operand on the left is has a higher value than the operand on the right, e.g. 1 GT 2 is false
 |-
+| > 
+| greater than
+| Returns true if the operand on the left is has a higher value than the operand on the right, e.g. 1 > 2 is false
+|-
 | LT 
 | less than
 | Returns true if the operand on the left has a lower value than the operand on the right, e.g. 1 LT 2 is true
+|-
+| <
+| less than
+| Returns true if the operand on the left has a lower value than the operand on the right, e.g. 1 < 2 is true
 |-
 | GTE 
 | greater than or equal to
 | Returns true if the operand on the left has a value higher than or equal to the operand on the right, e.g. 2 GTE 2 is true
 |-
+| >= 
+| greater than or equal to
+| Returns true if the operand on the left has a value higher than or equal to the operand on the right, e.g. 2 >= 2 is true
+|-
 | LTE
 | less than or equal to
 | Returns true if the operand on the left has a value lower than or equal to the operand on the right, e.g. 2 LTE 2 is true
+|-
+| <=
+| less than or equal to
+| Returns true if the operand on the left has a value lower than or equal to the operand on the right, e.g. 2 <= 2 is true
 |-
 | CONTAINS
 | contains
@@ -176,6 +196,6 @@ would output "Meow".
 
 
 ==Operators not available in tags==
-You can use <nowiki>> < >= and <=</nowiki> in tags, as long as they don't interfere with the tag syntax.  In that case you must use the equivalent GT, LT, etc. operators instead.
+You can use <nowiki><> > < >= and <=</nowiki> in tags, as long as they don't interfere with the tag syntax.  In that case you must use the equivalent GT, LT, etc. operators instead.
 
 __NOTOC__
