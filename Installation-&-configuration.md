@@ -6,12 +6,12 @@ If you want to know more about using Railo Server without a web server, find out
 ### Basic installations
 [Railo Server Installer](Installation-InstallerDocumentation) - the most common Railo Server installation, complete with JRE, Tomcat, and Railo
 
-[Railo Express](Installation%3AExpressJetty) - a simple download-unpack-and-go version of Railo Server on Jetty
+[Railo Express](Installation-ExpressJetty) - a simple download-unpack-and-go version of Railo Server on Jetty
 
-[Railo Express on Tomcat for Mac OS X](Installation%3AUnofficial_Railo_Express_on_Tomcat) - a simple download-unpack-and-go version of Railo Server on Tomcat
+[Railo Express on Tomcat for Mac OS X](Installation-Unofficial_Railo_Express_on_Tomcat) - a simple download-unpack-and-go version of Railo Server on Tomcat
 
 ### Advanced installations
-[WAR deployment](Installation%3AWARFileDeployment) - a simple way of deploying Railo Server to a servlet container of your choice that supports WAR files.
+[WAR deployment](Installation-WARFileDeployment) - a simple way of deploying Railo Server to a servlet container of your choice that supports WAR files.
 
 JAR deployment
 
@@ -19,24 +19,14 @@ JAR deployment
 
 ### Installation troubleshooting
 
-[Railo Server installer release notes](Installation-InstallerDocumentation-ReleaseNotes)
-
-[Reporting problems & suggesting features](Installation-InstallerDocumentation-DevContact)
-
 ### Contexts, domains & aliases
 
 ### Upgrading from Railo Server 3 to Railo Server 4
 
 ### Translations
-Can you help translate the installer's prompts into other languages?  If you'd like to contribute, please check our [open languages](Installation%3Ainstallerdocumentation%3Atranslationteam) and get started... it won't take long!
-
-### Credits
-
-[Credits](Installation%3AInstallerDocumentation%3ACredits)
-
-[Meet the installer developers](Installation%3AInstallerDocumentation%3AMeetTheDevelopers)
+Can you help translate the installer's prompts into other languages?  If you'd like to contribute, please check our [open languages](Installation-installerdocumentation-translationteam) and get started... it won't take long!
 
 ## Configuration
-[About web.xml](Configuration%3Aweb.xml)
+[About web.xml](Configuration-web.xml)
 
 ### Third-party libraries in Railo Server
