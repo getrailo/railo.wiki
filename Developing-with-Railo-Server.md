@@ -105,7 +105,7 @@ Please feel free to add ideas and comments to this section, which will be create
     * Unit testing & continuous integration
     * Debugging
         * Changing dump template
-    * [[Editors / IDEs]]
+    * [[Editors & IDEs]]
 
 * Tutorials & samples
     * Using Java libraries in Railo Server
