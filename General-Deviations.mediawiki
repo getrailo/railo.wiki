@@ -17,3 +17,20 @@ Railo cannot read files that were encrypted by other CFML Engines. In order to n
 
 === SOAP WebServices ===
 Railo 4 uses Apache Axis [http://axis.apache.org/axis/] to consume and generate webservices. Adobe CF uses Axis1 up to version 9, and starting with version 10 it uses both Axis1 and Axis2 [http://axis.apache.org/axis2/java/core/]. Therefore consuming SOAP webservices that rely on features supported only by Axis2 will not work.
+
+=== Cookies ===
+
+In CF, you can use cookies with complex names and dot notation, for example: 
+
+<cfcookie name="person.name" value="wilson, john"> 
+<cfset cookie.person.lastname="Santiago">
+
+<cfoutput>#cookie.person.name#</cfoutput>
+
+This is a long standing difference between Railo and ColdFusion and how Railo is able to keep up the speed in responses. 
+
+You will have to change your code in this case because COOKIES.person.name is three levels in a structure in Railo. 
+
+You could change your way of setting it though:
+
+<cfset cookie['person.name'] = "Santiago">
