@@ -22,10 +22,9 @@ Railo 4 uses Apache Axis [http://axis.apache.org/axis/] to consume and generate 
 
 In CF, you can use cookies with complex names and dot notation, for example: 
 
-<cfcookie name="person.name" value="wilson, john"> 
-<cfset cookie.person.lastname="Santiago">
-
-<cfoutput>#cookie.person.name#</cfoutput>
+    <cfcookie name="person.name" value="wilson, john"> 
+    <cfset cookie.person.lastname="Santiago">
+    <cfoutput>#cookie.person.name#</cfoutput>
 
 This is a long standing difference between Railo and ColdFusion and how Railo is able to keep up the speed in responses. 
 
@@ -33,4 +32,4 @@ You will have to change your code in this case because COOKIES.person.name is th
 
 You could change your way of setting it though:
 
-<cfset cookie['person.name'] = "Santiago">
+    <cfset cookie['person.name'] = "Santiago">
