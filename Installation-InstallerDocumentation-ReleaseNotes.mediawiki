@@ -1,7 +1,15 @@
 [[Installation-InstallerDocumentation| Documentation Home]]
 
+== Railo 4.1.1.003 pl0 ==
+Railo 4.1.1.003 pl0 is not yet released...
+
+* [UPDATE] All: Railo has been upgraded to version 4.1.1.003 (jordan)
+* [UPDATE] All: The JRE has been upgraded to version 1.7.0_40 (jordan)
+* [UPDATE] 64-bit: 64-bit installs are now using the Oracle "server" JRE releases. (jordan)
+* [FIX] All: Documentation links on "Welcome to the Railo World" page have been updated to use the updated wiki links. (jordan)
+
 == Railo 4.1.0.011 pl0 ==
-Railo 4.1.0.011 pl0 is not yet released...
+Railo 4.1.0.011 pl0 was never released as a production release.
 
 * [UPDATE] All: Railo has been upgraded to version 4.1.0.011 (jordan)
 * [UPDATE] All: The JRE has been upgraded to version 1.7.0_25 (jordan)
