@@ -68,7 +68,7 @@ Please feel free to add ideas and comments to this section, which will be create
         * Railo Server magic functions
         * Implicit conversions
     * ORM
-    * ReST Services
+    * [ReST Services](ReST-Services%3AIntroduction)
     * Event gateways
     * [Using Railo Server virtual filesystems](File-System-Types)
     * Railo-Server-only concepts
