@@ -12,7 +12,7 @@ If you want to know more about using Railo Server without a web server, find out
 ### Advanced installations
 [WAR deployment](Installation-WARFileDeployment) - a simple way of deploying Railo Server to a servlet container of your choice that supports WAR files.
 
-JAR deployment
+[JAR deployment]
 
 ### Testing your installation
 
