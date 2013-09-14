@@ -1,6 +1,8 @@
 === JAR file deployment ===
 
-''These directions currently apply specifically to Tomcat.  ${TOMCAT_HOME} refers to the top-level directory where you installed Tomcat.''
+''These directions currently apply specifically to Tomcat.''
+
+''${TOMCAT_HOME} refers to the top-level directory where you installed Tomcat.''
 
 A JAR file deployment allows you to configure Railo to run for all Hosts running under Tomcat without additional per-host configuration.  It also reduces the size of the overall deployment by sharing jars across all hosts, instead of each host having a complete set of Railo jars.
 
