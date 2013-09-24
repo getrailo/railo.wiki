@@ -12,7 +12,7 @@ This page eventually to include the following topics:
 ###Where are undelivered emails kept?
 In the following directory of your web application:
 
-    `/WEB-INF/railo/logs/`
+    /WEB-INF/railo/logs/
 
 you will find a "mail.log" file in which you will see a list of mails sent... but, as a security precaution, it doesn't show the email addresses:
 
