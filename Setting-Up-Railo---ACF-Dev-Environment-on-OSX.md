@@ -89,6 +89,6 @@ Then I refreshed the Railo view of the main application I'm working on at localh
 
 Lessons learned:
 
-Tomcat's built in web server might need to be configured to render assets, but this is simple to do once you know how.
-Symlinks work well to allow for efficient, side by side testing of ACF and Railo to ensure compatibility if you are thinking of migrating an app to Railo. 
-I have what looks like only a few minor incompatibilities  to fix in a complex time management application that has taken over 2 years to develop so far. (The way it looks, most could simply be my programming errors that Railo is being more strict in detecting). I'm impressed. The only thing I'm concerned about so is a minor issue in the way PDFs are being rendered (grid lines missing if the table cell is empty ... ).
+* Tomcat's built in web server needs to be configured to render assets, but this is simple to do once you know how.
+* Symlinks work well to allow for efficient, side by side testing of ACF and Railo to ensure compatibility if you are thinking of migrating an app to Railo. 
+* After working with this for only a day now, I'm impressed by what it reveals. 
