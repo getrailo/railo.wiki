@@ -9,6 +9,8 @@ If you want to know more about using Railo Server without a web server, find out
 
 [Railo Express on Tomcat for Mac OS X](Installation-Unofficial_Railo_Express_on_Tomcat) - a simple download-unpack-and-go version of Railo Server on Tomcat
 
+[Setting Up a Dev Environment to Compare Railo and ACF on OSX] - a personal account how one developer managed to easily set up Railo and Adobe ColdFusion to run side by side on the same codebase using symlinks. 
+
 ### Advanced installations
 [WAR deployment](Installation-WARFileDeployment) - a simple way of deploying Railo Server to a servlet container of your choice that supports WAR files.
 
