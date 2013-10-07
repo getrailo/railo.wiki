@@ -1,0 +1,104 @@
+[[Installation-InstallerDocumentation| Documentation Home]]
+{|align="right"
+|-
+| __TOC__
+|}
+== Implementing Log Rotation with Log4j ==
+The Railo Installer does not come with ability to rotate logs built into it. By default, the Railo installers ship with a version of Tomcat that comes with the default java.util.logging. This is simple and effective logging that will work in most situations, but if you want more complex features, such as rotation based on date or size, you will need to upgrade to a more advanced logging mechanism.
+
+Thankfully, upgrading to log4j is NOT DIFFICULT. Download a couple things here, tweak a config file there, and you're all set.
+
+The following is intended to be a guide on how to go about downloading and installing log4J on a system that was built using the Railo Installer.
+
+=== Review the Tomcat Guide (optional) ===
+A lot of what I'm about to write is just a customized form of the Tomcat documentation, which can be found here, if you want to review the original:
+
+[https://tomcat.apache.org/tomcat-7.0-doc/logging.html#Using_Log4j]
+
+=== Installing Log4J Walkthough ===
+The following guide will assume you've installed Railo to the default location of C:\railo, and the directories stated here will be written accordingly. If you installed Railo to a different location, you will need to update the example directories to match where you installed Railo.
+
+Second, I recommend performing this update as the administrator user, because it makes permissions like opening notepad/wordpad much easier to work with. If you're not running as the administrator user, you can generally right-click notepad or wordpad in the start menu and select "Open as Administrator", and then find the file you need to manipulate. It's more of a pain, but it will let you do what you need to here.
+
+==== Create the log4j.properties file ====
+Start out by creating a standard config file. This config file will mimic the config file used by default for java.config.logging - there will be some minor changes (as noted in the tomcat documentation above), but in general you should be able to recognise the files and find what you're looking for if you're familiar with the default logging system.
+
+Create a new text file in <code>C:\railo\tomcat\lib\</code> called <code>log4j.properties</code>. Make sure it does NOT have the <code>.txt</code> extension! Then add the following text to it:
+
+<pre>
+log4j.rootLogger=INFO, CATALINA
+
+# Define all the appenders
+log4j.appender.CATALINA=org.apache.log4j.DailyRollingFileAppender
+log4j.appender.CATALINA.File=${catalina.base}/logs/catalina.
+log4j.appender.CATALINA.Append=true
+log4j.appender.CATALINA.Encoding=UTF-8
+# Roll-over the log once per day
+log4j.appender.CATALINA.DatePattern='.'yyyy-MM-dd'.log'
+log4j.appender.CATALINA.layout = org.apache.log4j.PatternLayout
+log4j.appender.CATALINA.layout.ConversionPattern = %d [%t] %-5p %c- %m%n
+
+log4j.appender.LOCALHOST=org.apache.log4j.DailyRollingFileAppender
+log4j.appender.LOCALHOST.File=${catalina.base}/logs/localhost.
+log4j.appender.LOCALHOST.Append=true
+log4j.appender.LOCALHOST.Encoding=UTF-8
+log4j.appender.LOCALHOST.DatePattern='.'yyyy-MM-dd'.log'
+log4j.appender.LOCALHOST.layout = org.apache.log4j.PatternLayout
+log4j.appender.LOCALHOST.layout.ConversionPattern = %d [%t] %-5p %c- %m%n
+
+log4j.appender.MANAGER=org.apache.log4j.DailyRollingFileAppender
+log4j.appender.MANAGER.File=${catalina.base}/logs/manager.
+log4j.appender.MANAGER.Append=true
+log4j.appender.MANAGER.Encoding=UTF-8
+log4j.appender.MANAGER.DatePattern='.'yyyy-MM-dd'.log'
+log4j.appender.MANAGER.layout = org.apache.log4j.PatternLayout
+log4j.appender.MANAGER.layout.ConversionPattern = %d [%t] %-5p %c- %m%n
+
+log4j.appender.HOST-MANAGER=org.apache.log4j.DailyRollingFileAppender
+log4j.appender.HOST-MANAGER.File=${catalina.base}/logs/host-manager.
+log4j.appender.HOST-MANAGER.Append=true
+log4j.appender.HOST-MANAGER.Encoding=UTF-8
+log4j.appender.HOST-MANAGER.DatePattern='.'yyyy-MM-dd'.log'
+log4j.appender.HOST-MANAGER.layout = org.apache.log4j.PatternLayout
+log4j.appender.HOST-MANAGER.layout.ConversionPattern = %d [%t] %-5p %c- %m%n
+
+log4j.appender.CONSOLE=org.apache.log4j.ConsoleAppender
+log4j.appender.CONSOLE.Encoding=UTF-8
+log4j.appender.CONSOLE.layout = org.apache.log4j.PatternLayout
+log4j.appender.CONSOLE.layout.ConversionPattern = %d [%t] %-5p %c- %m%n
+
+# Configure which loggers log to which appenders
+log4j.logger.org.apache.catalina.core.ContainerBase.[Catalina].[localhost]=INFO, LOCALHOST
+log4j.logger.org.apache.catalina.core.ContainerBase.[Catalina].[localhost].[/manager]=\
+  INFO, MANAGER
+log4j.logger.org.apache.catalina.core.ContainerBase.[Catalina].[localhost].[/host-manager]=\
+  INFO, HOST-MANAGER
+</pre>
+==== Download Log4j ====
+At the time of this writing, log4j 2.0 beta is available, but since we're (most likely) going to be doing log rotation on production servers, let's use the non-beta version 1.2.9 instead, which can be found in the archived versions here:
+
+[http://archive.apache.org/dist/logging/log4j/1.2.9/]
+
+Extracting this will produce a standard java build directory. To get to the pre-compiled binaries, go to <code>dist -> lib</code>, and you will find <code>log4j-1.2.9.jar</code>. Copy this file to <code>C:\railo\tomcat\lib</code> directory, and you're done with this step.
+
+==== Download Tomcat Extras ====
+There are two additional JAR's Tomcat will need in order to use Log4j, these are <code>tomcat-juli.jar</code> and <code>tomcat-juli-adapters.jar</code> These are "extras" that the Tomcat project keeps up to date and provides downloads for. You can download these two files from the Tomcat download page, under "Extras":
+
+[http://tomcat.apache.org/download-70.cgi]
+
+Once downloaded, you will need to place in the following diretories
+- tomcat-juli-adapters.jar -> <code>C:\railo\tomcat\lib\</code>
+- tomcat-juli.jar -> <code>C:\railo\tomcat\bin\</code> (replace the existing file)
+
+The tomcat-juli.jar that already exists in the <code>tomcat\bin</code> directory has NOT been compiled with log4j support, so it will need to be replaced.
+
+==== Cleanup and Restart ====
+Last, we need to remove the previous logging.properties file as Tomcat will still read that and create empty log files if we do not remove it. Just delete it or rename it if you want to keep it around for some reason.
+
+After that's all done, try restarting tomcat using the Railo/Tomcat Service Control and make sure that the new log files are created in C:\railo\tomcat\logs\. If they are created, then you should be all set to customize the config file (which we created earlier) to enable log rotation based on size and/or date!
+
+
+
+... customization examples to come at a later date...
+<br>
+[[Installation-InstallerDocumentation| Documentation Home]]
