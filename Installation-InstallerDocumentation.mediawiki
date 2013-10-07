@@ -33,6 +33,7 @@ If you do not find the answers you are looking for here, we encourage you to pos
 * [[Installation-InstallerDocumentation-MSTomcatWebServer| Utilizing Tomcat's Built-In Web Server]]
 * [[Installation-InstallerDocumentation-MSTomcatServerXML| Updating Tomcat's "server.xml" File]]
 * [[Installation-InstallerDocumentation-MSURIWorkermap| Updating Tomcat's "uriworkermap.properties" File]]
+* [[Installation-InstallerDocumentation-MSLog4JRotation| Implementing Log Rotation with Log4j]]
 * [[Installation-InstallerDocumentation-MSSESURL| Configuring SES URL's]]
 ==== Linux ====
 * [[Installation-InstallerDocumentation-LinStartStop| Starting and Stopping Railo]]
