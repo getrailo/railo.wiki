@@ -39,7 +39,7 @@ The remoting communication of BlazeDS is implemented in the flex.messaging.servi
 To call a Railo cfc from Flex you need the following:
 (In a Railo Express all this is already setup for you)
 
-Open the /app-root/WEB-INF/flex/services-config.xml and add the following channel definition in the <channels> tag:
+Open the /app-root/WEB-INF/flex/services-config.xml and add the following channel definition in the &lt;channels&gt; tag:
 
 <source lang="xml">
 <channels>
@@ -103,7 +103,7 @@ After starting the Railo Express Server version and browsing to http://localhost
 
 The services-config.xml and the remoting-confg.xml are setup as you would expect and you can refer to the explanations above, but the MessageBroker Servlet is not yet setup. You need to add the following code: 
 
-<source lang="coldfusion">
+<source lang="xml">
 <servlet>
     <servlet-name>MessageBrokerServlet</servlet-name>
     <servlet-class>flex.messaging.MessageBrokerServlet</servlet-class>
@@ -136,7 +136,7 @@ If you have downloaded the railo.war only, you also have to add the MessageBroke
 
 Start tomcat once, so that Railo will populate the WEB-INF directory. Now again all you have to do is to add the MessageBroker Servlet code, this time the easies one is to add it to the /tomcat/webapps/railo-3.1.2.001/WEB-INF/web.xml:
 
-<source lang="coldfusion">
+<source lang="xml">
 <servlet>
     <servlet-name>MessageBrokerServlet</servlet-name>
     <servlet-class>flex.messaging.MessageBrokerServlet</servlet-class>
@@ -165,7 +165,7 @@ Under /railo-resin/webapps/ add two directories called railo1 and railo2, copy t
 On Resin calling http://localhost:8600/railo2/flex2gateway will already work, but for example on JBoss it is unreliable. 
 So, to avoid the error you have to add web.xml files into both new railo1 and railo2 directories. Then add the MessageBrokerServlet to it using an independent messageBrokerId for every web. For example for railo1 in the /railo-resin/webapps/railo1/WEB-INF/web.xml add:
 
-<source lang="coldfusion">
+<source lang="xml">
 <servlet>
     <servlet-name>MessageBrokerServlet</servlet-name>
     <servlet-class>flex.messaging.MessageBrokerServlet</servlet-class>
@@ -188,5 +188,3 @@ So, to avoid the error you have to add web.xml files into both new railo1 and ra
 You actually have to do this for any additional web context you add to a Railo multi web setup.
 
 In the examples above, I always used the /flex2gateway/* mapping, this is because ColdFusion defines this as the default, but you can use whatever you want. Every Railo web gets its own set of flex config files which means you can setup different BlazeDS endpoints or even destinations for every web.
-
- 
