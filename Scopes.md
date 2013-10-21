@@ -1,5 +1,22 @@
 ## Available scopes
 
+application
+arguments
+attributes
+caller
+cgi
+client
+cookie
+form
+request
+server
+session
+this
+thread
+url
+variables
+
+
 ## What scope should I use in...?
 
 ### Custom tags
