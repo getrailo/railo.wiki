@@ -6,4 +6,5 @@
 
 The variables scope of a custom tag is local to the custom tag only. It is safe to use that scope for any variables that you want to be available only within the tag itself.
 
-## CGI scope reference
+## Further information required
+* CGI scope reference
