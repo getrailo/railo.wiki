@@ -10,25 +10,37 @@ These scopes are not necessarily available between components in the same reques
 * this
 * variables
 
+### Request scopes
+
+These scopes persist through a single request, i.e. any code, in any module, can refer to these scopes during the life of the request:
+
+* form
+* cgi
+* request
+* url
+
 ### Global scopes
 
-These scopes persist throughout a request or between requests, i.e. any code, in any module, can refer to these scopes.
+These scopes persist between requests, i.e. a value can be set during one request then retrieved in a subsequent one:
 
 * application
-* cgi
 * client
 * cookie
-* form
-* request
 * server
 * session
-* url
+* cluster (deprecated)
 
 ## What scope should I use in...?
 
 ### Custom tags
 
-The variables scope of a custom tag is local to the custom tag only. It is safe to use that scope for any variables that you want to be available only within the tag itself.
+#### Classic custom tags
+
+The variables scope of a classic CFM-based custom tag is local to the custom tag only. It is safe to use that scope for any variables that you want to be available only within the tag itself.
+
+#### CFC-based custom tags
+
+The normal rules for CFCs apply. 
 
 ## Further information required
 * CGI scope reference
