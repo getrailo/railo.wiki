@@ -8,6 +8,7 @@ These scopes are not necessarily available between components in the same reques
 * attributes
 * caller
 * this
+* thread
 * variables
 
 ### Request scopes
