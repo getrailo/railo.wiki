@@ -14,6 +14,8 @@
 
 [Directory placeholders & how to use them](Configuration%3Adirectory_placeholders)
 
+[[Scopes]]
+
 ### CFML tags
 [CFML tags](Documentation%3A4_0%3ATags_and_Functions#tags)
 
@@ -41,9 +43,6 @@ Please feel free to add ideas and comments to this section, which will be create
     * Tags
     * Functions
     * Application.cfc & application settings
-    * Scopes
-        * Available scopes
-        * CGI scope reference
 
 * Concepts
     * [Application Lifecycle](Application-Lifecycle)
