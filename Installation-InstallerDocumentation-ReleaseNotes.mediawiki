@@ -1,10 +1,13 @@
 [[Installation-InstallerDocumentation| Documentation Home]]
 
-== Railo 4.1.1.003 pl0 ==
-Railo 4.1.1.003 pl0 is not yet released...
+== Railo 4.1.1.009 pl0 ==
+Railo 4.1.1.009 pl0 was released October 22, 2013
 
-* [UPDATE] All: Railo has been upgraded to version 4.1.1.003 (jordan)
-* [UPDATE] All: The JRE has been upgraded to version 1.7.0_40 (jordan)
+* [NEW] All: The Railo class file 'railo-inst.jar' has been made default for improved memory management. [https://github.com/utdream/CFML-Installers/issues/50 Issue 50] (jordan)
+* [UPDATE] All: Railo has been upgraded to version 4.1.1.009 (jordan)
+* [UPDATE] All: The JRE has been upgraded to version 1.7.0_45 (jordan)
+* [UPDATE] All: Tomcat has been updated to 7.0.42 (jordan)
+* [UPDATE] All: Translations have been updated thanks to the Railo Translation Team! (translation team)
 * [UPDATE] 64-bit: 64-bit installs are now using the Oracle "server" JRE releases. (jordan)
 * [FIX] All: Documentation links on "Welcome to the Railo World" page have been updated to use the updated wiki links. (jordan)
 
