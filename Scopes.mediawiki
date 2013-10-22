@@ -1,8 +1,17 @@
+
 ## Available scopes
 
 ### Local scopes
 
 These scopes are not necessarily available between components in the same request -- in other words elements or variables in these scopes may be "out of scope" if set in one module and referred to in another. 
+
+{|
+|Scope||Description||Notes
+|-
+|arguments||Holds arguments that are passed to a function or CFC method||
+|-
+|attributes||Contains attributes that are passed to a custom tag||
+|}
 
 * arguments
 * attributes
