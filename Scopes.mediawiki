@@ -7,9 +7,9 @@ These scopes are not necessarily available between components in the same reques
 {|
 |Scope ||Description ||Notes
 |-
-|arguments||Holds arguments that are passed to a function or CFC method||
+|arguments ||Holds arguments that are passed to a function or CFC method||
 |-
-|attributes||Contains attributes that are passed to a custom tag||
+|attributes ||Contains attributes that are passed to a custom tag||
 |-
 | caller ||Refers to the scope of the calling page when a custom tag or module is called ||
 |-
@@ -43,7 +43,7 @@ These scopes persist between requests, i.e. a value can be set during one reques
 {|
 |Scope ||Description ||Notes
 |-
-| application||Holds elements that relate to the application as a whole.||
+| application ||Holds elements that relate to the application as a whole.||
 |-
 | client ||Contains elements that persist indefinitely for this particular client (browser).|| 
 |-
