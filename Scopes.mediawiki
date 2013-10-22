@@ -11,13 +11,13 @@ These scopes are not necessarily available between components in the same reques
 |-
 |attributes||Contains attributes that are passed to a custom tag||
 |-
-| caller || |
+| caller || ||
 |-
-| this || |
+| this || ||
 |-
-| thread || |
+| thread || ||
 |-
-| variables || |
+| variables || ||
 |}
 
 === Request scopes ===
@@ -27,13 +27,13 @@ These scopes persist through a single request, i.e. any code, in any module, can
 {|
 |Scope ||Description ||Notes
 |-
-| form || |
+| form || ||
 |-
-| cgi || |
+| cgi || ||
 |-
-| request || |
+| request || ||
 |-
-| url || |
+| url || ||
 |}
 
 === Global scopes ===
