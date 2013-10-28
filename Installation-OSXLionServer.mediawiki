@@ -59,7 +59,7 @@ Change the port to something else, for example 8080:
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_7.png]]
 
-Since we don't want to have to start tomcat automatically, we can ask the installer to start Railo Server for us:
+Since we don't want to have to start tomcat manually, we can ask the installer to start Railo Server automatically for us, whenever the server is turned on:
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_8.png]]
 
