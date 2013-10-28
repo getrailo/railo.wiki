@@ -6,19 +6,28 @@ Installing Railo on OS X Lion Server is very similar to installing Railo Server 
 # Railo Server OS X Installer from http://www.getrailo.org
 
 Let's get started! 
+
 === Checking the install ===
+
 First off let's see what we have, running the Server application, and clicking on the "Web" section shows that the server isn't running yet, so you should switch that on:
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/lionserver_install1.png]]
 
 The next task is to make sure Java is installed. The easiest way to do this is open the Terminal Application (under /Applications/Utilities) and type 
-	>java
+
+<pre>
+>java
+</pre>
+
 This will start the installation process (despite getting an error in the terminal screen) and OS X will install Java for you:
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/install_java.png]]
 
 Once the process is complete, you can check your java version by typing in the following:
-	>java -version
+
+<pre>
+>java -version
+</pre>
 
 Which should display the version of java that has just been installed:
 
@@ -82,14 +91,15 @@ And then entering the password we used in the installer we see:
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/railo_admin_2.png]]
 
 === Setting tomcat to respond to Localhost ===
-Tomcat will deliver documents out of the box from it's own folder, for example /Library/Railo/tomcat/webapps/ROOT/, which is of course NOT where Apache is delivering documents from. 
+Tomcat will deliver documents out of the box from it's own folder, for example <code>/Library/Railo/tomcat/webapps/ROOT/</code>, which is of course NOT where Apache is delivering documents from. 
 
 This is important:
-<messagebox type="info">For every domain you are serving, you need to tell both Railo Server (in the server.xml) and Apache which folders to serve code from</messagebox>
 
-Got it? So if you add a new virtual host to Apache, you also need to add it to Tomcat. This is the first mistake that people make. We are going to look at this later, but for now, if you we go to http://localhost:8080/ we are going to be serving pages from /Library/Railo/tomcat/webapps/ROOT/ rather than /Library/Server/Web/Data/Sites/Default , which is the default for Apache on OS X Lion Server. 
+<blockquote>For every domain you are serving, you need to tell both Railo Server (in the server.xml) and Apache which folders to serve code from</blockquote>
 
-Let's change this first for Tomcat, edit the file /Library/Railo/tomcat/conf/server.xml and find the following code, which tells where we are serving files from currently:
+Got it? So if you add a new virtual host to Apache, you also need to add it to Tomcat. This is the first mistake that people make. We are going to look at this later, but for now, if you we go to http://localhost:8080/ we are going to be serving pages from <code>/Library/Railo/tomcat/webapps/ROOT/</code> rather than <code>/Library/Server/Web/Data/Sites/Default</code>, which is the default for Apache on OS X Lion Server. 
+
+Let's change this first for Tomcat, edit the file <code>/Library/Railo/tomcat/conf/server.xml</code> and find the following code, which tells where we are serving files from currently:
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/tomcat_1.png]]
 
@@ -99,12 +109,16 @@ And change it (there is a handy comment below that to give you a reference) to :
 
 Now, for the changes to have some effect we need to restart Tomcat, so run the following:
 
-	> cd /Library/Railo/tomcat/bin/
-	> sudo ./shutdown.sh
+<pre>
+> cd /Library/Railo/tomcat/bin/
+> sudo ./shutdown.sh
+</pre>
 
 This stops the Tomcat server, and now let's start it again:
 
-	> sudo ./startup.sh
+<pre>
+> sudo ./startup.sh
+</pre>
 
 Now if we go to http://localhost:8080 we get an error but it tells us where we are serving from:
 
@@ -116,9 +130,11 @@ If we browse to the default document location you will see that a WEB-INF folder
 
 Great! Now Tomcat is serving from the right directory!
 
-Adding an index.cfm with a simple output in that folder (such as the script below) 
+Adding an <code>index.cfm</code> with a simple output in that folder (such as the script below) 
 
-	<cfoutput>#Now()#</cfoutput>
+<pre>
+<cfoutput>#Now()#</cfoutput>
+</pre>
 
 Will show that everything is working through Tomcat: 
 
@@ -127,30 +143,36 @@ Will show that everything is working through Tomcat:
 === Finally connecting Apache to Tomcat ===
 Of course, you don't want to be serving stuff through port 8080, since no one does that! Let's connect Apache up to Tomcat, easily and get it running:
 
-Open up /etc/apache2/httpd.conf in your favourite editor and add the following line somewhere near the bottom (I have added a screenshot so you can see line numbers, your lines numbers may vary of course):
+Open up <code>/etc/apache2/httpd.conf</code> in your favourite editor and add the following line somewhere near the bottom (I have added a screenshot so you can see line numbers, your lines numbers may vary of course):
 
-	#Connect to tomcat
-	Include /private/etc/apache2/httpd_tomcat.conf
+<pre>
+#Connect to tomcat
+Include /private/etc/apache2/httpd_tomcat.conf
+</pre>
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/apache_1.png]]
 
-Now create the file called httpd_tomcat.conf and put the following lines:
+Now create the file called <code>httpd_tomcat.conf</code> and put the following lines:
 
-	 ProxyRequests Off
-	<Proxy *>
-	 Order deny,allow
-	 Allow from all
-	</Proxy>
-	 ProxyPass / http://localhost:8080/
-	 ProxyPassReverse / http://localhost:8080/
+<pre>
+ProxyRequests Off
+<Proxy *>
+	Order deny,allow
+	Allow from all
+</Proxy>
+ProxyPass / http://localhost:8080/
+ProxyPassReverse / http://localhost:8080/
+</pre>
 
 Alternatively, you can also just filter CFM/CFC requests to Tomcat:
 
-	<Proxy *>
+<pre>
+<Proxy *>
 	Allow from 127.0.0.1
-	</Proxy>
-	ProxyPreserveHost On
-	ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ ajp://localhost:8009/$1$2
+</Proxy>
+ProxyPreserveHost On
+ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ ajp://localhost:8009/$1$2
+</pre>
 
 [[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/apache_2.png]]
 
@@ -158,7 +180,9 @@ This will now proxy ALL requests to the localhost domain on Tomcat...Remember wh
 
 Now we can restart apache, so that the changes take effect by running:
 
-	sudo apachectl restart 
+<pre>
+sudo apachectl restart
+</pre>
 
 (as a note, I haven't tried just switching it on and off again in the Server app, it might work, but I was just making sure. 
 
