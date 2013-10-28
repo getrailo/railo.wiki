@@ -9,20 +9,20 @@ Let's get started!
 === Checking the install ===
 First off let's see what we have, running the Server application, and clicking on the "Web" section shows that the server isn't running yet, so you should switch that on:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/lionserver_install1.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/lionserver_install1.png]]
 
 The next task is to make sure Java is installed. The easiest way to do this is open the Terminal Application (under /Applications/Utilities) and type 
 	>java
 This will start the installation process (despite getting an error in the terminal screen) and OS X will install Java for you:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/install_java.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/install_java.png]]
 
 Once the process is complete, you can check your java version by typing in the following:
 	>java -version
 
 Which should display the version of java that has just been installed:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/install_java2.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/install_java2.png]]
 
 Great, now we are ready to install Railo Server! 
 
@@ -33,53 +33,53 @@ Most of the install process of Railo Server is just a matter of clicking "Next" 
 
 Unzip and run the installer:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_1.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_1.png]]
 
 When you are asked where you want to install it, leave it as the default of /Library/Railo (of course, remember this location!)
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_2.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_2.png]]
 
 Next you are asked for the username for the TOMCAT manager, this is part of Tomcat and not Railo Server:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_3.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_3.png]]
 
 Next add the password for the tomcat manager (This will also set the Railo Server Administrator password for you, handy eh?):
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_4.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_4.png]]
 
 The installer will ask you which port you want Tomcat to listen to requests on, by default 80, but if you leave this setting:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_5.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_5.png]]
 
 You will get an error since you are already running a web server:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_6.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_6.png]]
 
 Change the port to something else, for example 8080:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_7.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_7.png]]
 
 Since we don't want to have to start tomcat automatically, we can ask the installer to start Railo Server for us:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_8.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_8.png]]
 
 If you like you can install a Fusion Reactor trial (for this example we won't go into this):
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_9.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_9.png]]
 
 And now the installer will go and install Railo Server for us:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/installer_10.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/installer_10.png]]
 
 === Testing the install ===
 
 Once the installer has finished, it will ask you to go to the administrator, clicking ok you should get the following page: 
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/railo_admin_1.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/railo_admin_1.png]]
 
 And then entering the password we used in the installer we see:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/railo_admin_2.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/railo_admin_2.png]]
 
 === Setting tomcat to respond to Localhost ===
 Tomcat will deliver documents out of the box from it's own folder, for example /Library/Railo/tomcat/webapps/ROOT/, which is of course NOT where Apache is delivering documents from. 
@@ -91,11 +91,11 @@ Got it? So if you add a new virtual host to Apache, you also need to add it to T
 
 Let's change this first for Tomcat, edit the file /Library/Railo/tomcat/conf/server.xml and find the following code, which tells where we are serving files from currently:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/tomcat_1.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/tomcat_1.png]]
 
 And change it (there is a handy comment below that to give you a reference) to :
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/tomcat_2.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/tomcat_2.png]]
 
 Now, for the changes to have some effect we need to restart Tomcat, so run the following:
 
@@ -108,11 +108,11 @@ This stops the Tomcat server, and now let's start it again:
 
 Now if we go to http://localhost:8080 we get an error but it tells us where we are serving from:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/tomcat_3.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/tomcat_3.png]]
 
 If we browse to the default document location you will see that a WEB-INF folder has been created:
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/tomcat_4.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/tomcat_4.png]]
 
 Great! Now Tomcat is serving from the right directory!
 
@@ -122,7 +122,7 @@ Adding an index.cfm with a simple output in that folder (such as the script belo
 
 Will show that everything is working through Tomcat: 
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/tomcat_5.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/tomcat_5.png]]
 
 === Finally connecting Apache to Tomcat ===
 Of course, you don't want to be serving stuff through port 8080, since no one does that! Let's connect Apache up to Tomcat, easily and get it running:
@@ -132,7 +132,7 @@ Open up /etc/apache2/httpd.conf in your favourite editor and add the following l
 	#Connect to tomcat
 	Include /private/etc/apache2/httpd_tomcat.conf
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/apache_1.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/apache_1.png]]
 
 Now create the file called httpd_tomcat.conf and put the following lines:
 
@@ -152,7 +152,7 @@ Alternatively, you can also just filter CFM/CFC requests to Tomcat:
 	ProxyPreserveHost On
 	ProxyPassMatch ^/(.+\.cf[cm])(/.*)?$ ajp://localhost:8009/$1$2
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/apache_2.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/apache_2.png]]
 
 This will now proxy ALL requests to the localhost domain on Tomcat...Remember what I said about tomcat responding to domains? This means that you can have a domain called www.myawesomedomain.com in Apache but it will be proxied to the localhost domain on tomcat. 
 
@@ -164,6 +164,6 @@ Now we can restart apache, so that the changes take effect by running:
 
 And finally, we can now access http://localhost/index.cfm and get our script running! 
 
-[[Image:http://wiki.getrailo.org/contentimages/install_osxlionserver/apache_3.png]]
+[[https://raw.github.com/wiki/getrailo/railo/contentimages/install_osxlionserver/apache_3.png]]
 
 
