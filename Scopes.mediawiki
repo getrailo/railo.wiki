@@ -27,13 +27,13 @@ These scopes persist through a single request, i.e. any code, in any module, can
 {|
 |Scope ||Description ||Notes
 |-
-| form || ||
+| form ||Contains arguments that are received from HTML POST operations, i.e. usually form data || N.b. that Railo has an option to merge form and URL scopes.  If this option is enabled, both scopes will contain the same items.
 |-
 | cgi || ||
 |-
 | request || ||
 |-
-| url || ||
+| url ||Contains arguments that are received from HTML GET operations, i.e. passed on the URL || N.b. that Railo has an option to merge form and URL scopes.  If this option is enabled, both scopes will contain the same items.
 |}
 
 === Global scopes ===
