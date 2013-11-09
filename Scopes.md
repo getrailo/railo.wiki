@@ -1,6 +1,7 @@
 == Available scopes ==
 
 === Local scopes ===
+
 A | B
 --- | --- 
 A | A 
