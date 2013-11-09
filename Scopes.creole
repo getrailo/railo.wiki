@@ -2,11 +2,6 @@
 
 === Local scopes ===
 
-A | B
---- | --- 
-A | A 
-B | B 
-
 These scopes are not necessarily available between components in the same request -- in other words elements or variables in these scopes may be "out of scope" if set in one module and referred to in another. 
 
 {|
@@ -52,11 +47,11 @@ These scopes persist between requests, i.e. a value can be set during one reques
 |-
 | client ||Contains elements that persist indefinitely for this particular client (browser).|| 
 |-
-| cookie ||||
+| cookie ||Stores cookies.  Each appears as an element in the cookie scope.||
 |-
-| server || ||
+| server ||Used to store data that is accessible from any application on a particular server ||
 |-
-| session || ||
+| session ||Holds data pertaining to the user's session. ||
 |-
 | cluster ||  ||Deprecated
 |}
