@@ -47,13 +47,13 @@ These scopes persist between requests, i.e. a value can be set during one reques
 |-
 | client ||Contains elements that persist indefinitely for this particular client (browser).|| 
 |-
-| cookie || || 
+| cookie || ||
 |-
-| server || || 
+| server || ||
 |-
-| session || || 
+| session || ||
 |-
-| cluster ||  ||Deprecated 
+| cluster ||  ||Deprecated
 |}
 
 == What scope should I use in...? ==
