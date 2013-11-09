@@ -53,7 +53,7 @@ These scopes persist between requests, i.e. a value can be set during one reques
 |-
 | session ||Holds data pertaining to the user's session. ||
 |-
-| cluster ||  ||Deprecated
+| cluster || &nbsp; ||Deprecated
 |}
 
 == What scope should I use in...? ==
