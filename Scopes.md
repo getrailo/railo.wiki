@@ -2,6 +2,9 @@
 
 === Local scopes ===
 
+| A | A |
+| B | B |
+
 These scopes are not necessarily available between components in the same request -- in other words elements or variables in these scopes may be "out of scope" if set in one module and referred to in another. 
 
 {|
