@@ -35,7 +35,7 @@ The tag `cfvideoplayer` allows you to display a video in Flash (FLV) format. It 
 The tag `cfvideoplayerparam` is needed when you want to display a playlist in your Flash player. Read more on the multimedia functionality.
 
 ### cfwhile 
-Simplification of the tag `<cfloop contition="cont">`, analog to the CFScript `while` loop.
+Simplification of the tag `<cfloop condition="count">`, analog to the CFScript `while` loop.
 
     <cfset count=0>
     <cfwhile count LT 10>
