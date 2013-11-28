@@ -137,3 +137,8 @@ and symlink this directory in the production directory:
 ```
 ln -s /var/www/myproject/shared/WEB-INF/ /var/www/myproject/production/
 ```
+
+* We can deploy other branch, just modify the line in **config/deploy.rb**: 
+```
+set :branch, "master"
+```
