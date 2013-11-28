@@ -23,7 +23,15 @@ In the command line:
 bundle
 ```
 
-This will install the required libs and capistrano itself. It will create another file Gemfile.lock. Add both files to your source control system.
+This will install the required libs and capistrano itself. It will create another file Gemfile.lock. 
+
+Execute in the root project directory: 
+
+```
+capify .
+```
+
+This command with create a Capfile file. Add the files _Capfile_, _Gemfile_ and _Gemfile.lock_ to your source control system.
 
 #Configuration#
 
