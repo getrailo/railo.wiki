@@ -94,12 +94,6 @@ Specifies the location of the Apache log files. Used in the configuration of the
 ''This is a BOOLEAN value, meaning it must be true or false.''<br>
 This value tells the installer to install the connector for IIS, the BonCode Connector. (Ignored on Linux) By setting this variable to [true], the Windows Railo Installer will launch the BonCode Connector installer silently during the install process. You will see several DOS windows pop-up during the connector install process as the BonCode Connector varifies modules and installs what it needs.
 
-'''--bittype'''<br>
-'''Default Value (64-bit):''' [64]<br>
-'''Default Value (32-bit):''' [32]<br>
-''Value MUST be either 64 or 32. Any other value will cause the installer to malfunction and not install correctly''<br>
-This value tells the installer what JVM bit-type to install. This is particularly useful if you wish to install a 32-bit JVM on to a 64-bit system.
-
 
 
 [[Installation-InstallerDocumentation| Documentation Home]]
