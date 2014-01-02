@@ -5,6 +5,25 @@
 |}
 
 == Configuring SES URL's ==
+
+=== mod_proxy/mod_rewrite SES URL's ===
+The following is an example of a FW1 config that does NOT display the index.cfm in the URL:
+
+<pre>
+RewriteEngine On
+#Rewrite index.cfm
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^.*\.(bmp|css|gif|htc|html?|ico|jpe?g|js|pdf|png|swf|txt|xml)$
+RewriteRule ^(.*)$ http://127.0.0.1:8888/index.cfm/$1 [NS,P]
+ProxyPassReverse / http://127.0.0.1:8888/
+</pre>
+
+In essence, if Apache gets a request for a URI that is NOT a file, and NOT a directory, it is to rewrite the request and put an index.cfm in the URI. That request is then passed off to the standard mod_proxy config which is set to handle all ".cfm" requests.
+
+
+
+== mod_jk SES URL's ==
 '''''NOTE: This information is only relevant for Railo 3 and BELOW. Newer releases of the Railo 4 Installer come with mod_proxy installed by default instead of mod_jk.'''''
 
 Search Engine Safe (SES) URL's are very cool for getting all of your site indexed in a meaningful way by a lot of search engines. It's also a handy way of linking to various aspects of your site in a way that looks good.<br />
