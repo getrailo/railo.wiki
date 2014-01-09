@@ -17,7 +17,7 @@
 [[Scopes]]
 
 ### CFML tags
-[CFML tags](Documentation%3A4_0%3ATags_and_Functions#tags)
+[[CFML tags|Tags_and_Functions#tags]]
 
 [New tags](New-tags-in-Railo)
 
@@ -26,7 +26,7 @@
 [Unsupported tags / tags with limited support](CFML-Tags-that-are-not-supported)
 
 ### CFML functions
-[CFML functions](Documentation%3A4_0%3ATags_and_Functions#functions)
+[[CFML Functions|Tags_and_Functions#functions]]
 
 [Enhanced functions](Enhanced-Functions)
 
