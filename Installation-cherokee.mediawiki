@@ -11,7 +11,7 @@ Start up your Cherokee web admin, by logging into your linux terminal and starti
 
 Then go to http://{yourdomain}:9090/ and login using the credentials above.
 
-{{{Messagebox message="Please Note: Each time you run 'chrokee-admin -b' the password changes." type="info"}}}
+''Please Note: Each time you run 'chrokee-admin -b' the password changes.''
 
 ==== Step 2 ====
 [[contentimages/step1.gif]]
@@ -46,14 +46,3 @@ Then go to http://{yourdomain}:9090/ and login using the credentials above.
 # Select the '''Handler''' tab
 # Select '''HTTP Reverse Proxy''' in the dropdown
 # Scroll to the bottom of that window (proceed to step 6)
-
-==== Step 6 ====
-[[contentimages/step5.gif]]
-# Choose '''"Round Robin"'''
-# Choose '''"Railo"'''
-
-And, I cannot stress this enough, don't forget to push this button when you're done:
-
-[[contentimages/step6.gif]]
-
-{{{Messagebox message="Clustering is as easy as adding additional information sources in step 2 and then choosing additional railo servers in step 6." type="info"}}}
