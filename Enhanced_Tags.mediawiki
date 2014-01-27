@@ -69,7 +69,7 @@ Next to the full CFML standard functionality Railo 3.0 supports the new type "us
 ==== cfdump ====
 For the tag <cfdump> the new attribute "eval" was introduced, which can be used instead of the attribute "var".
 
-The attribute "eval" recieves a string as an entry, which is interpreted and used as a label for  dump.
+The attribute "eval" receives a string as an entry, which is interpreted and used as a label for  dump.
 
 Example:
 <source lang="coldfusion"><cfdump eval="structCount(form)"></source>
