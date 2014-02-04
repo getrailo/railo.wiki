@@ -9,7 +9,7 @@ Stops the processing of a cfml page at the tag location. Railo returns everythin
 ### Attributes
 | Attribute | Req/Opt | Default | Description |
 | --- | --- | --- | --- |
-| showError | optional |  | Error to display, in a standard ColdFusion error page, when tag executes. |
+| showError | optional |  | Error to display, in a standard cfml error page, when tag executes. |
 | type | optional | request | Defines whether a request is aborted completely (request) or if only the current cfml-template is aborted (page). |
 
 ### History
