@@ -1,3 +1,7 @@
+[[CFML tags|Tags_and_Functions#tags]]
+
+***
+
 ### Description
 Stops the processing of a cfml page at the tag location. Railo returns everything that was processed before the tag.
 
