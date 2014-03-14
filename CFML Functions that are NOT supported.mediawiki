@@ -18,8 +18,6 @@ The following functions are currently not supported under Railo:
 These functions are supported by Railo, but differ in their function from the CFML standards.
 * createObject
 ** no support for type corba and .NET
-* decrypt/encrypt
-** no support for arguments IVorSalt and iterations
 * rand
 ** no support for "IBMSecureRandom" algorithm
 * xmlTransform
