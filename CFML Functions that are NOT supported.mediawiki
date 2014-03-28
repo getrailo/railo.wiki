@@ -4,7 +4,6 @@ Here is a description of all Railo functions that do not exist in or differ from
 The following functions are currently not supported under Railo:
 * isDDX
 * isPDFFile
-* precisionEvaluate
 * getSOAP*
 * getGatewayHelper
 * sendGatewayMessage
