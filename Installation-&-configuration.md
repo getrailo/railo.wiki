@@ -18,6 +18,10 @@ If you want to know more about using Railo Server without a web server, find out
 
 ### Testing your installation
 
+### Security
+
+[Lockdown](Lockdown-guide)
+
 ### Installation troubleshooting
 
 ### Contexts, domains & aliases
