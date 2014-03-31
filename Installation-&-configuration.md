@@ -20,7 +20,7 @@ If you want to know more about using Railo Server without a web server, find out
 
 ### Security
 
-[Lockdown](Lockdown-guide)
+[Railo Lockdown Guide](Lockdown)
 
 ### Installation troubleshooting
 
