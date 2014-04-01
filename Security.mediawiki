@@ -41,3 +41,6 @@ And then there's [http://docs.oracle.com/javaee/6/tutorial/doc/bnbxj.html Realms
 ===Other options===
 There's the WS-Security standard, with a project implementing this for CFML here http://wss4cf.riaforge.org/ as well.  Check out [https://www.owasp.org/index.php/ColdFusion_Security_Resources OWASP].  Terminology:
 [http://en.wikipedia.org/wiki/Cross-site_request_forgery CSRF] [http://en.wikipedia.org/wiki/Cross-site_scripting XSS] [http://en.wikipedia.org/wiki/SQL_injection SQL Injection]
+
+=== More Resources ===
+[[Railo-Lockdown-Guide]]
