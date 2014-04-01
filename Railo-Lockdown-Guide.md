@@ -26,6 +26,7 @@ There is a relatively simple technique called SSH tunneling which will allow an 
 Detailed instructions for SSH tunneling:
 
 1) ssh into a server using the -D flag, example: ssh -D 60001 user@102.103.108.39
+
 2) In your web browser, setup your proxy to point to "localhost", your port (for our example our port is 60001), using SOCKS5. This should work with any browser. Using Firefox as an example, here's how to do that:
 
 * Go to Preferences
@@ -39,6 +40,7 @@ Detailed instructions for SSH tunneling:
 * Click OK
 
 3) To revert the browser to normal behavior, simply choose No Proxy in the Network Settings dialog
+
 4) Note that the port chosen is arbitrary, it only has to be available and match in both the -D flag and SOCKS port setting.
 
  
