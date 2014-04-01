@@ -13,11 +13,11 @@ As with ACF, it is recommended best security practice to restrict access to URI'
 
 An Apache directive that restricts access to /railo-context, as an example, is given below:
 
-<Location /railo-context>
-    Order Deny,Allow
-    Deny from all
-    Allow from 127.0.0.1
-</Location>
+    <Location /railo-context>
+        Order Deny,Allow
+        Deny from all
+        Allow from 127.0.0.1
+    </Location>
 
 In the above example, only the localhost IP address, 127.0.0.1, would be allowed to navigate to any url that contains /railo-context. This, however, blocks access to URL's like /railo-context/admin/server.cfm that admins need access to. 
 
