@@ -5,11 +5,11 @@ Some good resources:
 
 As with ACF, it is recommended best security practice to restrict access to URI's that are not necessary to publicly expose. Examples that have been cited include:
 
-/railo-context
-/manager
-/host-manager
-/web-inf
-/meta-inf
+'/railo-context
+'/manager
+'/host-manager
+'/web-inf
+'/meta-inf
 
 An Apache directive that restricts access to /railo-context, as an example, is given below:
 
