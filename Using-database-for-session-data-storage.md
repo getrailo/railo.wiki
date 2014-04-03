@@ -2,7 +2,7 @@ Why you want to use database for session data storage:
 * Session availability after server / Railo restarts
 * Session availability between different servers
 * Free server memory from data stored in session scope
-* Use bigger session timeout values
+* Use bigger session timeout values (be careful and test)
 
 ## MySQL
 1. Create empty database on your MySQL server.
