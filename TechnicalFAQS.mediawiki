@@ -11,4 +11,3 @@
 * [[TIPS-BuildRailoFromSource | Q: How can I build Railo from the source?]]
 * [[TIPS-TemplateCache | Q: Why isn't the template cache being cleared like it should?]]
 * Where are the Railo Javadocs? [http://getrailo.org/javadoc getrailo.org/javadoc]
-* [Using database for session storage](https://github.com/getrailo/railo/wiki/Using-database-for-session-data-storage)
