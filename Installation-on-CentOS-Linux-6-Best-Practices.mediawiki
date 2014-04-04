@@ -12,7 +12,7 @@ It is recommended that your begin by installing a fresh copy of CentOS 6 on to y
 
 It is also recommended that you perform a “minimal” install of CentOS, as it will mean that only the bare minimum will be installed initially. Anything that you need to add you can add manually. This also means that you won't have any superfluous programs running or even available on the server itself, and again it will minimize the initial attack vectors available on your server.
 
-[[Image:]]
+[[File:Railo_Installation_on_CentOS_1.jpg]]
 
 === 2. Start With a Very Minimal and Restrictive Firewall ===
 During the installation process, the CentOS installer will prompt you if you want to configure any initial firewall rules. It is recommended that you both enable the firewall, and only allow the most basic firewall exceptions, such as SSH access (port 21) and HTTP access (port 80). Again, this will minimize the attack vectors that an attacker could exploit.
@@ -146,12 +146,12 @@ To disable detailed error messages in Railo, log in to the Railo server administ
 
 If you like, you can customise these error templates to send an email off to your development team, informing them that an error occurred and possibly giving them more details about the error.
 
-[[Image:]]
+[[File:Railo_Installation_on_CentOS_2.jpg]]
 
 === 2. Ensure All Administrators for All Contexts Have Passwords Assigned and Use Captcha ===
 In the Railo Server Administrator, go to Security → Password. From this screen you can set the passwords of all existing web contexts and enable captcha’s to prevent brute­forcing password breaking attempts on your Railo Server & Web Administrators
 
-[[Image:]]
+[[File:Railo_Installation_on_CentOS_3.jpg]]]
 
 === 3. Reduce Request Timeouts as Low as Possible ===
 To change the Request Timeout value, log in to the Railo server administrator and go to Settings → 
