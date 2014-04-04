@@ -188,8 +188,8 @@ http://foundeo.com/security/
 
 This document prepared by::
 
-Jordan Michaels (jordan@getrailo.org)
+Jordan Michaels  
 
-Pete Freitag (pete@foundeo.com) 
+Pete Freitag  
 
-Matt Levine (matt@blueriver.com) 
+Matt Levine  
