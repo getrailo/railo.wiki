@@ -25,6 +25,7 @@ If you do not find the answers you are looking for here, we encourage you to pos
 * [[Installation-InstallerDocumentation-LinUpgradingTomcat| Manually Upgrading Tomcat]]
 * [[Installation-InstallerDocumentation-LinUpgradingJRE| Manually Upgrading The JRE]]
 * [[Installation-InstallerDocumentation-LinCommonProblems| Solutions to Common Problems]]
+* [[Installation-on-CentOS-Linux-6-Best-Practices| Installation on CentOS Linux 6 Best Practices]]
 
 === Railo Server Administration ===
 ==== Windows ====
