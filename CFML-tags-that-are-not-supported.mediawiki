@@ -4,6 +4,7 @@ The following tags are currently not supported by Railo (* represents a wildcard
 * cfapplet
 * cfcalendar
 * cfexchange*
+* cffileupload
 * cfformgroup
 * cfformitem
 * cfgraph
