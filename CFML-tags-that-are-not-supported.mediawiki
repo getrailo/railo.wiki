@@ -2,26 +2,26 @@
 
 The following tags are currently not supported by Railo (* represents a wildcard):
 * cfapplet
+* cfcalendar
+* cfexchange*
+* cfformgroup
+* cfformitem
 * cfgraph
 * cfgrid*
-* cftree
-* cfformitem
-* cfformgroup
-* cftextarea
-* cfexchange*
-* cfpresent*
-* cfpod
 * cfmenu*
-* cfprint
-* cfreport*
-* cfsprydataset
-* cftooltip
-* cfcalendar
+* cfNTauthenticate
 * cfpdfform
 * cfpdfformparam
 * cfpdfsubform
-* cfNTauthenticate
+* cfpod
+* cfpresent*
+* cfprint
+* cfreport*
 * cfspreadsheet (only as extension)
+* cfsprydataset
+* cftextarea
+* cftooltip
+* cftree
 
 The following tags are supported by Railo, but ''differ'' in their function from the CFML standards.
 
