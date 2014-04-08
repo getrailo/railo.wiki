@@ -4,6 +4,7 @@ Here is a description of all Railo functions that do not exist in or differ from
 The following functions are currently not supported under Railo:
 * ajax*
 * dotNetToCFType
+* fileUpload*
 * getGatewayHelper
 * getPrinterInfo
 * getSOAP*
