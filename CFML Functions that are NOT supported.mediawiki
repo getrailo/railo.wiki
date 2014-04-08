@@ -2,16 +2,16 @@ Here is a description of all Railo functions that do not exist in or differ from
 
 == Unsupported functions ==
 The following functions are currently not supported under Railo:
-* isDDX
-* isPDFFile
-* getSOAP*
-* getGatewayHelper
-* sendGatewayMessage
-* getPrinterInfo
-* queryConvertForGrid
-* verifyClient
 * ajax*
 * dotNetToCFType
+* getGatewayHelper
+* getPrinterInfo
+* getSOAP*
+* isDDX
+* isPDFFile
+* queryConvertForGrid
+* sendGatewayMessage
+* verifyClient
 
 == Supported with limitations ==
 These functions are supported by Railo, but differ in their function from the CFML standards.
