@@ -1,4 +1,4 @@
-= Not supported tags =
+= Unsupported tags =
 
 The following tags are currently not supported by Railo (* represents a wildcard):
 * cfapplet
