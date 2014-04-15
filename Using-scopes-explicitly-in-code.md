@@ -31,3 +31,5 @@ In general unscoped variables are slower (except for this example above which is
 In Railo the difference is not too bad so it really doesn't matter, but as a general rule of thumb:
 
 _Scope everything, except the closest scope._
+
+(The above was a comparison between ACF9 and Railo 3.3)
