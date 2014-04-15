@@ -68,6 +68,18 @@ The variables scope of a classic CFM-based custom tag is local to the custom tag
 
 The normal rules for CFCs apply. 
 
+== Should I use scopes explicitly?
+
+Different developers have opinions about whether it is best to explicitly write every scope, or to let Railo look for the variable in each scope, i.e. 
+
+   myVariable
+
+vs
+
+   variables.myVariable
+
+Please see [[Using scopes explicitly in code]] for details.
+
 == Further information required ==
 * CGI scope reference
 * thisTag
