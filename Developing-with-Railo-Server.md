@@ -101,6 +101,7 @@ Please feel free to add ideas and comments to this section, which will be create
     * Integration with other systems, e.g. databases, message queues & search engines
     * Design patterns
     * Best practices / architectural patterns
+        * [[Using scopes explicitly in code]]
     * Secure development
     * Unit testing & continuous integration
     * Debugging
