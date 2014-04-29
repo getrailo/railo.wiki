@@ -18,11 +18,11 @@ After unattended mode has been initialized, default values will be used in requi
 
 The following is required and does not have a default. This value MUST be specified or the installer will fail with an error saying this variable doesn't have a value.
 
-'''--tomcatpass'''<br>
+'''--railopass'''<br>
 '''Default Value:''' [None]<br>
 The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. '''This password must be 6 characters or more.'''
 
-<pre># railo-[version]-installer.run --mode unattended --tomcatpass “this is my password”</pre>
+<pre># railo-[version]-installer.run --mode unattended --railopass “this is my password”</pre>
 
 Simply running the above will make the installer use default values, including the default ports, installing  the Apache connector if Apache is present, and use default usernames and installation directories. The default values for these variables is defined in detail below...
 
