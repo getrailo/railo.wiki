@@ -33,7 +33,7 @@ These scopes persist through a single request, i.e. any code, in any module, can
 |-
 | request ||Used to store data across an entire request.  Data put into the request scope will be accessible from all templates, CFCs, custom tags, etc ||
 |-
-| url ||Contains arguments that are received from HTML GET operations, i.e. passed on the URL || Railo has an option to merge form and URL scopes.  If this option is enabled, both scopes will contain the same items.
+| url ||Contains arguments that are received from HTTP GET operations, i.e. passed on the URL || Railo has an option to merge form and URL scopes.  If this option is enabled, both scopes will contain the same items.
 |}
 
 === Global scopes ===
@@ -43,11 +43,11 @@ These scopes persist between requests, i.e. a value can be set during one reques
 {|
 |Scope ||Description ||Notes
 |-
-| application ||Holds elements that relate to the application as a whole.||
+| application ||Holds elements that relate to the application as a whole. ||
 |-
-| client ||Contains elements that persist indefinitely for this particular client (browser).|| 
+| client ||Contains elements that persist indefinitely for this particular client (browser). || 
 |-
-| cookie ||Stores cookies.  Each appears as an element in the cookie scope.||
+| cookie ||Stores cookies.  Each appears as an element in the cookie scope. ||
 |-
 | server ||Used to store data that is accessible from any application on a particular server ||
 |-
