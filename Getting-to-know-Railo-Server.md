@@ -1,6 +1,6 @@
 ## What do you get with Railo Server?
 
-Railo Server is a CFML server.  It allows you to write powerful web-based systems and deploy them to a variety of platforms.
+Railo Server is a CFML engine.  It allows you to write powerful web-based systems and deploy them to a variety of platforms.
 
 Railo Server is written in Java and runs in a Java Servlet Container.  When you download and install Railo Server, you get a Servlet Container plus the Railo code.
 
@@ -42,7 +42,7 @@ This fragment outputs some employee details from an employee object, or bean.  A
 
 CFScript code usually goes into files with a .cfc extension.
 
-This fragment gets a record from a database and populates an object, or bean.
+This fragment gets a record from a database and populates an object or bean.
 
 ```java
 var employeeQuery = new Query();
