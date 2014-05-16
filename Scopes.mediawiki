@@ -49,7 +49,7 @@ These scopes persist between requests, i.e. a value can be set during one reques
 |-
 | cookie ||Stores cookies.  Each appears as an element in the cookie scope. ||
 |-
-| server ||Used to store data that is accessible from any application on a particular server ||
+| server ||Used to store data that is accessible from any application on a particular server. ||
 |-
 | session ||Holds data pertaining to the user's session. ||
 |-
