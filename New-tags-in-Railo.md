@@ -4,7 +4,7 @@ Below you will find a list of tags that are only available in Railo and are not 
 The tag `cfadmin` is used in the web and server administrator to manage and edit Railo Server settings. Further <cfadmin> [http://wiki.getrailo.org/wiki/3-1-Tags:CFAdmin documentation] is available.
 
 ### cfimap 
-This works exactly the same way as the `cfmail` tag. It has the same attributes.
+This works exactly the same way as the `cfpop` tag. It has the same attributes.
 
 The Internet Message Access Protocol or IMAP is one of two of the most prevalent Internet standard protocols for e-mail retrieval, the other being POP3. Virtually all modern e-mail clients and servers support both protocols as a means of transferring e-mail messages from a server, such as those used by Gmail, to a client, such as Mozilla Thunderbird and Microsoft Outlook.
 
