@@ -25,7 +25,7 @@ We assume that the web root is located in the folder D:\project\myWebRoot\.
 The result will contain all files in the directory D:\project\myWebRoot\ in Railo Server and in ACF all files located under D:\.
 
 === Mappings ===
-In Railo Server mappings can be made web accessible. This is necessary since the Railo administrator is delivered from a complied archive (Railo archive) which is not really physically accessible to the application server or even the web server. This is not possible in ACF. So if you define a mapping in Railo and you want to have it available through the web server, just tick the checkbox in the corresponding detail page of the respective mapping.
+In Railo Server mappings can be made web accessible. This is necessary since the Railo administrator is delivered from a compiled archive (Railo archive) which is not really physically accessible to the application server or even the web server. This is not possible in ACF. Therefore if you define a mapping in Railo and you want to have it available through the web server, just tick the checkbox in the corresponding detail page of the respective mapping.
 
 == Tags ==
 === Not supported tags ===
@@ -48,57 +48,56 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 * cfpdfsubform
 
 === Tags supported with limitations ===
-* cfApplication
-The value "registry" is not supported for the attribute "clientstorage", but Railo Server supports the value "file" (which stores the client variables in the local file system) or a cache name (both not supported by ACF)
-* cfchart
-no support for the attributes gridlines, seriesPlacement, styles, tipbgcolor, tipstyle, xAxisType, yAxisType
-combined charts are not possible yet
-* The tag CFChart is under work at the moment. In addition there are several client side charting libraries available even for Railo. 
-* cfcache
-no support for the attributes username, password
-* cfcomponent
-no support for the attributes style, namespace, serviceportname, serviceaddress, porttypename, wsdlfile, alias
-* cfdocument
-no support for the attributes backgroundvisible, fontembed, scale,evalAtPrint
-There are some things in CFDocument that are relying on the underlying java library that each CFML engine is using. Therefore formatting issues can occur.
-* cferror
-only support type "exception"
-* cffeed
-no support for the attributes columnMap
-* cfform
-no support for the attributes preserveData, archive and codebase, skin, with, height, preloader, timeout, wMode, accessible
-restricted support for attribute format, only value "html" is supported
-* cfindex
-no support for the attribute prefix,throwontimeout
-* cfinput
-no support for the attribute validateAt, enabled,visible,tooltip
-no support for xml and flash controls
-* cfinvoke
-no support for the attributes servicePort and timeout
-no support for xml and flash controls
-* cfinvokeargument
-no support for the attributes omit
-* cfldap
-no support for the attributes rebind
-* cflogin
-no support for the attributes idletimout and applicationtoken, cookiedomain
-* cfobject
-no support for corba and ejb
-* cfmail
-no support for the attributes maxrows,query,group,startrow,priority
-* cfpdf
-no support for the attributes ddxfile, flatten, inputfiles, isbase64, order, outputFiles, saveOption, showOnPrint
-* cfpop
-no support for the attribute debug
-* cfsearch
-no support for the attribute previousCriteria
-* cfselect
-no support for the attribute label,height,width,tooltip,visible,edittable,
-* cftextarea
-no support for the attribute basepath, value, validate, tooltip, validateAt, html, richtext, skin, templatesXML, toolbar, toolbarOnFocus, wrap
-* ajax tags
-Many of the AJAX tags have been implemented, but there might be some limitations regarding functionality. These tags are implemented as requested.
-We anyway recommend using JS tools instead of these tags and functions since they are based on the version of the framework that ships with the version of Railo Server you work with.
+;cfapplication
+: The value "registry" is not supported for the attribute "clientstorage", but Railo Server supports the value "file" (which stores the client variables in the local file system) or a cache name (both not supported by ACF)
+;cfchart
+: No support for the attributes gridlines, seriesPlacement, styles, tipbgcolor, tipstyle, xAxisType and yAxisType 
+: Combined charts are not possible yet.
+: The tag CFChart is under work at the moment. In addition there are several client side charting libraries available for Railo. 
+;cfcache
+: No support for the attributes username and password
+;cfcomponent
+: No support for the attributes style, namespace, serviceportname, serviceaddress, porttypename, wsdlfile and alias
+;cfdocument
+: No support for the attributes backgroundvisible, fontembed, scale and evalAtPrint
+: There are some things in CFDocument that rely on the underlying Java library that each CFML engine uses. Therefore formatting issues can occur.
+;cferror
+: Only supports type "exception".
+;cffeed
+: No support for the attribute columnMap
+;cfform
+: No support for the attributes preserveData, archive, codebase, skin, with, height, preloader, timeout and wMode
+: Accessible restricted support for attribute format, only the value "html" is supported.
+;cfindex
+: No support for the attributes prefix and throwontimeout.
+;cfinput
+: No support for the attributes validateAt, enabled, visible and tooltip.
+: No support for xml and flash controls.
+;cfinvoke
+: No support for the attributes servicePort and timeout.
+;cfinvokeargument
+: No support for the attribute omit.
+;cfldap
+: No support for the attribute rebind.
+;cflogin
+: No support for the attributes idletimout, applicationtoken and cookiedomain.
+;cfobject
+: No support for CORBA and EJB.
+;cfmail
+: No support for the attributes maxrows, query, group, startrow and priority.
+;cfpdf
+: No support for the attributes ddxfile, flatten, inputfiles, isbase64, order, outputFiles, saveOption and showOnPrint.
+;cfpop
+: No support for the attribute debug.
+;cfsearch
+: No support for the attribute previousCriteria.
+;cfselect
+: No support for the attributes label, height, width, tooltip, visible and editable.
+;cftextarea
+: No support for the attribute basepath, value, validate, tooltip, validateAt, html, richtext, skin, templatesXML, toolbar, toolbarOnFocus and wrap.
+;AJAX tags
+: Many of the AJAX tags have been implemented, but there might be some limitations regarding functionality. These tags are implemented as requested.
+: We always recommend using JS tools instead of these tags and functions since the built-in AJAX functions are based on the version of the framework that ships with the version of the Railo Server you are working with.
 
 == Functions ==
 === Unsupported functions ===
