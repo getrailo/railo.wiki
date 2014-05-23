@@ -145,18 +145,23 @@ In the CFML standard a boolean will be converted into the above values only in c
 
 '''Example:'''
 
+```cfml
 <cfoutput>#true#</cfoutput>
+```
 
 * Output Railo and CFML Standard: ''true''
 
+```cfml
 <cfoutput>#1 EQ 1#</cfoutput>
+```
 
 * Output Railo: ''true''
 * Output CFML Standard: ''Yes''
 
 === Switch/case in cfscript ===
-ACF allows omitting spaces between case and the value in parenthesis. So the following code will break in Railo Server:
-<code>
+ACF allows the omitting of spaces between the case statement and the value in parenthesis. So the following code will break in Railo Server:
+
+```cfml
 <cfscript>
 	switch(arguments.action) {
 		case("caseA"): {
@@ -172,7 +177,7 @@ ACF allows omitting spaces between case and the value in parenthesis. So the fol
 		}
 	}
 </cfscript>
-</code>
+```
 
 Railo assumes case() is a function and therefore generates a syntax error message. This behaviour has changed in Railo 4.2 since with the new tag notation in cfscript, the above example will work as well.
 
@@ -183,67 +188,80 @@ By default and for performance reasons, this is not support by Railo Server, but
 === Keys containing dots ===
 If a variable key has a dot inside ACF allows you to address this variable as if you had 2 keys.
 Example:
-<code>
+
+```cfml
 variables["a.b.c"]="Susi";
 writedump(variables["a.b.c"]); // is working in ACF and Railo Server
 writedump(variables.a.b.c); // works in ACF but fails in Railo Server, because there is no key "a" in the variables scope!
-</code>
+```
 
 To make matters even worse, the following construct is working in ACF as well:
-<code>
+
+```cfml
 1: variables["request.susi"]="Susi";
 2: writedump(request.susi); // works in ACF even there is no key "susi" in the request scope! 
-</code>
+```
 
 Railo Server does not support implicit addressing of keys. The reason for this is the fact that the above code can be completely misread and that programmers might have the (absolutely legit) impression that there should be a key called "susi" in the request scope, if they just look at line 2.
 To make handling these issues easier, we created a bif() in called structKeyTranslate() that converts a variable which contains dots in its name into cascading structs. Have a look at the following code.
-<code>
+
+```cfml
 variables["a.b.c"]="Susi";
 structKeyTranslate(variables, true, true);
 dump(variables);
-</code>
+```
 
 Will generate a struct looking like this:
+
+```cfml
 {a:{b:{c:"Susi"}}, "a.b.c":"Susi"}
+```
+
 === Annotations ===
 Inside CFScript annotations can be used in order to "decorate" functions and their arguments. Opposed to ACF, Railo Server never overwrites attributes that change the behavior of the function itself. So something like output, returntype, returnformat can not be set using annotations. These annotations will be ignored in Railo Server.
+
 Example:
-<code>
+
+```cfml
 /**
 * my Hint
 * @prop1 Property 1
 * the rest of the hint
 */ function test(arg1){ }
-</code>
+```
 
 Now if you call getMetaData(test) you will get a struct that contains additional keys (in this case prop1). Other implementations allow you to define each possible argument of a function in annotation style, just like this:
 
-<code>
+```cfml
 /**
 *
 * @returntype string
 */
 function test(arg1) { }
-</code>
+```
 
 This notation and thus the functionality behind it means, that comments are affecting the code's behavior, which Railo Server does NOT support.
+
 Take the following example that throws a compiler error:
 
-<code>
+```cfml
 /**
 * @returntype string
 */
 
 public int function test(arg1) {
 }
-</code>
+```
+
 ACF throws the following error:
+
 Attribute validation error.
+
 A duplicate attribute RETURNTYPE has been encountered. Attributes with the same name cannot be provided more than once.
 
 Railo will simply ignore the parts of the comment if it affects the code execution at runtime. In our opinion you should never receive a compiler error because of a comment you have made in your code. So even the following would throw an error, which is wrong since it IS just a comment:
 
-<code>
+```cfml
 /**
 * please never ever use the comment
 @returntype since this might crash
@@ -251,15 +269,19 @@ something in the compiler.
 */
 public int function test(arg1) {
 }
-</code>
+```
+
 So Railo Server always ignores definitions which contain doc comments that might interfere with allowed arguments of a function definition (like output, returntype etc.).
+
 Another case is that Railo Server will never ever throw an exception if something is wrong in the doc comment or meta data for a param which is defined inside the comment and also within the statement.
+
 In short, the doc comments will only provide data for the return of the function getMetadata() and nothing else. 
 
 === Scope names cannot be overwritten ===
 In ACF you can overwrite scope names as follows (this will only work inside UDF's!)
 Example:
-<code>
+
+```cfml
 function test(string url){
     writeDump(arguments.url);// outputs the string passed in Railo Server and ACF
     writeDump(url);// in ACF outputs the string passed, in Railo Server the url scope
@@ -275,59 +297,74 @@ querySetCell...
    <cfset _url=qry.url> <!--- in Railo Server and ACF qry.url is invoked  ---> 
    <cfset _url=url> <!--- in ACF qry.url is invoked in Railo Server the url scope ---> 
 ...
-</code>
+```
 
-In Railo Server scope names always are invoked first! This means they are kind of reserved words. Railo Server intentionally does not follow ACF here because the ACF behavior is inconsistent and makes it impossible to access the underlying scopes anymore in the function example above.
+In Railo Server scope names always are invoked first! This means they are kind of reserved words. Railo Server intentionally does not follow ACF here because the ACF behaviour is inconsistent and makes it impossible to access the underlying scopes anymore in the function example above.
 
 === Passing arrays arguments to UDF's "by value" ===
 In ACF arrays are duplicated before they are passed to a UDF, this is also called "pass by value". This is the only complex datatype that is passed by value instead by reference. The inconsistent thing here is that to BiF’s ACF always passes the arguments by reference, which makes sense, otherwise a function arrayAppend() would not work. But why not follow the same rule with UDF’s as well?
+
 Passing by value is not only inconsistent, it is as well slower, so Railo Server does not follow ACF’s lead here on purpose.
+
 Example:
-<code>
+
+```cfml
 function test(arr){
    arr[1]="Two";
 }
 arr=["One"];
 test(arr); // in ACF the passed array is not touched and still contains the value "One" at position 1.
-</code>
+```
+
 If you really need to follow ACF here with your code, you can use the cfargument attribute passby in order to pass a copy of the array to the function.
+
 Example:
-<code>
+
+```cfml
 <cffunction name="test">
 <cfargument name="x" type="array" passby="value">
 ...
-</code>
+```
 
 === Query of Query (QoQ) ===
 There are several differences in using QoQ due to the underlying SQL engine used in the different CFML engines. These differences are more in complex SQL statements like using grouping functions etc. A small rewrite of the SQL code should then fix this issue.
 
 === Indifference between the dot and bracket notation ===
 ACF makes a difference when it comes to accessing variables either through bracket or dot notation. In order to make this difference between ACF and Railo Server a little clearer, have a look at this example:
-<code>
+
+```cfml
 function test(argNotPassed){
     var x=arguments['argNotPassed']; // assigns null to x in Railo Server and ACF
     var x=arguments.argNotPassed; // assigns null to x in Railo Server and throws an exception in ACF
 }
 test();
-</code>
+```
+
 From our perspective it makes absolutely no sense to handle dot and bracket notations in a different way. Hence this is an incompatibility.
+
 === Simple type literals are not stored as strings internally ===
 A literal is a final value which does not change at runtime or is not a variable. So literals can be:
-<code>
+
+```cfml
 b=true;
 n=1234.5678;
-</code>
-ACF internally stores these two literals as string, Railo Server stores them as a Boolean and as a double. Railo Server tries to store variables always in the format the user has defined the variable in the code, for 3 reasons:
-* Logic
-  the user expect that it is stored in this format in most cases
+```
 
-* Performance
-  the chances are high that the same value type is used for mathematical or Boolean operations later. If converted to string, there is no conversion back to other types at runtime necessary
+ACF internally stores these two literals as string, Railo Server stores them as a Boolean and as a double. Railo Server tries to store variables always in the format the user has defined the variable in the code, for 3 reasons:
+
+;Logic
+: The user expect that it is stored in this format in most cases
+
+;Performance
+: The chances are high that the same value type is used for mathematical or Boolean operations later. If converted to string, there is no conversion back to other types at runtime necessary
+
 Example: 
-  <code>
+
+```cfml
 max=1000000;
 for(1=0;i<max;i++); // ACF makes 1000000 string to number conversions in this case, Railo Server not a single one!
-  </code>
-  It is much faster to convert a variable from a Boolean/double into a string as in the other direction.
+```
+
+It is much faster to convert a variable from a Boolean/double into a string as in the other direction.
 * Format 
 * If you convert these values into something else where the format is important, you get the wrong result; example: serializeJson(123); // outputs "123" in ACF, and not 123 like in Railo Server!
