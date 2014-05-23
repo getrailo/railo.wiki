@@ -1,20 +1,24 @@
 == Architecture ==
-ACF is set up in a way that only one single web context is available for a server instance. This means that if you do not secure your single applications they might get vulnerable (you will have to use sandbox security, single instances etc.) This and the fact that you don’t have influence individual settings of a VHost, are the major disadvantages of this setup. A big advantage however is the fact that a VHost does only need to be defined in the web server in order to properly be picked up by ACF.
-When setting up Railo Server in an older configuration the definition of the VHosts always had to be done in two places, which were the web server configuration and the application server one. The biggest downside with that was that specific application servers always had to be restarted (like Tomcat or JBoss) in order for the change to be picked up properly. Others like Jetty or Resin accepted the new VHosts without a restart. This simply depends on the implementation.
-With the introduction of mod_cfml for Tomcat these changes in the server.xml do not have to be made anymore, so that the restarts aren't necessary. The changes are being picked up automatically, if the web server sends an unknown host with the corresponding root directory.
+Adobe ColdFusion (ACF) is configured in a way that only one single web context is available for a server instance. This means that if you do not secure your single applications they might become vulnerable, you will have to use sandbox security, single instances, etc... This and the fact that you do not have the ability to configure individual CF settings for each virtual host are the major disadvantages of this setup. A big advantage however is the fact that a virtual host only needs to be defined in the web server configuration in order to properly be picked up by ACF.
+
+When setting up Railo Server in an older configuration the definition of the virtual host always had to be done in two places, the web server and application server configuration. The biggest downside was that specific application servers always had to be restarted (like Tomcat or JBoss) in order for the changes to be initiated. Other application servers like Jetty and Resin accepted the new virtual host without requiring a restart. This simply depends on the application server implementation.
+
+With the introduction of [http://www.modcfml.org/ mod_cfml] for Tomcat these changes in the server.xml configuration file do not have to be made anymore, therefore restarting Tomcat is no longer necessary. The changes will be picked up automatically when the web server sends an unknown host to Tomcat with the corresponding root directory.
 
 === Administration ===
-In terms of administration, the biggest difference between Railo Server and ACF is that Railo Server has an individual administrator for each virtual host definition and a server administrator for global definition or defaults. ACF only has one (which kind of correlates to the server administrator in Railo Server).
+In terms of administration, the biggest difference between Railo Server and ACF is that Railo Server has an individual administrator for each virtual host definition and a server administrator for global definition or defaults. ACF only has one, which approximately correlates to the server administrator in Railo Server.
 
 === Auto include files ===
-Railo Server will not search auto include files (Application.cf* onRequestEnd.cfm) outside of the web root. Depending on a setting in the administrator, ACF might search for auto include files up until the drive root of the drive the requested file is located. So if there is a virtual mapping that points to a different drive than the drive the web root lies on, ACF is crawling up the directory tree in order to find any auto include files.
+Railo Server will not search auto include files (Application.cf*, onRequestEnd.cfm, etc...) outside of the web root. Depending on a setting in the administrator, ACF can search for auto include files up to the root of the drive the requested file is located on. If there is a virtual mapping that points to a different drive than the drive the web root lies on, ACF will crawl up the entire directory tree in order to find any auto include files.
 
 === Relative paths ===
-In Railo Server relative paths can be used in any file related operation. ACF might end up starting at the directory root. Have a look at the current example:
+In Railo Server relative paths can be used in any file related operation. With ACF it can end up starting at the directory root. Have a look at the following example:
+
 We assume that the web root is located in the folder D:\project\myWebRoot\.
 
 <code>
 <cfdirectory action="list" directory="/" name="get">
+
 <cfdump var="#get#">
 </code>
 
