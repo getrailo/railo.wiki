@@ -189,7 +189,7 @@ By default and for performance reasons, this is not support by Railo Server, but
 If a variable key has a dot inside ACF allows you to address this variable as if you had 2 keys.
 Example:
 
-```cfml
+```javascript
 variables["a.b.c"]="Susi";
 writedump(variables["a.b.c"]); // is working in ACF and Railo Server
 writedump(variables.a.b.c); // works in ACF but fails in Railo Server, because there is no key "a" in the variables scope!
@@ -197,7 +197,7 @@ writedump(variables.a.b.c); // works in ACF but fails in Railo Server, because t
 
 To make matters even worse, the following construct is working in ACF as well:
 
-```cfml
+```javascript
 1: variables["request.susi"]="Susi";
 2: writedump(request.susi); // works in ACF even there is no key "susi" in the request scope! 
 ```
@@ -205,7 +205,7 @@ To make matters even worse, the following construct is working in ACF as well:
 Railo Server does not support implicit addressing of keys. The reason for this is the fact that the above code can be completely misread and that programmers might have the (absolutely legit) impression that there should be a key called "susi" in the request scope, if they just look at line 2.
 To make handling these issues easier, we created a bif() in called structKeyTranslate() that converts a variable which contains dots in its name into cascading structs. Have a look at the following code.
 
-```cfml
+```javascript
 variables["a.b.c"]="Susi";
 structKeyTranslate(variables, true, true);
 dump(variables);
@@ -213,7 +213,7 @@ dump(variables);
 
 Will generate a struct looking like this:
 
-```cfml
+```javascript
 {a:{b:{c:"Susi"}}, "a.b.c":"Susi"}
 ```
 
@@ -222,7 +222,7 @@ Inside CFScript annotations can be used in order to "decorate" functions and the
 
 Example:
 
-```cfml
+```javascript
 /**
 * my Hint
 * @prop1 Property 1
@@ -232,7 +232,7 @@ Example:
 
 Now if you call getMetaData(test) you will get a struct that contains additional keys (in this case prop1). Other implementations allow you to define each possible argument of a function in annotation style, just like this:
 
-```cfml
+```javascript
 /**
 *
 * @returntype string
@@ -244,7 +244,7 @@ This notation and thus the functionality behind it means, that comments are affe
 
 Take the following example that throws a compiler error:
 
-```cfml
+```javascript
 /**
 * @returntype string
 */
@@ -261,7 +261,7 @@ A duplicate attribute RETURNTYPE has been encountered. Attributes with the same 
 
 Railo will simply ignore the parts of the comment if it affects the code execution at runtime. In our opinion you should never receive a compiler error because of a comment you have made in your code. So even the following would throw an error, which is wrong since it IS just a comment:
 
-```cfml
+```javascript
 /**
 * please never ever use the comment
 @returntype since this might crash
@@ -281,7 +281,7 @@ In short, the doc comments will only provide data for the return of the function
 In ACF you can overwrite scope names as follows (this will only work inside UDF's!)
 Example:
 
-```cfml
+```javascript
 function test(string url){
     writeDump(arguments.url);// outputs the string passed in Railo Server and ACF
     writeDump(url);// in ACF outputs the string passed, in Railo Server the url scope
@@ -293,6 +293,8 @@ url="http://getRailo.org"; // same as variables.url="http://getRailo.org"; in Ra
 qry=querynew('url');
 queryAddrow...
 querySetCell...
+```
+```cfml
 <cfloop query="qry">
    <cfset _url=qry.url> <!--- in Railo Server and ACF qry.url is invoked  ---> 
    <cfset _url=url> <!--- in ACF qry.url is invoked in Railo Server the url scope ---> 
@@ -308,7 +310,7 @@ Passing by value is not only inconsistent, it is as well slower, so Railo Server
 
 Example:
 
-```cfml
+```javascript
 function test(arr){
    arr[1]="Two";
 }
@@ -332,7 +334,7 @@ There are several differences in using QoQ due to the underlying SQL engine used
 === Indifference between the dot and bracket notation ===
 ACF makes a difference when it comes to accessing variables either through bracket or dot notation. In order to make this difference between ACF and Railo Server a little clearer, have a look at this example:
 
-```cfml
+```javascript
 function test(argNotPassed){
     var x=arguments['argNotPassed']; // assigns null to x in Railo Server and ACF
     var x=arguments.argNotPassed; // assigns null to x in Railo Server and throws an exception in ACF
@@ -345,7 +347,7 @@ From our perspective it makes absolutely no sense to handle dot and bracket nota
 === Simple type literals are not stored as strings internally ===
 A literal is a final value which does not change at runtime or is not a variable. So literals can be:
 
-```cfml
+```javascript
 b=true;
 n=1234.5678;
 ```
@@ -360,7 +362,7 @@ ACF internally stores these two literals as string, Railo Server stores them as 
 
 Example: 
 
-```cfml
+```javascript
 max=1000000;
 for(1=0;i<max;i++); // ACF makes 1000000 string to number conversions in this case, Railo Server not a single one!
 ```
