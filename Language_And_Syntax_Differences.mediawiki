@@ -107,18 +107,21 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 * queryConvertForGrid
 * verifyClient
 * dotNetToCFType
+
 === Supported functions with limitations ===
-* createObject
-no support for type corba and .NET
-* rand
-no support for "IBMSecureRandom" algorithm
-* serializeJSON()
-Railo Server has a much closer format handling in JSON than ACF
+;createObject
+: No support for type CORBA and .net.
+;rand
+: No support for the "IBMSecureRandom" algorithm.
+;serializeJSON()
+: Railo Server has a much closer format handling in JSON than ACF.
+
 == Web Services ==
-Since ACF is running on AXIS2 there might be some incompatibilities in a few % of cases with complex web services. We are now changing our underlying web service model to CFX which is the new project regarding web services since AXIS2 is more or less discontinued. This web service implementation will be completely compatible to the functionality that AXIS2 implements.
+Since ACF is running on [http://axis.apache.org/axis2/java/core/ AXIS2] there could be some incompatibilities in a small number of cases with complex web services. Railo is currently changing it's underlying web service model to [http://cxf.apache.org/ CFX] which is a new project for web services to replace AXIS2 as the AXIS2 project is more or less discontinued. This web service implementation will be completely compatible to the functionality that AXIS2 implements.
 
 == Language & syntax differences ==
-Here all deviations from CFML Standard Syntax as well as a different runtime behavior are described.
+Below all deviations from CFML standard syntax as well as the different runtime behaviours are described.
+
 === Date comparison ===
 The CFML Standard determines, that a string comparison in "if" clauses always has to be checked, whether the two compared strings could be date values, (e.g. <nowiki><cfif "01/01/2000" EQ "01.01.00"></nowiki>). Railo only checks if both strings are dates if on at least one side of a comparison there is a date value. This checking is done at compile time. (e.g. <nowiki><cfif query.lastAccess EQ "01.01.00"></nowiki>).
 The reason for this is that only in rare cases the two strings contain date values. To check these strings for date values is very time consuming and only done if desired.
