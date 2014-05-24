@@ -266,9 +266,7 @@ Now if you call getMetaData(test) you will get a struct that contains additional
 function test(arg1) { }
 ```
 
-This notation and thus the functionality behind it means, that comments are affecting the code's behavior, which Railo Server does NOT support.
-
-Take the following example that throws a compiler error:
+This notation and thus the functionality behind it means, that comments are affecting the code's behaviour, which Railo Server does '''NOT''' support. The following example will throw a compiler error:
 
 ```javascript
 /**
@@ -281,11 +279,9 @@ public int function test(arg1) {
 
 ACF throws the following error:
 
-Attribute validation error.
+Attribute validation error. A duplicate attribute RETURNTYPE has been encountered. Attributes with the same name cannot be provided more than once.
 
-A duplicate attribute RETURNTYPE has been encountered. Attributes with the same name cannot be provided more than once.
-
-Railo will simply ignore the parts of the comment if it affects the code execution at runtime. In our opinion you should never receive a compiler error because of a comment you have made in your code. So even the following would throw an error, which is wrong since it IS just a comment:
+Railo will simply ignore the parts of the comment if it affects the code execution at runtime. In our opinion you should never receive a compiler error because of a comment you have made in your code. In ACF even the following would throw an error, which is wrong since it '''IS''' just a comment:
 
 ```javascript
 /**
@@ -297,9 +293,9 @@ public int function test(arg1) {
 }
 ```
 
-So Railo Server always ignores definitions which contain doc comments that might interfere with allowed arguments of a function definition (like output, returntype etc.).
+Railo Server always ignores definitions which contain doc comments that might interfere with allowed arguments of a function definition (like output, returntype etc.).
 
-Another case is that Railo Server will never ever throw an exception if something is wrong in the doc comment or meta data for a param which is defined inside the comment and also within the statement.
+Railo Server will also never throw an exception if something is wrong in the doc comment or meta data for a param which is defined inside the comment and also within the statement.
 
 In short, the doc comments will only provide data for the return of the function getMetadata() and nothing else. 
 
