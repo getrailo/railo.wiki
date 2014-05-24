@@ -123,23 +123,48 @@ Since ACF is running on [http://axis.apache.org/axis2/java/core/ AXIS2] there co
 Below all deviations from CFML standard syntax as well as the different runtime behaviours are described.
 
 === Date comparison ===
-The CFML Standard determines, that a string comparison in "if" clauses always has to be checked, whether the two compared strings could be date values, (e.g. <nowiki><cfif "01/01/2000" EQ "01.01.00"></nowiki>). Railo only checks if both strings are dates if on at least one side of a comparison there is a date value. This checking is done at compile time. (e.g. <nowiki><cfif query.lastAccess EQ "01.01.00"></nowiki>).
+The CFML Standard determines, that a string comparison in "if" clauses always has to be checked, whether the two compared strings could be date values, for example:
+
+```cfml
+<cfif "01/01/2000" EQ "01.01.00">
+```
+
+Railo only checks if both strings are dates if on at least one side of a comparison there is a date value. This checking is done at compile time. For example:
+```cfml
+<cfif query.lastAccess EQ "01.01.00">
+```
+
 The reason for this is that only in rare cases the two strings contain date values. To check these strings for date values is very time consuming and only done if desired.
 
-If you nevertheless want to check whether the two strings contain date values, you should use the function parseDateTime to translate a variable or a string into a date value. (e.g. <nowiki><cfif parseDateTime(strDate) EQ parseDateTime("01.01.00")></nowiki>)
+If you nevertheless want to check whether the two strings contain date values, you should use the function parseDateTime to translate a variable or a string into a date value. For example
+
+```cfml
+<cfif parseDateTime(strDate) EQ parseDateTime("01.01.00")>
+```
 
 === Date parsing ===
-Railo does not support implicit parsing of a date value in the locale format (e.g. <nowiki><cfif now() EQ "Wednesday, January 30, 2002 7:02:12 AM PST"></nowiki>).
-In order to achieve this  you have to use the function parseDateTime (<nowiki><cfif now() EQ parseDateTime("Wednesday, January 30, 2002 7:02:12 AM PST")></nowiki>).
+Railo does not support implicit parsing of a date value in the locale format, for example:
+
+```cfml
+<cfif now() EQ "Wednesday, January 30, 2002 7:02:12 AM PST">
+```
+
+In order to achieve this  you have to use the function parseDateTime, for example:
+
+```cfml
+<cfif now() EQ parseDateTime("Wednesday, January 30, 2002 7:02:12 AM PST")>
+```
 
 Again the reason for this is, that implicit parsing of strings to locale date formats is very time consuming.
 
 ===Boolean values converted into a string===
 If you convert a boolean value into a string Railo generates the following values:
+
 * true into "true"
 * false into "false"
 
 In the CFML standard a boolean will be converted into the above values only in compile time. At runtime boolean values are converted as follows:
+
 * true into "Yes"
 * false into "No"
 
@@ -179,31 +204,32 @@ ACF allows the omitting of spaces between the case statement and the value in pa
 </cfscript>
 ```
 
-Railo assumes case() is a function and therefore generates a syntax error message. This behaviour has changed in Railo 4.2 since with the new tag notation in cfscript, the above example will work as well.
+Railo assumes case() is a function and therefore generates a syntax error message. This behaviour has changed in Railo 4.2 since with the new tag notation in cfscript, the above example will now work.
 
 === Searching CFCs & in the Custom Tag directory ===
-In ACF CFC's are searched, inside all the defined customtag directories as well. In addition they are even searched recursively in the sub directories of all the customtag directories. 
-By default and for performance reasons, this is not support by Railo Server, but you can define individual directories where Railo Server looks for CFCs and you can even enable deep search (including sub directories). So just add the customtag directories under the setting component in the Railo Server administrator.
+In ACF CFC's are searched for inside all the defined custom tag directories as well. In addition they are  searched for recursively in the sub directories of all the custom tag directories. 
+
+By default and for performance reasons, this is not supported by Railo Server, however you can define individual directories where Railo Server searches for CFCs, as well as being able to enable deep search, including sub directories. To do this simply add the custom tag directories under the setting component in the Railo Server administrator.
 
 === Keys containing dots ===
-If a variable key has a dot inside ACF allows you to address this variable as if you had 2 keys.
-Example:
+If a variable key has a dot in ACF it allows you to address this variable as if you had 2 keys, for example:
 
 ```javascript
 variables["a.b.c"]="Susi";
-writedump(variables["a.b.c"]); // is working in ACF and Railo Server
-writedump(variables.a.b.c); // works in ACF but fails in Railo Server, because there is no key "a" in the variables scope!
+writedump(variables["a.b.c"]); // This works in ACF and Railo Server
+writedump(variables.a.b.c); // This works in ACF but fails in Railo Server, because there is no key "a" in the variables scope!
 ```
 
-To make matters even worse, the following construct is working in ACF as well:
+The following construct also works in ACF:
 
 ```javascript
 1: variables["request.susi"]="Susi";
-2: writedump(request.susi); // works in ACF even there is no key "susi" in the request scope! 
+2: writedump(request.susi); // This works in ACF even though there is no key "susi" in the request scope! 
 ```
 
-Railo Server does not support implicit addressing of keys. The reason for this is the fact that the above code can be completely misread and that programmers might have the (absolutely legit) impression that there should be a key called "susi" in the request scope, if they just look at line 2.
-To make handling these issues easier, we created a bif() in called structKeyTranslate() that converts a variable which contains dots in its name into cascading structs. Have a look at the following code.
+Railo Server does not support implicit addressing of keys. The reason for this is the fact that the above code can be completely misread and that programmers might have the, absolutely legitimate, impression that there should be a key called "susi" in the request scope, if they only looked at line 2.
+
+To make handling these issues easier, Railo Server has a built-in-function called structKeyTranslate() that converts a variable which contains dots in its name into cascading structures, for example:
 
 ```javascript
 variables["a.b.c"]="Susi";
@@ -211,14 +237,14 @@ structKeyTranslate(variables, true, true);
 dump(variables);
 ```
 
-Will generate a struct looking like this:
+The above will generate a structure like this:
 
 ```javascript
 {a:{b:{c:"Susi"}}, "a.b.c":"Susi"}
 ```
 
 === Annotations ===
-Inside CFScript annotations can be used in order to "decorate" functions and their arguments. Opposed to ACF, Railo Server never overwrites attributes that change the behavior of the function itself. So something like output, returntype, returnformat can not be set using annotations. These annotations will be ignored in Railo Server.
+In cfscript annotations can be used in order to "decorate" functions and their arguments. Unlike ACF, Railo Server never overwrites attributes that change the behaviour of the function itself. So attributes like output, returntype, returnformat can not be set using annotations. These annotations will be ignored in Railo Server.
 
 Example:
 
