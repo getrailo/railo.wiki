@@ -9,14 +9,20 @@ Those words are:
 
 Even words such as "application" and "function" can be used as they are not reserved, so code such as:
 
-	<cfscript>
+```cfml
+<cfscript>
 	application = 1;
 	function = 1;
-	</cfscript>	
+</cfscript>	
+```
 
 is still valid, but since the words above are NOT valid, the following is NOT allowed :
 
-	<cfscript>
+```cfml
+<cfscript>
 	true = 1;
 	null = 1;
-	</cfscript>
+</cfscript>
+```
+
+In Railo Server scope names are always invoked first, which therefore basically makes all scope names, e.g. variables, url, form, session, etc... reserved words.
