@@ -300,8 +300,7 @@ Railo Server will also never throw an exception if something is wrong in the doc
 In short, the doc comments will only provide data for the return of the function getMetadata() and nothing else. 
 
 === Scope names cannot be overwritten ===
-In ACF you can overwrite scope names as follows (this will only work inside UDF's!)
-Example:
+In ACF you can overwrite scope names as follows (this will only work inside UDF's):
 
 ```javascript
 function test(string url){
@@ -323,12 +322,12 @@ querySetCell...
 ...
 ```
 
-In Railo Server scope names always are invoked first! This means they are kind of reserved words. Railo Server intentionally does not follow ACF here because the ACF behaviour is inconsistent and makes it impossible to access the underlying scopes anymore in the function example above.
+In Railo Server scope names are always invoked first. This means they are basically reserved words. Railo Server intentionally does not follow ACF here because the ACF behaviour is inconsistent and makes it impossible to access the underlying scopes in the function example above.
 
-=== Passing arrays arguments to UDF's "by value" ===
-In ACF arrays are duplicated before they are passed to a UDF, this is also called "pass by value". This is the only complex datatype that is passed by value instead by reference. The inconsistent thing here is that to BiF’s ACF always passes the arguments by reference, which makes sense, otherwise a function arrayAppend() would not work. But why not follow the same rule with UDF’s as well?
+=== Passing array arguments to UDF's "by value" ===
+In ACF arrays are duplicated before they are passed to a UDF, this is referred to as "pass by value". This is the only complex datatype that is passed by value instead of by reference. This is inconsistent as to built-in-function's ACF always passes the arguments by reference, otherwise functions like arrayAppend() would not work, so why not follow the same rule with UDF’s as well?
 
-Passing by value is not only inconsistent, it is as well slower, so Railo Server does not follow ACF’s lead here on purpose.
+Passing by value is not only inconsistent, it is also slower, so Railo Server does not follow ACF here on purpose.
 
 Example:
 
@@ -340,7 +339,7 @@ arr=["One"];
 test(arr); // in ACF the passed array is not touched and still contains the value "One" at position 1.
 ```
 
-If you really need to follow ACF here with your code, you can use the cfargument attribute passby in order to pass a copy of the array to the function.
+If you need Railo to behave like ACF, you can use the cfargument attribute "passby" in order to pass a copy of the array to the function.
 
 Example:
 
@@ -351,7 +350,7 @@ Example:
 ```
 
 === Query of Query (QoQ) ===
-There are several differences in using QoQ due to the underlying SQL engine used in the different CFML engines. These differences are more in complex SQL statements like using grouping functions etc. A small rewrite of the SQL code should then fix this issue.
+There are several differences in using QoQ due to the underlying SQL engine used in the different CFML engines. These differences occur more often in complex SQL statements, for example when using grouping functions, etc. A small rewrite of the SQL code used should fix any issues you find.
 
 === Indifference between the dot and bracket notation ===
 ACF makes a difference when it comes to accessing variables either through bracket or dot notation. In order to make this difference between ACF and Railo Server a little clearer, have a look at this example:
@@ -364,7 +363,7 @@ function test(argNotPassed){
 test();
 ```
 
-From our perspective it makes absolutely no sense to handle dot and bracket notations in a different way. Hence this is an incompatibility.
+From our perspective it makes absolutely no sense to handle dot and bracket notations in a different way. Therefore this is a deliberate incompatibility between ACF and Railo Server
 
 === Simple type literals are not stored as strings internally ===
 A literal is a final value which does not change at runtime or is not a variable. So literals can be:
@@ -374,21 +373,25 @@ b=true;
 n=1234.5678;
 ```
 
-ACF internally stores these two literals as string, Railo Server stores them as a Boolean and as a double. Railo Server tries to store variables always in the format the user has defined the variable in the code, for 3 reasons:
+ACF internally stores these two literals as strings, Railo Server stores them as a Boolean and as a double. Railo Server tries to store variables always in the format the user has defined them in the code, for the following reasons:
 
 ;Logic
-: The user expect that it is stored in this format in most cases
+: The user expects it to be stored in this format in most cases
 
 ;Performance
-: The chances are high that the same value type is used for mathematical or Boolean operations later. If converted to string, there is no conversion back to other types at runtime necessary
+: The chances are high that the same value type is used for mathematical or Boolean operations later. If converted to a string, it needs to be converted back to the appropriate type at runtime as necessary which has a negative effect on performance.
 
 Example: 
 
 ```javascript
 max=1000000;
-for(1=0;i<max;i++); // ACF makes 1000000 string to number conversions in this case, Railo Server not a single one!
+for(1=0;i<max;i++); // ACF makes 1000000 string to number conversions in this case, Railo Server not a single one.
 ```
 
-It is much faster to convert a variable from a Boolean/double into a string as in the other direction.
+It is much faster to convert a variable from a Boolean/double into a string than the other direction.
 * Format 
-* If you convert these values into something else where the format is important, you get the wrong result; example: serializeJson(123); // outputs "123" in ACF, and not 123 like in Railo Server!
+* If you convert these values into something else where the format is important, you get the wrong result; example: 
+
+```javascript
+serializeJSON(123); // outputs "123" in ACF, and not 123 like in Railo Server.
+```
