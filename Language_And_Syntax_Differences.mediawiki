@@ -391,7 +391,7 @@ for(1=0;i<max;i++); // ACF makes 1000000 string to number conversions in this ca
 It is much faster to convert a variable from a Boolean/double into a string than the other direction.
 
 ;Format 
-:If you convert these values into something else where the format is important, you get the wrong result; example: 
+:If you convert these values into something else where the format is important, you get the wrong result, for example: 
 
 ```javascript
 serializeJSON(123); // outputs "123" in ACF, and not 123 like in Railo Server.
