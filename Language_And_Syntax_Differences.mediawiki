@@ -73,6 +73,7 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 ;cfinput
 : No support for the attributes validateAt, enabled, visible and tooltip.
 : No support for xml and flash controls.
+: No automatic creation of ID attribute on rendered HTML when tag doesn't define an ID
 ;cfinvoke
 : No support for the attributes servicePort and timeout.
 ;cfinvokeargument
@@ -93,6 +94,7 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 : No support for the attribute previousCriteria.
 ;cfselect
 : No support for the attributes label, height, width, tooltip, visible and editable.
+: No automatic creation of ID attribute on rendered HTML when tag doesn't define an ID
 ;cftextarea
 : No support for the attribute basepath, value, validate, tooltip, validateAt, html, richtext, skin, templatesXML, toolbar, toolbarOnFocus and wrap.
 ;AJAX tags
