@@ -1,6 +1,6 @@
 == What is a Railo Archive File? ==
 
 === How do I create a Railo Archive File? ===
-* [http://railo.ch/blog/index.cfm/2008/2/19/Creating-Railo-archives Creating Railo Archive Files ] - For now, this is on the Railo Blog, eventually it will get moved over to the wiki.
+* [http://blog.getrailo.com/post.cfm/creating-railo-archives Creating Railo Archive Files ] - For now, this is on the Railo Blog, eventually it will get moved over to the wiki.
 
 Return to [[FAQS|FAQs]] or [[Tips_And_Tricks|Tips And Tricks]]
