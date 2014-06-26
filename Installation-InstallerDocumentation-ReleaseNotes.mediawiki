@@ -1,4 +1,12 @@
 [[Installation-InstallerDocumentation| Documentation Home]]
+== Railo 4.2.1.000 pl1 ==
+Railo 4.2.1.000 pl1 was released June 25, 2014
+
+* [UPDATE] All: Tomcat has been updated to 7.0.54 (jordan)
+* [UPDATE] All: The JRE has been upgraded to version 1.7.0_60 (jordan)
+* [FIX] Windows: Corrected an issue that would cause the Railo Tomcat service java environment to not get set properly during installs on some 64-bit systems. (jordan)
+* [FIX] Windows: Re-added the ability for the installer to auto-detect if IIS is installed or not and set "install IIS connector" to be unchecked by default if IIS is not detected. [https://github.com/utdream/CFML-Installers/issues/56 Issue 56] (jordan)
+
 == Railo 4.2.1.000 pl0 ==
 Railo 4.2.1.000 pl0 was released May 21, 2014
 
