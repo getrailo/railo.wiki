@@ -133,9 +133,9 @@ We now will link the common configuration files, so editing the main /etc/tomcat
     ln -s /etc/tomcat7/web.xml .
     ln -s /etc/tomcat7/policy.d/ .
 
-The server.xml we need to change the ports that the instance will listen:
+The server.xml needs to be copied into each instance conf directory and its listening ports changed:
 
-    cp /etc/tomcat7/server.xml .
+    cp /etc/tomcat7/server.xml ./conf/
 
 Edit server.xml and change the lines:
 
