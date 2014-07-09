@@ -1,4 +1,9 @@
 [[Installation-InstallerDocumentation| Documentation Home]]
+== Railo 4.2.1.000 pl2 ==
+Railo 4.2.1.000 pl2 was released July 9, 2014
+
+* [FIX] All: Corrected an issue that caused CFDocument to fail with a "class not found" error. (jordan)
+
 == Railo 4.2.1.000 pl1 ==
 Railo 4.2.1.000 pl1 was released June 25, 2014
 
