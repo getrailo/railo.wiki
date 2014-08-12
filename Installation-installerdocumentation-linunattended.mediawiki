@@ -34,13 +34,13 @@ The following variables can also be customized by passing them to the installer 
 '''Default Value:''' <nowiki>[/opt/railo]</nowiki><br>
 This is the directory Railo will be installed into.
 
-'''--tomcatuser''' {Depreciated since Railo 4.1}<br>
+'''--tomcatuser''' {Depreciated in Railo 4.1}<br>
 '''Default Value:''' [admin]<br>
 The username that will be used for the Tomcat administrators (ignored for Railo administrators).
 
-'''--tomcatpass''' {Depreciated since Railo 4.1}<br>
+'''--tomcatpass''' {Depreciated in Railo 4.1}<br>
 '''Default Value:''' [None]<br>
-The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. Must be 6 characters or more. '''Changedd to --railopass in Railo 4.1'''
+The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. Must be 6 characters or more. '''Changed to --railopass in Railo 4.1'''
 
 '''--tomcatport'''<br>
 '''Default Value:''' [8888]<br>
