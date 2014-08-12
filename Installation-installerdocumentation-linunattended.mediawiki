@@ -40,7 +40,7 @@ The username that will be used for the Tomcat administrators (ignored for Railo 
 
 '''--tomcatpass''' {Depreciated since Railo 4.1}<br>
 '''Default Value:''' [None]<br>
-The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. {updated to --railopass in Railo 4.1} '''This password must be 6 characters or more.'''
+The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. Must be 6 characters or more. '''Changedd to --railopass in Railo 4.1'''
 
 '''--tomcatport'''<br>
 '''Default Value:''' [8888]<br>
