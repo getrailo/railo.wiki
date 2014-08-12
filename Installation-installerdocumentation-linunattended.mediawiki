@@ -20,7 +20,7 @@ The following is required and does not have a default. This value MUST be specif
 
 '''--railopass'''<br>
 '''Default Value:''' [None]<br>
-The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. '''This password must be 6 characters or more.'''
+The password that will be used for the Railo Administrators at install time. '''This password must be 6 characters or more.'''
 
 <pre># railo-[version]-installer.run --mode unattended --railopass “this is my password”</pre>
 
@@ -34,9 +34,13 @@ The following variables can also be customized by passing them to the installer 
 '''Default Value:''' <nowiki>[/opt/railo]</nowiki><br>
 This is the directory Railo will be installed into.
 
-'''--tomcatuser'''<br>
+'''--tomcatuser''' {Depreciated since Railo 4.1}<br>
 '''Default Value:''' [admin]<br>
 The username that will be used for the Tomcat administrators (ignored for Railo administrators).
+
+'''--tomcatpass''' {Depreciated since Railo 4.1}<br>
+'''Default Value:''' [None]<br>
+The password that will be used in the Tomcat Administrators and the Railo Administrators at install time. {updated to --railopass in Railo 4.1} '''This password must be 6 characters or more.'''
 
 '''--tomcatport'''<br>
 '''Default Value:''' [8888]<br>
