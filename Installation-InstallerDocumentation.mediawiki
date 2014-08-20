@@ -31,6 +31,7 @@ If you do not find the answers you are looking for here, we encourage you to pos
 ==== Windows ====
 * [[Installation-InstallerDocumentation-MSStartStop| Starting and Stopping Railo]]
 * [[Installation-InstallerDocumentation-MSAddingSites| Adding New Sites]]
+* [[Installation-InstallerDocumentation-MSMemorySettings| Updating Memory Settings]]
 * [[Installation-InstallerDocumentation-MSTomcatWebServer| Utilizing Tomcat's Built-In Web Server]]
 * [[Installation-InstallerDocumentation-MSTomcatServerXML| Updating Tomcat's "server.xml" File]]
 * [[Installation-InstallerDocumentation-MSURIWorkermap| Updating Tomcat's "uriworkermap.properties" File]]
