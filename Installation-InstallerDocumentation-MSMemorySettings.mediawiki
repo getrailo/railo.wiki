@@ -12,5 +12,12 @@ Next, click on the "Java" tab, and edit the min/max JVM heap fields as you see f
 
 [[https://imagizer.imageshack.us/v2/713x502q90/539/wlSiEl.png]]
 
+== Additional JVM Settings ==
+
+The same "Java" tab can be used to pass other parameters to your JVM, such as "-XX:MaxPermSize=128m". Simply add the option to the "Java Options" text area on that same screen. Here's an example:
+
+[[https://imagizer.imageshack.us/v2/653x501q90/539/SyeMu0.png]]
+
+
 
 [[Installation-InstallerDocumentation| Documentation Home]]
