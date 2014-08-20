@@ -8,11 +8,11 @@ The memory settings of Railo's JVM is controlled by the Tomcat Service Control a
 
 To access the Railo/Tomcat service control, find the "Railo-Tomcat Service Control" icon in your start menu. On some OS's, like Windows 7, you have to run the service control as the Administrator. To do this simply RIGHT-CLICK the start-menu item, and select "Run As Administrator" from the menu that appears. Not running as the Administrator user will result in a "Permission denied" error.
 
-[[http://imagizer.imageshack.us/v2/150x100q90/539/9CBomi.png]]
+[[https://imagizer.imageshack.us/v2/777x652q90/539/9CBomi.png]]
 
 Once the Railo Tomcat Service Control is open, click on the "Java" tab at the top. At the bottom of that screen you will see fields that give you the ability to control the minimum nd maximum JVM heap size. Update these to your preference, click OK, and restart the service. You should then have your selected JVM sizes allotted to Railo/Tomcat's JVM.
 
-[[http://imagizer.imageshack.us/v2/150x100q90/539/wlSiEl.png]]
+[[https://imagizer.imageshack.us/v2/713x502q90/539/wlSiEl.png]]
 
 
 [[Installation-InstallerDocumentation| Documentation Home]]
