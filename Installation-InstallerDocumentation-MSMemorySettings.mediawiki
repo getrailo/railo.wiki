@@ -8,7 +8,7 @@ The memory settings of Railo's JVM is controlled by the Tomcat Service Control. 
 
 [[https://imagizer.imageshack.us/v2/777x652q90/539/9CBomi.png]]
 
-Next, click on the "Java" tab, and edit the min/max JVM heap fields as you see fit. Don't forget to restart after you make your changes.
+Next, click on the "Java" tab, and edit the min/max JVM heap fields as you see fit. Don't forget to restart Railo after you make your changes.
 
 [[https://imagizer.imageshack.us/v2/713x502q90/539/wlSiEl.png]]
 
