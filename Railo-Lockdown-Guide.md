@@ -24,7 +24,9 @@ An Apache directive that restricts access to /railo-context, as an example, is g
         Allow from 127.0.0.1
     </Location>
 
-In the above example, only the localhost IP address, 127.0.0.1, would be allowed to navigate to any url that contains /railo-context. This directive effectively blocks access to URL's that begin with /railo-context/ from any other IP address, cutting off any exploits that attempt to use resources located under /railo-context. That's great, but how can admins then access the admin panels such as /railo-context/admin/server.cfm if they don't have physical access to the server?
+In the above example, only the localhost IP address, 127.0.0.1, would be allowed to navigate to any url that contains /railo-context. This directive effectively blocks access to URL's that begin with /railo-context/ from any other IP address, cutting off any exploits that attempt to use resources located under /railo-context. 
+
+So far, so good. But then how can admins access the admin panels such as /railo-context/admin/server.cfm if they don't have physical access to the server???
 
 There is a relatively simple technique called SSH tunneling which will allow an administrator to log into a web server with URI's restricted to 127.0.0.1 as in the above directive. In a nutshell, the admin logs onto the server using SSH with the -D flag and a free local port of your choice, and then sets up a browser to use the server, via the local port specified, as a proxy. The net effect is that once the admin is logged into the server via SSH and has the browser properly set, browsing to 127.0.0.1/railo-context/admin/server.cfm opens the login screen on the server, not on the local machine! 
 
