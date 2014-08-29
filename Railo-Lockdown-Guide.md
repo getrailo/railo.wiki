@@ -6,6 +6,8 @@ Some good resources:
 
 On Windows it is recommended to run the Railo/Tomcat service as a restrict user with only the required permissions rather than under SYSTEM account.
 
+### Restricted Access Plus SSH Tunnelling
+
 As with ACF, it is recommended best security practice to restrict access to URI's that are not necessary to publicly expose. 
 
 Examples that have been cited include:
