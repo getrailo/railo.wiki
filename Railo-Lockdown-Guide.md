@@ -1,12 +1,12 @@
-
 Some good resources:
 
 * OWASP Securing Tomcat: https://www.owasp.org/index.php/Securing_tomcat
 * Railo installation on CentOS Best Practices : http://blog.getrailo.com/assets/content/RailoInstallationonCentOSLinux6BestPractices.pdf
 * Railo Admin Lock down guide for IIS : https://www.youtube.com/watch?v=dYt4rap7LWQ
 
+On Windows it is recommended to run the Railo/Tomcat service as a restrict user with only the required permissions rather than under SYSTEM account.
+
 As with ACF, it is recommended best security practice to restrict access to URI's that are not necessary to publicly expose. 
-On windows it is also recommended to run the Railo/Tomcat service as a restrict user with only the required permissions rather than under SYSTEM account.
 
 Examples that have been cited include:
 
@@ -16,8 +16,6 @@ Examples that have been cited include:
 * /web-inf
 * /meta-inf
 
-
-
 An Apache directive that restricts access to /railo-context, as an example, is given below:
 
     <Location /railo-context>
@@ -26,9 +24,11 @@ An Apache directive that restricts access to /railo-context, as an example, is g
         Allow from 127.0.0.1
     </Location>
 
-In the above example, only the localhost IP address, 127.0.0.1, would be allowed to navigate to any url that contains /railo-context. This, however, blocks access to URL's like /railo-context/admin/server.cfm that admins need access to. 
+In the above example, only the localhost IP address, 127.0.0.1, would be allowed to navigate to any url that contains /railo-context. This directive effectively blocks access to URL's that begin with /railo-context/ from any other IP address, cutting off any exploits that attempt to use resources located under /railo-context. That's great, but how can admins then access the admin panels such as /railo-context/admin/server.cfm if they don't have physical access to the server?
 
-There is a relatively simple technique called SSH tunneling which will allow an administrator to log into a web server with URI's restricted to 127.0.0.1e. In a nutshell, the admin logs onto the server using SSH with the -D flag and a free local port of your choice, and then sets up a browser to use the server, via the port specified, as a proxy. The net effect is that once the admin is logged into the server via SSH and has the browser properly set, browsing to 127.0.0.1/railo-context/admin/server.cfm opens the login screen on the server, not on the local machine. This approach allows one to lock down potentially vulnerable URI's and still allow an admin to access them from any IP address, no matter where they happen to be when a difficulty with the server arises.
+There is a relatively simple technique called SSH tunneling which will allow an administrator to log into a web server with URI's restricted to 127.0.0.1 as in the above directive. In a nutshell, the admin logs onto the server using SSH with the -D flag and a free local port of your choice, and then sets up a browser to use the server, via the local port specified, as a proxy. The net effect is that once the admin is logged into the server via SSH and has the browser properly set, browsing to 127.0.0.1/railo-context/admin/server.cfm opens the login screen on the server, not on the local machine! 
+
+This approach allows one to lock down potentially vulnerable URI's and still allow an admin to access them securely, _over an encrypted connection_, from any IP address, no matter where they happen to be when a difficulty with the server arises. An encrypted connection is an added bonus, because it will prevent a hacker from gaining access to the admin credentials if your internet connection is compromised in some way with a packet sniffer, for instance. And SSH tunneling is _much_ easier to setup compared to configuring https for /railo-context/ access. And it is much more portable! You can leave a particular browser set up to use a proxy connection, as detailed below, simply add the -D flag when shhing into a server, and you can use this technique to securely access a restricted admin area of any number of servers.
 
 Detailed instructions for SSH tunneling:
 
