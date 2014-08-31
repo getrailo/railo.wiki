@@ -3,6 +3,7 @@
 * OWASP Securing Tomcat: https://www.owasp.org/index.php/Securing_tomcat
 * Railo installation on CentOS Best Practices : http://blog.getrailo.com/assets/content/RailoInstallationonCentOSLinux6BestPractices.pdf
 * Railo Admin Lock down guide for IIS : https://www.youtube.com/watch?v=dYt4rap7LWQ
+* Pete Freitag on securing railo-context: http://www.petefreitag.com/item/715.cfm
 
 On Windows it is recommended to run the Railo/Tomcat service as a restrict user with only the required permissions rather than under SYSTEM account.
 
