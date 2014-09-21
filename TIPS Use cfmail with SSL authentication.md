@@ -19,7 +19,7 @@ Install with a JRE keytool:
 The default prompted password for keystore is `changeit`
 
 3) Restart Railo to apply changes.
-<cfmail server="smtp.server.com" usessl="true" port="465" ...>
+`<cfmail server="smtp.server.com" usessl="true" port="465" ...>`
 should work now.
 
 Do not forget to repeat steps 2) and 3) if you decide to upgrade JRE version by replacing JRE folder. 
