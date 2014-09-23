@@ -1,27 +1,61 @@
 ## Introduction
 
-Query of queries (QoQ) is a technique for manipulating/re-querying an existing query. 
+Query of queries (QoQ) is a technique for re-querying an existing query without another trip to the database.
 
 ## Usage
 
-Take the following example:
+```coldfusion
+<!--- query a database in the normal manner --->
+<cfquery name="sourceQry" datasource="mydsn">
+  SELECT
+    *
+  FROM
+    my_db_table
+</cfquery>
 
+<!--- query the above query *object*. (this doesn't make a call to the database.) --->
+<cfquery name="newQry" dbtype="query"><!--- the dbtype="query" attribute/value enables QoQ -->
+  SELECT
+    *
+  FROM
+    sourceQry <!--- instead of a real database table name, use the variable name of the source query object --->
+</cfquery>
+```
+The above example isn't very useful, because `newQry` is a straight copy of the source query, but it demonstrates the two requirements of QoQ:
 
-	<cfquery name="myQuery">
-		Select Name, Age, Location
-		FROM People
-	</cfquery>
+* The `dbtype="query"` attribute
+* A source query object name (e.g., `sourceQry`) instead of table name in the FROM clause.
 
-You would now, in theory, have a list of names, ages and locations for all the people in a query called ``myQuery``
+### Example: Filtering
 
-If you want to now filter the records in the above query, normally you would have to re-query the database, but with Railo you can actually run a query of that query by simply using another ``<cfquery>`` tag:
+Let's say you have the following database query, `myQuery`:
 
+```coldfusion
+<cfquery name="myQuery" datasource="mydsn">
+  SELECT
+    Name, Age, Location
+  FROM
+    People
+</cfquery>
+```
 
-	<cfquery dbtype="query">
-		SELECT Name, Age, Location FROM myQuery
-		WHERE Age > 18 
-		AND Age < 90
-	</cfquery>
+You would now have a list of names, ages and locations for all the people in a query called `myQuery`.
+
+Say you want to filter out people under 18 and over 90, but you don't want to hit the database again:
+
+```coldfusion
+<cfquery name="filteredQuery" dbtype="query">
+  SELECT
+    Name, Age, Location
+  FROM
+    myQuery
+  WHERE
+    Age >= 18 
+    AND Age <= 90
+</cfquery>
+```
+
+`filteredQry` contains the desired records.
 
 ## Internals
 
