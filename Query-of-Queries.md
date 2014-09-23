@@ -35,7 +35,7 @@ Even though under the hood, Railo handles the fallback to HSQLDB automatically, 
 
 ### Railo's SQL Implementation
 
-#### Keyworks and Operators
+#### Keywords and Operators
 
 At the time of this writing (Railo 4.2), the following were supported by [Railo's SQL implementation](https://github.com/getrailo/railo/blob/4.0/railo-java/railo-core/src/railo/runtime/sql/SelectParser.java):<sup><a href="#fn1">&dagger;</a></sup>
 
