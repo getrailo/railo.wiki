@@ -7,7 +7,7 @@ You can install the extension by adding the provider http://preview.getrailo.org
 [[contentimages/websocket_install.png]]
 
 == Create the gateway instance ==
-Go into the '''Event Gateway''' section of your Railo admin panel. Create a new gateway instance of type '''WebSocket'''. Choose a name that make sense and is unique into your Railo context. Click Create.
+Go into the '''Event Gateway''' section of your Railo admin panel. Create a new gateway instance of type '''WebSocket'''. Choose a name that makes sense and is unique into your Railo context. Click Create.
 [[contentimages/websocket_create_gateway.png]]
 
 == Configure the gateway ==
