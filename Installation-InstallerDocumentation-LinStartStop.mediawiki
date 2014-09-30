@@ -1,8 +1,4 @@
 [[Installation-InstallerDocumentation| Documentation Home]]
-{|align="right"
-|-
-| __TOC__
-|}
 
 == Starting and Stopping Railo in Linux ==
 In a Linux environment, Railo can be controlled by using the provided "railo_ctl" script. During a standard install, it is possible for two (2) copies of this file to be created.<br />
