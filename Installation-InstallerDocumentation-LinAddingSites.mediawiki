@@ -71,8 +71,39 @@ Next I'm just going to scroll to the bottom and add the following:
   ServerAlias www.utdream.org
  </VirtualHost>
 
-=== Connecting with mod_proxy ===
-Next we need to tell Apache what to do when it gets a request for a CFM file. The simplest way to configure a CFML "handler" is with mod_proxy - which means that Apache will just act as a tunnel (proxy) between the user and Tomcat when a CFML request comes in.
+== Connecting Apache Hosts to Tomcat/Railo ==
+
+Next we need to tell Apache what to do when it gets a request for a CFM file. There are several ways to accomplish this.
+
+=== Automatically Connecting Apache Hosts to Tomcat/Railo (with mod_cfml) ===
+
+The Railo installer (starting with version 4.?.?) configures Apache and Tomcat with mod_cfml, which enables automatic connectivity between Apache and Tomcat/Railo. With mod_cfml, no further configuration changes to the Apache virtual host or Tomcat configuration are necessary.
+
+The following graph gives an overview of how mod_cfml works in conjunction with mod_proxy. (The Railo installer configures mod_cfml to connect via mod_proxy, but mod_cfml itself can be optionally configured to use mod_jk, as well.)
+
+[[http://img607.imageshack.us/img607/5164/0iof.png|thumb]]
+
+==== Pros ====
+
+This is the easiest way to get up and running, since no extra configuration steps are needed to connect any number of Apache virtual hosts to Tomcat/Railo.
+
+==== Cons ====
+
+If a site can be accessed by many aliases (if many ServerAliases are specified, or especially if ServerAliases with ''wildcards'' are specified), then extra files and on-the-fly configuration overhead result.* However, if there are a finite number of aliases, this isn't a problem.
+
+* https://groups.google.com/forum/#!msg/railo/y9qS_L_cNUc/4GCqCWbS_KcJ
+
+For more information, see the mod_cfml documentation: [http://www.modcfml.org]
+
+=== Manually Connecting Apache Hosts to Tomcat/Railo ===
+
+==== Manually Connecting Apache Hosts to Tomcat/Railo (Apache Side) ====
+
+There are several manual ways to connect Apache to Tomcat/Railo:
+
+===== Manually Connecting with mod_proxy =====
+
+The simplest ''manual'' way to configure a CFML "handler" is with mod_proxy - which means that Apache will just act as a tunnel (proxy) between the user and Tomcat when a CFML request comes in.
 
 Start out by making sure mod_proxy is installed on to our Ubuntu system:
  $ sudo apt-get install libapache2-mod-proxy-html
@@ -105,7 +136,7 @@ Now just restart Apache and you should be all set!
 
  $ sudo /etc/init.d/apache2 restart
 
-=== Connecting with mod_proxy_ajp ===
+===== Manually Connecting with mod_proxy_ajp =====
 mod_proxy_ajp is another proxy method that, instead of proxying the request over HTTP, will proxy the request over AJP. There are some advantages to this, such as HTTPS detection and other built-in features. The down-side is that mod_proxy_ajp can be difficult to find/install. Sometimes it is not available in the OS repository, and you have to compile/install it yourself. If you're able to get mod_proxy_ajp installed into Apache, then you can update the statements made above and point them to the AJP port using the AJP protocol, like so:
 
  <Proxy *>
@@ -119,7 +150,7 @@ mod_proxy_ajp is another proxy method that, instead of proxying the request over
 
 Notice the "ajp://" and port "8009".
 
-=== Connecting with mod_jk ===
+===== Manually Connecting with mod_jk =====
 The Apache Foundation no longer offers pre-compiled binaries for mod_jk, but if you're comfortable compiling things or if you can find mod_jk in your distributions repository, then you can connect Apache to Railo's instance of TOmcat with a config like this:
 
  <IfModule !mod_jk.c>
@@ -144,16 +175,9 @@ The Apache Foundation no longer offers pre-compiled binaries for mod_jk, but if 
 
 Be sure to update [path to] to something that actually exists.
 
-=== Setting the Default Document ===
+===  Manually Connecting Apache Hosts to Tomcat/Railo (Tomcat Side) ===
 
-With one of the above configurations in place, you can set your default document, in any directory, as index.cfm and Apache will properly pas off the request to Tomcat.
-
-For those of you who want to set the default document by hand, here's an example directive:
-
- DirectoryIndex index.cfm index.cfml index.html index.php index.xhtml index.htm default.htm
-
-
-=== Tomcat Configuration ===
+If you are manually configuring connections between Apache and Tomcat/Railo, then the Tomcat side needs to be configured as well. (If you are using mod_cfml, then this is handled automatically.)
 
 Configuring Tomcat is nearly identical to configuring Apache, you just have to edit Tomcat's server.xml file instead of the Apache config file.
 
@@ -201,14 +225,13 @@ So, adding a new host would look something like this (we're going to get rid of 
 Once you've updated your server.xml file, restart Tomcat/Railo and you should be all set!
 
  $ sudo /etc/init.d/railo_ctl restart
+ 
+=== Setting the Default Document(s) (Apache Side) ===
 
-=== Automatically Configure Hosts with mod_cfml ===
-If you don't want to add every host you're serving to Tomcat, you can utilize mod_cfml to have each host created automatically for you at run time. I won't go into detail about mod_cfml here since it is very well documented on the mod_cfml site:
+With one of the above configurations in place, you can set your default document, in any directory, as index.cfm and Apache will properly pas off the request to Tomcat.
 
-[http://www.modcfml.org]
+For those of you who want to set the default document by hand, here's an example directive:
 
-The following graph gives an overview of how mod_cfml works in conjunction with mod_proxy (or whatever connector you happen to be using).
+ DirectoryIndex index.cfm index.cfml index.html index.php index.xhtml index.htm default.htm
 
-[[http://img607.imageshack.us/img607/5164/0iof.png|thumb]]
-
-[[Installation-InstallerDocumentation| Documentation Home]]
+ [[Installation-InstallerDocumentation| Documentation Home]]
