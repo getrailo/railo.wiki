@@ -1,4 +1,10 @@
 [[Installation-InstallerDocumentation| Documentation Home]]
+== Railo 4.2.1.008 pl0 ==
+Railo 4.2.1.008 pl0 was released October 14, 2014
+
+* [UPDATE] All: Tomcat has been updated to 7.0.56 (jordan)
+* [UPDATE] All: The JRE has been upgraded to version 1.7.0_67 (jordan)
+
 == Railo 4.2.1.000 pl2 ==
 Railo 4.2.1.000 pl2 was released July 9, 2014
 
