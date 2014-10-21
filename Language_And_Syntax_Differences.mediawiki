@@ -64,7 +64,8 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 ;cferror
 : Only supports type "exception".
 ;cffeed
-: No support for the attribute columnMap
+: No support for the attribute columnMap.
+: No support for the attribute escapeChars.
 ;cfform
 : No support for the attributes preserveData, archive, codebase, skin, with, height, preloader, timeout and wMode
 : Accessible restricted support for attribute format, only the value "html" is supported.
