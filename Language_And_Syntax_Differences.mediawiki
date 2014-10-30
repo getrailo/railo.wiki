@@ -69,6 +69,7 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 ;cfform
 : No support for the attributes preserveData, archive, codebase, skin, with, height, preloader, timeout and wMode
 : Accessible restricted support for attribute format, only the value "html" is supported.
+: No automatic creation of ID attribute on rendered HTML when tag doesn't define an ID
 ;cfindex
 : No support for the attributes prefix and throwontimeout.
 ;cfinput
@@ -98,6 +99,7 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 : No automatic creation of ID attribute on rendered HTML when tag doesn't define an ID
 ;cftextarea
 : No support for the attribute basepath, value, validate, tooltip, validateAt, html, richtext, skin, templatesXML, toolbar, toolbarOnFocus and wrap.
+: No automatic creation of ID attribute on rendered HTML when tag doesn't define an ID
 ;AJAX tags
 : Many of the AJAX tags have been implemented, but there might be some limitations regarding functionality. These tags are implemented as requested.
 : We always recommend using JS tools instead of these tags and functions since the built-in AJAX functions are based on the version of the framework that ships with the version of the Railo Server you are working with.
