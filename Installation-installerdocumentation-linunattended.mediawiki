@@ -98,6 +98,30 @@ Specifies the location of the Apache log files. Used in the configuration of the
 ''This is a BOOLEAN value, meaning it must be true or false.''<br>
 This value tells the installer to install the connector for IIS, the BonCode Connector. (Ignored on Linux) By setting this variable to [true], the Windows Railo Installer will launch the BonCode Connector installer silently during the install process. You will see several DOS windows pop-up during the connector install process as the BonCode Connector varifies modules and installs what it needs.
 
+== Using an OptionFile ==
 
+The Bitrock InstallBuilder software also supports using an "optionfile" to pass parameters to the Railo Installer in unattended mode. To use an option file, create a text file (railo-options.txt in this example) and give it the following content:
+
+<pre>
+railopass=YOURPASSWORDHERE
+installdir=/opt/railo
+tomcatport=8888
+tomcatshutdownport=8005
+tomcatajpport=8009
+systemuser=root
+startatboot=true
+installconn=true
+apachecontrolloc=/usr/sbin/apachectl
+apachemodulesloc=
+apacheconfigloc=
+apachelogloc=
+installiis=true
+</pre>
+
+You may need to remove or change some options for your specific system. Be sure to change the "railopass" option to your own password.
+
+Once the file is made, run the installer using the option file like so:
+
+<pre># railo-[version]-installer.run --mode unattended --optionfile=railo-options.txt</pre>
 
 [[Installation-InstallerDocumentation| Documentation Home]]
