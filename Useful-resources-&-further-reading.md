@@ -27,3 +27,5 @@
 [Official Railo blog](http://blog.getrailo.com/)
 
 ## Books
+
+[Railo 3 Beginners Guide](https://www.packtpub.com/networking-and-servers/railo-3-beginner%E2%80%99s-guide) by Mark Drew
