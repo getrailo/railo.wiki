@@ -89,7 +89,7 @@ In Railo Server mappings can be made web accessible. This is necessary since the
 ;cfmail
 : No support for the attributes maxrows, query, group, startrow and priority.
 ;cfpdf
-: No support for the attributes ddxfile, flatten, inputfiles, isbase64, order, outputFiles, saveOption and showOnPrint.
+: No support for the attributes ddxfile, action="extractText", flatten, inputfiles, isbase64, order, outputFiles, saveOption and showOnPrint.
 ;cfpop
 : No support for the attribute debug.
 ;cfsearch
